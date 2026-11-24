@@ -4,14 +4,21 @@ import { AiProvider, AiChatParams } from './ai.provider';
 @Injectable()
 export class FakeAiProvider implements AiProvider {
   public mockAnswer: string | null = null;
+  public mockAnswersQueue: string[] = [];
   public mockError: Error | null = null;
   public lastChatParams: AiChatParams | null = null;
+  public callCount = 0;
 
   async chat(params: AiChatParams): Promise<string> {
+    this.callCount++;
     this.lastChatParams = params;
 
     if (this.mockError) {
       throw this.mockError;
+    }
+
+    if (this.mockAnswersQueue.length > 0) {
+      return this.mockAnswersQueue.shift()!;
     }
 
     if (this.mockAnswer !== null) {
@@ -37,13 +44,19 @@ export class FakeAiProvider implements AiProvider {
     this.mockAnswer = answer;
   }
 
+  queueMockAnswer(answer: string): void {
+    this.mockAnswersQueue.push(answer);
+  }
+
   setMockError(error: Error | null): void {
     this.mockError = error;
   }
 
   reset(): void {
     this.mockAnswer = null;
+    this.mockAnswersQueue = [];
     this.mockError = null;
     this.lastChatParams = null;
+    this.callCount = 0;
   }
 }

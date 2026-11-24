@@ -1,22 +1,34 @@
-import { Injectable } from '@nestjs/common';
+import { Injectable, Optional, Inject, HttpStatus } from '@nestjs/common';
 import {
   PublishStatus,
   ProgressStatus,
   QuestionType,
   PAGINATION,
   validateQuizQuestions,
+  QuizAttemptAiFeedbackSchema,
 } from '@history-learning/shared';
 import type {
   CreateQuizDto,
   UpdateQuizDto,
   QuestionDto,
   SubmitQuizDto,
+  QuizAttemptAiFeedbackDto,
 } from '@history-learning/shared';
+import { Prisma } from '../generated/prisma/client';
 import { PrismaService } from '../common/prisma/prisma.service';
 import { AppError } from '../common/errors/app-error';
 import { ErrorCodes } from '../common/errors/error-codes';
 import { paginate } from '../common/pagination/paginate';
 import { GamificationService } from '../gamification/gamification.service';
+import { AI_PROVIDER, type AiProvider } from '../ai/ai.provider';
+import { AiQuotaService } from '../ai/ai-quota.service';
+import {
+  buildQuizAiFeedbackSystemPrompt,
+  buildQuizAiFeedbackUserMessage,
+  cleanAndParseQuizAiFeedbackJson,
+  type WrongQuestionDetail,
+  type AvailableLessonDetail,
+} from './quiz-ai-feedback.util';
 
 const QUIZ_INCLUDE = {
   questions: {
@@ -63,7 +75,9 @@ const QUIZ_LIST_SELECT = {
 export class QuizzesService {
   constructor(
     private readonly prisma: PrismaService,
-    private readonly gamificationService?: GamificationService,
+    @Optional() private readonly gamificationService?: GamificationService,
+    @Optional() @Inject(AI_PROVIDER) private readonly aiProvider?: AiProvider,
+    @Optional() private readonly aiQuotaService?: AiQuotaService,
   ) {}
 
   // =========================================================================
@@ -896,6 +910,7 @@ export class QuizzesService {
         passed: attempt.passed ?? false,
         startedAt: attempt.startedAt,
         submittedAt: attempt.submittedAt,
+        aiFeedback: (attempt.aiFeedback as unknown as QuizAttemptAiFeedbackDto) ?? null,
       },
       quiz: {
         id: attempt.quiz.id,
@@ -907,5 +922,240 @@ export class QuizzesService {
       },
       questions: reviewQuestions,
     };
+  }
+
+  /**
+   * Sinh hoặc lấy nhận xét bài làm bằng AI (idempotent, conditional update, quota limited).
+   */
+  async getOrGenerateAiFeedback(userId: string, attemptId: string): Promise<QuizAttemptAiFeedbackDto> {
+    const attempt = await this.prisma.quizAttempt.findUnique({
+      where: { id: attemptId },
+      include: {
+        quiz: {
+          include: {
+            grade: { select: { id: true, name: true, code: true } },
+            lessons: {
+              include: {
+                lesson: { select: { id: true, title: true, slug: true } },
+              },
+            },
+            questions: {
+              include: { answers: { orderBy: { displayOrder: 'asc' } } },
+              orderBy: { displayOrder: 'asc' },
+            },
+          },
+        },
+        answers: true,
+      },
+    });
+
+    if (!attempt) {
+      throw new AppError(ErrorCodes.ATTEMPT_NOT_FOUND, HttpStatus.NOT_FOUND, 'Lượt làm bài không tồn tại');
+    }
+
+    if (attempt.userId !== userId) {
+      throw new AppError(ErrorCodes.FORBIDDEN, HttpStatus.FORBIDDEN, 'Bạn không có quyền truy cập lượt làm bài này');
+    }
+
+    if (attempt.submittedAt === null) {
+      throw new AppError(ErrorCodes.ATTEMPT_NOT_SUBMITTED, HttpStatus.BAD_REQUEST, 'Lượt làm bài chưa được nộp');
+    }
+
+    // 1. Kiểm tra cache đã lưu trong DB (an toàn qua safeParse)
+    let isCorruptedFeedback = false;
+    if (attempt.aiFeedback) {
+      const parsed = QuizAttemptAiFeedbackSchema.safeParse(attempt.aiFeedback);
+      if (parsed.success) {
+        return parsed.data;
+      }
+      // Dữ liệu hỏng trong DB -> coi như chưa có, tạo lại và sẽ ghi đè không điều kiện
+      isCorruptedFeedback = true;
+    }
+
+    // 2. Kiểm tra trường hợp 100% điểm (không gọi AI, không ghi DB, không tính quota)
+    const totalQuestions = attempt.totalQuestions ?? attempt.quiz.questions.length;
+    const correctAnswers = attempt.correctAnswers ?? 0;
+    const totalScore = attempt.totalScore ?? 0;
+    const score = attempt.score ?? 0;
+    const isPerfect =
+      (totalScore > 0 && score === totalScore) ||
+      (totalQuestions > 0 && correctAnswers === totalQuestions);
+
+    if (isPerfect) {
+      return {
+        strengths: 'Xuất sắc! Em đã trả lời chính xác tất cả các câu hỏi và nắm rất vững kiến thức bài học.',
+        weaknesses: 'Không có điểm nào cần củng cố ở bài thi này.',
+        recommendations: [],
+        generatedAt: new Date().toISOString(),
+      };
+    }
+
+    // 3. Kiểm tra tính khả dụng của AI và trừ quota hệ thống / user
+    if (!this.aiProvider) {
+      throw new AppError(
+        ErrorCodes.AI_UNAVAILABLE,
+        HttpStatus.SERVICE_UNAVAILABLE,
+        'Dịch vụ trợ lý AI chưa sẵn sàng. Vui lòng thử lại sau.',
+      );
+    }
+
+    if (this.aiQuotaService) {
+      this.aiQuotaService.checkQuota('quiz_feedback', userId);
+    }
+
+    // 4. Tổng hợp các câu học sinh làm sai / chưa đạt
+    const userAnswersByQuestion = new Map<string, string[]>();
+    for (const ans of attempt.answers) {
+      const list = userAnswersByQuestion.get(ans.questionId) ?? [];
+      list.push(ans.answerId);
+      userAnswersByQuestion.set(ans.questionId, list);
+    }
+
+    const wrongQuestions: WrongQuestionDetail[] = [];
+
+    for (const q of attempt.quiz.questions) {
+      const selectedAnswerIds = userAnswersByQuestion.get(q.id) ?? [];
+      const correctAnswersList = q.answers.filter((a) => a.isCorrect);
+      const correctAnswerIds = correctAnswersList.map((a) => a.id);
+      let isUserCorrect = false;
+
+      if (q.type === QuestionType.SINGLE_CHOICE || q.type === QuestionType.TRUE_FALSE) {
+        isUserCorrect = selectedAnswerIds.length === 1 && correctAnswerIds.includes(selectedAnswerIds[0]!);
+      } else if (q.type === QuestionType.MULTIPLE_CHOICE) {
+        isUserCorrect =
+          selectedAnswerIds.length === correctAnswerIds.length &&
+          selectedAnswerIds.every((id) => correctAnswerIds.includes(id));
+      }
+
+      if (!isUserCorrect) {
+        const studentSelectedAnswers = q.answers
+          .filter((a) => selectedAnswerIds.includes(a.id))
+          .map((a) => a.content);
+        const correctAnswersContent = correctAnswersList.map((a) => a.content);
+
+        wrongQuestions.push({
+          displayOrder: q.displayOrder,
+          content: q.content,
+          studentSelectedAnswers,
+          correctAnswers: correctAnswersContent,
+          explanation: q.explanation,
+        });
+      }
+    }
+
+    const availableLessons: AvailableLessonDetail[] = attempt.quiz.lessons.map((ql) => ({
+      slug: ql.lesson.slug,
+      title: ql.lesson.title,
+    }));
+    const lessonMap = new Map(availableLessons.map((l) => [l.slug, l.title]));
+
+    const systemPrompt = buildQuizAiFeedbackSystemPrompt(attempt.quiz.grade?.name);
+    const userMessage = buildQuizAiFeedbackUserMessage({
+      gradeName: attempt.quiz.grade?.name,
+      totalQuestions,
+      correctAnswers,
+      wrongQuestions,
+      availableLessons,
+    });
+
+    // 5. Gọi AI sinh phản hồi (thử lại tối đa 1 lần nếu JSON sai schema)
+    let rawResponse: string;
+    try {
+      rawResponse = await this.aiProvider.chat({
+        systemPrompt,
+        userMessage,
+      });
+    } catch (err: any) {
+      if (err instanceof AppError) throw err;
+      throw new AppError(
+        ErrorCodes.AI_BUSY,
+        HttpStatus.SERVICE_UNAVAILABLE,
+        'Trợ lý AI đang bận, vui lòng thử lại sau ít phút.',
+      );
+    }
+
+    let parsedOutput = cleanAndParseQuizAiFeedbackJson(rawResponse);
+
+    if (!parsedOutput) {
+      try {
+        const retryUserMessage = `${userMessage}\n\nLƯU Ý QUAN TRỌNG: Lần phản hồi trước không đúng chuẩn JSON. Bạn bắt buộc CHỈ trả về duy nhất chuỗi JSON hợp lệ theo đúng cấu trúc yêu cầu, không thêm văn bản nào khác.`;
+        const retryResponse = await this.aiProvider.chat({
+          systemPrompt,
+          userMessage: retryUserMessage,
+        });
+        parsedOutput = cleanAndParseQuizAiFeedbackJson(retryResponse);
+      } catch (err: any) {
+        if (err instanceof AppError) throw err;
+        throw new AppError(
+          ErrorCodes.AI_BUSY,
+          HttpStatus.SERVICE_UNAVAILABLE,
+          'Trợ lý AI đang bận, vui lòng thử lại sau ít phút.',
+        );
+      }
+    }
+
+    if (!parsedOutput) {
+      throw new AppError(
+        ErrorCodes.AI_BUSY,
+        HttpStatus.SERVICE_UNAVAILABLE,
+        'Trợ lý AI đang bận hoặc phản hồi chưa đúng định dạng. Vui lòng thử lại sau ít phút.',
+      );
+    }
+
+    // AI sinh phản hồi hợp lệ thành công -> chính thức trừ quota
+    if (this.aiQuotaService) {
+      this.aiQuotaService.consumeQuota('quiz_feedback', userId);
+    }
+
+    // 6. Lọc whitelist: chỉ giữ slug bài học của quiz, lấy title từ DB
+    const validRecommendations = parsedOutput.recommendations
+      .filter((r) => lessonMap.has(r.lessonSlug))
+      .map((r) => ({
+        lessonSlug: r.lessonSlug,
+        lessonTitle: lessonMap.get(r.lessonSlug)!,
+        reason: r.reason,
+      }));
+
+    const finalFeedback: QuizAttemptAiFeedbackDto = {
+      strengths: parsedOutput.strengths,
+      weaknesses: parsedOutput.weaknesses,
+      recommendations: validRecommendations,
+      generatedAt: new Date().toISOString(),
+    };
+
+    // 7. Lưu kết quả:
+    // Nếu dữ liệu cũ trong DB bị hỏng (safeParse fail) -> ghi đè không điều kiện
+    // Nếu dữ liệu ban đầu là null -> ghi có điều kiện để chống race condition
+    if (isCorruptedFeedback) {
+      await this.prisma.quizAttempt.update({
+        where: { id: attemptId },
+        data: {
+          aiFeedback: finalFeedback as unknown as Prisma.InputJsonValue,
+        },
+      });
+    } else {
+      const updateResult = await this.prisma.quizAttempt.updateMany({
+        where: {
+          id: attemptId,
+          aiFeedback: { equals: Prisma.AnyNull },
+        },
+        data: {
+          aiFeedback: finalFeedback as unknown as Prisma.InputJsonValue,
+        },
+      });
+
+      if (updateResult.count === 0) {
+        const freshAttempt = await this.prisma.quizAttempt.findUnique({
+          where: { id: attemptId },
+          select: { aiFeedback: true },
+        });
+        const parsedFresh = QuizAttemptAiFeedbackSchema.safeParse(freshAttempt?.aiFeedback);
+        if (parsedFresh.success) {
+          return parsedFresh.data;
+        }
+      }
+    }
+
+    return finalFeedback;
   }
 }

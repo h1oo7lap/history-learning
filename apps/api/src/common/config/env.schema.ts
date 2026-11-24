@@ -24,6 +24,16 @@ export const envSchema = z.object({
   AI_MODEL: z.string().optional(),
   AI_EMBEDDING_MODEL: z.string().optional(),
   AI_TIMEOUT_MS: z.coerce.number().default(30000),
+  AI_ENABLED: z
+    .preprocess((val) => {
+      if (val === undefined || val === '') return true;
+      if (val === 'false' || val === false) return false;
+      return true;
+    }, z.boolean())
+    .default(true),
+  AI_DAILY_SYSTEM_LIMIT: z.coerce.number().int().positive().default(300),
+  AI_CHAT_USER_LIMIT: z.coerce.number().int().positive().default(30),
+  AI_QUIZ_FEEDBACK_USER_LIMIT: z.coerce.number().int().positive().default(5),
   AI_SIMILARITY_THRESHOLD: z.preprocess(
     (val) => (val === '' || val === undefined ? undefined : val),
     z.coerce

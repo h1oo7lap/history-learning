@@ -1,7 +1,9 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { HttpStatus } from '@nestjs/common';
+import { ConfigService } from '@nestjs/config';
 import { ChatService, buildChatSystemPrompt } from './chat.service';
 import { FakeAiProvider } from './fake-ai.provider';
+import { AiQuotaService } from './ai-quota.service';
 import { AI } from '@history-learning/shared';
 import { AppError } from '../common/errors/app-error';
 import { ErrorCodes } from '../common/errors/error-codes';
@@ -412,6 +414,143 @@ describe('ChatService (Unit)', () => {
       expect(prompt).toContain('**đậm**');
       expect(prompt).toContain(AI.MODEL_REFUSAL_MESSAGE);
       expect(prompt).toContain('NGỮ CẢNH BÀI HỌC:\nNgữ cảnh mẫu');
+    });
+  });
+
+  describe('Chat Quota', () => {
+    let quotaService: AiQuotaService;
+    let mockConfig: any;
+    let quotaChatService: ChatService;
+
+    beforeEach(() => {
+      mockConfig = {
+        get: vi.fn((key: string) => {
+          if (key === 'AI_ENABLED') return true;
+          if (key === 'AI_DAILY_SYSTEM_LIMIT') return 300;
+          if (key === 'AI_CHAT_USER_LIMIT') return 2;
+          if (key === 'NODE_ENV') return 'test';
+          return undefined;
+        }),
+      };
+      quotaService = new AiQuotaService(mockConfig as unknown as ConfigService);
+      quotaChatService = new ChatService(mockRetriever, fakeAi, mockPrisma, quotaService);
+    });
+
+    it('dưới giới hạn thì hoạt động bình thường và trừ quota', async () => {
+      vi.mocked(mockRetriever.retrieve).mockResolvedValue({
+        accepted: true,
+        effectiveQuery: 'Chiến thắng Bạch Đằng',
+        segments: [
+          {
+            lessonId: 'lesson-1',
+            slug: 'chien-thang-bach-dang',
+            title: 'Chiến thắng Bạch Đằng',
+            heading: 'Diễn biến',
+            content: 'Năm 938, Ngô Quyền đánh tan quân Nam Hán.',
+            score: 0.9,
+          },
+        ],
+        sources: [
+          {
+            lessonId: 'lesson-1',
+            title: 'Chiến thắng Bạch Đằng',
+            slug: 'chien-thang-bach-dang',
+          },
+        ],
+      });
+      fakeAi.setMockAnswer('Ngô Quyền lãnh đạo đánh tan quân Nam Hán.');
+
+      const result = await quotaChatService.chat(
+        { question: 'Chiến thắng Bạch Đằng diễn ra thế nào?', history: [] },
+        { id: 'student-1' },
+      );
+
+      expect(result.answer).toContain('Ngô Quyền');
+      expect(quotaService.getUserTodayUsage('student-1', 'chat')).toBe(1);
+      expect(quotaService.getTodayUsage()).toBe(1);
+    });
+
+    it('vượt AI_CHAT_USER_LIMIT thì ném AI_RATE_LIMITED (429)', async () => {
+      vi.mocked(mockRetriever.retrieve).mockResolvedValue({
+        accepted: true,
+        effectiveQuery: 'Chiến thắng Bạch Đằng',
+        segments: [
+          {
+            lessonId: 'lesson-1',
+            slug: 'chien-thang-bach-dang',
+            title: 'Chiến thắng Bạch Đằng',
+            heading: 'Diễn biến',
+            content: 'Năm 938, Ngô Quyền đánh tan quân Nam Hán.',
+            score: 0.9,
+          },
+        ],
+        sources: [],
+      });
+      fakeAi.setMockAnswer('Câu trả lời mẫu.');
+
+      // Gọi 2 lần (hạn mức AI_CHAT_USER_LIMIT = 2)
+      await quotaChatService.chat({ question: 'Câu 1?', history: [] }, { id: 'student-1' });
+      await quotaChatService.chat({ question: 'Câu 2?', history: [] }, { id: 'student-1' });
+
+      expect(quotaService.getUserTodayUsage('student-1', 'chat')).toBe(2);
+
+      // Gọi lần 3: Vượt hạn mức
+      await expect(
+        quotaChatService.chat({ question: 'Câu 3?', history: [] }, { id: 'student-1' }),
+      ).rejects.toMatchObject({
+        code: ErrorCodes.AI_RATE_LIMITED,
+        status: HttpStatus.TOO_MANY_REQUESTS,
+      });
+
+      // Lượt không tăng thêm
+      expect(quotaService.getUserTodayUsage('student-1', 'chat')).toBe(2);
+    });
+
+    it('câu hỏi không đủ dữ liệu (dưới ngưỡng retriever) không tính lượt', async () => {
+      vi.mocked(mockRetriever.retrieve).mockResolvedValue({
+        accepted: false,
+        effectiveQuery: 'Thủ đô nước Pháp là gì?',
+        segments: [],
+        sources: [],
+      });
+
+      const result = await quotaChatService.chat(
+        { question: 'Thủ đô nước Pháp là gì?', history: [] },
+        { id: 'student-1' },
+      );
+
+      expect(result.answer).toBe(AI.NO_CONTEXT_REFUSAL_MESSAGE);
+      expect(quotaService.getUserTodayUsage('student-1', 'chat')).toBe(0);
+      expect(quotaService.getTodayUsage()).toBe(0);
+    });
+
+    it('câu hỏi không đủ dữ liệu (model refusal) không tính lượt', async () => {
+      vi.mocked(mockRetriever.retrieve).mockResolvedValue({
+        accepted: true,
+        effectiveQuery: 'Vũ khí tàu ngầm năm 938',
+        segments: [
+          {
+            lessonId: 'lesson-1',
+            slug: 'chien-thang-bach-dang',
+            title: 'Chiến thắng Bạch Đằng',
+            heading: 'Diễn biến',
+            content: 'Năm 938, Ngô Quyền đánh tan quân Nam Hán.',
+            score: 0.85,
+          },
+        ],
+        sources: [],
+      });
+      fakeAi.setMockAnswer(AI.MODEL_REFUSAL_MESSAGE);
+
+      const result = await quotaChatService.chat(
+        { question: 'Năm 938 có tàu ngầm không?', history: [] },
+        { id: 'student-1' },
+      );
+
+      expect(result.answer).toBe(AI.MODEL_REFUSAL_MESSAGE);
+      expect(result.sources).toEqual([]);
+      expect(quotaService.getUserTodayUsage('student-1', 'chat')).toBe(0);
+      expect(quotaService.getTodayUsage()).toBe(0);
     });
   });
 });

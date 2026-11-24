@@ -486,6 +486,7 @@ model QuizAttempt {
   correctAnswers Int?
   totalQuestions Int?
   passed         Boolean?
+  aiFeedback     Json?
 
   user    User                @relation(fields: [userId], references: [id], onDelete: Restrict)
   quiz    Quiz                @relation(fields: [quizId], references: [id], onDelete: Restrict)

@@ -1,10 +1,11 @@
-import { Injectable, Inject, HttpStatus } from '@nestjs/common';
+import { Injectable, Inject, Optional, HttpStatus } from '@nestjs/common';
 import { AI, type AiChatDto, type AiChatResponseDto } from '@history-learning/shared';
 import { PrismaService } from '../common/prisma/prisma.service';
 import { AppError } from '../common/errors/app-error';
 import { ErrorCodes } from '../common/errors/error-codes';
 import { AI_PROVIDER, type AiProvider } from './ai.provider';
 import { RETRIEVER, type Retriever } from './retriever.interface';
+import { AiQuotaService } from './ai-quota.service';
 
 const REFUSAL_BOUNDARY_REGEX = /^["'«»“”„‘’`*_~\s()[\].,!?:;]+|["'«»“”„‘’`*_~\s()[\].,!?:;]+$/g;
 
@@ -67,6 +68,7 @@ export class ChatService {
     @Inject(RETRIEVER) private readonly retriever: Retriever,
     @Inject(AI_PROVIDER) private readonly aiProvider: AiProvider,
     private readonly prisma: PrismaService,
+    @Optional() private readonly quotaService?: AiQuotaService,
   ) { }
 
   async chat(
@@ -202,6 +204,9 @@ export class ChatService {
 
     const systemPrompt = buildChatSystemPrompt(contextText);
 
+    // 5. Kiểm tra quota trước khi gọi model AI
+    this.quotaService?.checkQuota('chat', user?.id);
+
     let rawAnswer: string;
     try {
       rawAnswer = await this.aiProvider.chat({
@@ -233,6 +238,9 @@ export class ChatService {
         sources: [],
       };
     }
+
+    // AI trả lời thành công và có đủ thông tin -> trừ quota
+    this.quotaService?.consumeQuota('chat', user?.id);
 
     // Server-verified sources
     return {

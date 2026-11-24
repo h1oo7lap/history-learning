@@ -8,6 +8,7 @@ import type {
   QuizRewardResultDto,
   QuizAttemptReviewDto,
   QuizAttemptReviewQuestionDto,
+  QuizAttemptAiFeedbackDto,
 } from '@history-learning/shared';
 
 export type {
@@ -19,6 +20,7 @@ export type {
   QuizRewardResultDto,
   QuizAttemptReviewDto,
   QuizAttemptReviewQuestionDto,
+  QuizAttemptAiFeedbackDto,
 };
 
 export const quizzesApi = {
@@ -37,4 +39,8 @@ export const quizzesApi = {
   /** Xem lại kết quả và đáp án chi tiết sau khi nộp (Q10) */
   getAttemptReview: (attemptId: string) =>
     api.get<QuizAttemptReviewDto>(`quizzes/attempts/${attemptId}`),
+
+  /** Lấy hoặc sinh nhận xét bài làm bằng AI (idempotent) */
+  getAiFeedback: (attemptId: string) =>
+    api.post<QuizAttemptAiFeedbackDto>(`quizzes/attempts/${attemptId}/ai-feedback`),
 };

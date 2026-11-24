@@ -12,6 +12,7 @@ describe('QuizzesController', () => {
       startQuiz: vi.fn(),
       submitQuiz: vi.fn(),
       getAttemptReview: vi.fn(),
+      getOrGenerateAiFeedback: vi.fn(),
     } as any;
     controller = new QuizzesController(service);
   });
@@ -61,5 +62,20 @@ describe('QuizzesController', () => {
 
     expect(service.getAttemptReview).toHaveBeenCalledWith('user-1', 'att-1');
     expect(result).toBe(mockRes);
+  });
+
+  it('getAiFeedback delegates to service.getOrGenerateAiFeedback', async () => {
+    const mockFeedback = {
+      strengths: 'Lam Sơn tốt',
+      weaknesses: 'Mốc thời gian',
+      recommendations: [],
+      generatedAt: '2026-11-23T10:00:00Z',
+    };
+    vi.mocked(service.getOrGenerateAiFeedback).mockResolvedValue(mockFeedback as any);
+
+    const result = await controller.getAiFeedback(mockUser, { attemptId: 'att-1' });
+
+    expect(service.getOrGenerateAiFeedback).toHaveBeenCalledWith('user-1', 'att-1');
+    expect(result).toBe(mockFeedback);
   });
 });

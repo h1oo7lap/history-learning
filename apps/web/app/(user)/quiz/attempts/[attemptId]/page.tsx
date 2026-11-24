@@ -6,6 +6,7 @@ import { ArrowLeft, RotateCcw, Award, CheckCircle2, XCircle, BookOpen } from 'lu
 import { useAttemptReview, getQuizReward } from '@/features/quizzes/hooks';
 import { RewardSummary } from '@/components/gamification/RewardSummary';
 import { ReviewQuestionItem } from '@/features/quizzes/components/ReviewQuestionItem';
+import { QuizAiFeedbackCard } from '@/features/quizzes/components/QuizAiFeedbackCard';
 import { Card, CardHeader, CardTitle, CardContent, CardFooter } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
@@ -182,6 +183,13 @@ export default function QuizAttemptReviewPage({
           </div>
         </CardFooter>
       </Card>
+
+      {/* Nhận xét bài làm bằng AI */}
+      <QuizAiFeedbackCard
+        attemptId={attempt.id}
+        aiFeedback={attempt.aiFeedback}
+        isPerfectScore={attempt.totalScore > 0 && attempt.score === attempt.totalScore}
+      />
 
       {/* Danh sách từng câu hỏi và giải thích đáp án (Q10) */}
       <section aria-label="Chi tiết từng câu hỏi" className="space-y-5">

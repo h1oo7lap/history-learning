@@ -22,6 +22,16 @@ export class GeminiProvider implements AiProvider {
   constructor(private readonly config: ConfigService) {}
 
   async chat(params: AiChatParams): Promise<string> {
+    const enabled = this.config.get<string | boolean>('AI_ENABLED');
+    if (enabled === false || enabled === 'false') {
+      this.logger.warn('AI request failed: AI_ENABLED is false');
+      throw new AppError(
+        ErrorCodes.AI_UNAVAILABLE,
+        HttpStatus.SERVICE_UNAVAILABLE,
+        'Dịch vụ trợ lý AI hiện đang tạm tắt. Vui lòng thử lại sau.',
+      );
+    }
+
     const apiKey = this.config.get<string>('AI_API_KEY')?.trim();
     const model = this.config.get<string>('AI_MODEL')?.trim();
     const timeoutMs = Number(this.config.get<string>('AI_TIMEOUT_MS')) || 30000;

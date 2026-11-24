@@ -241,6 +241,7 @@ export const QuizAttemptReviewSchema = z.object({
     passed: z.boolean(),
     startedAt: z.coerce.date(),
     submittedAt: z.coerce.date(),
+    aiFeedback: z.lazy(() => QuizAttemptAiFeedbackSchema).nullable().optional(),
   }),
   quiz: z.object({
     id: z.string(),
@@ -263,3 +264,35 @@ export const QuizAttemptReviewSchema = z.object({
   questions: z.array(QuizAttemptReviewQuestionSchema),
 });
 export type QuizAttemptReviewDto = z.infer<typeof QuizAttemptReviewSchema>;
+
+// Recommendation in Quiz AI feedback (enriched with title by backend from whitelist)
+export const QuizAiRecommendationSchema = z.object({
+  lessonTitle: z.string(),
+  lessonSlug: z.string(),
+  reason: z.string(),
+});
+export type QuizAiRecommendationDto = z.infer<typeof QuizAiRecommendationSchema>;
+
+// Saved in DB (QuizAttempt.aiFeedback) and returned to client
+export const QuizAttemptAiFeedbackSchema = z.object({
+  strengths: z.string(),
+  weaknesses: z.string(),
+  recommendations: z.array(QuizAiRecommendationSchema),
+  generatedAt: z.string(),
+});
+export type QuizAttemptAiFeedbackDto = z.infer<typeof QuizAttemptAiFeedbackSchema>;
+
+// Raw output from AI (before backend whitelist filtering and DB title lookup)
+export const AiQuizRecommendationOutputSchema = z.object({
+  lessonSlug: z.string(),
+  reason: z.string(),
+});
+export type AiQuizRecommendationOutput = z.infer<typeof AiQuizRecommendationOutputSchema>;
+
+export const AiQuizFeedbackOutputSchema = z.object({
+  strengths: z.string(),
+  weaknesses: z.string(),
+  recommendations: z.array(AiQuizRecommendationOutputSchema),
+});
+export type AiQuizFeedbackOutput = z.infer<typeof AiQuizFeedbackOutputSchema>;
+

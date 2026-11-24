@@ -7,8 +7,10 @@ import {
   Query,
   HttpCode,
   HttpStatus,
+  UseGuards,
 } from '@nestjs/common';
 import { ApiTags, ApiOperation, ApiBearerAuth } from '@nestjs/swagger';
+import { Throttle } from '@nestjs/throttler';
 import { ZodValidationPipe } from 'nestjs-zod';
 import {
   IdParamSchema,
@@ -21,6 +23,7 @@ import {
   type StudentQuizListQueryDto,
 } from '@history-learning/shared';
 import { CurrentUser } from '../common/decorators/current-user';
+import { UserThrottlerGuard } from '../common/guards/user-throttler.guard';
 import type { User } from '../generated/prisma/client';
 import { QuizzesService } from './quizzes.service';
 
@@ -80,5 +83,23 @@ export class QuizzesController {
     @Param(new ZodValidationPipe(AttemptIdParamSchema)) { attemptId }: AttemptIdParamDto,
   ) {
     return this.quizzesService.getAttemptReview(user.id, attemptId);
+  }
+
+  @Post('attempts/:attemptId/ai-feedback')
+  @HttpCode(HttpStatus.OK)
+  @UseGuards(UserThrottlerGuard)
+  @Throttle({
+    default: { limit: 10, ttl: 60000 },
+  })
+  @ApiOperation({
+    summary: 'Get or generate AI feedback for a submitted quiz attempt',
+    description:
+      'Only accessible by the attempt owner and only after submission. Idempotent on repeated calls.',
+  })
+  async getAiFeedback(
+    @CurrentUser() user: User,
+    @Param(new ZodValidationPipe(AttemptIdParamSchema)) { attemptId }: AttemptIdParamDto,
+  ) {
+    return this.quizzesService.getOrGenerateAiFeedback(user.id, attemptId);
   }
 }

@@ -2,7 +2,7 @@
 
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { quizzesApi } from './api';
-import type { SubmitQuizDto, QuizRewardResultDto } from './api';
+import type { SubmitQuizDto, QuizRewardResultDto, QuizAttemptReviewDto } from './api';
 import { useIsAuthenticated, authKeys } from '@/features/auth/hooks';
 
 // ─── Query keys ──────────────────────────────────────────────
@@ -79,5 +79,31 @@ export function useAttemptReview(attemptId: string) {
     queryFn: () => quizzesApi.getAttemptReview(attemptId),
     enabled: isAuthenticated && Boolean(attemptId),
     staleTime: 5 * 60 * 1000,
+  });
+}
+
+// ─── Lấy hoặc sinh nhận xét bài làm bằng AI (idempotent) ───────
+export function useQuizAiFeedback(attemptId: string) {
+  const queryClient = useQueryClient();
+
+  return useMutation({
+    mutationFn: () => quizzesApi.getAiFeedback(attemptId),
+    onSuccess: (feedback) => {
+      // Cập nhật ngay cache review attempt với feedback mới
+      queryClient.setQueryData<QuizAttemptReviewDto>(
+        quizzesKeys.review(attemptId),
+        (oldData) => {
+          if (!oldData) return oldData;
+          return {
+            ...oldData,
+            attempt: {
+              ...oldData.attempt,
+              aiFeedback: feedback,
+            },
+          };
+        },
+      );
+      queryClient.invalidateQueries({ queryKey: quizzesKeys.review(attemptId) });
+    },
   });
 }

@@ -8,6 +8,7 @@ import { RETRIEVER } from './retriever.interface';
 import { VectorRetriever } from './vector-retriever';
 import { LessonIndexingService } from './lesson-indexing.service';
 import { ChatService } from './chat.service';
+import { AiQuotaService } from './ai-quota.service';
 import { AiController } from './ai.controller';
 
 @Module({
@@ -28,6 +29,7 @@ import { AiController } from './ai.controller';
     },
     LessonIndexingService,
     ChatService,
+    AiQuotaService,
   ],
   exports: [
     AI_PROVIDER,
@@ -35,6 +37,7 @@ import { AiController } from './ai.controller';
     RETRIEVER,
     LessonIndexingService,
     ChatService,
+    AiQuotaService,
   ],
 })
 export class AiModule {}

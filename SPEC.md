@@ -47,6 +47,7 @@ Website hỗ trợ học tập môn Lịch sử cho học sinh lớp 4–12, k�
 - [x] AI hỏi đáp về kiến thức Lịch sử
 - [~] AI giải thích và tóm tắt nội dung (qua khung chat; chưa có nút riêng)
 - [x] AI sử dụng Vector RAG để tìm kiếm nội dung bài học
+- [x] AI nhận xét bài làm Quiz (phân tích điểm mạnh, cần củng cố và gợi ý bài học ôn tập)
 - [ ] AI hỗ trợ tạo câu hỏi cho ngân hàng câu hỏi
 - [ ] Nội dung AI tạo được kiểm soát trước khi sử dụng
 
