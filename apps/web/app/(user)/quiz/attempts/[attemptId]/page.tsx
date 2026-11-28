@@ -63,6 +63,8 @@ export default function QuizAttemptReviewPage({
   const percentage = attempt.totalScore > 0
     ? Math.round((attempt.score / attempt.totalScore) * 100)
     : 0;
+  const wrongCount = Math.max(0, attempt.totalQuestions - attempt.correctAnswers);
+  const hasWrongQuestions = wrongCount > 0;
 
   return (
     <div className="max-w-4xl mx-auto py-8 md:py-10 px-4 space-y-8">
@@ -165,6 +167,15 @@ export default function QuizAttemptReviewPage({
           </Button>
 
           <div className="flex items-center gap-2 flex-wrap">
+            {hasWrongQuestions && (
+              <Button asChild variant="secondary" size="md" className="gap-2 border-seal/30 text-seal hover:bg-seal/10">
+                <Link href={`/quiz/attempts/${attempt.id}/practice`}>
+                  <RotateCcw size={16} aria-hidden="true" />
+                  <span>Luyện tập câu sai ({wrongCount})</span>
+                </Link>
+              </Button>
+            )}
+
             {!attempt.passed && quiz.lessons?.[0] && (
               <Button asChild variant="secondary" size="md" className="gap-2">
                 <Link href={`/lessons/${quiz.lessons[0].slug}`}>
@@ -216,6 +227,15 @@ export default function QuizAttemptReviewPage({
         </Button>
 
         <div className="flex items-center gap-2 flex-wrap">
+          {hasWrongQuestions && (
+            <Button asChild variant="secondary" size="md" className="gap-2 border-seal/30 text-seal hover:bg-seal/10">
+              <Link href={`/quiz/attempts/${attempt.id}/practice`}>
+                <RotateCcw size={16} aria-hidden="true" />
+                <span>Luyện tập câu sai ({wrongCount})</span>
+              </Link>
+            </Button>
+          )}
+
           {!attempt.passed && quiz.lessons?.[0] && (
             <Button asChild variant="secondary" size="md" className="gap-2">
               <Link href={`/lessons/${quiz.lessons[0].slug}`}>

@@ -30,7 +30,7 @@ Website hỗ trợ học tập môn Lịch sử cho học sinh lớp 4–12, k�
 - [x] Tính điểm, EXP và Level
 - [x] Thẻ lịch sử
 - [x] AI hỗ trợ hỏi đáp và giải thích kiến thức
-- [ ] Ôn tập kiến thức
+- [x] Ôn tập kiến thức (luyện tập lại các câu hỏi sai của bài quiz và xem giải thích chi tiết)
 
 ## 4. Chức năng Admin
 

@@ -13,6 +13,9 @@ import type {
   QuestionDto,
   SubmitQuizDto,
   QuizAttemptAiFeedbackDto,
+  PracticeWrongQuestionsResponseDto,
+  SubmitPracticeWrongDto,
+  PracticeWrongResultDto,
 } from '@history-learning/shared';
 import { Prisma } from '../generated/prisma/client';
 import { PrismaService } from '../common/prisma/prisma.service';
@@ -884,7 +887,7 @@ export class QuizzesService {
       return {
         id: q.id,
         content: q.content,
-        type: q.type,
+        type: q.type as unknown as QuestionType,
         points: q.points,
         explanation: q.explanation,
         displayOrder: q.displayOrder,
@@ -1157,5 +1160,193 @@ export class QuizzesService {
     }
 
     return finalFeedback;
+  }
+
+  /**
+   * Lấy danh sách các câu hỏi học sinh đã làm sai trong một attempt (không kèm isCorrect và explanation) để ôn tập.
+   */
+  async getWrongQuestions(userId: string, attemptId: string): Promise<PracticeWrongQuestionsResponseDto> {
+    const attempt = await this.prisma.quizAttempt.findUnique({
+      where: { id: attemptId },
+      include: {
+        quiz: {
+          select: {
+            id: true,
+            title: true,
+            questions: {
+              include: {
+                answers: { orderBy: { displayOrder: 'asc' } },
+              },
+              orderBy: { displayOrder: 'asc' },
+            },
+          },
+        },
+        answers: true,
+      },
+    });
+
+    if (!attempt) {
+      throw new AppError(ErrorCodes.ATTEMPT_NOT_FOUND, 404, 'Lượt làm bài không tồn tại');
+    }
+
+    if (attempt.userId !== userId) {
+      throw new AppError(ErrorCodes.FORBIDDEN, 403, 'Bạn không có quyền truy cập lượt làm bài này');
+    }
+
+    if (attempt.submittedAt === null) {
+      throw new AppError(ErrorCodes.ATTEMPT_NOT_SUBMITTED, 400, 'Lượt làm bài chưa được nộp');
+    }
+
+    const userAnswersByQuestion = new Map<string, string[]>();
+    for (const ans of attempt.answers) {
+      const list = userAnswersByQuestion.get(ans.questionId) ?? [];
+      list.push(ans.answerId);
+      userAnswersByQuestion.set(ans.questionId, list);
+    }
+
+    const wrongQuestions = attempt.quiz.questions.filter((q) => {
+      const selectedAnswerIds = userAnswersByQuestion.get(q.id) ?? [];
+      const correctAnswers = q.answers.filter((a) => a.isCorrect).map((a) => a.id);
+      let isUserCorrect = false;
+
+      if (q.type === QuestionType.SINGLE_CHOICE || q.type === QuestionType.TRUE_FALSE) {
+        isUserCorrect = selectedAnswerIds.length === 1 && correctAnswers.includes(selectedAnswerIds[0]!);
+      } else if (q.type === QuestionType.MULTIPLE_CHOICE) {
+        isUserCorrect =
+          selectedAnswerIds.length === correctAnswers.length &&
+          selectedAnswerIds.every((id) => correctAnswers.includes(id));
+      }
+
+      return !isUserCorrect;
+    });
+
+    return {
+      attemptId: attempt.id,
+      quizId: attempt.quiz.id,
+      quizTitle: attempt.quiz.title,
+      totalWrongQuestions: wrongQuestions.length,
+      questions: wrongQuestions.map((q) => ({
+        id: q.id,
+        content: q.content,
+        type: q.type as unknown as QuestionType,
+        points: q.points,
+        displayOrder: q.displayOrder,
+        answers: q.answers.map((a) => ({
+          id: a.id,
+          content: a.content,
+          displayOrder: a.displayOrder,
+        })),
+      })),
+    };
+  }
+
+  /**
+   * Chấm điểm bài làm ôn tập các câu sai. Trả về kết quả kèm lời giải chi tiết.
+   */
+  async gradePracticeWrong(
+    userId: string,
+    attemptId: string,
+    dto: SubmitPracticeWrongDto,
+  ): Promise<PracticeWrongResultDto> {
+    const attempt = await this.prisma.quizAttempt.findUnique({
+      where: { id: attemptId },
+      include: {
+        quiz: {
+          select: {
+            id: true,
+            title: true,
+            questions: {
+              include: {
+                answers: { orderBy: { displayOrder: 'asc' } },
+              },
+              orderBy: { displayOrder: 'asc' },
+            },
+          },
+        },
+        answers: true,
+      },
+    });
+
+    if (!attempt) {
+      throw new AppError(ErrorCodes.ATTEMPT_NOT_FOUND, 404, 'Lượt làm bài không tồn tại');
+    }
+
+    if (attempt.userId !== userId) {
+      throw new AppError(ErrorCodes.FORBIDDEN, 403, 'Bạn không có quyền truy cập lượt làm bài này');
+    }
+
+    if (attempt.submittedAt === null) {
+      throw new AppError(ErrorCodes.ATTEMPT_NOT_SUBMITTED, 400, 'Lượt làm bài chưa được nộp');
+    }
+
+    // 1. Xác định danh sách các câu hỏi đã làm sai ở attempt gốc
+    const initialAnswersByQuestion = new Map<string, string[]>();
+    for (const ans of attempt.answers) {
+      const list = initialAnswersByQuestion.get(ans.questionId) ?? [];
+      list.push(ans.answerId);
+      initialAnswersByQuestion.set(ans.questionId, list);
+    }
+
+    const wrongQuestions = attempt.quiz.questions.filter((q) => {
+      const selected = initialAnswersByQuestion.get(q.id) ?? [];
+      const correct = q.answers.filter((a) => a.isCorrect).map((a) => a.id);
+      if (q.type === QuestionType.SINGLE_CHOICE || q.type === QuestionType.TRUE_FALSE) {
+        return !(selected.length === 1 && correct.includes(selected[0]!));
+      }
+      if (q.type === QuestionType.MULTIPLE_CHOICE) {
+        return !(selected.length === correct.length && selected.every((id) => correct.includes(id)));
+      }
+      return true;
+    });
+
+    // 2. Chấm điểm các câu trả lời học sinh nộp trong phiên ôn tập
+    const submittedAnswersMap = new Map<string, string[]>();
+    for (const ans of dto.answers) {
+      submittedAnswersMap.set(ans.questionId, ans.answerIds);
+    }
+
+    let correctCount = 0;
+    const reviewedQuestions = wrongQuestions.map((q) => {
+      const selectedAnswerIds = submittedAnswersMap.get(q.id) ?? [];
+      const correctAnswers = q.answers.filter((a) => a.isCorrect).map((a) => a.id);
+      let isUserCorrect = false;
+
+      if (q.type === QuestionType.SINGLE_CHOICE || q.type === QuestionType.TRUE_FALSE) {
+        isUserCorrect = selectedAnswerIds.length === 1 && correctAnswers.includes(selectedAnswerIds[0]!);
+      } else if (q.type === QuestionType.MULTIPLE_CHOICE) {
+        isUserCorrect =
+          selectedAnswerIds.length === correctAnswers.length &&
+          selectedAnswerIds.every((id) => correctAnswers.includes(id));
+      }
+
+      if (isUserCorrect) {
+        correctCount++;
+      }
+
+      return {
+        id: q.id,
+        content: q.content,
+        type: q.type as unknown as QuestionType,
+        points: q.points,
+        explanation: q.explanation,
+        displayOrder: q.displayOrder,
+        answers: q.answers.map((a) => ({
+          id: a.id,
+          content: a.content,
+          isCorrect: a.isCorrect,
+          displayOrder: a.displayOrder,
+        })),
+        selectedAnswerIds,
+        isUserCorrect,
+      };
+    });
+
+    return {
+      attemptId: attempt.id,
+      totalQuestions: wrongQuestions.length,
+      correctAnswers: correctCount,
+      passed: wrongQuestions.length > 0 && correctCount === wrongQuestions.length,
+      questions: reviewedQuestions,
+    };
   }
 }

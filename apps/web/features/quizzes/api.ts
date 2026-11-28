@@ -9,6 +9,9 @@ import type {
   QuizAttemptReviewDto,
   QuizAttemptReviewQuestionDto,
   QuizAttemptAiFeedbackDto,
+  PracticeWrongQuestionsResponseDto,
+  SubmitPracticeWrongDto,
+  PracticeWrongResultDto,
 } from '@history-learning/shared';
 
 export type {
@@ -21,6 +24,9 @@ export type {
   QuizAttemptReviewDto,
   QuizAttemptReviewQuestionDto,
   QuizAttemptAiFeedbackDto,
+  PracticeWrongQuestionsResponseDto,
+  SubmitPracticeWrongDto,
+  PracticeWrongResultDto,
 };
 
 export const quizzesApi = {
@@ -43,4 +49,12 @@ export const quizzesApi = {
   /** Lấy hoặc sinh nhận xét bài làm bằng AI (idempotent) */
   getAiFeedback: (attemptId: string) =>
     api.post<QuizAttemptAiFeedbackDto>(`quizzes/attempts/${attemptId}/ai-feedback`),
+
+  /** Lấy danh sách câu hỏi làm sai để ôn tập (không kèm đáp án đúng) */
+  getPracticeWrongQuestions: (attemptId: string) =>
+    api.get<PracticeWrongQuestionsResponseDto>(`quizzes/attempts/${attemptId}/practice-wrong`),
+
+  /** Nộp bài làm ôn tập câu sai và chấm điểm trên server */
+  submitPracticeWrong: (attemptId: string, dto: SubmitPracticeWrongDto) =>
+    api.post<PracticeWrongResultDto>(`quizzes/attempts/${attemptId}/practice-wrong`, dto),
 };

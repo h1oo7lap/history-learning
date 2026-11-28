@@ -2,7 +2,12 @@
 
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { quizzesApi } from './api';
-import type { SubmitQuizDto, QuizRewardResultDto, QuizAttemptReviewDto } from './api';
+import type {
+  SubmitQuizDto,
+  QuizRewardResultDto,
+  QuizAttemptReviewDto,
+  SubmitPracticeWrongDto,
+} from './api';
 import { useIsAuthenticated, authKeys } from '@/features/auth/hooks';
 
 // ─── Query keys ──────────────────────────────────────────────
@@ -12,6 +17,7 @@ export const quizzesKeys = {
   list: (gradeId?: string) => [...quizzesKeys.lists(), { gradeId }] as const,
   reviews: () => [...quizzesKeys.all, 'review'] as const,
   review: (attemptId: string) => [...quizzesKeys.reviews(), attemptId] as const,
+  practiceWrong: (attemptId: string) => [...quizzesKeys.reviews(), attemptId, 'practice-wrong'] as const,
 };
 
 // ─── Danh sách quiz học sinh (Q13) ────────────────────────────
@@ -104,6 +110,30 @@ export function useQuizAiFeedback(attemptId: string) {
         },
       );
       queryClient.invalidateQueries({ queryKey: quizzesKeys.review(attemptId) });
+    },
+  });
+}
+
+// ─── Luyện tập câu hỏi sai (Practice Wrong Questions) ──────────
+export function usePracticeWrongQuestions(attemptId: string) {
+  const { isAuthenticated } = useIsAuthenticated();
+
+  return useQuery({
+    queryKey: quizzesKeys.practiceWrong(attemptId),
+    queryFn: () => quizzesApi.getPracticeWrongQuestions(attemptId),
+    enabled: isAuthenticated && Boolean(attemptId),
+  });
+}
+
+export function useSubmitPracticeWrong(attemptId: string) {
+  const queryClient = useQueryClient();
+
+  return useMutation({
+    mutationFn: (dto: SubmitPracticeWrongDto) =>
+      quizzesApi.submitPracticeWrong(attemptId, dto),
+    onSuccess: () => {
+      // Invalidate cache câu sai để có thể cập nhật lại nếu cần
+      queryClient.invalidateQueries({ queryKey: quizzesKeys.practiceWrong(attemptId) });
     },
   });
 }

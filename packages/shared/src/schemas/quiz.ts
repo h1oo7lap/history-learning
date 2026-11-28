@@ -296,3 +296,49 @@ export const AiQuizFeedbackOutputSchema = z.object({
 });
 export type AiQuizFeedbackOutput = z.infer<typeof AiQuizFeedbackOutputSchema>;
 
+// ---- Practice Wrong Questions Schemas ----
+export const PracticeWrongQuestionsResponseSchema = z.object({
+  attemptId: z.string(),
+  quizId: z.string(),
+  quizTitle: z.string(),
+  totalWrongQuestions: z.number().int(),
+  questions: z.array(StartQuizQuestionSchema),
+});
+export type PracticeWrongQuestionsResponseDto = z.infer<
+  typeof PracticeWrongQuestionsResponseSchema
+>;
+
+export const SubmitPracticeWrongSchema = z
+  .object({
+    answers: z.array(SubmitAnswerSchema),
+  })
+  .refine(
+    (data) => {
+      const questionIds = new Set<string>();
+      for (const ans of data.answers) {
+        if (questionIds.has(ans.questionId)) return false;
+        questionIds.add(ans.questionId);
+        const answerIds = new Set<string>();
+        for (const aId of ans.answerIds) {
+          if (answerIds.has(aId)) return false;
+          answerIds.add(aId);
+        }
+      }
+      return true;
+    },
+    {
+      message: 'Không được có câu hỏi trùng lặp hoặc đáp án trùng lặp trong một câu',
+    },
+  );
+export type SubmitPracticeWrongDto = z.infer<typeof SubmitPracticeWrongSchema>;
+
+export const PracticeWrongResultSchema = z.object({
+  attemptId: z.string(),
+  totalQuestions: z.number().int(),
+  correctAnswers: z.number().int(),
+  passed: z.boolean(),
+  questions: z.array(QuizAttemptReviewQuestionSchema),
+});
+export type PracticeWrongResultDto = z.infer<typeof PracticeWrongResultSchema>;
+
+

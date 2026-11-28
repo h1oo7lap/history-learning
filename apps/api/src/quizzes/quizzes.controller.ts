@@ -21,6 +21,8 @@ import {
   type SubmitQuizDto,
   StudentQuizListQuerySchema,
   type StudentQuizListQueryDto,
+  SubmitPracticeWrongSchema,
+  type SubmitPracticeWrongDto,
 } from '@history-learning/shared';
 import { CurrentUser } from '../common/decorators/current-user';
 import { UserThrottlerGuard } from '../common/guards/user-throttler.guard';
@@ -101,5 +103,31 @@ export class QuizzesController {
     @Param(new ZodValidationPipe(AttemptIdParamSchema)) { attemptId }: AttemptIdParamDto,
   ) {
     return this.quizzesService.getOrGenerateAiFeedback(user.id, attemptId);
+  }
+
+  @Get('attempts/:attemptId/practice-wrong')
+  @ApiOperation({
+    summary: 'Get wrong questions from an attempt for practice',
+    description: 'Returns only the questions the student got wrong, without isCorrect or explanations.',
+  })
+  async getPracticeWrongQuestions(
+    @CurrentUser() user: User,
+    @Param(new ZodValidationPipe(AttemptIdParamSchema)) { attemptId }: AttemptIdParamDto,
+  ) {
+    return this.quizzesService.getWrongQuestions(user.id, attemptId);
+  }
+
+  @Post('attempts/:attemptId/practice-wrong')
+  @HttpCode(HttpStatus.OK)
+  @ApiOperation({
+    summary: 'Submit answers for wrong questions practice and get graded review',
+    description: 'Grades the practice answers on server and returns review with explanations.',
+  })
+  async submitPracticeWrong(
+    @CurrentUser() user: User,
+    @Param(new ZodValidationPipe(AttemptIdParamSchema)) { attemptId }: AttemptIdParamDto,
+    @Body(new ZodValidationPipe(SubmitPracticeWrongSchema)) dto: SubmitPracticeWrongDto,
+  ) {
+    return this.quizzesService.gradePracticeWrong(user.id, attemptId, dto);
   }
 }
