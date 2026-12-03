@@ -1,0 +1,46 @@
+{
+  "title": "Kiểm tra bài học: Tên bài học",
+  "description": "Đánh giá kiến thức trọng tâm sau khi học xong bài.",
+  "timeLimit": 300,
+  "passScore": 70,
+  "status": "PUBLISHED",
+  "questions": [
+    {
+      "content": "Câu hỏi trắc nghiệm một lựa chọn đúng?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Giải thích ngắn gọn vì sao đáp án đúng là chính xác.",
+      "displayOrder": 1,
+      "answers": [
+        { "content": "Đáp án A (đúng)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Đáp án B", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Đáp án C", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Đáp án D", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Nhận định lịch sử này là Đúng hay Sai?",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Giải thích ngắn gọn cơ sở lịch sử của nhận định.",
+      "displayOrder": 2,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Những sự kiện/nhân vật nào sau đây thuộc giai đoạn này? (Chọn nhiều đáp án)",
+      "type": "MULTIPLE_CHOICE",
+      "points": 1,
+      "explanation": "Giải thích ngắn gọn các đáp án đúng.",
+      "displayOrder": 3,
+      "answers": [
+        { "content": "Phương án đúng 1", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Phương án đúng 2", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Phương án gây nhiễu 1", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Phương án gây nhiễu 2", "isCorrect": false, "displayOrder": 4 }
+      ]
+    }
+  ]
+}

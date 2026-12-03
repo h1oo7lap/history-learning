@@ -1,0 +1,37 @@
+{
+  "title": "Lịch sử và cuộc sống",
+  "slug": "01-lich-su-va-cuoc-song-lop-6",
+  "chapter": "Chủ đề 1. Lịch sử và con người",
+  "summary": "Bài học thuộc Chủ đề 1. Lịch sử và con người (Lớp 6): Lịch sử và cuộc sống.",
+  "thumbnail": null,
+  "difficulty": "MEDIUM",
+  "estimatedTime": 12,
+  "displayOrder": 1,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_6",
+  "topics": [
+    "van-hoa-nghe-thuat-truyen-thong"
+  ],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Nắm được kiến thức trọng tâm về **Lịch sử và cuộc sống**.\n- Xác định được bối cảnh, mốc thời gian và ý nghĩa lịch sử liên quan."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n*Đang biên soạn nội dung chi tiết cho bài \"Lịch sử và cuộc sống\" (Chủ đề 1. Lịch sử và con người — Lớp 6).*"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n- Câu hỏi gợi mở 1.\n- Câu hỏi gợi mở 2."
+    }
+  ]
+}

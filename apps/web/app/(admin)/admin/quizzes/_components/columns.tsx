@@ -45,8 +45,13 @@ export const quizLessonColumn: ColumnDef<AdminQuiz> = {
   maxWidth: 260,
   render: (item) => {
     const gradeName = item.grade?.name ?? '—';
-    const lessonCount = item.lessons?.length ?? 0;
-    const lessonTitles = item.lessons?.map((l) => l.lesson.title).join(', ') ?? '';
+    const sortedLessons = [...(item.lessons ?? [])].sort(
+      (a, b) => (a.lesson.displayOrder ?? 0) - (b.lesson.displayOrder ?? 0),
+    );
+    const lessonCount = sortedLessons.length;
+    const formatWithOrder = (l: { title: string; displayOrder?: number }) =>
+      l.displayOrder && l.displayOrder > 0 ? `Bài ${l.displayOrder}: ${l.title}` : l.title;
+    const lessonTitles = sortedLessons.map((l) => formatWithOrder(l.lesson)).join(', ');
 
     return (
       <div
@@ -62,11 +67,20 @@ export const quizLessonColumn: ColumnDef<AdminQuiz> = {
         <div style={{ fontWeight: 600, color: 'var(--foreground)' }}>
           🎓 {gradeName}
         </div>
-        <div style={{ fontSize: '0.78rem', color: 'var(--muted)', marginTop: '0.15rem' }}>
+        <div
+          style={{
+            fontSize: '0.78rem',
+            color: 'var(--muted)',
+            marginTop: '0.15rem',
+            overflow: 'hidden',
+            textOverflow: 'ellipsis',
+            whiteSpace: 'nowrap',
+          }}
+        >
           {lessonCount === 0 ? (
             <span>📖 Toàn khối lớp</span>
           ) : lessonCount === 1 ? (
-            <span>📖 {item.lessons![0].lesson.title}</span>
+            <span>📖 {formatWithOrder(sortedLessons[0].lesson)}</span>
           ) : (
             <span>📖 {lessonCount} bài học liên kết</span>
           )}

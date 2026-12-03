@@ -79,24 +79,28 @@ describe('QuizzesService', () => {
   // adminFindAll
   // =========================================================================
   describe('adminFindAll', () => {
-    it('returns paginated quizzes with defaults', async () => {
-      const mockItems = [{ id: 'q-1', title: 'Quiz 1' }];
-      prisma.$transaction.mockResolvedValue([mockItems, 1]);
+    it('returns paginated quizzes sorted by linked lesson displayOrder ascending', async () => {
+      const mockItems = [
+        { id: 'q-10', title: 'Quiz 10', lessons: [{ lesson: { displayOrder: 10 } }] },
+        { id: 'q-1', title: 'Quiz 1', lessons: [{ lesson: { displayOrder: 1 } }] },
+        { id: 'q-exam', title: 'Exam', lessons: [] },
+      ];
+      prisma.quiz.findMany.mockResolvedValue(mockItems);
 
       const result = await service.adminFindAll({});
 
-      expect(prisma.$transaction).toHaveBeenCalled();
-      expect(result).toEqual({
-        items: mockItems,
+      expect(prisma.quiz.findMany).toHaveBeenCalled();
+      expect(result.items.map((i: any) => i.id)).toEqual(['q-1', 'q-10', 'q-exam']);
+      expect(result).toMatchObject({
         page: 1,
         pageSize: 20,
-        total: 1,
+        total: 3,
         totalPages: 1,
       });
     });
 
     it('applies gradeId filter directly on quiz', async () => {
-      prisma.$transaction.mockResolvedValue([[], 0]);
+      prisma.quiz.findMany.mockResolvedValue([]);
 
       await service.adminFindAll({ gradeId: 'grade-4' });
 
@@ -110,7 +114,7 @@ describe('QuizzesService', () => {
     });
 
     it('applies search and status filters', async () => {
-      prisma.$transaction.mockResolvedValue([[], 0]);
+      prisma.quiz.findMany.mockResolvedValue([]);
 
       await service.adminFindAll({ search: 'Bach Dang', status: 'PUBLISHED' });
 
@@ -1018,7 +1022,7 @@ describe('QuizzesService', () => {
       timeLimit: 600,
       gradeId: 'grade-1',
       grade: { id: 'grade-1', name: 'Lớp 1', code: 'GRADE_1' },
-      lessons: [{ lesson: { id: 'lesson-1', title: 'Lesson 1', slug: 'lesson-1', status: PublishStatus.PUBLISHED } }],
+      lessons: [{ lesson: { id: 'lesson-1', title: 'Lesson 1', slug: 'lesson-1', displayOrder: 1, status: PublishStatus.PUBLISHED } }],
       _count: { questions: 5 },
     };
     const mockQuiz2 = {
@@ -1028,7 +1032,7 @@ describe('QuizzesService', () => {
       timeLimit: null,
       gradeId: 'grade-1',
       grade: { id: 'grade-1', name: 'Lớp 1', code: 'GRADE_1' },
-      lessons: [{ lesson: { id: 'lesson-2', title: 'Lesson 2', slug: 'lesson-2', status: PublishStatus.PUBLISHED } }],
+      lessons: [{ lesson: { id: 'lesson-2', title: 'Lesson 2', slug: 'lesson-2', displayOrder: 2, status: PublishStatus.PUBLISHED } }],
       _count: { questions: 10 },
     };
 
@@ -1101,7 +1105,7 @@ describe('QuizzesService', () => {
         questionCount: 5,
         gradeId: 'grade-1',
         grade: { id: 'grade-1', name: 'Lớp 1', code: 'GRADE_1' },
-        lessons: [{ id: 'lesson-1', title: 'Lesson 1', slug: 'lesson-1' }],
+        lessons: [{ id: 'lesson-1', title: 'Lesson 1', slug: 'lesson-1', displayOrder: 1 }],
         status: 'LOCKED',
         lastAttempt: null,
       });
@@ -1114,10 +1118,26 @@ describe('QuizzesService', () => {
         questionCount: 10,
         gradeId: 'grade-1',
         grade: { id: 'grade-1', name: 'Lớp 1', code: 'GRADE_1' },
-        lessons: [{ id: 'lesson-2', title: 'Lesson 2', slug: 'lesson-2' }],
+        lessons: [{ id: 'lesson-2', title: 'Lesson 2', slug: 'lesson-2', displayOrder: 2 }],
         status: 'DONE',
         lastAttempt: { score: 8, totalScore: 10, passed: true },
       });
+    });
+
+    it('findStudentQuizzes sorts quizzes by linked lesson displayOrder ascending and puts unlinked quizzes after', async () => {
+      prisma.user.findUnique.mockResolvedValue({ gradeId: 'grade-1' });
+      const quizExam = {
+        ...mockQuiz1,
+        id: 'quiz-exam',
+        title: 'Exam',
+        lessons: [],
+      };
+      prisma.quiz.findMany.mockResolvedValue([quizExam, mockQuiz2, mockQuiz1]);
+      prisma.lessonProgress.findMany.mockResolvedValue([]);
+      prisma.quizAttempt.findMany.mockResolvedValue([]);
+
+      const result = await service.findStudentQuizzes('user-1', 'USER');
+      expect(result.map((q) => q.id)).toEqual(['quiz-1', 'quiz-2', 'quiz-exam']);
     });
 
     it('Q13: findStudentQuizzes marks AVAILABLE for ADMIN even when lesson is not completed', async () => {

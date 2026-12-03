@@ -1,0 +1,57 @@
+{
+  "title": "Kiểm tra: Sự phát triển của chủ nghĩa xã hội sau Chiến tranh thế giới thứ hai",
+  "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Sự phát triển của chủ nghĩa xã hội sau Chiến tranh thế giới thứ hai\" (Chủ đề 2. Chủ nghĩa xã hội từ năm 1917 đến nay).",
+  "timeLimit": 300,
+  "passScore": 60,
+  "status": "PUBLISHED",
+  "questions": [
+    {
+      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Sự phát triển của chủ nghĩa xã hội sau Chiến tranh thế giới thứ hai\"?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Sự phát triển của chủ nghĩa xã hội sau Chiến tranh thế giới thứ hai\".",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Phương án đúng (mẫu)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phương án nhiễu A (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phương án nhiễu B (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phương án nhiễu C (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "[Khung câu 2] Nhận định mẫu về bài \"Sự phát triển của chủ nghĩa xã hội sau Chiến tranh thế giới thứ hai\" là Đúng hay Sai?",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Sự phát triển của chủ nghĩa xã hội sau Chiến tranh thế giới thứ hai\".",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    }
+  ]
+}

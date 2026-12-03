@@ -157,6 +157,7 @@ export const StudentQuizItemSchema = z.object({
       id: z.string(),
       title: z.string(),
       slug: z.string(),
+      displayOrder: z.number().int().optional(),
     }),
   ),
   status: z.enum(['LOCKED', 'AVAILABLE', 'DONE']),

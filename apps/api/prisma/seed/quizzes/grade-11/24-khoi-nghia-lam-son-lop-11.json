@@ -1,0 +1,57 @@
+{
+  "title": "Kiểm tra: Khởi nghĩa Lam Sơn",
+  "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Khởi nghĩa Lam Sơn\" (Chủ đề 4. Chiến tranh bảo vệ Tổ quốc và giải phóng dân tộc trong lịch sử Việt Nam).",
+  "timeLimit": 300,
+  "passScore": 60,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Khởi nghĩa Lam Sơn\"?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Khởi nghĩa Lam Sơn\".",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Phương án đúng (mẫu)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phương án nhiễu A (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phương án nhiễu B (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phương án nhiễu C (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "[Khung câu 2] Nhận định mẫu về bài \"Khởi nghĩa Lam Sơn\" là Đúng hay Sai?",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Khởi nghĩa Lam Sơn\".",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    }
+  ]
+}

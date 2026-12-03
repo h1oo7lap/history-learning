@@ -1,0 +1,37 @@
+{
+  "title": "Không ép buộc nội dung của một bộ sách giáo khoa cụ thể thành chương trình chung cho tất cả các bộ sách.",
+  "slug": "48-khong-ep-buoc-noi-dung-cua-mot-bo-sach-giao-khoa-cu-the-thanh-chuong-trinh-chung-cho-tat-ca-cac-bo-sach-lop-12",
+  "chapter": "Chuyên đề học tập (Lớp 12)",
+  "summary": "Bài học thuộc Chuyên đề học tập (Lớp 12) (Lớp 12): Không ép buộc nội dung của một bộ sách giáo khoa cụ thể thành chương trình chung cho tất cả các bộ sách..",
+  "thumbnail": null,
+  "difficulty": "HARD",
+  "estimatedTime": 15,
+  "displayOrder": 48,
+  "status": "DRAFT",
+  "isFeatured": false,
+  "grade": "GRADE_12",
+  "topics": [
+    "van-hoa-nghe-thuat-truyen-thong"
+  ],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Nắm được kiến thức trọng tâm về **Không ép buộc nội dung của một bộ sách giáo khoa cụ thể thành chương trình chung cho tất cả các bộ sách.**.\n- Xác định được bối cảnh, mốc thời gian và ý nghĩa lịch sử liên quan."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n*Đang biên soạn nội dung chi tiết cho bài \"Không ép buộc nội dung của một bộ sách giáo khoa cụ thể thành chương trình chung cho tất cả các bộ sách.\" (Chuyên đề học tập (Lớp 12) — Lớp 12).*"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n- Câu hỏi gợi mở 1.\n- Câu hỏi gợi mở 2."
+    }
+  ]
+}

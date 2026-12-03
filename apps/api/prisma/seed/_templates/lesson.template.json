@@ -1,0 +1,46 @@
+{
+  "title": "Bài 1: Tên bài học lịch sử",
+  "slug": "01-ten-bai-hoc-khong-dau-gach-ngang-lop-6",
+  "chapter": "Chủ đề 1. Tên chủ đề",
+  "summary": "Tóm tắt ngắn gọn 1–2 câu về nội dung trọng tâm của bài học (tối đa 500 ký tự).",
+  "thumbnail": null,
+  "difficulty": "EASY",
+  "estimatedTime": 10,
+  "displayOrder": 1,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_6",
+  "topics": [
+    "lich-su-viet-nam-co-dai"
+  ],
+  "periods": [
+    "thoi-ky-hung-vuong"
+  ],
+  "characters": [
+    {
+      "slug": "ngo-quyen",
+      "role": "Chủ tướng lãnh đạo"
+    }
+  ],
+  "events": [
+    "chien-thang-bach-dang-938"
+  ],
+  "media": [],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Bối cảnh lịch sử\n\nViết nội dung mở đầu ngắn gọn, rõ ràng cho học sinh. Hỗ trợ **in đậm**, *in nghiêng*, danh sách gạch đầu dòng và trích dẫn:\n\n> \"Câu nói hoặc trích dẫn lịch sử tiêu biểu.\" — *Tên nhân vật*"
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Diễn biến / Nội dung chính\n\n- Ý chính thứ nhất.\n- Ý chính thứ hai.\n- Ý chính thứ ba."
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Ý nghĩa lịch sử\n\nTổng kết bài học và giá trị lịch sử để lại cho dân tộc."
+    }
+  ]
+}

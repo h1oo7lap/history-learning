@@ -1,0 +1,8 @@
+{
+  "name": "Tên giai đoạn lịch sử",
+  "slug": "ten-giai-doan-khong-dau",
+  "description": "Mô tả ngắn gọn đặc điểm chính của giai đoạn (tùy chọn).",
+  "startYear": 939,
+  "endYear": 1009,
+  "displayOrder": 20
+}

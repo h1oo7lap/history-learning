@@ -1,0 +1,9 @@
+{
+  "name": "Tên nhân vật lịch sử",
+  "slug": "ten-nhan-vat-khong-dau",
+  "avatar": null,
+  "shortDescription": "Mô tả ngắn 1 câu về công lao, vị trí lịch sử của nhân vật.",
+  "biography": "Tiểu sử chi tiết (tùy chọn).",
+  "birthYear": 1000,
+  "deathYear": 1060
+}

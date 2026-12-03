@@ -68,11 +68,36 @@ const QUIZ_LIST_SELECT = {
   grade: { select: { id: true, name: true, code: true } },
   lessons: {
     include: {
-      lesson: { select: { id: true, title: true, slug: true } },
+      lesson: { select: { id: true, title: true, slug: true, displayOrder: true } },
     },
+    orderBy: { lesson: { displayOrder: 'asc' as const } },
   },
   _count: { select: { questions: true } },
 } as const;
+
+interface QuizWithLinkedLessons {
+  createdAt?: Date;
+  lessons?: Array<{ lesson: { displayOrder?: number | null } }>;
+}
+
+function getMinLinkedLessonOrder(quiz: QuizWithLinkedLessons): number {
+  const orders = (quiz.lessons ?? [])
+    .map((ql) => ql.lesson?.displayOrder)
+    .filter((order): order is number => typeof order === 'number');
+  return orders.length > 0 ? Math.min(...orders) : Number.POSITIVE_INFINITY;
+}
+
+function sortQuizzesByLinkedLessonOrder<T extends QuizWithLinkedLessons>(
+  quizzes: T[],
+): T[] {
+  return [...quizzes].sort((a, b) => {
+    const orderDiff = getMinLinkedLessonOrder(a) - getMinLinkedLessonOrder(b);
+    if (orderDiff !== 0) return orderDiff;
+    const aTime = a.createdAt ? new Date(a.createdAt).getTime() : 0;
+    const bTime = b.createdAt ? new Date(b.createdAt).getTime() : 0;
+    return bTime - aTime;
+  });
+}
 
 @Injectable()
 export class QuizzesService {
@@ -101,16 +126,14 @@ export class QuizzesService {
       ...(query.gradeId ? { gradeId: query.gradeId } : {}),
     };
 
-    const [items, total] = await this.prisma.$transaction([
-      this.prisma.quiz.findMany({
-        where,
-        select: QUIZ_LIST_SELECT,
-        skip,
-        take,
-        orderBy: [{ createdAt: 'desc' }],
-      }),
-      this.prisma.quiz.count({ where }),
-    ]);
+    const matched = await this.prisma.quiz.findMany({
+      where,
+      select: QUIZ_LIST_SELECT,
+      orderBy: [{ createdAt: 'desc' }],
+    });
+    const sorted = sortQuizzesByLinkedLessonOrder(matched);
+    const total = sorted.length;
+    const items = sorted.slice(skip, skip + take);
 
     return paginate(items, total, { page, pageSize });
   }
@@ -419,13 +442,21 @@ export class QuizzesService {
         title: true,
         description: true,
         timeLimit: true,
+        createdAt: true,
         grade: { select: { id: true, name: true, code: true } },
         lessons: {
           select: {
             lesson: {
-              select: { id: true, title: true, slug: true, status: true },
+              select: {
+                id: true,
+                title: true,
+                slug: true,
+                displayOrder: true,
+                status: true,
+              },
             },
           },
+          orderBy: { lesson: { displayOrder: 'asc' } },
         },
         _count: { select: { questions: true } },
       },
@@ -435,6 +466,8 @@ export class QuizzesService {
     if (quizzes.length === 0) {
       return [];
     }
+
+    const sortedQuizzes = sortQuizzesByLinkedLessonOrder(quizzes);
 
     const allLessonIds = Array.from(
       new Set(quizzes.flatMap((q) => q.lessons.map((ql) => ql.lesson.id))),
@@ -463,12 +496,15 @@ export class QuizzesService {
       }
     }
 
-    return quizzes.map((q) => {
+    return sortedQuizzes.map((q) => {
       const latest = latestAttemptMap.get(q.id);
       let status: 'LOCKED' | 'AVAILABLE' | 'DONE';
       let lastAttempt: { score: number; totalScore: number; passed: boolean } | null = null;
 
-      const quizLessonIds = q.lessons.map((ql) => ql.lesson.id);
+      const sortedLessons = [...q.lessons].sort(
+        (a, b) => (a.lesson.displayOrder ?? 0) - (b.lesson.displayOrder ?? 0),
+      );
+      const quizLessonIds = sortedLessons.map((ql) => ql.lesson.id);
       const allLessonsCompleted =
         quizLessonIds.length === 0 ||
         quizLessonIds.every((lid) => completedLessonIdSet.has(lid));
@@ -494,10 +530,13 @@ export class QuizzesService {
         questionCount: q._count.questions,
         gradeId: q.gradeId,
         grade: q.grade,
-        lessons: q.lessons.map((ql) => ({
+        lessons: sortedLessons.map((ql) => ({
           id: ql.lesson.id,
           title: ql.lesson.title,
           slug: ql.lesson.slug,
+          ...(ql.lesson.displayOrder !== undefined
+            ? { displayOrder: ql.lesson.displayOrder }
+            : {}),
         })),
         status,
         lastAttempt,
