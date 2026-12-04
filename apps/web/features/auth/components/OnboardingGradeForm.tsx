@@ -1,19 +1,21 @@
 'use client';
 
+import { officialEducationLevels } from '@/lib/curriculum';
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { GraduationCap, Loader2, ChevronRight, BookOpen } from 'lucide-react';
+import { GraduationCap, Loader2, ChevronRight, BookOpen, Check, ShieldCheck } from 'lucide-react';
 import { useEducationLevels, useUpdateProfile, useMe } from '@/features/auth/hooks';
 
 export function OnboardingGradeForm() {
   const router = useRouter();
   const [selectedGradeId, setSelectedGradeId] = useState<string | null>(null);
-  const { data: levels, isLoading: levelsLoading } = useEducationLevels();
+  const { data: levels, isLoading: levelsLoading, isError: levelsError, refetch: reloadLevels } = useEducationLevels();
   const { data: user } = useMe();
   const updateProfile = useUpdateProfile();
+  const officialLevels = officialEducationLevels(levels ?? []);
 
   const handleSubmit = () => {
-    if (!selectedGradeId) return;
+    if (!selectedGradeId || !officialLevels.some(level => level.grades.some(grade => grade.id === selectedGradeId))) return;
     updateProfile.mutate(
       { gradeId: selectedGradeId },
       {
@@ -38,7 +40,7 @@ export function OnboardingGradeForm() {
   }
 
   return (
-    <div style={{
+    <div className="history-onboarding" style={{
       minHeight: '100dvh',
       background: 'var(--background)',
       display: 'flex',
@@ -46,7 +48,7 @@ export function OnboardingGradeForm() {
       justifyContent: 'center',
       padding: 'clamp(1rem, 4vw, 2rem)',
     }}>
-      <div style={{ width: '100%', maxWidth: 680 }}>
+      <div className="history-onboarding-content" style={{ width: '100%', maxWidth: 840 }}>
         {/* Header */}
         <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
           <div style={{
@@ -54,10 +56,11 @@ export function OnboardingGradeForm() {
             background: 'linear-gradient(135deg, var(--brand-500), var(--brand-700))',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             margin: '0 auto 1.25rem',
-            boxShadow: '0 8px 24px rgb(90 114 247 / 0.35)',
+            boxShadow: '0 8px 24px #173b3326',
           }}>
             <GraduationCap size={36} color="white" />
           </div>
+          <p className="mb-3 text-xs font-bold uppercase tracking-widest text-[#8c6428]">Khởi đầu hành trình</p>
           <h1 style={{ fontSize: 'clamp(1.5rem, 5vw, 2rem)', fontWeight: 800, marginBottom: '0.625rem', color: 'var(--foreground)' }}>
             Bạn đang học lớp mấy?
           </h1>
@@ -69,9 +72,18 @@ export function OnboardingGradeForm() {
           )}
         </div>
 
+        <div className="mb-6 flex items-start gap-3 rounded-xl border border-[#dfd2b8] bg-[#fffdf7] p-4 text-sm text-[#51483c]">
+          <ShieldCheck size={20} className="shrink-0 text-[#285e50]" />
+          <span>Hãy chọn đúng lớp đang học. Khối lớp được cố định sau khi xác nhận; nếu cần thay đổi, hãy liên hệ quản trị viên.</span>
+        </div>
+        {levelsError || officialLevels.length === 0 ? (
+          <div role="alert" className="mb-6 rounded-xl border border-[#dfd2b8] p-4">
+            Không tải được danh sách lớp chính thức. <button type="button" className="underline" onClick={() => void reloadLevels()}>Thử lại</button>
+          </div>
+        ) : null}
         {/* Grade groups */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1.75rem', marginBottom: '2rem' }}>
-          {levels?.map(level => (
+          {officialLevels.map(level => (
             <div key={level.id} className="card" style={{ padding: '1.5rem' }}>
               {/* Level header */}
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.625rem', marginBottom: '1rem' }}>
@@ -96,15 +108,18 @@ export function OnboardingGradeForm() {
                 {level.grades.map(grade => (
                   <button
                     key={grade.id}
-                    id={`grade-btn-${grade.code}`}
+                    id={`grade-btn-${grade.name}`}
+                    type="button"
+                    aria-pressed={selectedGradeId === grade.id}
+                    disabled={updateProfile.isPending}
                     onClick={() => setSelectedGradeId(grade.id)}
                     className={`grade-card${selectedGradeId === grade.id ? ' selected' : ''}`}
                   >
                     <div style={{ fontSize: '1.25rem', fontWeight: 800, color: selectedGradeId === grade.id ? 'var(--brand-600)' : 'var(--foreground)', marginBottom: '0.25rem' }}>
-                      {grade.code}
+                      {grade.name}
                     </div>
                     <div style={{ fontSize: '0.8rem', color: 'var(--muted)' }}>
-                      {grade.name}
+                      {selectedGradeId === grade.id ? <Check size={16} className="mx-auto" /> : "Chọn lớp"}
                     </div>
                   </button>
                 ))}
@@ -118,7 +133,7 @@ export function OnboardingGradeForm() {
           <button
             id="onboarding-confirm-btn"
             className="btn btn-primary btn-lg btn-full"
-            disabled={!selectedGradeId || updateProfile.isPending}
+            disabled={!selectedGradeId || updateProfile.isPending || levelsError || !officialLevels.some(level => level.grades.some(grade => grade.id === selectedGradeId))}
             onClick={handleSubmit}
           >
             {updateProfile.isPending ? (
@@ -131,6 +146,7 @@ export function OnboardingGradeForm() {
           <button
             id="onboarding-skip-btn"
             className="btn btn-ghost btn-lg btn-full"
+            disabled={updateProfile.isPending}
             onClick={handleSkip}
           >
             Bỏ qua, tôi sẽ chọn sau

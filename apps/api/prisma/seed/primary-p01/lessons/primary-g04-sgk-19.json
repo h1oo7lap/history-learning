@@ -1,0 +1,32 @@
+{
+  "title": "Cố đô Huế",
+  "slug": "primary-g04-sgk-19",
+  "summary": "Huế từng là kinh đô của triều Nguyễn từ năm 1802 đến năm 1945.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 11,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-19-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nHuế từng là kinh đô của triều Nguyễn từ năm 1802 đến năm 1945."
+    },
+    {
+      "id": "primary-g04-sgk-19-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nKinh thành, các lăng vua Nguyễn và chùa Thiên Mụ là những công trình tiêu biểu."
+    },
+    {
+      "id": "primary-g04-sgk-19-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nSông Hương và núi Ngự Bình góp phần tạo nên cảnh quan đặc trưng của Huế."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+'use client';
+import {useAdminScope} from '@/components/admin/AdminScopeProvider';
+import { useQuery } from '@tanstack/react-query';
+import { api } from '@/lib/api-client';
+export default function AdminStats(){const {scope}=useAdminScope();const q=useQuery({queryKey:['admin-stats',scope],queryFn:()=>api.get<Record<string,number>>('admin/campaigns/dashboard?scope='+scope)});return <><p className="text-sm text-muted mb-3">Thống kê theo phạm vi: {scope==='official'?'Chính thức':scope==='test'?'Ngoài chương trình / TEST':'Tất cả'}.</p><section className="grid grid-cols-2 md:grid-cols-3 gap-3 mb-6">{q.isError?<p role="alert">Không tải được thống kê</p>:q.isPending?<p>Đang tải...</p>:Object.entries({users:'Người dùng',lessons:'Bài học',quizzes:'Quiz',campaigns:'Hành trình',cards:'Thẻ',enrollments:'Lượt tham gia'}).map(([k,label])=><div className="card p-5 border-t-4 border-[#c6a15b]" key={k}>{label}<strong className="block mt-2 text-3xl text-[#173b33] tabular-nums">{q.data[k]}</strong></div>)}</section></>}

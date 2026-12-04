@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Văn Miếu – Quốc Tử Giám",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Bia tiến sĩ có chức năng gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Ghi danh người đỗ đạt. Văn Miếu được xây dựng năm 1070 dưới thời Lý; Quốc Tử Giám được lập năm 1076. Bia tiến sĩ ghi danh những người đỗ đạt trong các khoa thi thời xưa. Khu di tích nhắc nhở chúng ta về truyền thống hiếu học và tôn trọng tri thức.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Ghi giá hàng hóa",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ đường biển",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đo lượng mưa",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ghi danh người đỗ đạt",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn Miếu – Quốc Tử Giám”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Văn Miếu được xây dựng năm 1070 dưới thời Lý; Quốc Tử Giám được lập năm 1076.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Miền Trung có nhiều di sản văn hóa của các cộng đồng dân cư.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Văn Miếu được xây dựng năm 1070 dưới thời Lý; Quốc Tử Giám được lập năm 1076.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhà Lý được thành lập năm 1009.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thành phố Hồ Chí Minh từng được biết đến với tên Sài Gòn.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn Miếu – Quốc Tử Giám”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bia tiến sĩ ghi danh những người đỗ đạt trong các khoa thi thời xưa.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nhã nhạc cung đình Huế và các đền tháp Chăm là những ví dụ tiêu biểu.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Năm 1010, Lý Công Uẩn chọn Đại La làm kinh đô và đặt tên Thăng Long.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ngày 5 tháng 6 năm 1911, Nguyễn Tất Thành rời bến Nhà Rồng để tìm đường cứu nước.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bia tiến sĩ ghi danh những người đỗ đạt trong các khoa thi thời xưa.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn Miếu – Quốc Tử Giám”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khu di tích nhắc nhở chúng ta về truyền thống hiếu học và tôn trọng tri thức.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Chiếu dời đô thể hiện mong muốn xây dựng kinh đô thuận lợi cho sự phát triển lâu dài.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lễ hội, nghề thủ công và nghệ thuật dân gian cần được gìn giữ với sự tham gia của cộng đồng.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Khu di tích nhắc nhở chúng ta về truyền thống hiếu học và tôn trọng tri thức.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Năm 1976, thành phố chính thức mang tên Hồ Chí Minh.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

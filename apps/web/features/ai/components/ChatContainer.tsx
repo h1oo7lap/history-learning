@@ -1,5 +1,6 @@
 'use client';
 
+import './chat-heritage.css';
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import { RotateCcw, Bot, BookMarked, X, Loader2 } from 'lucide-react';
@@ -7,6 +8,8 @@ import { ChatMessageBubble, type ChatMessageItem } from './ChatMessageBubble';
 import { ChatEmptyState } from './ChatEmptyState';
 import { ChatInput } from './ChatInput';
 import { useChat, sliceChatHistory } from '../hooks';
+import { useIsAuthenticated } from '@/features/auth/hooks';
+import { canSearchWeb } from '../web-search';
 import { Button } from '@/components/ui/Button';
 
 interface ChatContainerProps {
@@ -18,6 +21,11 @@ export function ChatContainer({
   lessonId,
   onClearLessonScope,
 }: ChatContainerProps) {
+  const { isAuthenticated, isLoading } = useIsAuthenticated();
+  const [allowWebSearch, setAllowWebSearch] = useState(false);
+  const eligible = canSearchWeb(isAuthenticated && !isLoading, lessonId);
+  const lastSearchPermission = useRef(false);
+  useEffect(() => { if (!eligible) setAllowWebSearch(false); }, [eligible]);
   const [messages, setMessages] = useState<ChatMessageItem[]>([]);
   const [inputValue, setInputValue] = useState('');
   const [liveAnnouncement, setLiveAnnouncement] = useState('');
@@ -26,7 +34,7 @@ export function ChatContainer({
   const scrollAreaRef = useRef<HTMLDivElement>(null);
 
   const scrollToBottom = useCallback((behavior: ScrollBehavior = 'smooth') => {
-    messagesEndRef.current?.scrollIntoView({ behavior });
+    messagesEndRef.current?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : behavior, block: "nearest" });
   }, []);
 
   const chatMutation = useChat({
@@ -36,6 +44,8 @@ export function ChatContainer({
         role: 'model',
         content: data.answer,
         sources: data.sources,
+        answerMode: data.answerMode,
+        webSources: data.webSources,
       };
       setMessages((prev) => [...prev, newAssistantMessage]);
       setLiveAnnouncement(`AI đã trả lời: ${data.answer.slice(0, 100)}...`);
@@ -78,7 +88,9 @@ export function ChatContainer({
     setInputValue('');
     setLiveAnnouncement(`Đang gửi câu hỏi: ${question}`);
 
+    lastSearchPermission.current = eligible && allowWebSearch;
     chatMutation.mutate({
+      allowWebSearch: lastSearchPermission.current,
       question,
       history,
       lessonId,
@@ -86,6 +98,8 @@ export function ChatContainer({
   };
 
   const handleResetChat = () => {
+    setAllowWebSearch(false);
+    lastSearchPermission.current = false;
     setMessages([]);
     setInputValue('');
     setLiveAnnouncement('Đã bắt đầu cuộc trò chuyện mới');
@@ -114,6 +128,7 @@ export function ChatContainer({
     const history = sliceChatHistory(priorHistory, 4);
 
     chatMutation.mutate({
+      allowWebSearch: eligible && allowWebSearch && lastSearchPermission.current,
       question: lastUserMessage.content,
       history,
       lessonId,
@@ -121,18 +136,18 @@ export function ChatContainer({
   };
 
   return (
-    <div className="flex flex-col h-[calc(100vh-4rem)] max-w-5xl mx-auto w-full bg-paper">
+    <div className="heritage-chat flex flex-col h-[calc(100dvh-4rem)] min-h-[360px] max-w-6xl mx-auto w-full bg-paper border-x border-line">
       {/* ─── Header ─── */}
-      <header className="flex items-center justify-between px-4 sm:px-6 py-3 border-b border-line bg-card/60 shrink-0">
+      <header className="flex items-center justify-between gap-2 px-4 sm:px-6 py-4 border-b border-[#c6a15b]/40 bg-[#192d29] text-[#fffdf7] shrink-0">
         <div className="flex items-center gap-2.5">
           <div className="w-8 h-8 rounded-lg bg-seal text-paper flex items-center justify-center shadow-card shrink-0">
             <Bot size={18} aria-hidden="true" />
           </div>
           <div>
-            <h1 className="font-serif font-bold text-base sm:text-lg text-ink leading-tight">
-              Hỏi đáp Lịch sử
+            <h1 className="font-serif font-bold text-base sm:text-xl text-[#fffdf7] leading-tight">
+              Sử Quan AI
             </h1>
-            <p className="font-sans text-xs text-muted">
+            <p className="font-sans text-xs text-[#e4cf9e]">
               Trợ lý học tập thông minh dựa trên tư liệu bài học
             </p>
           </div>
@@ -150,7 +165,7 @@ export function ChatContainer({
               className="text-xs h-8 px-2.5 gap-1.5"
             >
               <RotateCcw size={13} aria-hidden="true" />
-              <span>Cuộc trò chuyện mới</span>
+              <span className="hidden sm:inline">Cuộc trò chuyện mới</span><span className="sm:hidden">Mới</span>
             </Button>
           )}
         </div>
@@ -196,11 +211,12 @@ export function ChatContainer({
         ref={scrollAreaRef}
         role="region"
         aria-label="Khung tin nhắn hội thoại"
-        className="flex-1 overflow-y-auto px-4 sm:px-6 py-6 space-y-5"
+        className="heritage-chat-scroll flex-1 min-h-0 overflow-y-auto px-3 sm:px-8 py-6 space-y-5"
       >
         {messages.length === 0 ? (
           <ChatEmptyState
-            onSelectPrompt={(prompt) => handleSendMessage(prompt)}
+            onSelectPrompt={(prompt) => setInputValue(prompt)}
+            scoped={Boolean(lessonId)}
             disabled={chatMutation.isPending}
           />
         ) : (
@@ -232,7 +248,7 @@ export function ChatContainer({
                   <Bot size={16} aria-hidden="true" />
                 </div>
                 <div className="bg-card border border-line text-ink rounded-2xl rounded-tl-sm px-4 py-3 shadow-card flex items-center gap-2 text-sm font-sans text-muted">
-                  <Loader2 size={16} className="animate-spin text-seal" aria-hidden="true" />
+                  <Loader2 size={16} className="motion-safe:animate-spin text-seal" aria-hidden="true" />
                   <span>AI đang tra cứu tài liệu và soạn câu trả lời...</span>
                 </div>
               </div>
@@ -254,6 +270,12 @@ export function ChatContainer({
 
       {/* ─── Input bar ─── */}
       <div className="shrink-0">
+        {eligible && (
+          <label className="flex items-start gap-2 px-4 py-2 text-xs text-ink border-t border-line">
+            <input type="checkbox" checked={allowWebSearch} disabled={chatMutation.isPending} onChange={(e) => setAllowWebSearch(e.target.checked)} />
+            <span>Cho phép tìm kiếm Internet khi thiếu kiến thức bài học. Câu hỏi có thể được gửi tới Google; tính năng phụ thuộc cấu hình máy chủ.</span>
+          </label>
+        )}
         <ChatInput
           value={inputValue}
           onChange={setInputValue}

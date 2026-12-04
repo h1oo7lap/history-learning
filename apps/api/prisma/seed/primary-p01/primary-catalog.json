@@ -1,0 +1,428 @@
+{
+    "version":  "1.0.0",
+    "package":  "A212C-P01",
+    "status":  "DRAFT",
+    "totalLessons":  30,
+    "lessons":  [
+                    {
+                        "catalogId":  "G04-SGK-01",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Làm quen với phương tiện học lịch sử",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  1,
+                                       "pageStart":  6
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-03",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Lịch sử và văn hóa địa phương",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  3,
+                                       "pageStart":  16
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-06",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Văn hóa Trung du và miền núi phía Bắc",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  6,
+                                       "pageStart":  28
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-07",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Đền Hùng và lễ giỗ Tổ Hùng Vương",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  7,
+                                       "pageStart":  32
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-10",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Văn hóa Đồng bằng Bắc Bộ",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  10,
+                                       "pageStart":  46
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-11",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Sông Hồng và văn minh sông Hồng",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  11,
+                                       "pageStart":  50
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-12",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Thăng Long – Hà Nội",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  12,
+                                       "pageStart":  54
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-13",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Văn Miếu – Quốc Tử Giám",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  13,
+                                       "pageStart":  59
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-17",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Văn hóa Bắc Trung Bộ và Nam Trung Bộ",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  17,
+                                       "pageStart":  78
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-18",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Truyền thống yêu nước ở miền Trung",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  18,
+                                       "pageStart":  84
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-19",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Cố đô Huế",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  19,
+                                       "pageStart":  88
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-20",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Phố cổ Hội An",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  20,
+                                       "pageStart":  92
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-21",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Lễ hội Cồng chiêng Tây Nguyên",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  21,
+                                       "pageStart":  96
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-24",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Văn hóa và truyền thống yêu nước Nam Bộ",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  24,
+                                       "pageStart":  107
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-25",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Thành phố Hồ Chí Minh",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  25,
+                                       "pageStart":  111
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G04-SGK-26",
+                        "gradeCode":  "GRADE_4",
+                        "category":  "CORE",
+                        "title":  "Địa đạo Củ Chi",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 4",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  26,
+                                       "pageStart":  117
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-05",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Nhà nước Văn Lang và Âu Lạc",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  5,
+                                       "pageStart":  25
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-06",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Vương quốc Phù Nam",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  6,
+                                       "pageStart":  29
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-07",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Vương quốc Chăm-pa",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  7,
+                                       "pageStart":  32
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-08",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Đấu tranh giành độc lập thời Bắc thuộc",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  8,
+                                       "pageStart":  36
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-09",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Nhà Lý và việc định đô ở Thăng Long",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  9,
+                                       "pageStart":  40
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-10",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Nhà Trần và kháng chiến chống Mông – Nguyên",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  10,
+                                       "pageStart":  44
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-12",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Khởi nghĩa Lam Sơn và Triều Hậu Lê",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  12,
+                                       "pageStart":  51
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-13",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Triều Nguyễn",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  13,
+                                       "pageStart":  56
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-14",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Cách mạng tháng Tám năm 1945",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  14,
+                                       "pageStart":  61
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-15",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Chiến dịch Điện Biên Phủ năm 1954",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  15,
+                                       "pageStart":  65
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-16",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Chiến dịch Hồ Chí Minh năm 1975",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  16,
+                                       "pageStart":  69
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-17",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Đất nước Đổi mới",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  17,
+                                       "pageStart":  72
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-24",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Văn minh Ai Cập",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  24,
+                                       "pageStart":  101
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    },
+                    {
+                        "catalogId":  "G05-SGK-25",
+                        "gradeCode":  "GRADE_5",
+                        "category":  "CORE",
+                        "title":  "Văn minh Hy Lạp",
+                        "source":  {
+                                       "book":  "Lịch sử và Địa lí 5",
+                                       "series":  "Kết nối tri thức với cuộc sống",
+                                       "lessonNumber":  25,
+                                       "pageStart":  105
+                                   },
+                        "reviewStatus":  "PENDING",
+                        "existingLessonSlug":  null
+                    }
+                ]
+}

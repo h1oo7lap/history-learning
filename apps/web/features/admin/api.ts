@@ -205,6 +205,7 @@ export interface AdminListQuery {
 }
 
 export interface LessonListQuery {
+  scope?: string;
   page?: number;
   pageSize?: number;
   search?: string;
@@ -366,6 +367,7 @@ export const lessonsAdminApi = {
       ...(q.search && { search: q.search }),
       ...(q.status && { status: q.status }),
       ...(q.gradeId && { gradeId: q.gradeId }),
+      ...(q.scope && {scope:q.scope}),
       ...(q.topicId && { topicId: q.topicId }),
       ...(q.periodId && { periodId: q.periodId }),
       ...(q.difficulty && { difficulty: q.difficulty }),
@@ -397,7 +399,7 @@ export const relationLookupApi = {
 // ─── Admin Users API ───────────────────────────────────────────
 
 export const usersAdminApi = {
-  list: () => api.get<AdminUser[]>('admin/users'),
+  list: (scope?: string) => api.get<AdminUser[]>('admin/users'+(scope?'?scope='+scope:'')),
 
   getOne: (id: string) => api.get<AdminUser>(`admin/users/${id}`),
 
@@ -467,6 +469,7 @@ export interface CreateQuizPayload {
 export type UpdateQuizPayload = Partial<CreateQuizPayload>;
 
 export interface QuizListQuery {
+  scope?: string;
   page?: number;
   pageSize?: number;
   search?: string;
@@ -499,6 +502,7 @@ export const quizzesAdminApi = {
       ...(q.search && { search: q.search }),
       ...(q.status && { status: q.status }),
       ...(q.gradeId && { gradeId: q.gradeId }),
+      ...(q.scope && {scope:q.scope}),
     }),
 
   getOne: (id: string) => api.get<AdminQuiz>(`admin/quizzes/${id}`),

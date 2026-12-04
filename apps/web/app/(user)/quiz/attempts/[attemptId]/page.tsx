@@ -1,5 +1,6 @@
 'use client';
 
+import "@/components/ui/heritage-learning.css";
 import React, { use } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, RotateCcw, Award, CheckCircle2, XCircle, BookOpen } from 'lucide-react';
@@ -75,7 +76,7 @@ export default function QuizAttemptReviewPage({
       </Link>
 
       {/* Thẻ tổng kết điểm số & kết quả */}
-      <Card className="border-line shadow-card overflow-hidden">
+      <Card className="hl-result border-line shadow-card overflow-hidden">
         <CardHeader className="border-b border-line/60 pb-5 space-y-3 bg-paper/50">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <Link

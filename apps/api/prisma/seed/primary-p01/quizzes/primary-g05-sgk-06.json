@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Vương quốc Phù Nam",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Di tích nào thường gắn với văn hóa Phù Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Óc Eo. Phù Nam là một quốc gia cổ hình thành ở khu vực hạ lưu sông Mê Công. Cư dân có hoạt động sản xuất, thủ công và giao thương đường biển. Di tích Óc Eo cùng các hiện vật khảo cổ giúp tìm hiểu đời sống và giao lưu của cư dân cổ.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Óc Eo",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Văn Miếu",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Địa đạo Củ Chi",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cổ Loa",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Vương quốc Phù Nam”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phù Nam là một quốc gia cổ hình thành ở khu vực hạ lưu sông Mê Công.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Tháng Tám năm 1945, nhân dân Việt Nam giành chính quyền tại nhiều địa phương.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phù Nam là một quốc gia cổ hình thành ở khu vực hạ lưu sông Mê Công.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chăm-pa là một vương quốc cổ phát triển ở miền Trung Việt Nam.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bản đồ, lược đồ, tranh ảnh và hiện vật giúp chúng ta tìm hiểu quá khứ.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Vương quốc Phù Nam”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cư dân có hoạt động sản xuất, thủ công và giao thương đường biển.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Các đền tháp bằng gạch thể hiện nghệ thuật kiến trúc và tín ngưỡng của cư dân Chăm.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đường thời gian giúp sắp xếp sự kiện theo thứ tự trước sau.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cư dân có hoạt động sản xuất, thủ công và giao thương đường biển.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hà Nội giành chính quyền ngày 19 tháng 8; Huế và Sài Gòn tiếp nối thắng lợi.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Vương quốc Phù Nam”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Di tích Óc Eo cùng các hiện vật khảo cổ giúp tìm hiểu đời sống và giao lưu của cư dân cổ.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Di tích Óc Eo cùng các hiện vật khảo cổ giúp tìm hiểu đời sống và giao lưu của cư dân cổ.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Khi đọc tư liệu, cần chú ý tên, thời gian và nguồn gốc của tư liệu.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thánh địa Mỹ Sơn là một quần thể di tích tiêu biểu cần được bảo tồn.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ngày 2 tháng 9 năm 1945, Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Ba Đình.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

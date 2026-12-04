@@ -1,0 +1,32 @@
+{
+  "title": "Văn minh Hy Lạp",
+  "slug": "primary-g05-sgk-25",
+  "summary": "Văn minh Hy Lạp cổ đại phát triển ở khu vực Địa Trung Hải.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 30,
+  "status": "DRAFT",
+  "grade": "GRADE_5",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g05-sgk-25-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nVăn minh Hy Lạp cổ đại phát triển ở khu vực Địa Trung Hải."
+    },
+    {
+      "id": "primary-g05-sgk-25-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nCác thành bang như Athens và Sparta có tổ chức xã hội riêng."
+    },
+    {
+      "id": "primary-g05-sgk-25-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nNgười Hy Lạp cổ đại để lại nhiều thành tựu về triết học, kiến trúc và thể thao, trong đó có truyền thống Olympic."
+    }
+  ]
+}

@@ -22,7 +22,7 @@ export function QuestionPalette({
   const answeredCount = questionIds.filter((id) => (answers[id]?.length ?? 0) > 0).length;
 
   return (
-    <Card className="border-line shadow-card">
+    <Card className="border-line shadow-card rounded-2xl">
       <CardHeader className="pb-3">
         <div className="flex items-center justify-between">
           <CardTitle className="text-sm font-sans font-bold uppercase tracking-wider text-muted">

@@ -1,0 +1,32 @@
+{
+  "title": "Nhà nước Văn Lang và Âu Lạc",
+  "slug": "primary-g05-sgk-05",
+  "summary": "Văn Lang gắn với thời đại các vua Hùng; Âu Lạc gắn với An Dương Vương.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 17,
+  "status": "DRAFT",
+  "grade": "GRADE_5",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g05-sgk-05-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nVăn Lang gắn với thời đại các vua Hùng; Âu Lạc gắn với An Dương Vương."
+    },
+    {
+      "id": "primary-g05-sgk-05-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nCư dân cổ trồng lúa nước và chế tác đồ đồng; thành Cổ Loa là dấu tích quan trọng của Âu Lạc."
+    },
+    {
+      "id": "primary-g05-sgk-05-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nTruyền thuyết nỏ thần là câu chuyện dân gian, không phải bằng chứng trực tiếp cho mọi chi tiết lịch sử."
+    }
+  ]
+}

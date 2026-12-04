@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Địa đạo Củ Chi",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Địa đạo Củ Chi nằm chủ yếu ở đâu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Dưới lòng đất. Địa đạo Củ Chi là hệ thống đường hầm dưới lòng đất gắn với lịch sử kháng chiến. Đường hầm từng phục vụ việc trú ẩn, sinh hoạt và liên lạc. Di tích giúp người học hiểu sự bền bỉ và sáng tạo của cư dân trong chiến tranh.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Trên mái nhà",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Dưới lòng đất",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trên mặt biển",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Trên ngọn cây",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Địa đạo Củ Chi”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Địa đạo Củ Chi là hệ thống đường hầm dưới lòng đất gắn với lịch sử kháng chiến.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Văn Lang gắn với thời đại các vua Hùng; Âu Lạc gắn với An Dương Vương.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Địa đạo Củ Chi là hệ thống đường hầm dưới lòng đất gắn với lịch sử kháng chiến.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lê Lợi lãnh đạo khởi nghĩa Lam Sơn bắt đầu năm 1418.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Văn minh Ai Cập cổ đại phát triển bên sông Nin.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Địa đạo Củ Chi”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đường hầm từng phục vụ việc trú ẩn, sinh hoạt và liên lạc.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Cư dân cổ trồng lúa nước và chế tác đồ đồng; thành Cổ Loa là dấu tích quan trọng của Âu Lạc.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đường hầm từng phục vụ việc trú ẩn, sinh hoạt và liên lạc.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nguyễn Trãi góp phần quan trọng vào sự nghiệp kháng chiến; chiến thắng Chi Lăng năm 1427 là một mốc lớn.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cư dân Ai Cập xây dựng kim tự tháp và sử dụng chữ tượng hình.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Địa đạo Củ Chi”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Di tích giúp người học hiểu sự bền bỉ và sáng tạo của cư dân trong chiến tranh.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Truyền thuyết nỏ thần là câu chuyện dân gian, không phải bằng chứng trực tiếp cho mọi chi tiết lịch sử.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Năm 1428, Lê Lợi lên ngôi, mở đầu triều Hậu Lê.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Di tích giúp người học hiểu sự bền bỉ và sáng tạo của cư dân trong chiến tranh.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Các di tích và hiện vật giúp tìm hiểu kiến thức toán học, kiến trúc và tín ngưỡng cổ đại.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

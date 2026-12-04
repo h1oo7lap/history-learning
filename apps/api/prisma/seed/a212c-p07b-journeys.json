@@ -1,0 +1,578 @@
+[
+  {
+    "grade": "GRADE_4",
+    "slug": "a212c-p07b-g04-dau-tich-song-hong-thang-long",
+    "title": "Dấu tích sông Hồng và Thăng Long",
+    "description": "Đọc hiện vật, tìm đường từ Hoa Lư đến Đại La trên sơ đồ và khám phá di tích gắn với truyền thống hiếu học.",
+    "nodes": [
+      {
+        "lessonSlug": "primary-g04-sgk-11",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "EXPLORATION",
+            "title": "Ba điểm đọc dấu tích văn minh sông Hồng",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "exploration",
+              "instructions": "Mở từng điểm để đọc về không gian sống và dấu tích của cư dân Việt cổ.",
+              "payload": {
+                "points": [
+                  {
+                    "id": "song",
+                    "label": "Hạ lưu sông Hồng",
+                    "description": "Trong bài học, cửa Ba Lạt là nơi sông Hồng đổ ra biển. Có thể dùng lược đồ để theo dõi dòng sông từ đầu đoạn chảy vào nước ta đến cửa sông."
+                  },
+                  {
+                    "id": "doi-song",
+                    "label": "Đời sống cư dân",
+                    "description": "Cư dân Việt cổ dùng gạo làm lương thực chính, ở nhà sàn và đi lại bằng thuyền. Ba chi tiết cho thấy cách thích nghi với không gian sông nước."
+                  },
+                  {
+                    "id": "trong-dong",
+                    "label": "Hiện vật Đông Sơn",
+                    "description": "Trống đồng Đông Sơn là một dấu tích quan trọng giúp tìm hiểu cư dân cổ. Hiện vật có thể được quan sát và đối chiếu với các nguồn khác."
+                  }
+                ]
+              },
+              "validation": {
+                "completionRule": "ALL_POINTS",
+                "explanation": "Ba điểm lần lượt nói về địa lí, đời sống và hiện vật."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "primary-g04-sgk-12",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Đặt hai địa danh vào sơ đồ dời đô",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "placement",
+              "instructions": "Kéo mỗi địa danh vào một vị trí. Đây là sơ đồ trước và sau, không theo tỉ lệ địa lí.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "dai-la",
+                    "label": "Đại La"
+                  },
+                  {
+                    "id": "hoa-lu",
+                    "label": "Hoa Lư"
+                  }
+                ],
+                "slots": [
+                  {
+                    "id": "di",
+                    "label": "Kinh đô trước khi dời",
+                    "x": 24,
+                    "y": 49
+                  },
+                  {
+                    "id": "den",
+                    "label": "Nơi được chọn năm 1010",
+                    "x": 76,
+                    "y": 49
+                  }
+                ]
+              },
+              "validation": {
+                "correctPlacements": [
+                  {
+                    "itemId": "hoa-lu",
+                    "slotId": "di"
+                  },
+                  {
+                    "itemId": "dai-la",
+                    "slotId": "den"
+                  }
+                ],
+                "explanation": "Lý Công Uẩn dời đô từ Hoa Lư tới Đại La, sau đó đổi tên Đại La thành Thăng Long."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "primary-g04-sgk-13",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "IDENTIFICATION",
+            "title": "Nhận diện tư liệu ở Văn Miếu",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "identification",
+              "instructions": "Đọc gợi ý và chọn hiện vật phù hợp.",
+              "payload": {
+                "question": "Hiện vật nào ở Văn Miếu – Quốc Tử Giám ghi danh người đỗ đạt?",
+                "clue": "Hãy tìm dấu tích có chữ khắc để người sau có thể đọc tên những người đỗ.",
+                "options": [
+                  {
+                    "id": "trong-dong",
+                    "label": "Trống đồng"
+                  },
+                  {
+                    "id": "bia",
+                    "label": "Bia tiến sĩ"
+                  },
+                  {
+                    "id": "gom",
+                    "label": "Đồ gốm"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "bia",
+                "explanation": "Bia tiến sĩ ghi danh những người đỗ trong các khoa thi thời xưa."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Đường đi qua các trạm trưng bày",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "grid_navigation",
+              "instructions": "Đi trên sơ đồ của một phòng trưng bày giả định. Thu thập hai thẻ nội dung rồi đến lối ra.",
+              "payload": {
+                "width": 4,
+                "height": 3,
+                "start": {
+                  "x": 0,
+                  "y": 0
+                },
+                "goal": {
+                  "x": 3,
+                  "y": 2
+                },
+                "obstacles": [
+                  {
+                    "x": 1,
+                    "y": 1
+                  },
+                  {
+                    "x": 2,
+                    "y": 1
+                  }
+                ],
+                "collectibles": [
+                  {
+                    "id": "van-mieu",
+                    "label": "Thẻ Văn Miếu",
+                    "x": 2,
+                    "y": 0
+                  },
+                  {
+                    "id": "quoc-tu-giam",
+                    "label": "Thẻ Quốc Tử Giám",
+                    "x": 0,
+                    "y": 2
+                  }
+                ],
+                "maxMoves": 12
+              },
+              "validation": {
+                "completionRule": "GOAL_AND_ALL_COLLECTIBLES",
+                "explanation": "Hai thẻ cùng gợi nhớ khu di tích Văn Miếu – Quốc Tử Giám và truyền thống hiếu học."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "GRADE_7",
+    "slug": "a212c-p07b-g07-tay-au-tu-trung-dai-den-phuc-hung",
+    "title": "Tây Âu từ trung đại đến Phục hưng",
+    "description": "Tìm hiểu lãnh địa và thành thị, lần theo các chuyến đi biển và phân tích hai phong trào làm thay đổi Tây Âu.",
+    "nodes": [
+      {
+        "lessonSlug": "a212c-g07-lanh-dia-va-thanh-thi-tay-au",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "MATCHING",
+            "title": "Ghép nơi chốn với hoạt động",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "matching",
+              "instructions": "Ghép mỗi nơi với đặc điểm phù hợp trong bài Tây Âu trung đại.",
+              "payload": {
+                "leftItems": [
+                  {
+                    "id": "ruong",
+                    "label": "Ruộng khẩu phần"
+                  },
+                  {
+                    "id": "thanh-thi",
+                    "label": "Thành thị"
+                  },
+                  {
+                    "id": "lau-dai",
+                    "label": "Lâu đài của lãnh chúa"
+                  }
+                ],
+                "rightItems": [
+                  {
+                    "id": "o",
+                    "label": "Nơi ở của lãnh chúa"
+                  },
+                  {
+                    "id": "canh",
+                    "label": "Nông nô canh tác"
+                  },
+                  {
+                    "id": "trao-doi",
+                    "label": "Thủ công và trao đổi hàng hóa"
+                  }
+                ]
+              },
+              "validation": {
+                "correctPairs": [
+                  {
+                    "leftId": "ruong",
+                    "rightId": "canh"
+                  },
+                  {
+                    "leftId": "thanh-thi",
+                    "rightId": "trao-doi"
+                  },
+                  {
+                    "leftId": "lau-dai",
+                    "rightId": "o"
+                  }
+                ],
+                "explanation": "Ruộng khẩu phần được giao cho nông nô canh tác; lâu đài là nơi ở của lãnh chúa; thành thị có thợ thủ công và thương nhân."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g07-phat-kien-dia-li",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "TIMELINE",
+            "title": "Sắp xếp ba chuyến đi biển",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "ordering",
+              "instructions": "Xếp từ mốc sớm đến muộn. Hãy phân biệt mốc khởi hành với mốc đến nơi.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "vong-quanh",
+                    "label": "Đoàn Ma-gien-lăng khởi hành đi vòng quanh thế giới"
+                  },
+                  {
+                    "id": "colombo",
+                    "label": "Đoàn Cô-lôm-bô tới châu Mỹ"
+                  },
+                  {
+                    "id": "gama",
+                    "label": "Va-xcô đơ Ga-ma tới Ấn Độ"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOrder": [
+                  "colombo",
+                  "gama",
+                  "vong-quanh"
+                ],
+                "explanation": "Các mốc lần lượt là 1492, 1498 và 1519."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Chọn chú thích cho lược đồ phát kiến địa lí",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "decision",
+              "instructions": "Chọn chú thích có cả địa danh và bối cảnh lịch sử chính xác.",
+              "payload": {
+                "question": "Chú thích nào phù hợp với hành trình Cô-lôm-bô năm 1492?",
+                "options": [
+                  {
+                    "id": "gone",
+                    "label": "Đoàn đi vòng qua phía nam châu Phi để tới Ấn Độ."
+                  },
+                  {
+                    "id": "west",
+                    "label": "Đoàn vượt Đại Tây Dương về phía tây và tới châu Mỹ, nơi đã có cộng đồng bản địa."
+                  },
+                  {
+                    "id": "pacific",
+                    "label": "Đoàn hoàn tất chuyến vòng quanh thế giới trong năm đó."
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "west",
+                "explanation": "Đoàn Cô-lôm-bô đi về phía tây qua Đại Tây Dương và tới châu Mỹ năm 1492."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g07-phuc-hung-va-cai-cach-ton-giao",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Phân loại dấu ấn Phục hưng và Cải cách tôn giáo",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "classification",
+              "instructions": "Xếp mỗi thẻ vào phong trào phù hợp.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "luther",
+                    "label": "Lu-thơ công bố các luận điểm phê phán năm 1517"
+                  },
+                  {
+                    "id": "vinci",
+                    "label": "Nàng La Giô-công-đơ của Lê-ô-na đơ Vanh-xi"
+                  },
+                  {
+                    "id": "copernicus",
+                    "label": "Mô hình của Cô-péc-ních"
+                  },
+                  {
+                    "id": "calvin",
+                    "label": "Hoạt động cải cách của Giăng Can-vanh"
+                  }
+                ],
+                "groups": [
+                  {
+                    "id": "phuc-hung",
+                    "label": "Phục hưng"
+                  },
+                  {
+                    "id": "cai-cach",
+                    "label": "Cải cách tôn giáo"
+                  }
+                ]
+              },
+              "validation": {
+                "correctAssignments": [
+                  {
+                    "itemId": "luther",
+                    "groupId": "cai-cach"
+                  },
+                  {
+                    "itemId": "vinci",
+                    "groupId": "phuc-hung"
+                  },
+                  {
+                    "itemId": "copernicus",
+                    "groupId": "phuc-hung"
+                  },
+                  {
+                    "itemId": "calvin",
+                    "groupId": "cai-cach"
+                  }
+                ],
+                "explanation": "Vanh-xi và Cô-péc-ních xuất hiện trong phần Phục hưng; Lu-thơ và Can-vanh gắn với Cải cách tôn giáo."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "GRADE_12",
+    "slug": "a212c-p07b-g12-the-gioi-sau-1945-va-hoi-nhap",
+    "title": "Thế giới sau năm 1945 và Việt Nam hội nhập",
+    "description": "Từ cơ cấu Liên hợp quốc và sự phục hồi của Nhật Bản đến một cột mốc hội nhập khu vực của Việt Nam.",
+    "nodes": [
+      {
+        "lessonSlug": "a212c-g12-lien-hop-quoc-va-viet-nam",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Dựng bảng về cơ cấu Liên hợp quốc",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "sequence_action",
+              "instructions": "Làm lần lượt các bước để tạo một bảng giải thích chức năng cơ quan. Có thể làm lại nếu chọn sai.",
+              "payload": {
+                "states": [
+                  {
+                    "id": "start",
+                    "label": "Bắt đầu",
+                    "description": "Em đang có một câu hỏi về chức năng của các cơ quan."
+                  },
+                  {
+                    "id": "source",
+                    "label": "Có nguồn",
+                    "description": "Em đã đọc căn cứ về cơ cấu trong Hiến chương."
+                  },
+                  {
+                    "id": "group",
+                    "label": "Có phân loại",
+                    "description": "Em đã ghép cơ quan với chức năng."
+                  },
+                  {
+                    "id": "done",
+                    "label": "Bảng hoàn chỉnh",
+                    "description": "Bảng đã có nội dung và căn cứ."
+                  },
+                  {
+                    "id": "retry",
+                    "label": "Cần làm lại",
+                    "description": "Bảng chưa có căn cứ để kiểm chứng."
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "publish",
+                    "label": "Ghi kết luận kèm nguồn"
+                  },
+                  {
+                    "id": "read",
+                    "label": "Đọc phần cơ cấu trong Hiến chương"
+                  },
+                  {
+                    "id": "match",
+                    "label": "Ghép từng cơ quan với chức năng"
+                  },
+                  {
+                    "id": "guess",
+                    "label": "Đoán chức năng từ tên rồi chốt"
+                  }
+                ],
+                "transitions": [
+                  {
+                    "fromStateId": "start",
+                    "actionId": "read",
+                    "toStateId": "source"
+                  },
+                  {
+                    "fromStateId": "start",
+                    "actionId": "guess",
+                    "toStateId": "retry"
+                  },
+                  {
+                    "fromStateId": "source",
+                    "actionId": "match",
+                    "toStateId": "group"
+                  },
+                  {
+                    "fromStateId": "source",
+                    "actionId": "guess",
+                    "toStateId": "retry"
+                  },
+                  {
+                    "fromStateId": "group",
+                    "actionId": "publish",
+                    "toStateId": "done"
+                  }
+                ],
+                "initialStateId": "start",
+                "maxActions": 4
+              },
+              "validation": {
+                "goalStateIds": [
+                  "done"
+                ],
+                "explanation": "Tìm căn cứ, ghép cơ quan theo chức năng rồi kết luận kèm nguồn. Ví dụ, Hội đồng Bảo an có vai trò trọng yếu trong hòa bình và an ninh quốc tế."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g12-nhat-ban-phuc-hoi-va-tang-truong",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "TIMELINE",
+            "title": "Ba mốc trong cải cách và phục hồi của Nhật Bản",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "ordering",
+              "instructions": "Xếp các sự kiện từ sớm đến muộn.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "end",
+                    "label": "Kết thúc thời chiếm đóng"
+                  },
+                  {
+                    "id": "constitution",
+                    "label": "Hiến pháp mới có hiệu lực"
+                  },
+                  {
+                    "id": "treaty",
+                    "label": "Ký Hòa ước Xan Phran-xi-xcô"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOrder": [
+                  "constitution",
+                  "treaty",
+                  "end"
+                ],
+                "explanation": "Hiến pháp có hiệu lực năm 1947, hòa ước ký năm 1951, thời chiếm đóng kết thúc năm 1952."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g12-asean-1967-1995",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Phiếu tư liệu Việt Nam gia nhập ASEAN",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "timed_interaction",
+              "instructions": "Trong 45 giây, chọn mốc Việt Nam gia nhập ASEAN. Một lựa chọn chính xác là đủ để hoàn thành.",
+              "payload": {
+                "durationMs": 45000,
+                "targetCount": 1,
+                "minActionIntervalMs": 250,
+                "actions": [
+                  {
+                    "id": "asean-start",
+                    "label": "08/08/1967"
+                  },
+                  {
+                    "id": "vietnam-un",
+                    "label": "20/09/1977"
+                  },
+                  {
+                    "id": "vietnam-asean",
+                    "label": "28/07/1995"
+                  }
+                ]
+              },
+              "validation": {
+                "acceptedActionIds": [
+                  "vietnam-asean"
+                ],
+                "explanation": "Việt Nam gia nhập ASEAN ngày 28/07/1995. Hai mốc còn lại là ngày thành lập ASEAN và ngày Việt Nam gia nhập Liên hợp quốc."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

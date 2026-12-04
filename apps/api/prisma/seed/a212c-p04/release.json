@@ -1,0 +1,1251 @@
+[
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-25",
+      "title": "Thành phố Hồ Chí Minh",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 15
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-25-fact-1",
+        "text": "Thành phố Hồ Chí Minh từng được biết đến với tên Sài Gòn.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "112",
+          "note": "Mục vị trí, tên gọi liệt kê Sài Gòn trong các tên từng dùng."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-25-fact-2",
+        "text": "Ngày 5 tháng 6 năm 1911, Nguyễn Tất Thành rời bến Nhà Rồng để tìm đường cứu nước.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "113",
+          "note": "Câu chuyện ghi ngày 5-6-1911 và bến Nhà Rồng."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-25-fact-3",
+        "text": "Năm 1976, thành phố chính thức mang tên Hồ Chí Minh.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "112",
+          "note": "Mục vị trí, tên gọi ghi mốc đổi tên năm 1976."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Thành phố Hồ Chí Minh",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Tên gọi nào từng được dùng cho Thành phố Hồ Chí Minh?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 0,
+          "explanation": "Thành phố Hồ Chí Minh từng được biết đến với tên Sài Gòn.",
+          "answers": [
+            {
+              "content": "Sài Gòn",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Phú Xuân",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đại La",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Hoa Lư",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Nguyễn Tất Thành rời bến Nhà Rồng vào ngày nào?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 1,
+          "explanation": "Ngày 5 tháng 6 năm 1911, Nguyễn Tất Thành rời bến Nhà Rồng để tìm đường cứu nước.",
+          "answers": [
+            {
+              "content": "2 tháng 9 năm 1945",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "5 tháng 6 năm 1911",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "19 tháng 8 năm 1945",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "30 tháng 4 năm 1975",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Thành phố chính thức mang tên Hồ Chí Minh từ năm nào?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 2,
+          "explanation": "Năm 1976, thành phố chính thức mang tên Hồ Chí Minh.",
+          "answers": [
+            {
+              "content": "1911",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "1945",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "1976",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "1954",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-08",
+      "title": "Đấu tranh giành độc lập thời Bắc thuộc",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 20
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-08-fact-1",
+        "text": "Trong thời Bắc thuộc, nhiều cuộc đấu tranh giành độc lập đã diễn ra.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "36",
+          "note": "Mục 1 và trục thời gian giới thiệu các cuộc đấu tranh."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-08-fact-2",
+        "text": "Khởi nghĩa Hai Bà Trưng năm 40, Bà Triệu năm 248 và Lý Bí năm 542 là các mốc tiêu biểu.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "36–37",
+          "note": "Trục thời gian và phần thuyết minh ghi các mốc 40, 248, 542."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-08-fact-3",
+        "text": "Chiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo mở ra thời kì độc lập lâu dài.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "37",
+          "note": "Phần thuyết minh nêu Bạch Đằng 938 kết thúc thời Bắc thuộc."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Đấu tranh giành độc lập thời Bắc thuộc",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Các cuộc khởi nghĩa trong bài cùng hướng tới mục tiêu nào?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 0,
+          "explanation": "Trong thời Bắc thuộc, nhiều cuộc đấu tranh giành độc lập đã diễn ra.",
+          "answers": [
+            {
+              "content": "Dời đô",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Giành độc lập",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Mở khoa thi",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Xây dựng thương cảng",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Thứ tự nào đúng theo thời gian?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 1,
+          "explanation": "Khởi nghĩa Hai Bà Trưng năm 40, Bà Triệu năm 248 và Lý Bí năm 542 là các mốc tiêu biểu.",
+          "answers": [
+            {
+              "content": "Bà Triệu → Lý Bí → Hai Bà Trưng",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Lý Bí → Hai Bà Trưng → Bà Triệu",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hai Bà Trưng → Bà Triệu → Lý Bí",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Bà Triệu → Hai Bà Trưng → Lý Bí",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ai lãnh đạo chiến thắng Bạch Đằng năm 938?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 2,
+          "explanation": "Chiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo mở ra thời kì độc lập lâu dài.",
+          "answers": [
+            {
+              "content": "Lý Bí",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Lê Lợi",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Lý Công Uẩn",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Ngô Quyền",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-09",
+      "title": "Nhà Lý và việc định đô ở Thăng Long",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 21
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-09-fact-1",
+        "text": "Nhà Lý được thành lập năm 1009.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "40",
+          "note": "Mục 1 ghi Lý Công Uẩn lên ngôi lập triều Lý năm 1009."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-09-fact-2",
+        "text": "Năm 1010, Lý Công Uẩn chọn Đại La làm kinh đô và đặt tên Thăng Long.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "40–41",
+          "note": "Mục 1 ghi việc dời đô và đặt tên Thăng Long năm 1010."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-09-fact-3",
+        "text": "Chiếu dời đô thể hiện mong muốn xây dựng kinh đô thuận lợi cho sự phát triển lâu dài.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "41",
+          "note": "Tư liệu Chiếu dời đô nêu mục đích lâu dài và địa thế Đại La."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Nhà Lý và việc định đô ở Thăng Long",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Nhà Lý được thành lập năm nào?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 0,
+          "explanation": "Nhà Lý được thành lập năm 1009.",
+          "answers": [
+            {
+              "content": "938",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "1010",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "1009",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "1288",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Đại La được đặt tên mới là gì sau khi dời đô?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 1,
+          "explanation": "Năm 1010, Lý Công Uẩn chọn Đại La làm kinh đô và đặt tên Thăng Long.",
+          "answers": [
+            {
+              "content": "Hoa Lư",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Phú Xuân",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Cổ Loa",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thăng Long",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Chiếu dời đô cho thấy nhà vua quan tâm đến điều gì?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 2,
+          "explanation": "Chiếu dời đô thể hiện mong muốn xây dựng kinh đô thuận lợi cho sự phát triển lâu dài.",
+          "answers": [
+            {
+              "content": "Điều kiện phát triển lâu dài của kinh đô",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Việc đặt tên mới cho sông Hồng",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Việc đóng đô ở Hoa Lư mãi mãi",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Việc chọn nơi tổ chức khoa thi",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-10",
+      "title": "Nhà Trần và kháng chiến chống Mông – Nguyên",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 22
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-10-fact-1",
+        "text": "Nhà Trần được thành lập năm 1226 và tổ chức ba cuộc kháng chiến chống quân Mông – Nguyên.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "44–47",
+          "note": "Mục thành lập ghi năm 1226, mục kháng chiến giới thiệu ba lần chống Mông – Nguyên."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-10-fact-2",
+        "text": "Trần Quốc Tuấn là vị chỉ huy tiêu biểu trong các cuộc kháng chiến.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "47–48",
+          "note": "Mục kháng chiến nêu vai trò chỉ huy của Trần Quốc Tuấn."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-10-fact-3",
+        "text": "Chiến thắng Bạch Đằng năm 1288 góp phần bảo vệ nền độc lập của Đại Việt.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "47–48",
+          "note": "Mục về Bạch Đằng ghi mốc 1288 và thắng lợi chống quân Mông – Nguyên."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Nhà Trần và kháng chiến chống Mông – Nguyên",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Quân dân thời Trần tiến hành mấy cuộc kháng chiến chống Mông – Nguyên?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 0,
+          "explanation": "Nhà Trần được thành lập năm 1226 và tổ chức ba cuộc kháng chiến chống quân Mông – Nguyên.",
+          "answers": [
+            {
+              "content": "Một",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Hai",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Bốn",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Ba",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ai là vị chỉ huy tiêu biểu trong các cuộc kháng chiến ấy?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 1,
+          "explanation": "Trần Quốc Tuấn là vị chỉ huy tiêu biểu trong các cuộc kháng chiến.",
+          "answers": [
+            {
+              "content": "Trần Quốc Tuấn",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Ngô Quyền",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Lý Bí",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Nguyễn Trãi",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Chiến thắng Bạch Đằng thời Trần diễn ra năm nào?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 2,
+          "explanation": "Chiến thắng Bạch Đằng năm 1288 góp phần bảo vệ nền độc lập của Đại Việt.",
+          "answers": [
+            {
+              "content": "938",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "1288",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "1010",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "1427",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-12",
+      "title": "Khởi nghĩa Lam Sơn và Triều Hậu Lê",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 23
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-12-fact-1",
+        "text": "Lê Lợi lãnh đạo khởi nghĩa Lam Sơn bắt đầu năm 1418.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "52",
+          "note": "Mục 1 ghi Lê Lợi lãnh đạo khởi nghĩa nổ ra năm 1418."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-12-fact-2",
+        "text": "Nguyễn Trãi góp phần quan trọng vào sự nghiệp kháng chiến; chiến thắng Chi Lăng năm 1427 là một mốc lớn.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "52–53",
+          "note": "Câu chuyện Bình Ngô sách và mục Chiến thắng Chi Lăng nêu Nguyễn Trãi và trận Chi Lăng."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-12-fact-3",
+        "text": "Năm 1428, Lê Lợi lên ngôi, mở đầu triều Hậu Lê.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "54",
+          "note": "Mục Triều Hậu Lê ghi Lê Lợi lên ngôi năm 1428."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Khởi nghĩa Lam Sơn và Triều Hậu Lê",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Khởi nghĩa Lam Sơn bắt đầu năm nào?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 0,
+          "explanation": "Lê Lợi lãnh đạo khởi nghĩa Lam Sơn bắt đầu năm 1418.",
+          "answers": [
+            {
+              "content": "1418",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "1288",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "1427",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "1428",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Nhân vật nào có đóng góp quan trọng cho nghĩa quân Lam Sơn?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 1,
+          "explanation": "Nguyễn Trãi góp phần quan trọng vào sự nghiệp kháng chiến; chiến thắng Chi Lăng năm 1427 là một mốc lớn.",
+          "answers": [
+            {
+              "content": "Ngô Quyền",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Nguyễn Trãi",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Lý Công Uẩn",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Trần Quốc Tuấn",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ai lên ngôi mở đầu triều Hậu Lê?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 2,
+          "explanation": "Năm 1428, Lê Lợi lên ngôi, mở đầu triều Hậu Lê.",
+          "answers": [
+            {
+              "content": "Lý Công Uẩn",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Trần Cảnh",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Lê Lợi",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Nguyễn Ánh",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-14",
+      "title": "Cách mạng tháng Tám năm 1945",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 25
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-14-fact-1",
+        "text": "Tháng Tám năm 1945, nhân dân Việt Nam giành chính quyền tại nhiều địa phương.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "62",
+          "note": "Mục 1 mô tả thắng lợi của Tổng khởi nghĩa trong tháng Tám."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-14-fact-2",
+        "text": "Hà Nội giành chính quyền ngày 19 tháng 8; Huế và Sài Gòn tiếp nối thắng lợi.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "62",
+          "note": "Mục 1 và hình 2 ghi mốc Hà Nội 19-8, đồng thời nêu Huế và Sài Gòn."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-14-fact-3",
+        "text": "Ngày 2 tháng 9 năm 1945, Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Ba Đình.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "64",
+          "note": "Mục Bác Hồ với bản Tuyên ngôn Độc lập nêu cuộc mít tinh ngày 2-9 tại Ba Đình."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Cách mạng tháng Tám năm 1945",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Nhân dân giành chính quyền ở nhiều địa phương vào tháng nào của năm 1945?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 0,
+          "explanation": "Tháng Tám năm 1945, nhân dân Việt Nam giành chính quyền tại nhiều địa phương.",
+          "answers": [
+            {
+              "content": "Tháng Ba",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tháng Tám",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Tháng Sáu",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Tháng Mười Hai",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hà Nội giành chính quyền vào ngày nào?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 1,
+          "explanation": "Hà Nội giành chính quyền ngày 19 tháng 8; Huế và Sài Gòn tiếp nối thắng lợi.",
+          "answers": [
+            {
+              "content": "2 tháng 9 năm 1945",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "7 tháng 5 năm 1954",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "19 tháng 8 năm 1945",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "30 tháng 4 năm 1975",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hồ Chí Minh đọc Tuyên ngôn Độc lập ở đâu?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 2,
+          "explanation": "Ngày 2 tháng 9 năm 1945, Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Ba Đình.",
+          "answers": [
+            {
+              "content": "Bến Nhà Rồng",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Dinh Độc Lập",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Cố đô Huế",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Quảng trường Ba Đình",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-16",
+      "title": "Chiến dịch Hồ Chí Minh năm 1975",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 27
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-16-fact-1",
+        "text": "Chiến dịch Hồ Chí Minh là chiến dịch cuối cùng trong cuộc Tổng tiến công và nổi dậy mùa Xuân 1975.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "69",
+          "note": "Mục diễn biến đặt chiến dịch sau thắng lợi Tây Nguyên và Huế – Đà Nẵng."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-16-fact-2",
+        "text": "Ngày 30 tháng 4 năm 1975, chính quyền Sài Gòn tuyên bố đầu hàng.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "71",
+          "note": "Câu chuyện lịch sử ghi tuyên bố đầu hàng của Dương Văn Minh ngày 30-4."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-16-fact-3",
+        "text": "Thắng lợi kết thúc chiến tranh, mở đường cho thống nhất đất nước.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "69–70",
+          "note": "Mục diễn biến mô tả giải phóng miền Nam và bước chuyển tới thống nhất."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Chiến dịch Hồ Chí Minh năm 1975",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Chiến dịch nào là chiến dịch cuối cùng trong cuộc Tổng tiến công mùa Xuân 1975?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 0,
+          "explanation": "Chiến dịch Hồ Chí Minh là chiến dịch cuối cùng trong cuộc Tổng tiến công và nổi dậy mùa Xuân 1975.",
+          "answers": [
+            {
+              "content": "Chiến dịch Tây Nguyên",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Chiến dịch Huế – Đà Nẵng",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Chiến dịch Hồ Chí Minh",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Chiến dịch Điện Biên Phủ",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Chính quyền Sài Gòn tuyên bố đầu hàng ngày nào?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 1,
+          "explanation": "Ngày 30 tháng 4 năm 1975, chính quyền Sài Gòn tuyên bố đầu hàng.",
+          "answers": [
+            {
+              "content": "26 tháng 4 năm 1975",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "2 tháng 9 năm 1945",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "7 tháng 5 năm 1954",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "30 tháng 4 năm 1975",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Thắng lợi mùa Xuân 1975 mở đường cho điều gì?",
+          "points": 1,
+          "type": "SINGLE_CHOICE",
+          "displayOrder": 2,
+          "explanation": "Thắng lợi kết thúc chiến tranh, mở đường cho thống nhất đất nước.",
+          "answers": [
+            {
+              "content": "Thống nhất đất nước",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Dời đô ra Thăng Long",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Thành lập triều Hậu Lê",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Bắt đầu thời Bắc thuộc",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "CREATE",
+    "lesson": {
+      "slug": "a212c-g09-tong-tien-cong-xuan-1975",
+      "title": "Ba chiến dịch lớn trong mùa Xuân 1975",
+      "grade": "GRADE_9",
+      "difficulty": "MEDIUM",
+      "estimatedTime": 8,
+      "displayOrder": 990
+    },
+    "facts": [
+      {
+        "id": "a212c-g09-tong-tien-cong-xuan-1975-fact-1",
+        "text": "Cuộc Tổng tiến công và nổi dậy mùa Xuân 1975 gồm ba chiến dịch lớn theo thứ tự: Tây Nguyên, Huế – Đà Nẵng, Hồ Chí Minh.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+          "page": "88–89",
+          "note": "Cuối trang 88 liệt kê ba chiến dịch, trang 89 trình bày diễn biến."
+        }
+      },
+      {
+        "id": "a212c-g09-tong-tien-cong-xuan-1975-fact-2",
+        "text": "Chiến dịch Hồ Chí Minh bắt đầu chiều ngày 26 tháng 4 năm 1975.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+          "page": "88–89",
+          "note": "Trang 89 nêu giờ và ngày bắt đầu chiến dịch."
+        }
+      },
+      {
+        "id": "a212c-g09-tong-tien-cong-xuan-1975-fact-3",
+        "text": "Ngày 30 tháng 4 năm 1975, Tổng thống Dương Văn Minh tuyên bố đầu hàng không điều kiện.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+          "page": "88–89",
+          "note": "Trang 89 nêu diễn biến ngày 30 tháng 4 tại Dinh Độc Lập."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Ba chiến dịch lớn trong mùa Xuân 1975",
+      "description": "Câu hỏi theo tư liệu của bài học",
+      "timeLimit": 300,
+      "passScore": 67,
+      "questions": [
+        {
+          "content": "Chiến dịch nào diễn ra đầu tiên trong ba chiến dịch lớn?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "displayOrder": 0,
+          "explanation": "Cuộc Tổng tiến công và nổi dậy mùa Xuân 1975 gồm ba chiến dịch lớn theo thứ tự: Tây Nguyên, Huế – Đà Nẵng, Hồ Chí Minh.",
+          "answers": [
+            {
+              "content": "Tây Nguyên",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Huế – Đà Nẵng",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hồ Chí Minh",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Điện Biên Phủ",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Chiến dịch Hồ Chí Minh bắt đầu vào ngày nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "displayOrder": 1,
+          "explanation": "Chiến dịch Hồ Chí Minh bắt đầu chiều ngày 26 tháng 4 năm 1975.",
+          "answers": [
+            {
+              "content": "4 tháng 3 năm 1975",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "26 tháng 4 năm 1975",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "21 tháng 3 năm 1975",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "2 tháng 5 năm 1975",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ai tuyên bố đầu hàng không điều kiện ngày 30 tháng 4 năm 1975?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "displayOrder": 2,
+          "explanation": "Ngày 30 tháng 4 năm 1975, Tổng thống Dương Văn Minh tuyên bố đầu hàng không điều kiện.",
+          "answers": [
+            {
+              "content": "Bảo Đại",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Ngô Đình Diệm",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Dương Văn Minh",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Nguyễn Văn Thiệu",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "CREATE",
+    "lesson": {
+      "slug": "a212c-g12-asean-1967-1995",
+      "title": "ASEAN từ khi thành lập đến khi Việt Nam gia nhập",
+      "grade": "GRADE_12",
+      "difficulty": "MEDIUM",
+      "estimatedTime": 8,
+      "displayOrder": 990
+    },
+    "facts": [
+      {
+        "id": "a212c-g12-asean-1967-1995-fact-1",
+        "text": "ASEAN được thành lập tại Băng Cốc ngày 8 tháng 8 năm 1967 với năm nước sáng lập.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "Lịch sử 12 nâng cao.pdf",
+          "page": "43–44",
+          "note": "Trang 44 ghi ngày, địa điểm và số nước sáng lập."
+        }
+      },
+      {
+        "id": "a212c-g12-asean-1967-1995-fact-2",
+        "text": "Năm 1976, Hiệp ước Bali nêu các nguyên tắc như tôn trọng chủ quyền và giải quyết tranh chấp bằng biện pháp hòa bình.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "Lịch sử 12 nâng cao.pdf",
+          "page": "43–44",
+          "note": "Trang 44 nêu hội nghị Bali và các nguyên tắc của hiệp ước."
+        }
+      },
+      {
+        "id": "a212c-g12-asean-1967-1995-fact-3",
+        "text": "Việt Nam gia nhập ASEAN ngày 28 tháng 7 năm 1995 và trở thành thành viên thứ bảy.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "Lịch sử 12 nâng cao.pdf",
+          "page": "43–44",
+          "note": "Trang 44 ghi ngày gia nhập và thứ tự thành viên."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: ASEAN từ khi thành lập đến khi Việt Nam gia nhập",
+      "description": "Câu hỏi theo tư liệu của bài học",
+      "timeLimit": 300,
+      "passScore": 67,
+      "questions": [
+        {
+          "content": "ASEAN được thành lập ở đâu?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "displayOrder": 0,
+          "explanation": "ASEAN được thành lập tại Băng Cốc ngày 8 tháng 8 năm 1967 với năm nước sáng lập.",
+          "answers": [
+            {
+              "content": "Băng Cốc",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Hà Nội",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Manila",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Jakarta",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Nguyên tắc nào được nêu trong Hiệp ước Bali?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "displayOrder": 1,
+          "explanation": "Năm 1976, Hiệp ước Bali nêu các nguyên tắc như tôn trọng chủ quyền và giải quyết tranh chấp bằng biện pháp hòa bình.",
+          "answers": [
+            {
+              "content": "Can thiệp vào công việc nội bộ của nhau",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Giải quyết tranh chấp bằng biện pháp hòa bình",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Dùng vũ lực để giải quyết tranh chấp",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Từ bỏ hợp tác về văn hóa và xã hội",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Việt Nam gia nhập ASEAN năm nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "displayOrder": 2,
+          "explanation": "Việt Nam gia nhập ASEAN ngày 28 tháng 7 năm 1995 và trở thành thành viên thứ bảy.",
+          "answers": [
+            {
+              "content": "1967",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "1976",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "1995",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "1984",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

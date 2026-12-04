@@ -20,25 +20,30 @@ import type {
   QuestionPayload,
 } from '@/features/admin/api';
 import { quizColumns, QuizForm, type QuizTabKey } from './_components';
+import {useAdminScope} from '@/components/admin/AdminScopeProvider';
+import {isOfficialGrade,inScope} from '@/lib/admin-data-scope';
 import { AdminGradeSwitcher } from '@/components/admin/AdminGradeSwitcher';
 
 export default function AdminQuizzesPage() {
   const resource = useAdminResource<AdminQuiz>();
   const [initialTab, setInitialTab] = useState<QuizTabKey>('basic');
-  const { data: gradeOptions = [] } = useGradeOptions();
+  const {scope}=useAdminScope();
+  const { data: allGrades = [] } = useGradeOptions();
+  const gradeOptions=allGrades.filter(g=>inScope(isOfficialGrade(g.code),scope));
   const [selectedGradeId, setSelectedGradeId] = useState<string | null>(null);
 
   // Mặc định lọc theo lớp đầu tiên trong danh sách (vd: Lớp 4)
   useEffect(() => {
     if (selectedGradeId === null && gradeOptions.length > 0) {
-      setSelectedGradeId(gradeOptions[0].id);
+      setSelectedGradeId((gradeOptions.find(g => g.code === 'GRADE_4')?.id ?? 'ALL'));
     }
   }, [selectedGradeId, gradeOptions]);
 
-  const activeGradeId = selectedGradeId ?? (gradeOptions[0]?.id || '');
+  const activeGradeId = selectedGradeId ?? (gradeOptions.find(g => g.code === 'GRADE_4')?.id ?? 'ALL');
 
   const { data, isLoading, isError } = useAdminQuizzes({
     ...resource.query,
+    scope,
     status: resource.query.status as QuizStatus | '' | undefined,
     gradeId: activeGradeId && activeGradeId !== 'ALL' ? activeGradeId : undefined,
   });

@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Cách mạng tháng Tám năm 1945",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Tuyên ngôn Độc lập được đọc ngày nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 2 tháng 9 năm 1945. Tháng Tám năm 1945, nhân dân Việt Nam giành chính quyền tại nhiều địa phương. Hà Nội giành chính quyền ngày 19 tháng 8; Huế và Sài Gòn tiếp nối thắng lợi. Ngày 2 tháng 9 năm 1945, Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Ba Đình.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "30 tháng 4 năm 1975",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "7 tháng 5 năm 1954",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "5 tháng 6 năm 1911",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "2 tháng 9 năm 1945",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Cách mạng tháng Tám năm 1945”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng Tám năm 1945, nhân dân Việt Nam giành chính quyền tại nhiều địa phương.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Lịch sử địa phương là những câu chuyện về con người, sự kiện và di tích nơi em sinh sống.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Văn Miếu được xây dựng năm 1070 dưới thời Lý; Quốc Tử Giám được lập năm 1076.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chiến dịch Điện Biên Phủ diễn ra từ tháng 3 đến tháng 5 năm 1954.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tháng Tám năm 1945, nhân dân Việt Nam giành chính quyền tại nhiều địa phương.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Cách mạng tháng Tám năm 1945”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hà Nội giành chính quyền ngày 19 tháng 8; Huế và Sài Gòn tiếp nối thắng lợi.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Bia tiến sĩ ghi danh những người đỗ đạt trong các khoa thi thời xưa.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Quân dân Việt Nam vượt nhiều khó khăn để bảo đảm hậu cần; Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hà Nội giành chính quyền ngày 19 tháng 8; Huế và Sài Gòn tiếp nối thắng lợi.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Có thể tìm hiểu qua bảo tàng, bia đá, ảnh cũ và lời kể của người dân.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Cách mạng tháng Tám năm 1945”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 2 tháng 9 năm 1945, Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Ba Đình.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Khu di tích nhắc nhở chúng ta về truyền thống hiếu học và tôn trọng tri thức.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ngày 2 tháng 9 năm 1945, Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Ba Đình.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chiến thắng ngày 7 tháng 5 năm 1954 tạo điều kiện quan trọng cho việc kết thúc chiến tranh ở Đông Dương.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cần đối chiếu lời kể với tư liệu và giữ gìn di tích.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

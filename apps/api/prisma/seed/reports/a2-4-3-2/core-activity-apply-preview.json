@@ -1,0 +1,2477 @@
+{
+  "version": 1,
+  "mode": "DRY_RUN",
+  "databaseVerified": true,
+  "publicationBlocked": true,
+  "manifestHash": "f3bbcba3efc97c4bdbd8176474e4b49b36b4e9b8c5189c07b6169858f18174c8",
+  "approvedPlanHash": "af7aa118010fa93a1d14c6bf5359d0c6a04a7417ad2948e775f32b29f2af0f75",
+  "counts": {
+    "nodes": 73,
+    "releases": 23,
+    "lessons": 73,
+    "quizzes": 53,
+    "activities": 126,
+    "questions": 122,
+    "deferred": 78
+  },
+  "activities": [
+    {
+      "nodeId": "cmwthab1s00034wiyezbppydg",
+      "legacyNodeId": "NODE_TH_01_01",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Sự tích Con Rồng Cháu Tiên",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbko400011oiyx903cn14",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab1z00054wiy99s417ai",
+      "legacyNodeId": "NODE_TH_01_02",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Đời sống người Lạc Việt",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkoc00031oiyw9ct85vl",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab2400074wiy6dc158rc",
+      "legacyNodeId": "NODE_TH_01_03",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Sơn Tinh - Thủy Tinh",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkoh00051oiy8fkpjr3s",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab2800094wiy1y2wta3v",
+      "legacyNodeId": "NODE_TH_01_04",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Thánh Gióng",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkom00071oiyeqnv8x1g",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab2b000b4wiyk31xw7ya",
+      "legacyNodeId": "NODE_TH_01_05",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Bí mật Nỏ thần An Dương Vương",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkor00091oiy2e03ob0c",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab2u000h4wiyjsknzqvv",
+      "legacyNodeId": "NODE_TH_02_02",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Bà Triệu đạp luồng sóng dữ",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkox000b1oiym863jc1e",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab2y000j4wiyp9ygvlkt",
+      "legacyNodeId": "NODE_TH_02_03",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Lý Bí và nước Vạn Xuân",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkp1000d1oiygl6fq5hc",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab3g000p4wiysllzbrhq",
+      "legacyNodeId": "NODE_TH_03_01",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Đinh Bộ Lĩnh cờ lau tập trận",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkp4000f1oiy1io245pd",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab3i000r4wiymrf9bxz6",
+      "legacyNodeId": "NODE_TH_03_02",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Lý Thường Kiệt & Bài thơ Thần",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkp7000h1oiyoucxy31n",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab3m000t4wiy84xifdn7",
+      "legacyNodeId": "NODE_TH_03_03",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Trần Quốc Toản bóp nát quả cam",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkpa000j1oiyqu8wk6td",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab42000z4wiy857ear7c",
+      "legacyNodeId": "NODE_TH_04_01",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Sự tích Hồ Gươm",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkpd000l1oiyo38lm0us",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab4500114wiyz2pkgwd6",
+      "legacyNodeId": "NODE_TH_04_02",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Trả gươm cho Rùa Vàng",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkpg000n1oiycpn7mf41",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab4800134wiy61ihjesf",
+      "legacyNodeId": "NODE_TH_04_03",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Hành quân thần tốc",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkpj000p1oiybzk5ah36",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab4l00174wiyrngfhw5k",
+      "legacyNodeId": "NODE_TH_05_01",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Kim Đồng - Liên lạc dũng cảm",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkpm000r1oiy8q4ppuzg",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab4o00194wiyab8p0w68",
+      "legacyNodeId": "NODE_TH_05_02",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Vừ A Dính kiên cường",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkpp000t1oiylhjo11is",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab4s001b4wiyqak03vm5",
+      "legacyNodeId": "NODE_TH_05_03",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Chị Võ Thị Sáu",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkpr000v1oiy4pb21yc1",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab5e001j4wiyrq3c3zmg",
+      "legacyNodeId": "NODE_BT_03",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Đêm trường Bắc thuộc và sự chuyển biến xã hội",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkpv000x1oiy330k8exz",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab5e001j4wiyrq3c3zmg",
+      "legacyNodeId": "NODE_BT_03",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Đêm trường Bắc thuộc và sự chuyển biến xã hội",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkqd000z1oiye3fka02q"
+    },
+    {
+      "nodeId": "cmwthab5m001n4wiywso6l3jh",
+      "legacyNodeId": "NODE_BT_05",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Chiến thắng Bạch Đằng 938",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkqt00161oiy6y5oqr7l",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab5m001n4wiywso6l3jh",
+      "legacyNodeId": "NODE_BT_05",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Chiến thắng Bạch Đằng 938",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkqw00181oiye6e3265n"
+    },
+    {
+      "nodeId": "cmwthab6m00214wiyc7wqz9u0",
+      "legacyNodeId": "NODE_TRAN_04",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Nhà Hồ và những cải cách mang tính bước ngoặt",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkr4001f1oiy06fj3yum",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab6m00214wiyc7wqz9u0",
+      "legacyNodeId": "NODE_TRAN_04",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Nhà Hồ và những cải cách mang tính bước ngoặt",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkr7001h1oiyukvvgwxq"
+    },
+    {
+      "nodeId": "cmwthab7500274wiyhpbhsbxd",
+      "legacyNodeId": "NODE_TC_01",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Xung đột Trịnh - Nguyễn",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkrd001o1oiy2dz66suu",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab7500274wiyhpbhsbxd",
+      "legacyNodeId": "NODE_TC_01",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Xung đột Trịnh - Nguyễn",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkrh001q1oiye47coq66"
+    },
+    {
+      "nodeId": "cmwthab7r002h4wiyy40rp2jd",
+      "legacyNodeId": "NODE_HCM_01",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Hành trình cứu nước & Thành lập Đảng",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkrp001x1oiy146t9f40",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab7r002h4wiyy40rp2jd",
+      "legacyNodeId": "NODE_HCM_01",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Hành trình cứu nước & Thành lập Đảng",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkru001z1oiyh0laikrd"
+    },
+    {
+      "nodeId": "cmwthab7v002j4wiy2pk3pzln",
+      "legacyNodeId": "NODE_CM_02",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Cách mạng tháng Tám 1945",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbks400261oiyqyoi9rhl",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab7v002j4wiy2pk3pzln",
+      "legacyNodeId": "NODE_CM_02",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Cách mạng tháng Tám 1945",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbks800281oiy7fvvnohw"
+    },
+    {
+      "nodeId": "cmwthab8i002u4wiyl7578uuu",
+      "legacyNodeId": "NODE_10_01",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Giải mã Hiện thực và Nhận thức lịch sử",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbksi002f1oiy1noblovp",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab8i002u4wiyl7578uuu",
+      "legacyNodeId": "NODE_10_01",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Giải mã Hiện thực và Nhận thức lịch sử",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkso002h1oiyo6b4q64b"
+    },
+    {
+      "nodeId": "cmwthab8l002w4wiymg0jcweq",
+      "legacyNodeId": "NODE_10_02",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Tri thức lịch sử và Cuộc sống",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkt5002v1oiyn6a20vge",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab8l002w4wiymg0jcweq",
+      "legacyNodeId": "NODE_10_02",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Tri thức lịch sử và Cuộc sống",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkt7002x1oiyvch87gno"
+    },
+    {
+      "nodeId": "cmwthab8v00304wiywnd2day1",
+      "legacyNodeId": "NODE_10_03",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Sử học - Môn khoa học có tính liên ngành",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkto003b1oiyuu85njw0",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab8v00304wiywnd2day1",
+      "legacyNodeId": "NODE_10_03",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Sử học - Môn khoa học có tính liên ngành",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbktt003d1oiywladiffd"
+    },
+    {
+      "nodeId": "cmwthab8y00324wiys80plato",
+      "legacyNodeId": "NODE_10_04",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Sử học với Công nghiệp Văn hóa và Du lịch",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbku7003r1oiygfxf8wz8",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab8y00324wiys80plato",
+      "legacyNodeId": "NODE_10_04",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Sử học với Công nghiệp Văn hóa và Du lịch",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkub003t1oiy0r8j32q6"
+    },
+    {
+      "nodeId": "cmwthab9900374wiyhggqnj4r",
+      "legacyNodeId": "NODE_10_05",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Ánh sáng từ các dòng sông phương Đông",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkun00471oiyi78hdi0x",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab9900374wiyhggqnj4r",
+      "legacyNodeId": "NODE_10_05",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Ánh sáng từ các dòng sông phương Đông",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkuq00491oiyqd6vhgp4"
+    },
+    {
+      "nodeId": "cmwthab9d00394wiytat3n568",
+      "legacyNodeId": "NODE_10_06",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Dấu ấn Địa Trung Hải & Phong trào Phục hưng",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkv2004n1oiy8hwqxdju",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab9d00394wiytat3n568",
+      "legacyNodeId": "NODE_10_06",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Dấu ấn Địa Trung Hải & Phong trào Phục hưng",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkv5004p1oiy5pcgkue5"
+    },
+    {
+      "nodeId": "cmwthab9p003e4wiyu0ze0arl",
+      "legacyNodeId": "NODE_10_07",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Kỷ nguyên Cơ giới hóa và Điện khí hóa",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkvg00531oiygywsihrl",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab9p003e4wiyu0ze0arl",
+      "legacyNodeId": "NODE_10_07",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Kỷ nguyên Cơ giới hóa và Điện khí hóa",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkvi00551oiyqli6qypv"
+    },
+    {
+      "nodeId": "cmwthab9s003g4wiyemmwm837",
+      "legacyNodeId": "NODE_10_08",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Kỷ nguyên Số và Trí tuệ nhân tạo",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkvz005j1oiysmxi3mb3",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab9s003g4wiyemmwm837",
+      "legacyNodeId": "NODE_10_08",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Kỷ nguyên Số và Trí tuệ nhân tạo",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkw3005l1oiy1ny5nx1m"
+    },
+    {
+      "nodeId": "cmwthaba4003l4wiyh506lq76",
+      "legacyNodeId": "NODE_10_09",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Ngã tư đường và Cội nguồn Đông Nam Á",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkwl005z1oiy64s0hdzn",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthaba4003l4wiyh506lq76",
+      "legacyNodeId": "NODE_10_09",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Ngã tư đường và Cội nguồn Đông Nam Á",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkwr00611oiy4l3356ia"
+    },
+    {
+      "nodeId": "cmwthaba7003n4wiycm2s3m1r",
+      "legacyNodeId": "NODE_10_10",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Di sản và Kiến trúc phương Đông",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkx8006c1oiyusdo85xg",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthaba7003n4wiycm2s3m1r",
+      "legacyNodeId": "NODE_10_10",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Di sản và Kiến trúc phương Đông",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkxe006e1oiy0kuw4tjv"
+    },
+    {
+      "nodeId": "cmwthaba9003p4wiy0uzy8xje",
+      "legacyNodeId": "NODE_10_11",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Ba nền văn minh cổ trên đất nước Việt Nam",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkxx006p1oiypbhr9ytu",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthaba9003p4wiy0uzy8xje",
+      "legacyNodeId": "NODE_10_11",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Ba nền văn minh cổ trên đất nước Việt Nam",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbky1006r1oiypylt97s4"
+    },
+    {
+      "nodeId": "cmwthabam003v4wiyrk92ljdn",
+      "legacyNodeId": "NODE_10_12",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Kỷ nguyên Văn minh Đại Việt",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkyf00751oiyzopgyoaj",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabam003v4wiyrk92ljdn",
+      "legacyNodeId": "NODE_10_12",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Kỷ nguyên Văn minh Đại Việt",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkyj00771oiy9lollz1q"
+    },
+    {
+      "nodeId": "cmwthabap003x4wiyih9t0zag",
+      "legacyNodeId": "NODE_10_13",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Bức tranh Văn hóa 54 Dân tộc",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkz0007l1oiypyg97oij",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabap003x4wiyih9t0zag",
+      "legacyNodeId": "NODE_10_13",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Bức tranh Văn hóa 54 Dân tộc",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkz4007n1oiyof9x5n7g"
+    },
+    {
+      "nodeId": "cmwthabar003z4wiysjfhz7w1",
+      "legacyNodeId": "NODE_10_14",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Khối Đại đoàn kết dân tộc trong lịch sử",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkze007y1oiyssvdf1yk",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabar003z4wiysjfhz7w1",
+      "legacyNodeId": "NODE_10_14",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Khối Đại đoàn kết dân tộc trong lịch sử",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkzh00801oiy5xzuhjdo"
+    },
+    {
+      "nodeId": "cmwthabb300454wiy2nyeo9gj",
+      "legacyNodeId": "NODE_10_CD1",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Thông sử và Lịch sử theo lĩnh vực",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbkzs008b1oiy1sryk7c9",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabb300454wiy2nyeo9gj",
+      "legacyNodeId": "NODE_10_CD1",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Thông sử và Lịch sử theo lĩnh vực",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbkzx008d1oiyxi254vjf"
+    },
+    {
+      "nodeId": "cmwthabb600474wiywiyir8rm",
+      "legacyNodeId": "NODE_10_CD2",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Bảo tồn di sản - Hành trình giữ lửa",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl08008l1oiye520iqtr",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabb600474wiywiyir8rm",
+      "legacyNodeId": "NODE_10_CD2",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Bảo tồn di sản - Hành trình giữ lửa",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl0c008n1oiyk9mghjb4"
+    },
+    {
+      "nodeId": "cmwthabb900494wiycdd0z2a4",
+      "legacyNodeId": "NODE_10_CD3",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Hành trình lập pháp và Lịch sử Hiến pháp",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl0l008v1oiydmrk0kes",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabb900494wiycdd0z2a4",
+      "legacyNodeId": "NODE_10_CD3",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Hành trình lập pháp và Lịch sử Hiến pháp",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl0q008x1oiytknsaroj"
+    },
+    {
+      "nodeId": "cmwthabbl004f4wiyzk2f6zkx",
+      "legacyNodeId": "NODE_11_01",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Giải mã Cách mạng Tư sản",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl1100951oiypg552cnp",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabbl004f4wiyzk2f6zkx",
+      "legacyNodeId": "NODE_11_01",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Giải mã Cách mạng Tư sản",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl1400971oiyilkpgupp"
+    },
+    {
+      "nodeId": "cmwthabbn004h4wiy877jjmca",
+      "legacyNodeId": "NODE_11_02",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Sự phát triển của Chủ nghĩa Tư bản",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl1f009i1oiycb2mmg7o",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabbn004h4wiy877jjmca",
+      "legacyNodeId": "NODE_11_02",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Sự phát triển của Chủ nghĩa Tư bản",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl1h009k1oiyz3iye6sh"
+    },
+    {
+      "nodeId": "cmwthabbq004j4wiyqwtbw838",
+      "legacyNodeId": "NODE_11_03",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Chủ nghĩa Xã hội: Từ một nước đến Hệ thống thế giới",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl1q009s1oiyzs068fmw",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabbq004j4wiyqwtbw838",
+      "legacyNodeId": "NODE_11_03",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Chủ nghĩa Xã hội: Từ một nước đến Hệ thống thế giới",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl1t009u1oiywx1hauey"
+    },
+    {
+      "nodeId": "cmwthabc1004p4wiyf4fe2rec",
+      "legacyNodeId": "NODE_11_04",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Đông Nam Á: Ách đô hộ và Sự trỗi dậy",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl2300a51oiy470wrqbt",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabc1004p4wiyf4fe2rec",
+      "legacyNodeId": "NODE_11_04",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Đông Nam Á: Ách đô hộ và Sự trỗi dậy",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl2600a71oiys8cadrgv"
+    },
+    {
+      "nodeId": "cmwthabc3004r4wiybk5797bl",
+      "legacyNodeId": "NODE_11_05",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Ngoại lệ duy nhất: Cải cách ở Xiêm",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl2d00af1oiy6pyxvcjf",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabc3004r4wiybk5797bl",
+      "legacyNodeId": "NODE_11_05",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Ngoại lệ duy nhất: Cải cách ở Xiêm",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl2g00ah1oiyz4pc4t4e"
+    },
+    {
+      "nodeId": "cmwthabc6004t4wiy591s0hx4",
+      "legacyNodeId": "NODE_11_06",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Nghệ thuật Giữ nước của dân tộc Việt Nam",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl2p00ap1oiyq101yydu",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabc6004t4wiy591s0hx4",
+      "legacyNodeId": "NODE_11_06",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Nghệ thuật Giữ nước của dân tộc Việt Nam",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl2s00ar1oiy5owaoypl"
+    },
+    {
+      "nodeId": "cmwthabci004z4wiyqsh4fl8y",
+      "legacyNodeId": "NODE_11_07",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Những cuộc cải cách vĩ đại",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl3200b21oiytnx3n274",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabci004z4wiyqsh4fl8y",
+      "legacyNodeId": "NODE_11_07",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Những cuộc cải cách vĩ đại",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl3700b41oiyhlbxge6d"
+    },
+    {
+      "nodeId": "cmwthabck00514wiy8nfsecat",
+      "legacyNodeId": "NODE_11_08",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Biển Đông - Huyết mạch của khu vực",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl3j00bf1oiyrl5pdo5u",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabck00514wiy8nfsecat",
+      "legacyNodeId": "NODE_11_08",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Biển Đông - Huyết mạch của khu vực",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl3m00bh1oiyb12e3wjx"
+    },
+    {
+      "nodeId": "cmwthabcn00534wiyh9ghata5",
+      "legacyNodeId": "NODE_11_09",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Hành trình thực thi và bảo vệ Chủ quyền Biển Đảo",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl3v00bp1oiymkr1f59g",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabcn00534wiyh9ghata5",
+      "legacyNodeId": "NODE_11_09",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Hành trình thực thi và bảo vệ Chủ quyền Biển Đảo",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl3z00br1oiyoyyrbn91"
+    },
+    {
+      "nodeId": "cmwthabcz00594wiyavkorp4v",
+      "legacyNodeId": "NODE_12_01",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Trật tự I-an-ta và Sứ mệnh của Liên hợp quốc",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl4a00c21oiywgn0d9mq",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabcz00594wiyavkorp4v",
+      "legacyNodeId": "NODE_12_01",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Trật tự I-an-ta và Sứ mệnh của Liên hợp quốc",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl4c00c41oiy1t1w1hze"
+    },
+    {
+      "nodeId": "cmwthabd1005b4wiywx89oq35",
+      "legacyNodeId": "NODE_12_02",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Hành trình ASEAN",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl4p00cf1oiy7eho3zju",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabd1005b4wiywx89oq35",
+      "legacyNodeId": "NODE_12_02",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Hành trình ASEAN",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl4s00ch1oiy48ryr0qs"
+    },
+    {
+      "nodeId": "cmwthabdc005g4wiywdij0ohu",
+      "legacyNodeId": "NODE_12_03",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Cách mạng tháng Tám năm 1945",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl5600cs1oiyhacs3ia2",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabdc005g4wiywdij0ohu",
+      "legacyNodeId": "NODE_12_03",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Cách mạng tháng Tám năm 1945",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl5900cu1oiy8ge7vva2"
+    },
+    {
+      "nodeId": "cmwthabdf005i4wiylwnph7fw",
+      "legacyNodeId": "NODE_12_04",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "9 năm Kháng chiến chống Pháp",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl5k00d21oiy5zwhaotz",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabdf005i4wiylwnph7fw",
+      "legacyNodeId": "NODE_12_04",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: 9 năm Kháng chiến chống Pháp",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl5o00d41oiyadkmzolj"
+    },
+    {
+      "nodeId": "cmwthabdj005k4wiyhiynom48",
+      "legacyNodeId": "NODE_12_05",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "21 năm Kháng chiến chống Mỹ",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl5y00dc1oiysrqnanhp",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabdj005k4wiyhiynom48",
+      "legacyNodeId": "NODE_12_05",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: 21 năm Kháng chiến chống Mỹ",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl6100de1oiyhr8npb2e"
+    },
+    {
+      "nodeId": "cmwthabdl005m4wiy7dj5grff",
+      "legacyNodeId": "NODE_12_06",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Bảo vệ toàn vẹn Lãnh thổ và Chủ quyền",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl6900dm1oiyfb4bmpga",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabdl005m4wiy7dj5grff",
+      "legacyNodeId": "NODE_12_06",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Bảo vệ toàn vẹn Lãnh thổ và Chủ quyền",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl6b00do1oiy28tmgb6w"
+    },
+    {
+      "nodeId": "cmwthabdy005t4wiy3ns6endk",
+      "legacyNodeId": "NODE_12_07",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Công cuộc Đổi mới toàn diện",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl6k00dw1oiywfdo0wub",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabdy005t4wiy3ns6endk",
+      "legacyNodeId": "NODE_12_07",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Công cuộc Đổi mới toàn diện",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl6n00dy1oiyc4va6433"
+    },
+    {
+      "nodeId": "cmwthabe0005v4wiy2i39ic22",
+      "legacyNodeId": "NODE_12_08",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Nghệ thuật Ngoại giao Việt Nam",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl6v00e61oiyppwyuxqd",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabe0005v4wiy2i39ic22",
+      "legacyNodeId": "NODE_12_08",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Nghệ thuật Ngoại giao Việt Nam",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl6x00e81oiye40hhb1p"
+    },
+    {
+      "nodeId": "cmwthabe2005x4wiyyvsuen4i",
+      "legacyNodeId": "NODE_12_09",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Hồ Chí Minh - Anh hùng giải phóng dân tộc",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl7700eg1oiyzuet1pux",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabe2005x4wiyyvsuen4i",
+      "legacyNodeId": "NODE_12_09",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Hồ Chí Minh - Anh hùng giải phóng dân tộc",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl7900ei1oiytl294t52"
+    },
+    {
+      "nodeId": "cmwthabed00634wiyib9nynvu",
+      "legacyNodeId": "NODE_12_10",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Tín ngưỡng & Tôn giáo ở Việt Nam",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl7h00eq1oiyrfjinjoz",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabed00634wiyib9nynvu",
+      "legacyNodeId": "NODE_12_10",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Tín ngưỡng & Tôn giáo ở Việt Nam",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl7k00es1oiyizw0w4s6"
+    },
+    {
+      "nodeId": "cmwthabef00654wiychn7or9s",
+      "legacyNodeId": "NODE_12_11",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Nhật Bản: Sự trỗi dậy từ tro tàn",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl7t00f01oiynsp2quoi",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabef00654wiychn7or9s",
+      "legacyNodeId": "NODE_12_11",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Nhật Bản: Sự trỗi dậy từ tro tàn",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl7v00f21oiyblreis7g"
+    },
+    {
+      "nodeId": "cmwthabei00674wiy1tbbpf7q",
+      "legacyNodeId": "NODE_12_12",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Việt Nam vươn ra biển lớn",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwusbl8300fa1oiyhzyp6p0m",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthabei00674wiy1tbbpf7q",
+      "legacyNodeId": "NODE_12_12",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Việt Nam vươn ra biển lớn",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwusbl8600fc1oiycr410qpg"
+    },
+    {
+      "nodeId": "cmwthab2p000f4wiylg07q4iw",
+      "legacyNodeId": "NODE_TH_02_01",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Khởi nghĩa Hai Bà Trưng – Ngọn cờ đầu chống giặc ngoại xâm",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwthx5n400096giysewxtqwl",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab32000l4wiy6qgl4b8y",
+      "legacyNodeId": "NODE_TH_02_04",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Chiến thắng Bạch Đằng năm 938 – Chấm dứt nghìn năm Bắc thuộc",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwthx5jh00026giy0xakwnv5",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab3p000v4wiyoywy2qua",
+      "legacyNodeId": "NODE_TH_03_04",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Yết Kiêu đục thuyền giặc",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwutfu9f0001cwiy1yft8cih",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab54001f4wiypz4glb9m",
+      "legacyNodeId": "NODE_VL_01",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Thời đại các Vua Hùng dựng nước – Buổi bình minh dân tộc",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwthx5rt000g6giy16be5lcw",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab54001f4wiypz4glb9m",
+      "legacyNodeId": "NODE_VL_01",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Nhà nước đầu tiên của người Việt cổ",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwutfua60003cwiysx1rpuyz"
+    },
+    {
+      "nodeId": "cmwthab59001h4wiy4db15fdr",
+      "legacyNodeId": "NODE_AL_02",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Sự ra đời nước Âu Lạc",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwutfuat000acwiy3n881it7",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab59001h4wiy4db15fdr",
+      "legacyNodeId": "NODE_AL_02",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Sự ra đời nước Âu Lạc",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwutfuaz000ccwiy8klfqyby"
+    },
+    {
+      "nodeId": "cmwthab5i001l4wiy4hcliibx",
+      "legacyNodeId": "NODE_BT_04",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Ngọn lửa kháng chiến thời Bắc thuộc",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwutfubg000jcwiyi9m57q68",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab5i001l4wiy4hcliibx",
+      "legacyNodeId": "NODE_BT_04",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Ngọn lửa kháng chiến thời Bắc thuộc",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwutfubl000lcwiym7q67ogk"
+    },
+    {
+      "nodeId": "cmwthab69001v4wiy20ygorn4",
+      "legacyNodeId": "NODE_LY_01",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Nhà Lý: Tầm nhìn chiến lược & Xây dựng đất nước",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwutfubz000scwiywgko1c68",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab69001v4wiy20ygorn4",
+      "legacyNodeId": "NODE_LY_01",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Nhà Lý: Tầm nhìn chiến lược & Xây dựng đất nước",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwutfuc5000ucwiyzocti8xm"
+    },
+    {
+      "nodeId": "cmwthab6e001x4wiyuxkh56u8",
+      "legacyNodeId": "NODE_LY_02",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Kháng chiến chống Tống (1075 - 1077)",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwutfucg0011cwiyndgnx3ih",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab6e001x4wiyuxkh56u8",
+      "legacyNodeId": "NODE_LY_02",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Kháng chiến chống Tống (1075 - 1077)",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwutfucm0013cwiypoohghak"
+    },
+    {
+      "nodeId": "cmwthab6i001z4wiyh587bfac",
+      "legacyNodeId": "NODE_TRAN_03",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Hào khí Đông A: Ba lần đại thắng quân xâm lược Mông - Nguyên",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwthx5ma00076giyqfeqobt2",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab7900294wiy00mq1731",
+      "legacyNodeId": "NODE_TC_02",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Công cuộc khai phá đất phương Nam",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwutfud0001acwiyazhqc1yu",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab7900294wiy00mq1731",
+      "legacyNodeId": "NODE_TC_02",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Công cuộc khai phá đất phương Nam",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwutfud4001ccwiy377c8y1z"
+    },
+    {
+      "nodeId": "cmwthab7d002b4wiyyxziwrbq",
+      "legacyNodeId": "NODE_TS_03",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Phong trào Tây Sơn",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwutfudc001jcwiyievzikqg",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab7d002b4wiyyxziwrbq",
+      "legacyNodeId": "NODE_TS_03",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Phong trào Tây Sơn",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwutfudh001lcwiyvnvnp7dx"
+    },
+    {
+      "nodeId": "cmwthab7z002l4wiy1z7dq09r",
+      "legacyNodeId": "NODE_DBP_03",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Chiến dịch Điện Biên Phủ (1954) – Lừng lẫy năm châu, chấn động địa cầu",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwthx5hd00006giyn1m9q1wg",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab7z002l4wiy1z7dq09r",
+      "legacyNodeId": "NODE_DBP_03",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Chiến dịch Điện Biên Phủ",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwutfuds001scwiy2ecpwrq9"
+    },
+    {
+      "nodeId": "cmwthab83002n4wiyueizs13u",
+      "legacyNodeId": "NODE_DBP_TK_04",
+      "stableKey": "lesson",
+      "type": "LESSON",
+      "title": "Điện Biên Phủ trên không & Hiệp định Pa-ri",
+      "displayOrder": 1,
+      "isRequired": true,
+      "lessonRevisionId": "cmwutfuea001zcwiyhllrglcp",
+      "quizRevisionId": null
+    },
+    {
+      "nodeId": "cmwthab83002n4wiyueizs13u",
+      "legacyNodeId": "NODE_DBP_TK_04",
+      "stableKey": "quiz",
+      "type": "QUIZ",
+      "title": "Câu hỏi ôn tập: Điện Biên Phủ trên không & Hiệp định Pa-ri",
+      "displayOrder": 2,
+      "isRequired": true,
+      "lessonRevisionId": null,
+      "quizRevisionId": "cmwutfueh0021cwiyg532ycgo"
+    }
+  ],
+  "blockers": [
+    {
+      "nodeId": "NODE_TH_01_01",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_01_02",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_TH_01_03",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_01_04",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_01_05",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_02_02",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_02_03",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_03_01",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_03_02",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_03_03",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_04_01",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_04_02",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_04_03",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_05_01",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_05_02",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_05_03",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_BT_03",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_BT_05",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_TRAN_04",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_TC_01",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_HCM_01",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_CM_02",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_01",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_02",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_03",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_04",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_05",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_06",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_07",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_08",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_09",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_10",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_11",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_12",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_13",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_14",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_CD1",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_10_CD2",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_10_CD3",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_11_01",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_11_02",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_11_03",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_11_04",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_11_05",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_11_06",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_11_07",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_11_08",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_11_09",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_12_01",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_12_02",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_12_03",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_12_04",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_12_05",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_12_06",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_12_07",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_12_08",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_12_09",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_12_10",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_12_11",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_12_12",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 0
+    },
+    {
+      "nodeId": "NODE_TH_02_01",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_02_04",
+      "lessonRevisionStatus": "PUBLISHED",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_TH_03_04",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": null,
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_VL_01",
+      "lessonRevisionStatus": "PUBLISHED",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_AL_02",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_BT_04",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_LY_01",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 2
+    },
+    {
+      "nodeId": "NODE_LY_02",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_TRAN_03",
+      "lessonRevisionStatus": "PUBLISHED",
+      "quizRevisionStatus": null,
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_TC_02",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_TS_03",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_DBP_03",
+      "lessonRevisionStatus": "PUBLISHED",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    },
+    {
+      "nodeId": "NODE_DBP_TK_04",
+      "lessonRevisionStatus": "DRAFT",
+      "quizRevisionStatus": "DRAFT",
+      "deferredCount": 1
+    }
+  ],
+  "mappings": [
+    {
+      "nodeId": "NODE_TH_01_01",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_01_02",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_01_03",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_01_04",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_01_05",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_02_02",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_02_03",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_03_01",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_03_02",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_03_03",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_04_01",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_04_02",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_04_03",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_05_01",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_05_02",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_05_03",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_BT_03",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_BT_03",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_BT_05",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_BT_05",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TRAN_04",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TRAN_04",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TC_01",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TC_01",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_HCM_01",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_HCM_01",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_CM_02",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_CM_02",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_01",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_01",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_02",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_02",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_03",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_03",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_04",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_04",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_05",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_05",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_06",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_06",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_07",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_07",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_08",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_08",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_09",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_09",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_10",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_10",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_11",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_11",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_12",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_12",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_13",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_13",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_14",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_14",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_CD1",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_CD1",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_CD2",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_CD2",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_CD3",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_10_CD3",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_01",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_01",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_02",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_02",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_03",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_03",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_04",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_04",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_05",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_05",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_06",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_06",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_07",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_07",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_08",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_08",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_09",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_11_09",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_01",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_01",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_02",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_02",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_03",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_03",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_04",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_04",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_05",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_05",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_06",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_06",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_07",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_07",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_08",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_08",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_09",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_09",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_10",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_10",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_11",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_11",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_12",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_12_12",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_02_01",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_02_04",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TH_03_04",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_VL_01",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_VL_01",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_AL_02",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_AL_02",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_BT_04",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_BT_04",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_LY_01",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_LY_01",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_LY_02",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_LY_02",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TRAN_03",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TC_02",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TC_02",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TS_03",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_TS_03",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_DBP_03",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_DBP_03",
+      "stableKey": "quiz",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_DBP_TK_04",
+      "stableKey": "lesson",
+      "activityId": null
+    },
+    {
+      "nodeId": "NODE_DBP_TK_04",
+      "stableKey": "quiz",
+      "activityId": null
+    }
+  ]
+}

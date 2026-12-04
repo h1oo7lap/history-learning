@@ -42,6 +42,7 @@ export class AdminQuizzesController {
       search: query['search'],
       status: query['status'],
       gradeId: query['gradeId'],
+      ...(query['scope'] ? {scope:query['scope']} : {}),
     });
   }
 

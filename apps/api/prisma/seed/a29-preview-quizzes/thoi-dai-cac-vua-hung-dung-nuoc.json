@@ -1,0 +1,81 @@
+{
+  "status": "PUBLISHED",
+  "title": "Ôn tập: Thời đại các Vua Hùng dựng nước – Buổi bình minh dân tộc",
+  "description": "Câu hỏi ôn tập từ nội dung bài học.",
+  "timeLimit": 600,
+  "passScore": 67,
+  "questions": [
+    {
+      "content": "Tên nhà nước gắn với các vua Hùng là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Văn Lang.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Văn Lang",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đại Việt",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đại Cồ Việt",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Trống đồng Đông Sơn gắn với kỹ thuật nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Đúc đồng.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "In giấy",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chế tạo thủy tinh",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đúc đồng",
+          "isCorrect": true,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Con Rồng Cháu Tiên thuộc thể loại nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Truyền thuyết.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Bản đồ địa lý",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Truyền thuyết",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Biên bản hành chính",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    }
+  ]
+}

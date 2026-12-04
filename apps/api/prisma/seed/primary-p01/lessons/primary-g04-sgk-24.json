@@ -1,0 +1,32 @@
+{
+  "title": "Văn hóa và truyền thống yêu nước Nam Bộ",
+  "slug": "primary-g04-sgk-24",
+  "summary": "Nam Bộ có nhiều cộng đồng dân tộc và văn hóa gắn với sông nước.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 14,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-24-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nNam Bộ có nhiều cộng đồng dân tộc và văn hóa gắn với sông nước."
+    },
+    {
+      "id": "primary-g04-sgk-24-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nChợ nổi và đờn ca tài tử là những nét văn hóa tiêu biểu."
+    },
+    {
+      "id": "primary-g04-sgk-24-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nTrương Định và Nguyễn Trung Trực là những nhân vật tiêu biểu trong phong trào chống thực dân Pháp ở Nam Bộ."
+    }
+  ]
+}

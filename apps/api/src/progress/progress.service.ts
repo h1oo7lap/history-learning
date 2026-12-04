@@ -1,3 +1,4 @@
+import { resolveCampaignRevision } from '../campaign/campaign-revision-access';
 import { Injectable } from '@nestjs/common';
 import { ProgressStatus, PublishStatus } from '@history-learning/shared';
 import { PrismaService } from '../common/prisma/prisma.service';
@@ -101,19 +102,35 @@ export class ProgressService {
    * Only PUBLISHED lessons; throws 404 LESSON_NOT_FOUND otherwise.
    * Idempotent & race-condition safe via skipDuplicates + conditional updateMany.
    */
-  async completeLesson(userId: string, lessonId: string) {
-    const lesson = await this.prisma.lesson.findUnique({
-      where: { id: lessonId },
-      select: { id: true, status: true },
-    });
+  async completeLesson(userId: string, lessonId: string, campaignNodeId?: string) {
+    if (campaignNodeId) {
+      return this.prisma.$transaction(async (tx) => {
+        const access = await resolveCampaignRevision(tx, userId, campaignNodeId, 'LESSON');
+        if (access.type !== 'LESSON') throw new Error('Invalid lesson activity');
+        const lesson = await tx.lesson.findUnique({ where: { id: access.lessonId } });
+        if (!lesson || lesson.status !== PublishStatus.PUBLISHED) throw new AppError(ErrorCodes.LESSON_NOT_FOUND, 404, 'Bài học không tồn tại');
+        return this.completeResolvedLesson(tx, userId, access.lessonId, access.revisionId);
+      });
+    }
+    
+  const lesson = await this.prisma.lesson.findUnique({
+    where: { id: lessonId },
+    select: {
+      id: true,
+      status: true,
+      currentRevisionId: true,
+    },
+  });
 
     if (!lesson || lesson.status !== PublishStatus.PUBLISHED) {
       throw new AppError(ErrorCodes.LESSON_NOT_FOUND, 404, 'Bài học không tồn tại');
     }
 
-    const now = new Date();
+    return this.prisma.$transaction((tx) => this.completeResolvedLesson(tx, userId, lessonId, lesson.currentRevisionId));
+  }
 
-    return this.prisma.$transaction(async (tx) => {
+  private async completeResolvedLesson(tx: import('../generated/prisma/client').Prisma.TransactionClient, userId: string, lessonId: string, revisionId: string | null) {
+    const now = new Date();
       // 1. Create if not exists (completed directly without prior start)
       await tx.lessonProgress.createMany({
         data: [
@@ -173,6 +190,18 @@ export class ProgressService {
         },
       });
 
+      if (revisionId) {
+        await tx.lessonRevisionCompletion.createMany({
+          data: [
+            {
+              userId,
+              lessonRevisionId: revisionId,
+            },
+          ],
+          skipDuplicates: true,
+        });
+      }
+
       // 5. Award EXP and unlock cards idempotently
       let reward = null;
       if (this.gamificationService) {
@@ -183,7 +212,6 @@ export class ProgressService {
         ...progressRecord,
         ...(reward ? { reward } : {}),
       };
-    });
   }
 
   /**

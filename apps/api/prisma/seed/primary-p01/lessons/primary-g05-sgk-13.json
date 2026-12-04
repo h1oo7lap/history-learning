@@ -1,0 +1,32 @@
+{
+  "title": "Triều Nguyễn",
+  "slug": "primary-g05-sgk-13",
+  "summary": "Triều Nguyễn được thành lập năm 1802, đặt kinh đô ở Huế.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 24,
+  "status": "DRAFT",
+  "grade": "GRADE_5",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g05-sgk-13-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nTriều Nguyễn được thành lập năm 1802, đặt kinh đô ở Huế."
+    },
+    {
+      "id": "primary-g05-sgk-13-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nVua Minh Mệnh tiến hành cải cách hành chính; nhiều công trình cung đình còn được lưu giữ."
+    },
+    {
+      "id": "primary-g05-sgk-13-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nTriều Nguyễn kết thúc năm 1945 khi vua Bảo Đại thoái vị."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Vương quốc Phù Nam",
+  "slug": "primary-g05-sgk-06",
+  "summary": "Phù Nam là một quốc gia cổ hình thành ở khu vực hạ lưu sông Mê Công.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 18,
+  "status": "DRAFT",
+  "grade": "GRADE_5",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g05-sgk-06-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nPhù Nam là một quốc gia cổ hình thành ở khu vực hạ lưu sông Mê Công."
+    },
+    {
+      "id": "primary-g05-sgk-06-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nCư dân có hoạt động sản xuất, thủ công và giao thương đường biển."
+    },
+    {
+      "id": "primary-g05-sgk-06-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nDi tích Óc Eo cùng các hiện vật khảo cổ giúp tìm hiểu đời sống và giao lưu của cư dân cổ."
+    }
+  ]
+}

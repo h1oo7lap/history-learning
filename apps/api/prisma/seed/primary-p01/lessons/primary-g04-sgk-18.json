@@ -1,0 +1,32 @@
+{
+  "title": "Truyền thống yêu nước ở miền Trung",
+  "slug": "primary-g04-sgk-18",
+  "summary": "Miền Trung có nhiều địa danh gắn với truyền thống đấu tranh bảo vệ đất nước.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 10,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-18-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nMiền Trung có nhiều địa danh gắn với truyền thống đấu tranh bảo vệ đất nước."
+    },
+    {
+      "id": "primary-g04-sgk-18-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nPhan Bội Châu quê ở Nghệ An, là một nhà yêu nước đầu thế kỉ XX."
+    },
+    {
+      "id": "primary-g04-sgk-18-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nTìm hiểu di tích và câu chuyện về người đi trước giúp học sinh hiểu giá trị của độc lập."
+    }
+  ]
+}

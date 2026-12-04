@@ -1,8 +1,9 @@
 'use client';
 
+import { BannerParticles } from "../../../components/ui/BannerParticles";
+import "@/components/ui/heritage-learning.css";
 import React from 'react';
 import { BookOpen } from 'lucide-react';
-import { PageHeader } from '@/components/ui/PageHeader';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { ErrorState } from '@/components/ui/ErrorState';
 import { useQuizzes } from '@/features/quizzes/hooks';
@@ -13,12 +14,13 @@ export default function StudentQuizzesPage() {
   const { data: quizzes, isLoading, isError, refetch } = useQuizzes();
 
   return (
-    <div className="container mx-auto max-w-6xl px-4 py-8 md:py-10">
-      <PageHeader
-        title="Bộ câu hỏi lịch sử"
-        description="Luyện tập và kiểm tra kiến thức các bài học đã hoàn thành."
-        className="mb-8"
-      />
+    <div className="ui14-page container mx-auto max-w-6xl px-4 py-8 md:py-10">
+      <header className="ui14-hero ui14-quiz hl-hero mb-8 rounded-2xl bg-[#173b33] p-6 md:p-10 text-[#fff8e8]">
+        <BannerParticles />
+        <p className="mb-3 text-xs font-bold uppercase tracking-widest text-[#e7c47d]">Thử thách kiến thức</p>
+        <h1 className="font-serif text-3xl md:text-4xl font-bold">Bộ câu hỏi lịch sử</h1>
+        <p className="mt-3 text-[#f4ead4]">Luyện tập và kiểm tra kiến thức các bài học đã hoàn thành.</p>
+      </header>
 
       {/* Trạng thái 1: Đang tải dữ liệu */}
       {isLoading && (

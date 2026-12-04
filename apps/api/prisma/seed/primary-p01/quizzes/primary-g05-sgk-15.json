@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Chiến dịch Điện Biên Phủ năm 1954",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Chiến dịch Điện Biên Phủ kết thúc thắng lợi ngày nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 7 tháng 5 năm 1954. Chiến dịch Điện Biên Phủ diễn ra từ tháng 3 đến tháng 5 năm 1954. Quân dân Việt Nam vượt nhiều khó khăn để bảo đảm hậu cần; Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch. Chiến thắng ngày 7 tháng 5 năm 1954 tạo điều kiện quan trọng cho việc kết thúc chiến tranh ở Đông Dương.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "30 tháng 4 năm 1975",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "7 tháng 5 năm 1954",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "2 tháng 9 năm 1945",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "19 tháng 8 năm 1945",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Chiến dịch Điện Biên Phủ năm 1954”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến dịch Điện Biên Phủ diễn ra từ tháng 3 đến tháng 5 năm 1954.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Chiến dịch Điện Biên Phủ diễn ra từ tháng 3 đến tháng 5 năm 1954.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chiến dịch Hồ Chí Minh là chiến dịch cuối cùng trong cuộc Tổng tiến công và nổi dậy mùa Xuân 1975.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trung du và miền núi phía Bắc có nhiều cộng đồng dân tộc với phong tục đa dạng.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Miền Trung có nhiều di sản văn hóa của các cộng đồng dân cư.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Chiến dịch Điện Biên Phủ năm 1954”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Quân dân Việt Nam vượt nhiều khó khăn để bảo đảm hậu cần; Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nhã nhạc cung đình Huế và các đền tháp Chăm là những ví dụ tiêu biểu.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ngày 30 tháng 4 năm 1975, chính quyền Sài Gòn tuyên bố đầu hàng.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhà sàn, trang phục truyền thống và chợ phiên thể hiện nét văn hóa của nhiều cộng đồng.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Quân dân Việt Nam vượt nhiều khó khăn để bảo đảm hậu cần; Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Chiến dịch Điện Biên Phủ năm 1954”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến thắng ngày 7 tháng 5 năm 1954 tạo điều kiện quan trọng cho việc kết thúc chiến tranh ở Đông Dương.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Tôn trọng sự khác biệt và tìm hiểu ý nghĩa của phong tục là cách giữ gìn văn hóa.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chiến thắng ngày 7 tháng 5 năm 1954 tạo điều kiện quan trọng cho việc kết thúc chiến tranh ở Đông Dương.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thắng lợi kết thúc chiến tranh, mở đường cho thống nhất đất nước.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Lễ hội, nghề thủ công và nghệ thuật dân gian cần được gìn giữ với sự tham gia của cộng đồng.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

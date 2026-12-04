@@ -1,0 +1,32 @@
+{
+  "title": "Lễ hội Cồng chiêng Tây Nguyên",
+  "slug": "primary-g04-sgk-21",
+  "summary": "Cồng chiêng có vai trò quan trọng trong đời sống tinh thần của nhiều dân tộc Tây Nguyên.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 13,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-21-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nCồng chiêng có vai trò quan trọng trong đời sống tinh thần của nhiều dân tộc Tây Nguyên."
+    },
+    {
+      "id": "primary-g04-sgk-21-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nÂm nhạc cồng chiêng gắn với sinh hoạt cộng đồng và các nghi lễ truyền thống."
+    },
+    {
+      "id": "primary-g04-sgk-21-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nHọc cách lắng nghe, tôn trọng nghệ nhân và phong tục giúp bảo tồn di sản."
+    }
+  ]
+}

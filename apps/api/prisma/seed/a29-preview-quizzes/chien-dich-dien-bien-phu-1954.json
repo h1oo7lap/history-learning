@@ -1,0 +1,81 @@
+{
+  "status": "PUBLISHED",
+  "title": "Ôn tập: Chiến dịch Điện Biên Phủ (1954) – Lừng lẫy năm châu, chấn động địa cầu",
+  "description": "Câu hỏi ôn tập từ nội dung bài học.",
+  "timeLimit": 600,
+  "passScore": 67,
+  "questions": [
+    {
+      "content": "Chiến dịch kết thúc vào năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 1954.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "1954",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "1945",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "1975",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Phương châm tác chiến được lựa chọn là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Đánh chắc, tiến chắc.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đánh nhanh, thắng nhanh",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Không tiến công",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đánh chắc, tiến chắc",
+          "isCorrect": true,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Hiệp định nào gắn với kết quả chiến dịch?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Giơ-ne-vơ.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Sơ bộ",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Giơ-ne-vơ",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Paris",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    }
+  ]
+}

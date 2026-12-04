@@ -1,0 +1,452 @@
+[
+  {
+    "catalogId": "G04-SGK-01",
+    "slug": "primary-g04-sgk-01",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 1,
+        "pageStart": 6
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-03",
+    "slug": "primary-g04-sgk-03",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 3,
+        "pageStart": 16
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-06",
+    "slug": "primary-g04-sgk-06",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 6,
+        "pageStart": 28
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-07",
+    "slug": "primary-g04-sgk-07",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 7,
+        "pageStart": 32
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-10",
+    "slug": "primary-g04-sgk-10",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 10,
+        "pageStart": 46
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-11",
+    "slug": "primary-g04-sgk-11",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 11,
+        "pageStart": 50
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-12",
+    "slug": "primary-g04-sgk-12",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 12,
+        "pageStart": 54
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-13",
+    "slug": "primary-g04-sgk-13",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 13,
+        "pageStart": 59
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-17",
+    "slug": "primary-g04-sgk-17",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 17,
+        "pageStart": 78
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-18",
+    "slug": "primary-g04-sgk-18",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 18,
+        "pageStart": 84
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-19",
+    "slug": "primary-g04-sgk-19",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 19,
+        "pageStart": 88
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-20",
+    "slug": "primary-g04-sgk-20",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 20,
+        "pageStart": 92
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-21",
+    "slug": "primary-g04-sgk-21",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 21,
+        "pageStart": 96
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-24",
+    "slug": "primary-g04-sgk-24",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 24,
+        "pageStart": 107
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-25",
+    "slug": "primary-g04-sgk-25",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 25,
+        "pageStart": 111
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G04-SGK-26",
+    "slug": "primary-g04-sgk-26",
+    "gradeCode": "GRADE_4",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 26,
+        "pageStart": 117
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-05",
+    "slug": "primary-g05-sgk-05",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 5,
+        "pageStart": 25
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-06",
+    "slug": "primary-g05-sgk-06",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 6,
+        "pageStart": 29
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-07",
+    "slug": "primary-g05-sgk-07",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 7,
+        "pageStart": 32
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-08",
+    "slug": "primary-g05-sgk-08",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 8,
+        "pageStart": 36
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-09",
+    "slug": "primary-g05-sgk-09",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 9,
+        "pageStart": 40
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-10",
+    "slug": "primary-g05-sgk-10",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 10,
+        "pageStart": 44
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-12",
+    "slug": "primary-g05-sgk-12",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 12,
+        "pageStart": 51
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-13",
+    "slug": "primary-g05-sgk-13",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 13,
+        "pageStart": 56
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-14",
+    "slug": "primary-g05-sgk-14",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 14,
+        "pageStart": 61
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-15",
+    "slug": "primary-g05-sgk-15",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 15,
+        "pageStart": 65
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-16",
+    "slug": "primary-g05-sgk-16",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 16,
+        "pageStart": 69
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-17",
+    "slug": "primary-g05-sgk-17",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 17,
+        "pageStart": 72
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-24",
+    "slug": "primary-g05-sgk-24",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 24,
+        "pageStart": 101
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  },
+  {
+    "catalogId": "G05-SGK-25",
+    "slug": "primary-g05-sgk-25",
+    "gradeCode": "GRADE_5",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 25,
+        "pageStart": 105
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    }
+  }
+]

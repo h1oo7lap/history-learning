@@ -1,0 +1,32 @@
+{
+  "title": "Đất nước Đổi mới",
+  "slug": "primary-g05-sgk-17",
+  "summary": "Trước Đổi mới, nhiều hàng hóa được phân phối bằng tem phiếu trong thời bao cấp.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 28,
+  "status": "DRAFT",
+  "grade": "GRADE_5",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g05-sgk-17-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nTrước Đổi mới, nhiều hàng hóa được phân phối bằng tem phiếu trong thời bao cấp."
+    },
+    {
+      "id": "primary-g05-sgk-17-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nĐại hội VI năm 1986 đề ra đường lối Đổi mới."
+    },
+    {
+      "id": "primary-g05-sgk-17-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nNhững thay đổi về kinh tế và xã hội góp phần cải thiện đời sống, đồng thời đặt ra các nhiệm vụ phát triển mới."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "status": "PUBLISHED",
+  "title": "Ôn tập: Cách mạng tháng Tám năm 1945",
+  "description": "Ôn tập nội dung bài học",
+  "timeLimit": 600,
+  "passScore": 67,
+  "questions": [
+    {
+      "content": "Hà Nội giành chính quyền ngày nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 19/8/1945.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "19/8/1945",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "2/9/1945",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "7/5/1954",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Sự kiện quốc tế tạo thời cơ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Nhật Bản đầu hàng Đồng minh.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Chiến tranh thế giới thứ nhất bùng nổ",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Liên Xô tan rã",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhật Bản đầu hàng Đồng minh",
+          "isCorrect": true,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Tuyên ngôn Độc lập được đọc ở đâu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Ba Đình.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Cổ Loa",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ba Đình",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hoa Lư",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    }
+  ]
+}

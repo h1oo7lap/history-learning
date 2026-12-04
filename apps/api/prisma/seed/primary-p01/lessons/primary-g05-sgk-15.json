@@ -1,0 +1,32 @@
+{
+  "title": "Chiến dịch Điện Biên Phủ năm 1954",
+  "slug": "primary-g05-sgk-15",
+  "summary": "Chiến dịch Điện Biên Phủ diễn ra từ tháng 3 đến tháng 5 năm 1954.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 26,
+  "status": "DRAFT",
+  "grade": "GRADE_5",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g05-sgk-15-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nChiến dịch Điện Biên Phủ diễn ra từ tháng 3 đến tháng 5 năm 1954."
+    },
+    {
+      "id": "primary-g05-sgk-15-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nQuân dân Việt Nam vượt nhiều khó khăn để bảo đảm hậu cần; Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch."
+    },
+    {
+      "id": "primary-g05-sgk-15-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nChiến thắng ngày 7 tháng 5 năm 1954 tạo điều kiện quan trọng cho việc kết thúc chiến tranh ở Đông Dương."
+    }
+  ]
+}

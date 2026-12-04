@@ -1,0 +1,2226 @@
+[
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-03",
+      "title": "Lịch sử và văn hóa địa phương",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 2
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-03-fact-1",
+        "text": "Bài lịch sử và văn hóa địa phương giới thiệu các phong tục, lễ hội và câu chuyện về danh nhân ở nơi em sống.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "16",
+          "note": "Mục tiêu và mục Văn hóa truyền thống, tr. 16."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-03-fact-2",
+        "text": "Có thể dùng Tài liệu giáo dục địa phương lớp 4 để tìm hiểu món ăn, trang phục và lễ hội tiêu biểu ở địa phương.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "16",
+          "note": "Mục Văn hóa truyền thống hướng dẫn dùng Tài liệu giáo dục địa phương."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-03-fact-3",
+        "text": "Khi lập kế hoạch tham quan di tích địa phương, cần xác định tên di tích, mục đích, thời gian và việc chuẩn bị.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "17",
+          "note": "Mục Vận dụng nêu các nội dung của kế hoạch tham quan."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Lịch sử và văn hóa địa phương",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Nội dung nào có thể giới thiệu khi học lịch sử và văn hóa địa phương?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Bài lịch sử và văn hóa địa phương giới thiệu các phong tục, lễ hội và câu chuyện về danh nhân ở nơi em sống.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Câu chuyện về danh nhân địa phương",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Bảng các nguyên tố hóa học",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Cách tính diện tích hình tròn",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Tên các hành tinh",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Tài liệu nào được SGK gợi ý để tìm hiểu văn hóa nơi em sống?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Có thể dùng Tài liệu giáo dục địa phương lớp 4 để tìm hiểu món ăn, trang phục và lễ hội tiêu biểu ở địa phương.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Bảng tuần hoàn hóa học",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tài liệu giáo dục địa phương lớp 4",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Lịch thi đấu bóng đá",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Sách hướng dẫn sử dụng máy tính",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Kế hoạch tham quan cần ghi mục nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Khi lập kế hoạch tham quan di tích địa phương, cần xác định tên di tích, mục đích, thời gian và việc chuẩn bị.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Danh sách các hành tinh",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Quy tắc chơi cờ vua",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Tên di tích và thời gian dự kiến",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Số trang của mọi cuốn sách",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-06",
+      "title": "Văn hóa Trung du và miền núi phía Bắc",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 3
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-06-fact-1",
+        "text": "Trung du và miền núi phía Bắc có nhiều cộng đồng dân tộc với phong tục đa dạng.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "28",
+          "note": "Bài giới thiệu nét văn hóa của các dân tộc trong vùng."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-06-fact-2",
+        "text": "Chợ phiên vùng cao vừa là nơi mua bán vừa là dịp gặp gỡ và giao lưu. Chợ phiên Bắc Hà là một ví dụ.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "31",
+          "note": "Mục Chợ phiên vùng cao giới thiệu chợ Bắc Hà và việc gặp gỡ, giao lưu."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-06-fact-3",
+        "text": "Múa Xòe Thái thường diễn ra trong dịp lễ, Tết và những ngày vui của gia đình, cộng đồng.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "30",
+          "note": "Mục loại hình nghệ thuật nêu các dịp múa Xòe."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Văn hóa Trung du và miền núi phía Bắc",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Điều gì phản ánh văn hóa của các cộng đồng trong vùng?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Trung du và miền núi phía Bắc có nhiều cộng đồng dân tộc với phong tục đa dạng.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Mọi lễ hội đều giống nhau",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Phong tục đa dạng",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Chỉ có một cộng đồng",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Mọi nơi có cùng trang phục",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Chợ phiên nào được nêu làm ví dụ?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Chợ phiên vùng cao vừa là nơi mua bán vừa là dịp gặp gỡ và giao lưu. Chợ phiên Bắc Hà là một ví dụ.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Chợ Bến Thành",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Chợ Đông Ba",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Chợ Bắc Hà",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Chợ nổi Cái Răng",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Múa Xòe Thái thường diễn ra vào dịp nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Múa Xòe Thái thường diễn ra trong dịp lễ, Tết và những ngày vui của gia đình, cộng đồng.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Giờ kiểm tra trên lớp",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Buổi thi toán",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Cuộc họp giao thông",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Lễ, Tết và ngày vui",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-07",
+      "title": "Đền Hùng và lễ giỗ Tổ Hùng Vương",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 4
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-07-fact-1",
+        "text": "Đền Hùng ở Phú Thọ là nơi tưởng nhớ các vua Hùng.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "32",
+          "note": "Mục 1 xác định khu Đền Hùng ở Phú Thọ, có lăng Vua Hùng."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-07-fact-2",
+        "text": "Giỗ Tổ Hùng Vương diễn ra vào ngày 10 tháng 3 âm lịch.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "33",
+          "note": "Mục 2 ghi lễ giỗ vào ngày 10 tháng Ba âm lịch."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-07-fact-3",
+        "text": "Lễ dâng hương dịp Giỗ Tổ Hùng Vương thể hiện truyền thống uống nước nhớ nguồn.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "33",
+          "note": "Mục Lễ giỗ Tổ Hùng Vương nêu ý nghĩa của lễ dâng hương."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Đền Hùng và lễ giỗ Tổ Hùng Vương",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Đền Hùng thuộc tỉnh nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Đền Hùng ở Phú Thọ là nơi tưởng nhớ các vua Hùng.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Gia Lai",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Cà Mau",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Phú Thọ",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Tây Ninh",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Giỗ Tổ Hùng Vương diễn ra vào ngày nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Giỗ Tổ Hùng Vương diễn ra vào ngày 10 tháng 3 âm lịch.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "15 tháng 8 âm lịch",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "1 tháng 1 dương lịch",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "2 tháng 9 dương lịch",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "10 tháng 3 âm lịch",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Lễ dâng hương thể hiện truyền thống gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Lễ dâng hương dịp Giỗ Tổ Hùng Vương thể hiện truyền thống uống nước nhớ nguồn.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Uống nước nhớ nguồn",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thi tài buôn bán",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Tổ chức khoa thi",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Giao thương đường biển",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-10",
+      "title": "Văn hóa Đồng bằng Bắc Bộ",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 5
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-10-fact-1",
+        "text": "Làng quê truyền thống ở Đồng bằng Bắc Bộ thường có cổng làng, cây đa, giếng nước và sân đình. Vùng này có nhiều lễ hội như hội Lim và hội Gióng.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "47–48",
+          "note": "Đoạn về làng quê truyền thống và mục Lễ hội."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-10-fact-2",
+        "text": "Đình làng thường là nơi sinh hoạt cộng đồng và thờ thành hoàng.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "47",
+          "note": "Mục làng quê nêu đình thờ thành hoàng, sân đình dùng cho sinh hoạt chung."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-10-fact-3",
+        "text": "Trong lễ hội truyền thống ở Đồng bằng Bắc Bộ có các trò như đánh đu, đấu vật và cờ người.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "48–49",
+          "note": "Mục Lễ hội liệt kê các trò chơi, hình 8 minh họa cờ người."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Văn hóa Đồng bằng Bắc Bộ",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Hình ảnh nào gắn với làng quê truyền thống ở Đồng bằng Bắc Bộ?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Làng quê truyền thống ở Đồng bằng Bắc Bộ thường có cổng làng, cây đa, giếng nước và sân đình. Vùng này có nhiều lễ hội như hội Lim và hội Gióng.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Tàu điện ngầm",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Giàn khoan giữa biển",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Sân bay quốc tế",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Cổng làng và giếng nước",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Đình làng thường thờ ai?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Đình làng thường là nơi sinh hoạt cộng đồng và thờ thành hoàng.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Thành hoàng",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thương nhân ngoại quốc",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Các vận động viên Olympic",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Người đỗ mọi khoa thi",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Trò chơi nào được nêu trong mục lễ hội truyền thống?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Trong lễ hội truyền thống ở Đồng bằng Bắc Bộ có các trò như đánh đu, đấu vật và cờ người.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Bóng rổ",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Cờ người",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Trượt tuyết",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Bóng chày",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-11",
+      "title": "Sông Hồng và văn minh sông Hồng",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 6
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-11-fact-1",
+        "text": "Đoạn sông Hồng trên lãnh thổ Việt Nam bắt đầu từ khu vực A Mú Sung và đổ ra biển qua cửa Ba Lạt.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "50",
+          "note": "Mục Vị trí và tên gọi sông Hồng nêu hai đầu đoạn sông trên lãnh thổ Việt Nam."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-11-fact-2",
+        "text": "Cư dân Việt cổ trong vùng văn minh sông Hồng dùng gạo làm lương thực chính, ở nhà sàn và thường đi lại bằng thuyền.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "52",
+          "note": "Mục Đời sống vật chất mô tả lương thực, nhà ở và phương tiện đi lại."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-11-fact-3",
+        "text": "Trống đồng Đông Sơn là một dấu tích quan trọng giúp tìm hiểu đời sống cư dân cổ.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "51",
+          "note": "Bài dùng trống đồng Đông Sơn để giới thiệu văn minh sông Hồng."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Sông Hồng và văn minh sông Hồng",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Sông Hồng đổ ra biển qua cửa nào theo bài học?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Đoạn sông Hồng trên lãnh thổ Việt Nam bắt đầu từ khu vực A Mú Sung và đổ ra biển qua cửa Ba Lạt.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Ba Lạt",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Cửa Đại",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Cửa Hội",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Cửa Lò",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Lương thực chính của cư dân Việt cổ theo bài học là gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Cư dân Việt cổ trong vùng văn minh sông Hồng dùng gạo làm lương thực chính, ở nhà sàn và thường đi lại bằng thuyền.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Bột mì",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Gạo",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Khoai tây",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Ngô",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hiện vật nào giúp tìm hiểu đời sống cư dân cổ trong bài?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Trống đồng Đông Sơn là một dấu tích quan trọng giúp tìm hiểu đời sống cư dân cổ.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Bia tiến sĩ",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tem phiếu",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Trống đồng Đông Sơn",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Sắc phong triều Nguyễn",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-12",
+      "title": "Thăng Long – Hà Nội",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 7
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-12-fact-1",
+        "text": "Năm 1010, Lý Công Uẩn dời đô từ Hoa Lư đến Đại La và đổi tên thành Thăng Long.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "55",
+          "note": "Mục lịch sử nêu Lý Công Uẩn dời đô đến Đại La và đổi tên Thăng Long năm 1010."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-12-fact-2",
+        "text": "Thăng Long tứ trấn gồm đền Bạch Mã, đền Voi Phục, đền Kim Liên và đền Quán Thánh.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "56",
+          "note": "Mục Lịch sử Thăng Long – Hà Nội liệt kê bốn ngôi đền."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-12-fact-3",
+        "text": "Hà Nội là thủ đô, đồng thời là trung tâm văn hóa và giáo dục quan trọng.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "58",
+          "note": "Mục 3 gọi Hà Nội là thủ đô và nêu các đại học, bảo tàng, thư viện."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Thăng Long – Hà Nội",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Lý Công Uẩn dời đô vào năm nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Năm 1010, Lý Công Uẩn dời đô từ Hoa Lư đến Đại La và đổi tên thành Thăng Long.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "938",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "1010",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "1288",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "1428",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ngôi đền nào thuộc Thăng Long tứ trấn?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Thăng Long tứ trấn gồm đền Bạch Mã, đền Voi Phục, đền Kim Liên và đền Quán Thánh.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Đền Thượng ở Đền Hùng",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Đền thờ vua Đinh ở Hoa Lư",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đền Bạch Mã",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Đền tháp Mỹ Sơn",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Thành phố nào là thủ đô Việt Nam hiện nay?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Hà Nội là thủ đô, đồng thời là trung tâm văn hóa và giáo dục quan trọng.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Huế",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Hải Phòng",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Cần Thơ",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Hà Nội",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-13",
+      "title": "Văn Miếu – Quốc Tử Giám",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 8
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-13-fact-1",
+        "text": "Khu di tích Văn Miếu – Quốc Tử Giám bắt đầu được xây dựng dưới thời Lý. Quốc Tử Giám là nơi học tập thời xưa.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "60",
+          "note": "Trang 60 giới thiệu thời xây dựng và chức năng của Quốc Tử Giám."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-13-fact-2",
+        "text": "Bia tiến sĩ ghi danh những người đỗ đạt trong các khoa thi thời xưa.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "61",
+          "note": "Mục nhà bia giải thích các bia khắc tên người đỗ tiến sĩ."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-13-fact-3",
+        "text": "Khu di tích nhắc nhở chúng ta về truyền thống hiếu học và tôn trọng tri thức.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "61",
+          "note": "Mục 2 nêu vai trò tôn vinh truyền thống hiếu học."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Văn Miếu – Quốc Tử Giám",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Khu di tích Văn Miếu – Quốc Tử Giám bắt đầu được xây dựng thời nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Khu di tích Văn Miếu – Quốc Tử Giám bắt đầu được xây dựng dưới thời Lý. Quốc Tử Giám là nơi học tập thời xưa.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Thời Nguyễn",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thời Tây Sơn",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Thời Lý",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thời Đinh",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Bia tiến sĩ ghi danh ai?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Bia tiến sĩ ghi danh những người đỗ đạt trong các khoa thi thời xưa.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Tất cả những người dự thi",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thương nhân đến Hội An",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Vận động viên thi đấu",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Người đỗ tiến sĩ",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Khu di tích gợi nhắc truyền thống nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Khu di tích nhắc nhở chúng ta về truyền thống hiếu học và tôn trọng tri thức.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Hiếu học",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Đi chợ nổi",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Múa cồng chiêng",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Tổ chức đua ghe",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-17",
+      "title": "Văn hóa Bắc Trung Bộ và Nam Trung Bộ",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 9
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-17-fact-1",
+        "text": "Miền Trung có nhiều di sản văn hóa của các cộng đồng dân cư.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "79",
+          "note": "Bản đồ di sản văn hóa vật thể của vùng."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-17-fact-2",
+        "text": "Thành nhà Hồ và Thánh địa Mỹ Sơn là hai di sản văn hóa vật thể được giới thiệu trên bản đồ của vùng.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "79",
+          "note": "Hình 2 đánh dấu Thành nhà Hồ và Thánh địa Mỹ Sơn."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-17-fact-3",
+        "text": "Lễ hội Ka-tê của đồng bào Chăm diễn ra tại các khu đền tháp Chăm.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "81",
+          "note": "Mục Lễ hội Ka-tê nêu nơi tổ chức."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Văn hóa Bắc Trung Bộ và Nam Trung Bộ",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Nội dung nào phản ánh văn hóa đa dạng ở miền Trung?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Miền Trung có nhiều di sản văn hóa của các cộng đồng dân cư.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Chỉ có một kiểu lễ hội",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Các di sản đều cùng một địa điểm",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Các công trình đều có cùng kiến trúc",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Di sản văn hóa của nhiều cộng đồng",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Cặp di sản nào xuất hiện trong bản đồ của vùng?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Thành nhà Hồ và Thánh địa Mỹ Sơn là hai di sản văn hóa vật thể được giới thiệu trên bản đồ của vùng.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Thành nhà Hồ và Thánh địa Mỹ Sơn",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Đền Hùng và Văn Miếu",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hoàng thành Thăng Long và Đền Hùng",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Tháp Eiffel và Kim tự tháp Giza",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Lễ hội Ka-tê diễn ra ở đâu theo bài học?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Lễ hội Ka-tê của đồng bào Chăm diễn ra tại các khu đền tháp Chăm.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Sân đình Đình Bảng",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Khu đền tháp Chăm",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Khuê Văn Các",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Bến Nhà Rồng",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-18",
+      "title": "Truyền thống yêu nước ở miền Trung",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 10
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-18-fact-1",
+        "text": "Khởi nghĩa Hương Khê và phong trào Xô viết Nghệ – Tĩnh là những ví dụ về truyền thống đấu tranh ở Bắc Trung Bộ và Nam Trung Bộ.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "84",
+          "note": "Mục khái quát liệt kê hai phong trào trong các ví dụ của vùng."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-18-fact-2",
+        "text": "Nguyễn Tất Thành quê ở Kim Liên, Nghệ An. Năm 1911, Người ra đi tìm đường cứu nước.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "86",
+          "note": "Câu chuyện về Nguyễn Ái Quốc – Hồ Chí Minh ghi quê quán và mốc 1911."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-18-fact-3",
+        "text": "Huỳnh Thúc Kháng đỗ tiến sĩ năm 1904 và tham gia Chính phủ sau Cách mạng tháng Tám năm 1945.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "85",
+          "note": "Câu chuyện về Huỳnh Thúc Kháng ghi hai mốc trong cuộc đời ông."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Truyền thống yêu nước ở miền Trung",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Phong trào nào được bài học nêu làm ví dụ?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Khởi nghĩa Hương Khê và phong trào Xô viết Nghệ – Tĩnh là những ví dụ về truyền thống đấu tranh ở Bắc Trung Bộ và Nam Trung Bộ.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Xô viết Nghệ – Tĩnh",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Khởi nghĩa Lam Sơn",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Phong trào Tây Sơn",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Khởi nghĩa Hai Bà Trưng",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Quê Nguyễn Tất Thành được nêu ở đâu?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Nguyễn Tất Thành quê ở Kim Liên, Nghệ An. Năm 1911, Người ra đi tìm đường cứu nước.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Lam Sơn, Thanh Hóa",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Kim Liên, Nghệ An",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hoa Lư, Ninh Bình",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Cổ Loa, Hà Nội",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ai đỗ tiến sĩ năm 1904 và tham gia Chính phủ năm 1945?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Huỳnh Thúc Kháng đỗ tiến sĩ năm 1904 và tham gia Chính phủ sau Cách mạng tháng Tám năm 1945.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Nguyễn Trãi",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Lê Lợi",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Huỳnh Thúc Kháng",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Lý Công Uẩn",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-20",
+      "title": "Phố cổ Hội An",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 12
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-20-fact-1",
+        "text": "Phố cổ Hội An nằm ở hạ lưu sông Thu Bồn và còn lưu giữ nhiều công trình kiến trúc cổ.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "93",
+          "note": "Mục Phố cổ Hội An nêu vị trí và các dấu tích kiến trúc."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-20-fact-2",
+        "text": "Nhà cổ, hội quán và Chùa Cầu phản ánh sự giao lưu giữa nhiều cộng đồng thương nhân.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "93–94",
+          "note": "Mục kiến trúc mô tả nhà cổ, hội quán người Hoa và Chùa Cầu gắn với thương nhân Nhật Bản."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-20-fact-3",
+        "text": "Tu bổ di tích và kết hợp du lịch với bảo vệ môi trường là những cách góp phần gìn giữ phố cổ Hội An.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "95",
+          "note": "Mục bảo tồn liệt kê việc tu bổ và bảo vệ môi trường."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Phố cổ Hội An",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Phố cổ Hội An nằm ở hạ lưu sông nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Phố cổ Hội An nằm ở hạ lưu sông Thu Bồn và còn lưu giữ nhiều công trình kiến trúc cổ.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Sông Hồng",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Sông Thu Bồn",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Sông Hương",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Sông Đà",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Công trình nào được nêu trong bài về Hội An?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Nhà cổ, hội quán và Chùa Cầu phản ánh sự giao lưu giữa nhiều cộng đồng thương nhân.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Chùa Thiên Mụ",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Khuê Văn Các",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Chùa Cầu",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Đền Hạ ở Đền Hùng",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Việc nào giúp gìn giữ phố cổ?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Tu bổ di tích và kết hợp du lịch với bảo vệ môi trường là những cách góp phần gìn giữ phố cổ Hội An.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Tháo bỏ nhà cổ",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Xả rác ở khu phố",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Viết lên tường di tích",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Tu bổ di tích",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-21",
+      "title": "Lễ hội Cồng chiêng Tây Nguyên",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 13
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-21-fact-1",
+        "text": "Cồng chiêng có vai trò quan trọng trong đời sống tinh thần của nhiều dân tộc Tây Nguyên.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "96",
+          "note": "Mục mở đầu nêu vai trò cồng chiêng trong đời sống tinh thần."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-21-fact-2",
+        "text": "Âm nhạc cồng chiêng gắn với sinh hoạt cộng đồng và các nghi lễ truyền thống.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "97",
+          "note": "Hình 1 minh họa đánh cồng chiêng trong lễ Mừng lúa mới của người Cơ Ho."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-21-fact-3",
+        "text": "Trong lễ hội Cồng chiêng Tây Nguyên, nghệ nhân trình diễn cồng chiêng và giới thiệu các tiết mục văn hóa địa phương.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "97",
+          "note": "Mục Lễ hội Cồng chiêng Tây Nguyên nêu hoạt động trình diễn của nghệ nhân."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Lễ hội Cồng chiêng Tây Nguyên",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Cồng chiêng giữ vai trò gì trong đời sống của nhiều cộng đồng Tây Nguyên?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Cồng chiêng có vai trò quan trọng trong đời sống tinh thần của nhiều dân tộc Tây Nguyên.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Đo mực nước",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Ghi chép dân số",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đời sống tinh thần",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Xác định lịch tàu",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Cồng chiêng thường gắn với hoạt động nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Âm nhạc cồng chiêng gắn với sinh hoạt cộng đồng và các nghi lễ truyền thống.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Khoa thi tiến sĩ",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Cấp tem phiếu",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đo bản đồ",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Sinh hoạt cộng đồng và nghi lễ",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Nghệ nhân làm gì trong lễ hội Cồng chiêng?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Trong lễ hội Cồng chiêng Tây Nguyên, nghệ nhân trình diễn cồng chiêng và giới thiệu các tiết mục văn hóa địa phương.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Trình diễn cồng chiêng",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Khắc bia tiến sĩ",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Xây kim tự tháp",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Tổ chức khoa thi",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-24",
+      "title": "Văn hóa và truyền thống yêu nước Nam Bộ",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 14
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-24-fact-1",
+        "text": "Ở vùng sông nước Nam Bộ, nhà sàn và nhà nổi là những kiểu nhà truyền thống phổ biến.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "107",
+          "note": "Mục Nhà ở giới thiệu kiểu nhà ở vùng sông nước."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-24-fact-2",
+        "text": "Ở Nam Bộ, chợ nổi là nơi người dân dùng ghe, xuồng để mua bán nông sản và các mặt hàng khác trên sông.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "108",
+          "note": "Mục Chợ nổi mô tả phương tiện và hàng hóa."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-24-fact-3",
+        "text": "Trương Định và Nguyễn Trung Trực là những nhân vật tiêu biểu trong phong trào chống thực dân Pháp ở Nam Bộ.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "109",
+          "note": "Mục truyền thống yêu nước nêu Trương Định và Nguyễn Trung Trực trong các gương chống ngoại xâm và kể hoạt động chống Pháp của hai người."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Văn hóa và truyền thống yêu nước Nam Bộ",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Kiểu nhà nào gắn với vùng sông nước Nam Bộ?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Ở vùng sông nước Nam Bộ, nhà sàn và nhà nổi là những kiểu nhà truyền thống phổ biến.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Nhà băng",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Kim tự tháp",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Nhà cao tầng bằng kính",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Nhà nổi",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Người bán hàng ở chợ nổi thường dùng phương tiện nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Ở Nam Bộ, chợ nổi là nơi người dân dùng ghe, xuồng để mua bán nông sản và các mặt hàng khác trên sông.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Ghe, xuồng",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tàu điện",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Xe buýt",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Tàu hỏa",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ai là nhân vật tiêu biểu chống thực dân Pháp ở Nam Bộ?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Trương Định và Nguyễn Trung Trực là những nhân vật tiêu biểu trong phong trào chống thực dân Pháp ở Nam Bộ.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Lý Công Uẩn",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Trương Định",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "An Dương Vương",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Trần Quốc Tuấn",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-26",
+      "title": "Địa đạo Củ Chi",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 16
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-26-fact-1",
+        "text": "Địa đạo Củ Chi là hệ thống đường hầm dưới lòng đất gắn với lịch sử kháng chiến.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "117",
+          "note": "Mục cấu trúc mô tả hệ thống phòng thủ và căn cứ dưới lòng đất."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-26-fact-2",
+        "text": "Địa đạo Củ Chi từng có nơi nghỉ ngơi, cứu thương và chứa lương thực.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "118",
+          "note": "Mục cấu trúc nêu công dụng của một số gian trong địa đạo."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-26-fact-3",
+        "text": "Một phần địa đạo Củ Chi được bảo tồn tại Bến Dược và Bến Đình.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "117",
+          "note": "Trang 117 ghi hai địa điểm bảo tồn."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Địa đạo Củ Chi",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Địa đạo Củ Chi là loại di tích nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Địa đạo Củ Chi là hệ thống đường hầm dưới lòng đất gắn với lịch sử kháng chiến.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Hệ thống đường hầm dưới lòng đất",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Quần thể đền tháp",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Phố cổ ven sông",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Trường học thời Lý",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Trong địa đạo từng có nơi phục vụ công việc nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Địa đạo Củ Chi từng có nơi nghỉ ngơi, cứu thương và chứa lương thực.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Tổ chức khoa thi",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Cứu thương",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đóng tàu biển",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thi đấu Olympic",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hai địa điểm bảo tồn được nêu trong bài là gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Một phần địa đạo Củ Chi được bảo tồn tại Bến Dược và Bến Đình.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Bến Nhà Rồng và Ba Đình",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Cửa Đại và Cửa Hội",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Bến Dược và Bến Đình",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Đền Hạ và Đền Trung",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-05",
+      "title": "Nhà nước Văn Lang và Âu Lạc",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 17
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-05-fact-1",
+        "text": "Văn Lang gắn với thời đại các vua Hùng; Âu Lạc gắn với An Dương Vương.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "26",
+          "note": "Mục tổ chức Văn Lang nêu Hùng Vương, mục Âu Lạc nêu An Dương Vương."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-05-fact-2",
+        "text": "Cư dân cổ trồng lúa nước và chế tác đồ đồng; thành Cổ Loa là dấu tích quan trọng của Âu Lạc.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "26",
+          "note": "Mục Âu Lạc và mục kinh tế mô tả Cổ Loa, làm ruộng, đồ đồng."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-05-fact-3",
+        "text": "SGK giới thiệu Sự tích nỏ thần như một truyền thuyết gắn với nhà nước Âu Lạc.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "28",
+          "note": "Trang 28 xếp Sự tích nỏ thần vào nhóm truyền thuyết."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Nhà nước Văn Lang và Âu Lạc",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Ai gắn với nhà nước Âu Lạc?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Văn Lang gắn với thời đại các vua Hùng; Âu Lạc gắn với An Dương Vương.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Lý Công Uẩn",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "An Dương Vương",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Lê Lợi",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Nguyễn Ánh",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Dấu tích nào gắn với Âu Lạc?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Cư dân cổ trồng lúa nước và chế tác đồ đồng; thành Cổ Loa là dấu tích quan trọng của Âu Lạc.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Kinh thành Huế",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Đền Pác-tê-nông",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Thành Cổ Loa",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Phố cổ Hội An",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "SGK xếp Sự tích nỏ thần vào loại nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "SGK giới thiệu Sự tích nỏ thần như một truyền thuyết gắn với nhà nước Âu Lạc.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Bia ghi danh tiến sĩ",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Báo cáo khảo cổ",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Chiếu dời đô",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Truyền thuyết",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-06",
+      "title": "Vương quốc Phù Nam",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 18
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-06-fact-1",
+        "text": "Vương quốc Phù Nam ra đời vào khoảng thế kỉ I. Địa bàn cư trú chủ yếu của cư dân thuộc khu vực Nam Bộ Việt Nam ngày nay.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "29",
+          "note": "Mục Sự thành lập ghi thời gian và địa bàn của cư dân."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-06-fact-2",
+        "text": "Đồ gốm, bếp đất nung và tiền kim loại là những hiện vật giúp tìm hiểu đời sống vật chất của cư dân Phù Nam.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "30",
+          "note": "Mục hiện vật khảo cổ liệt kê đồ gốm, tiền kim loại và cà ràng."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-06-fact-3",
+        "text": "Dấu tích ở Gò Cây Thị và Nền Chùa là những tư liệu khảo cổ giúp tìm hiểu Vương quốc Phù Nam.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "30",
+          "note": "Hình 2 và hình 3 ghi dấu tích kiến trúc ở Gò Cây Thị và dấu tích cọc gỗ ở Nền Chùa."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Vương quốc Phù Nam",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Phù Nam ra đời vào khoảng thời gian nào theo bài học?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Vương quốc Phù Nam ra đời vào khoảng thế kỉ I. Địa bàn cư trú chủ yếu của cư dân thuộc khu vực Nam Bộ Việt Nam ngày nay.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Thế kỉ X",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thế kỉ XV",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Thế kỉ I",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thế kỉ XIX",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hiện vật nào được nêu trong mục đời sống vật chất Phù Nam?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Đồ gốm, bếp đất nung và tiền kim loại là những hiện vật giúp tìm hiểu đời sống vật chất của cư dân Phù Nam.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Tem phiếu bao cấp",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Bia tiến sĩ",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Máy hơi nước",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Tiền kim loại",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Di tích khảo cổ nào được nêu trong bài Phù Nam?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Dấu tích ở Gò Cây Thị và Nền Chùa là những tư liệu khảo cổ giúp tìm hiểu Vương quốc Phù Nam.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Gò Cây Thị",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Văn Miếu",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Ngọ Môn",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Chùa Cầu",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-15",
+      "title": "Chiến dịch Điện Biên Phủ năm 1954",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 26
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-15-fact-1",
+        "text": "Chiến dịch Điện Biên Phủ diễn ra từ tháng 3 đến tháng 5 năm 1954.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "65",
+          "note": "Mục diễn biến ghi ngày bắt đầu và kết thúc từ tháng 3 đến tháng 5."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-15-fact-2",
+        "text": "Kéo pháo vào trận địa là một trong những công việc khó khăn khi chuẩn bị cho chiến dịch Điện Biên Phủ.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "66",
+          "note": "Câu chuyện kéo pháo trang 66 mô tả nhiệm vụ và khó khăn khi chuẩn bị."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-15-fact-3",
+        "text": "Chiến dịch Điện Biên Phủ kết thúc thắng lợi ngày 7 tháng 5 năm 1954.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "65–66",
+          "note": "Mục diễn biến nêu ngày kết thúc chiến dịch và kết quả."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Chiến dịch Điện Biên Phủ năm 1954",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Chiến dịch Điện Biên Phủ diễn ra trong năm nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Chiến dịch Điện Biên Phủ diễn ra từ tháng 3 đến tháng 5 năm 1954.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "1945",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "1975",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "1986",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "1954",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Công việc khó khăn nào được nêu khi chuẩn bị chiến dịch Điện Biên Phủ?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Kéo pháo vào trận địa là một trong những công việc khó khăn khi chuẩn bị cho chiến dịch Điện Biên Phủ.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Kéo pháo vào trận địa",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Dựng bia tiến sĩ",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đóng thuyền đi chợ nổi",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Xây đền tháp",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Chiến dịch Điện Biên Phủ kết thúc thắng lợi ngày nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Chiến dịch Điện Biên Phủ kết thúc thắng lợi ngày 7 tháng 5 năm 1954.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "13 tháng 3 năm 1954",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "7 tháng 5 năm 1954",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "2 tháng 9 năm 1945",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "30 tháng 4 năm 1975",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

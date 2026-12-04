@@ -1,0 +1,1 @@
+Internal TEST only. Candidate rights and historical identity pending. Eight exact filename mappings; no automatic mapping of ambiguous Hùng Vương or events. Admin picker includes existing manifest assets. Run script from apps/api with TEST DATABASE_URL; default dry run, --apply writes missing images only. Existing image values preserved. No schema migration.

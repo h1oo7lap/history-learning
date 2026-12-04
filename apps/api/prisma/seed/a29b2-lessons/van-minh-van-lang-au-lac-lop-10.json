@@ -1,0 +1,33 @@
+{
+  "slug": "van-minh-van-lang-au-lac-lop-10",
+  "grade": "GRADE_10",
+  "title": "Văn minh Văn Lang – Âu Lạc",
+  "summary": "Nông nghiệp lúa nước và môi trường sông ngòi góp phần hình thành cộng đồng cư dân cổ ở Bắc Bộ và Bắc Trung Bộ.",
+  "difficulty": "MEDIUM",
+  "estimatedTime": 10,
+  "displayOrder": 90,
+  "status": "PUBLISHED",
+  "topics": [
+    "lich-su-viet-nam-co-dai"
+  ],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "blocks": [
+    {
+      "id": "van-minh-van-lang-au-lac-lop-10-1",
+      "type": "text",
+      "text": "## Bối cảnh\n\nNông nghiệp lúa nước và môi trường sông ngòi góp phần hình thành cộng đồng cư dân cổ ở Bắc Bộ và Bắc Trung Bộ."
+    },
+    {
+      "id": "van-minh-van-lang-au-lac-lop-10-2",
+      "type": "text",
+      "text": "## Kiến thức trọng tâm\n\nHiện vật Đông Sơn cho thấy kỹ thuật luyện kim, sinh hoạt và nghệ thuật. Thành Cổ Loa phản ánh khả năng tổ chức lao động và phòng thủ."
+    },
+    {
+      "id": "van-minh-van-lang-au-lac-lop-10-3",
+      "type": "text",
+      "text": "## Ý nghĩa và ghi nhớ\n\nKhi nghiên cứu sự hình thành nhà nước cổ, cần đối chiếu truyền thuyết, thư tịch và khảo cổ; niên đại truyền thống không đồng nghĩa với niên đại đã được xác nhận."
+    }
+  ]
+}

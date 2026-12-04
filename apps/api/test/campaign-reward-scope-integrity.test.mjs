@@ -1,0 +1,11 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+const schema = readFileSync(new URL('../prisma/schema.campaign.proposal.prisma', import.meta.url), 'utf8');
+const sql = readFileSync(new URL('../prisma/review/campaign_constraints.proposal.sql', import.meta.url), 'utf8');
+const model = name => schema.split(`model ${name} {`)[1]?.split('\n}')[0] ?? '';
+test('policy exposes unique target with scope', () => assert.match(model('RewardPolicy'), /@@unique\(\[id, releaseId, scope\]\)/));
+test('grant uses composite FK including scope', () => assert.match(model('RewardGrant'), /policy RewardPolicy @relation\(fields: \[policyId, releaseId, scope\], references: \[id, releaseId, scope\]/));
+test('grant scope has a concrete enum', () => assert.match(model('RewardGrant'), /scope RewardScope/));
+test('policy scope has same enum', () => assert.match(model('RewardPolicy'), /scope RewardScope/));
+test('SQL checks node identity for node grants', () => assert.match(sql, /reward_grants_scope_identity_check/));

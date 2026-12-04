@@ -27,7 +27,7 @@ export function QuizIntro({ quiz, onStart, isStarting, errorCode }: QuizIntroPro
   const isLessonLocked = errorCode === 'LESSON_NOT_COMPLETED' || quiz.status === 'LOCKED';
 
   return (
-    <div className="max-w-2xl mx-auto py-8 px-4">
+    <div className="max-w-3xl mx-auto py-8 px-4">
       <Link
         href="/quiz"
         className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink mb-6 transition-colors"
@@ -36,10 +36,10 @@ export function QuizIntro({ quiz, onStart, isStarting, errorCode }: QuizIntroPro
         <span>Về danh sách bài quiz</span>
       </Link>
 
-      <Card className="border-line shadow-card">
-        <CardHeader className="space-y-3 pb-4">
+      <Card className="border-line shadow-card overflow-hidden rounded-2xl">
+        <CardHeader className="space-y-3 p-6 md:p-8 bg-[#173b33]">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 text-xs font-medium text-bronze-ink bg-bronze/10 px-2.5 py-1 rounded-sm border border-bronze/20">
+            <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#e7c47d] bg-white/10 px-2.5 py-1 rounded-sm border border-bronze/20">
               <BookOpen size={13} aria-hidden="true" />
               <span>Bài học: {quiz.lesson.title}</span>
             </span>
@@ -52,21 +52,21 @@ export function QuizIntro({ quiz, onStart, isStarting, errorCode }: QuizIntroPro
             )}
           </div>
 
-          <CardTitle className="text-2xl md:text-3xl font-serif text-ink tracking-tight">
+          <CardTitle className="text-2xl md:text-3xl font-serif tracking-tight" style={{ color: "#fff8e8" }}>
             {quiz.title}
           </CardTitle>
 
           {quiz.description && (
-            <p className="text-sm md:text-base text-muted leading-relaxed">
+            <p className="text-sm md:text-base text-[#f4ead4] leading-relaxed">
               {quiz.description}
             </p>
           )}
         </CardHeader>
 
-        <CardContent className="space-y-6 pt-2">
+        <CardContent className="space-y-6" style={{ paddingTop: "24px" }}>
           {/* Lưới các quy định của bài quiz */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            <div className="rounded-md border border-line bg-paper p-3.5 text-center">
+            <div className="rounded-xl border border-line bg-paper p-5 text-center">
               <div className="w-8 h-8 rounded-full bg-line/60 mx-auto flex items-center justify-center text-ink-soft mb-2">
                 <HelpCircle size={16} aria-hidden="true" />
               </div>
@@ -76,7 +76,7 @@ export function QuizIntro({ quiz, onStart, isStarting, errorCode }: QuizIntroPro
               </div>
             </div>
 
-            <div className="rounded-md border border-line bg-paper p-3.5 text-center">
+            <div className="rounded-xl border border-line bg-paper p-5 text-center">
               <div className="w-8 h-8 rounded-full bg-line/60 mx-auto flex items-center justify-center text-ink-soft mb-2">
                 <Clock size={16} aria-hidden="true" />
               </div>
@@ -86,13 +86,13 @@ export function QuizIntro({ quiz, onStart, isStarting, errorCode }: QuizIntroPro
               </div>
             </div>
 
-            <div className="rounded-md border border-line bg-paper p-3.5 text-center">
+            <div className="rounded-xl border border-line bg-paper p-5 text-center">
               <div className="w-8 h-8 rounded-full bg-line/60 mx-auto flex items-center justify-center text-ink-soft mb-2">
                 <Award size={16} aria-hidden="true" />
               </div>
               <div className="text-xs text-muted">Điều kiện đạt</div>
               <div className="font-serif text-lg font-bold text-ink mt-0.5">
-                ≥ 80% điểm
+                Theo quy định bài
               </div>
             </div>
           </div>

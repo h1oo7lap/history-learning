@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Sông Hồng và văn minh sông Hồng",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Phù sa sông Hồng có ích gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Bồi đắp đất canh tác. Sông Hồng bồi đắp phù sa cho đồng bằng và tạo điều kiện trồng lúa nước. Cư dân xây dựng đê điều để hạn chế tác hại của lũ lụt. Trống đồng Đông Sơn là một dấu tích quan trọng giúp tìm hiểu đời sống cư dân cổ.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Bồi đắp đất canh tác",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tạo băng tuyết",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Làm nước biển mặn hơn",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ngăn mọi trận lũ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Sông Hồng và văn minh sông Hồng”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sông Hồng bồi đắp phù sa cho đồng bằng và tạo điều kiện trồng lúa nước.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Chăm-pa là một vương quốc cổ phát triển ở miền Trung Việt Nam.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sông Hồng bồi đắp phù sa cho đồng bằng và tạo điều kiện trồng lúa nước.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cồng chiêng có vai trò quan trọng trong đời sống tinh thần của nhiều dân tộc Tây Nguyên.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Năm 1010, Lý Công Uẩn dời đô từ Hoa Lư đến Đại La và đổi tên thành Thăng Long.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Sông Hồng và văn minh sông Hồng”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cư dân xây dựng đê điều để hạn chế tác hại của lũ lụt.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Các đền tháp bằng gạch thể hiện nghệ thuật kiến trúc và tín ngưỡng của cư dân Chăm.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hà Nội ngày nay lưu giữ nhiều di tích như Hoàng thành Thăng Long và Văn Miếu.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cư dân xây dựng đê điều để hạn chế tác hại của lũ lụt.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Âm nhạc cồng chiêng gắn với sinh hoạt cộng đồng và các nghi lễ truyền thống.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Sông Hồng và văn minh sông Hồng”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trống đồng Đông Sơn là một dấu tích quan trọng giúp tìm hiểu đời sống cư dân cổ.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Trống đồng Đông Sơn là một dấu tích quan trọng giúp tìm hiểu đời sống cư dân cổ.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Học cách lắng nghe, tôn trọng nghệ nhân và phong tục giúp bảo tồn di sản.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thánh địa Mỹ Sơn là một quần thể di tích tiêu biểu cần được bảo tồn.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hà Nội là thủ đô, đồng thời là trung tâm văn hóa và giáo dục quan trọng.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

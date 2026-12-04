@@ -1,0 +1,32 @@
+{
+  "title": "Chiến dịch Hồ Chí Minh năm 1975",
+  "slug": "primary-g05-sgk-16",
+  "summary": "Chiến dịch Hồ Chí Minh là chiến dịch cuối cùng trong cuộc Tổng tiến công và nổi dậy mùa Xuân 1975.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 27,
+  "status": "DRAFT",
+  "grade": "GRADE_5",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g05-sgk-16-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nChiến dịch Hồ Chí Minh là chiến dịch cuối cùng trong cuộc Tổng tiến công và nổi dậy mùa Xuân 1975."
+    },
+    {
+      "id": "primary-g05-sgk-16-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nNgày 30 tháng 4 năm 1975, chính quyền Sài Gòn tuyên bố đầu hàng."
+    },
+    {
+      "id": "primary-g05-sgk-16-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nThắng lợi kết thúc chiến tranh, mở đường cho thống nhất đất nước."
+    }
+  ]
+}

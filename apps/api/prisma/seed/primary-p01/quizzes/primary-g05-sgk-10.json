@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Nhà Trần và kháng chiến chống Mông – Nguyên",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Chiến thắng Bạch Đằng thời Trần diễn ra năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 1288. Nhà Trần được thành lập năm 1226 và tổ chức ba cuộc kháng chiến chống quân Mông – Nguyên. Trần Quốc Tuấn là vị chỉ huy tiêu biểu trong các cuộc kháng chiến. Chiến thắng Bạch Đằng năm 1288 góp phần bảo vệ nền độc lập của Đại Việt.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "1010",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "938",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "1288",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "1945",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Nhà Trần và kháng chiến chống Mông – Nguyên”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà Trần được thành lập năm 1226 và tổ chức ba cuộc kháng chiến chống quân Mông – Nguyên.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Lê Lợi lãnh đạo khởi nghĩa Lam Sơn bắt đầu năm 1418.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhà Trần được thành lập năm 1226 và tổ chức ba cuộc kháng chiến chống quân Mông – Nguyên.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Làng quê Đồng bằng Bắc Bộ có đình làng, lễ hội và nhiều nghề thủ công.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Văn minh Ai Cập cổ đại phát triển bên sông Nin.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Nhà Trần và kháng chiến chống Mông – Nguyên”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trần Quốc Tuấn là vị chỉ huy tiêu biểu trong các cuộc kháng chiến.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nguyễn Trãi góp phần quan trọng vào sự nghiệp kháng chiến; chiến thắng Chi Lăng năm 1427 là một mốc lớn.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Trần Quốc Tuấn là vị chỉ huy tiêu biểu trong các cuộc kháng chiến.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cư dân Ai Cập xây dựng kim tự tháp và sử dụng chữ tượng hình.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đình làng thường là nơi sinh hoạt cộng đồng và thờ thành hoàng.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Nhà Trần và kháng chiến chống Mông – Nguyên”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến thắng Bạch Đằng năm 1288 góp phần bảo vệ nền độc lập của Đại Việt.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Các di tích và hiện vật giúp tìm hiểu kiến thức toán học, kiến trúc và tín ngưỡng cổ đại.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chiến thắng Bạch Đằng năm 1288 góp phần bảo vệ nền độc lập của Đại Việt.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Múa rối nước là một nghệ thuật truyền thống gắn với môi trường sông nước.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Năm 1428, Lê Lợi lên ngôi, mở đầu triều Hậu Lê.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

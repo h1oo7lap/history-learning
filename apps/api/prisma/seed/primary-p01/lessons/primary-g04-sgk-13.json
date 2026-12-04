@@ -1,0 +1,32 @@
+{
+  "title": "Văn Miếu – Quốc Tử Giám",
+  "slug": "primary-g04-sgk-13",
+  "summary": "Văn Miếu được xây dựng năm 1070 dưới thời Lý; Quốc Tử Giám được lập năm 1076.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 8,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-13-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nVăn Miếu được xây dựng năm 1070 dưới thời Lý; Quốc Tử Giám được lập năm 1076."
+    },
+    {
+      "id": "primary-g04-sgk-13-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nBia tiến sĩ ghi danh những người đỗ đạt trong các khoa thi thời xưa."
+    },
+    {
+      "id": "primary-g04-sgk-13-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nKhu di tích nhắc nhở chúng ta về truyền thống hiếu học và tôn trọng tri thức."
+    }
+  ]
+}

@@ -1,0 +1,1183 @@
+{
+  "campaigns": [
+    {
+      "_id": "CAMP_THCS_01",
+      "grade": 6,
+      "title": "Bình Minh Đất Việt: Văn Lang - Âu Lạc",
+      "description": "Khám phá sự ra đời của nhà nước đầu tiên tại Việt Nam vào khoảng thế kỉ VII TCN và những chuyển biến xã hội quan trọng[cite: 3].",
+      "map_background": "/assets/maps/map_vanlang_aulac.jpg",
+      "education_level": "secondary"
+    },
+    {
+      "_id": "CAMP_THCS_02",
+      "grade": 7,
+      "title": "Hào khí Đại Việt: Lý - Trần - Hồ",
+      "description": "Thời kỳ đỉnh cao của nền độc lập, xây dựng quân đội, luật pháp và ba lần kháng chiến chống Mông - Nguyên thắng lợi.",
+      "map_background": "/assets/maps/map_daiviet_lytran.jpg",
+      "education_level": "secondary"
+    },
+    {
+      "_id": "CAMP_THCS_03",
+      "grade": 8,
+      "title": "Gươm Thần & Áo Vải: Phân tranh và Thống nhất",
+      "description": "Chứng kiến thời kỳ đất nước chia cắt, công cuộc khai phá vùng đất phía Nam và những cuộc hành quân thần tốc bảo vệ độc lập của phong trào Tây Sơn[cite: 3].",
+      "map_background": "/assets/maps/map_daiviet_xvi_xviii.jpg",
+      "education_level": "secondary"
+    },
+    {
+      "_id": "CAMP_THCS_04",
+      "grade": 9,
+      "title": "Độc Lập & Hòa Bình: Kỷ nguyên Hồ Chí Minh",
+      "description": "Hành trình tìm đường cứu nước, sự ra đời của Đảng Cộng sản và những chiến thắng 'lừng lẫy năm châu, chấn động địa cầu' trong thế kỷ XX[cite: 4].",
+      "map_background": "/assets/maps/map_vietnam_modern.jpg",
+      "education_level": "secondary"
+    }
+  ],
+  "nodes": [
+    {
+      "_id": "NODE_VL_01",
+      "campaign_id": "CAMP_THCS_01",
+      "title": "Nhà nước đầu tiên của người Việt cổ",
+      "map_coordinates": {"x": 250, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Vào khoảng thế kỉ VII TCN, nhờ sự phát triển của công cụ bằng đồng và sắt, đời sống của người Việt cổ chuyển biến rõ rệt, dẫn đến sự ra đời của Nhà nước Văn Lang[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Nước Văn Lang chia làm 15 bộ, đứng đầu là Hùng Vương, cha truyền con nối[cite: 3]. Giúp việc cho vua có Lạc hầu, Lạc tướng và Bồ chính cai quản các chiềng, chạ[cite: 3]."
+        },
+        {
+          "type": "3d_artifact",
+          "model_url": "/models/trong_dong_ngoc_lu.glb",
+          "interaction": "rotate_zoom",
+          "caption": "Mặt trống đồng Ngọc Lũ với họa tiết chim Lạc và sinh hoạt của cư dân[cite: 3]."
+        }
+      ],
+      "quiz": {
+        "question": "Ai là người đứng đầu các bộ trong bộ máy nhà nước Văn Lang?",
+        "options": ["Hùng Vương", "Lạc tướng", "Lạc hầu", "Bồ chính"],
+        "correct_answer": "Lạc tướng",
+        "explanation": "Nước Văn Lang chia làm 15 bộ do Lạc tướng đứng đầu[cite: 3]."
+      },
+      "rewards": {
+        "exp": 100,
+        "card_id": "CARD_HUNG_VUONG"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_AL_02",
+      "campaign_id": "CAMP_THCS_01",
+      "title": "Sự ra đời nước Âu Lạc",
+      "map_coordinates": {"x": 280, "y": 280},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Cuối thế kỉ III TCN, người Lạc Việt và Âu Việt dưới sự lãnh đạo của Thục Phán đã đoàn kết chống quân Tần xâm lược[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Khoảng năm 208 TCN, Thục Phán lên làm vua, xưng là An Dương Vương, lập ra nước Âu Lạc và dời đô xuống vùng đồng bằng ở Cổ Loa (Đông Anh, Hà Nội ngày nay)[cite: 3]."
+        },
+        {
+          "type": "interactive_map",
+          "data": {
+            "image_url": "/assets/maps/so_do_co_loa.png",
+            "hotspots": [
+              {"label": "Thành Nội", "x": 50, "y": 50, "info": "Khu vực trung tâm của An Dương Vương[cite: 3]."},
+              {"label": "Đầm Cả", "x": 60, "y": 40, "info": "Nơi tập trung thủy quân[cite: 3]."}
+            ]
+          },
+          "caption": "Sơ đồ thành Cổ Loa với ba vòng khép kín hình xoáy trôn ốc[cite: 3]."
+        }
+      ],
+      "quiz": {
+        "question": "Điểm khác biệt về kinh đô giữa nhà nước Văn Lang và Âu Lạc là gì?",
+        "options": ["Chuyển từ miền núi xuống đồng bằng", "Chuyển từ đồng bằng lên miền núi", "Vẫn giữ nguyên ở Phong Châu", "Chuyển ra sát biển"],
+        "correct_answer": "Chuyển từ miền núi xuống đồng bằng",
+        "explanation": "Kinh đô Âu Lạc chuyển từ vùng trung du Phong Châu xuống vùng đồng bằng Cổ Loa[cite: 3]."
+      },
+      "rewards": {
+        "exp": 150,
+        "card_id": "CARD_AN_DUONG_VUONG"
+      },
+      "prerequisite_node_ids": [
+        "NODE_VL_01"
+      ]
+    },
+    {
+      "_id": "NODE_BT_03",
+      "campaign_id": "CAMP_THCS_01",
+      "title": "Đêm trường Bắc thuộc và sự chuyển biến xã hội",
+      "map_coordinates": {"x": 350, "y": 380},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Năm 179 TCN, Triệu Đà chiếm được Âu Lạc[cite: 2]. Từ đó, các triều đại phong kiến phương Bắc liên tục sáp nhập nước ta vào lãnh thổ Trung Quốc, chia thành các đơn vị hành chính như châu, quận để cai trị[cite: 2]."
+        },
+        {
+          "type": "text",
+          "data": "Chúng áp đặt chính sách tô thuế nặng nề, nắm độc quyền về sắt và muối, đồng thời bắt nhân dân ta cống nạp nhiều loại sản vật quý[cite: 2]. Về văn hóa, chúng thực hiện chính sách đồng hóa, bắt nhân dân ta theo phong tục người Hán và tìm cách xóa bỏ tập quán lâu đời của người Việt[cite: 2]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Sổ tay tình báo",
+            "task": "Thu thập mảnh tư liệu",
+            "items": [
+              {"id": "item_1", "clue": "Lớp người lãnh đạo mới", "info": "Trong xã hội, tầng lớp hào trưởng bản địa được hình thành từ bộ phận quý tộc Âu Lạc cũ, có uy tín và vị thế quan trọng[cite: 2]."},
+              {"id": "item_2", "clue": "Mâu thuẫn xã hội", "info": "Bao trùm trong xã hội bấy giờ là mâu thuẫn gay gắt giữa nhân dân Âu Lạc với chính quyền đô hộ phương Bắc[cite: 2]."}
+            ]
+          },
+          "caption": "Mở các mật thư để tìm hiểu sự biến đổi của xã hội Âu Lạc dưới ách đô hộ."
+        }
+      ],
+      "quiz": {
+        "question": "Về mặt kinh tế, chính quyền đô hộ phương Bắc đã nắm độc quyền những mặt hàng nào để bóc lột nhân dân ta?",
+        "options": ["Sắt và muối", "Lúa gạo và tơ lụa", "Vàng và bạc", "Vũ khí và ngựa"],
+        "correct_answer": "Sắt và muối",
+        "explanation": "Chính quyền đô hộ nắm độc quyền về sắt và muối, đồng thời áp đặt chính sách tô thuế nặng nề và bắt nhân dân cống nạp sản vật quý[cite: 2]."
+      },
+      "rewards": {
+        "exp": 150,
+        "artifact_id": "ARTIFACT_GOM_LUY_LAU"
+      },
+      "prerequisite_node_ids": [
+        "NODE_AL_02"
+      ]
+    },
+    {
+      "_id": "NODE_BT_04",
+      "campaign_id": "CAMP_THCS_01",
+      "title": "Ngọn lửa kháng chiến thời Bắc thuộc",
+      "map_coordinates": {"x": 400, "y": 500},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Sau khi nước Âu Lạc rơi vào tay phương Bắc, các triều đại phong kiến liên tục thực hiện chính sách đồng hóa và vơ vét tài nguyên[cite: 2]."
+        },
+        {
+          "type": "interactive_map",
+          "data": {
+            "image_url": "/assets/maps/map_khoi_nghia.png",
+            "markers": [
+              {"id": "KN_HBT", "name": "Hai Bà Trưng (năm 40)", "info": "Phất cờ khởi nghĩa tại Hát Môn, đánh đuổi thái thú Tô Định, giành độc lập trong 3 năm[cite: 2]."},
+              {"id": "KN_BT", "name": "Bà Triệu (năm 248)", "info": "Khởi nghĩa tại Cửu Chân với câu nói nổi tiếng: 'Cưỡi cơn gió mạnh, đạp luồng sóng dữ'[cite: 2]."},
+              {"id": "KN_LB", "name": "Lý Bí (năm 542)", "info": "Lập ra nước Vạn Xuân, xưng Hoàng đế, khẳng định chủ quyền dân tộc[cite: 2]."}
+            ]
+          }
+        }
+      ],
+      "quiz": {
+        "question": "Cuộc khởi nghĩa nào là cuộc đấu tranh giành độc lập thắng lợi đầu tiên của nhân dân ta thời Bắc thuộc?",
+        "options": ["Khởi nghĩa Hai Bà Trưng", "Khởi nghĩa Bà Triệu", "Khởi nghĩa Lý Bí", "Khởi nghĩa Mai Thúc Loan"],
+        "correct_answer": "Khởi nghĩa Hai Bà Trưng",
+        "explanation": "Khởi nghĩa Hai Bà Trưng năm 40 là cuộc khởi nghĩa thắng lợi đầu tiên, giành lại quyền tự chủ trong 3 năm[cite: 2]."
+      },
+      "rewards": {
+        "exp": 200,
+        "card_id": "CARD_HAI_BA_TRUNG"
+      },
+      "prerequisite_node_ids": [
+        "NODE_BT_03"
+      ]
+    },
+    {
+      "_id": "NODE_BT_05",
+      "campaign_id": "CAMP_THCS_01",
+      "title": "Chiến thắng Bạch Đằng 938",
+      "map_coordinates": {"x": 450, "y": 550},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Năm 938, quân Nam Hán kéo sang xâm lược nước ta. Ngô Quyền đã tận dụng quy luật thủy triều, cắm cọc gỗ nhọn dưới lòng sông Bạch Đằng để tiêu diệt quân địch[cite: 2]."
+        },
+        {
+          "type": "simulation_game",
+          "data": {
+            "task": "Sắp xếp cọc ngầm",
+            "instruction": "Kéo các thân gỗ nhọn vào vị trí cửa sông Bạch Đằng trước khi thủy triều dâng[cite: 2]."
+          }
+        }
+      ],
+      "quiz": {
+        "question": "Chiến thắng Bạch Đằng năm 938 có ý nghĩa lịch sử như thế nào?",
+        "options": ["Kết thúc ách đô hộ của phương Bắc, mở ra kỷ nguyên độc lập", "Đánh bại âm mưu xâm lược của quân Tần", "Khẳng định sự tồn tại của nước Vạn Xuân", "Buộc nhà Đường phải rút quân về nước"],
+        "correct_answer": "Kết thúc ách đô hộ của phương Bắc, mở ra kỷ nguyên độc lập",
+        "explanation": "Chiến thắng Bạch Đằng năm 938 đã chấm dứt hoàn toàn ách đô hộ của phong kiến phương Bắc, mở ra kỷ nguyên độc lập, tự chủ lâu dài[cite: 2]."
+      },
+      "rewards": {
+        "exp": 300,
+        "card_id": "CARD_NGO_QUYEN"
+      },
+      "prerequisite_node_ids": [
+        "NODE_BT_04"
+      ]
+    },
+    {
+      "_id": "NODE_LY_01",
+      "campaign_id": "CAMP_THCS_02",
+      "title": "Nhà Lý: Tầm nhìn chiến lược & Xây dựng đất nước",
+      "map_coordinates": {"x": 250, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Năm 1009, nhà Lý thành lập. Năm 1010, vua Lý Thái Tổ dời đô từ Hoa Lư về thành Đại La, đổi tên là Thăng Long, đánh dấu bước phát triển mới của dân tộc."
+        },
+        {
+          "type": "policy_game",
+          "data": {
+            "question": "Bạn là Vua Lý Thái Tổ, ưu tiên hàng đầu sau khi dời đô là gì?",
+            "options": [
+              "Xây dựng cung điện nguy nga",
+              "Xây dựng bộ máy hành chính và ban hành bộ luật Hình thư (1042)",
+              "Đánh chiếm các nước láng giềng"
+            ],
+            "correct_option": 1,
+            "effect": "Chính xác! Nhà Lý đã củng cố chính quyền trung ương vững mạnh và ban hành bộ luật Hình thư (1042) - bộ luật thành văn đầu tiên của nước ta."
+          }
+        },
+        {
+          "type": "simulation_game",
+          "data": {
+            "task": "Quản lý làng xã (Ngụ binh ư nông)",
+            "instruction": "Bạn có 100 nông dân. Hãy phân bổ: bao nhiêu người đi cày ruộng, bao nhiêu người đi tập luyện quân sự? Chính sách 'Ngụ binh ư nông' giúp quân đội luôn sẵn sàng mà không ảnh hưởng tới sản xuất[cite: 4]. Nếu quá ít lính, làng sẽ bị giặc cướp; nếu quá ít người cày, làng sẽ bị đói."
+          }
+        }
+      ],
+      "quiz": {
+        "question": "Chính sách 'Ngụ binh ư nông' thời Lý có ý nghĩa gì?",
+        "options": [
+          "Vừa sản xuất vừa sẵn sàng chiến đấu",
+          "Chỉ tập trung vào quân sự",
+          "Chỉ tập trung vào nông nghiệp",
+          "Gửi binh lính đi làm quan"
+        ],
+        "correct_answer": "Vừa sản xuất vừa sẵn sàng chiến đấu",
+        "explanation": "Chính sách này giúp tăng cường sức mạnh quân sự mà vẫn đảm bảo sản xuất nông nghiệp, đảm bảo tiềm lực lâu dài cho đất nước[cite: 4]."
+      },
+      "rewards": {
+        "exp": 250,
+        "card_id": "CARD_LY_THAI_TO"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_LY_02",
+      "campaign_id": "CAMP_THCS_02",
+      "title": "Kháng chiến chống Tống (1075 - 1077)",
+      "map_coordinates": {"x": 300, "y": 350},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Lý Thường Kiệt thực hiện kế sách 'Tiến công trước để tự vệ', chủ động đánh sang đất Tống để phá thế mạnh của địch."
+        },
+        {
+          "type": "interactive_map",
+          "data": {
+            "image_url": "/assets/maps/phong_tuyen_nhu_nguyet.png",
+            "instruction": "Kéo các đơn vị quân đóng giữ bờ nam sông Như Nguyệt để chặn quân Tống."
+          }
+        }
+      ],
+      "quiz": {
+        "question": "Vì sao Lý Thường Kiệt chọn sông Như Nguyệt làm nơi xây dựng phòng tuyến?",
+        "options": ["Đây là con đường bộ duy nhất quân Tống có thể vào Thăng Long", "Địa hình bằng phẳng dễ di chuyển", "Gần biển dễ rút lui", "Nhiều lương thực"],
+        "correct_answer": "Đây là con đường bộ duy nhất quân Tống có thể vào Thăng Long",
+        "explanation": "Phòng tuyến sông Như Nguyệt được xây dựng kiên cố để chặn con đường bộ duy nhất quân Tống có thể vào Thăng Long."
+      },
+      "rewards": {
+        "exp": 250,
+        "card_id": "CARD_LY_THUONG_KIET"
+      },
+      "prerequisite_node_ids": [
+        "NODE_LY_01"
+      ]
+    },
+    {
+      "_id": "NODE_TRAN_03",
+      "campaign_id": "CAMP_THCS_02",
+      "title": "Hội nghị Diên Hồng & Chiến lược Vườn không nhà trống",
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Nhà Trần với hào khí Đông A đã ba lần đánh bại quân Mông - Nguyên[cite: 4]. Hội nghị Diên Hồng là hội nghị dân chủ đầu tiên trong lịch sử Việt Nam, khẳng định ý chí quyết đánh của toàn dân[cite: 4]."
+        },
+        {
+          "type": "interactive_decision",
+          "data": {
+            "situation": "Quân Nguyên ồ ạt tiến vào Thăng Long, lực lượng địch rất mạnh.",
+            "options": [
+              {"id": "A", "text": "Đánh trực diện vào quân chủ lực địch.", "result": "Thất bại, lực lượng bị tiêu diệt."},
+              {"id": "B", "text": "Thực hiện 'Vườn không nhà trống', rút về Thiên Trường bảo toàn lực lượng.", "result": "Thành công, địch rơi vào thế bị động, thiếu lương thực[cite: 4]."}
+            ]
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 500,
+        "card_id": "CARD_TRAN_HUNG_DAO"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TRAN_04",
+      "campaign_id": "CAMP_THCS_02",
+      "title": "Nhà Hồ và những cải cách mang tính bước ngoặt",
+      "map_coordinates": {"x": 500, "y": 600},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Cuối thế kỉ XIV, nhà Trần suy yếu, Hồ Quý Ly lên nắm quyền và thực hiện hàng loạt cải cách về chính trị, kinh tế, quân sự."
+        },
+        {
+          "type": "text",
+          "data": "Cải cách của Hồ Quý Ly nhằm giảm bớt thế lực của quý tộc Trần, tăng cường tiềm lực kinh tế và quốc phòng cho đất nước[cite: 4]."
+        }
+      ],
+      "quiz": {
+        "question": "Chính sách 'Hạn điền' của Hồ Quý Ly nhằm mục đích gì?",
+        "options": ["Hạn chế sở hữu ruộng đất tư", "Tăng thuế nông nghiệp", "Khuyến khích khai hoang", "Mở rộng đất công"],
+        "correct_answer": "Hạn chế sở hữu ruộng đất tư",
+        "explanation": "Chính sách hạn điền nhằm quy định mức sở hữu ruộng đất tư tối đa, nhằm hạn chế quyền lực của tầng lớp quý tộc, địa chủ[cite: 4]."
+      },
+      "rewards": {
+        "exp": 400,
+        "card_id": "CARD_HO_QUY_LY"
+      },
+      "prerequisite_node_ids": [
+        "NODE_TRAN_03"
+      ]
+    },
+    {
+      "_id": "NODE_TC_01",
+      "campaign_id": "CAMP_THCS_03",
+      "title": "Xung đột Trịnh - Nguyễn",
+      "map_coordinates": {"x": 300, "y": 450},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Từ năm 1627 đến năm 1672, hai thế lực Trịnh và Nguyễn đã giao chiến bảy lần, cuốn cả nước vào vòng binh đao khói lửa[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Kết quả, hai bên lấy sông Gianh (Quảng Bình) làm ranh giới, chia cắt đất nước thành Đàng Ngoài và Đàng Trong, Lũy Thầy trở thành bức tường thành vững chắc ngăn đôi đất nước[cite: 3]."
+        },
+        {
+          "type": "interactive_map",
+          "data": {
+            "image_url": "/assets/maps/map_trinh_nguyen.png",
+            "instruction": "Kéo đường ranh giới vào đúng dòng sông lịch sử chia cắt Đàng Trong và Đàng Ngoài[cite: 3]."
+          }
+        }
+      ],
+      "quiz": {
+        "question": "Con sông nào được lấy làm ranh giới chia cắt đất nước thành Đàng Trong và Đàng Ngoài?",
+        "options": ["Sông Gianh", "Sông Hồng", "Sông Bến Hải", "Sông Mã"],
+        "correct_answer": "Sông Gianh",
+        "explanation": "Sau các cuộc xung đột, hai bên lấy sông Gianh (Quảng Bình) làm ranh giới chia cắt đất nước[cite: 3]."
+      },
+      "rewards": {
+        "exp": 200,
+        "artifact_id": "ARTIFACT_LUY_THAY"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TC_02",
+      "campaign_id": "CAMP_THCS_03",
+      "title": "Công cuộc khai phá đất phương Nam",
+      "map_coordinates": {"x": 350, "y": 650},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Từ năm 1558, Nguyễn Hoàng vào trấn thủ Thuận Hóa, quá trình di dân, khai phá vùng đất phía Nam được đẩy mạnh[cite: 3]. Đến năm 1698, Phủ Gia Định được thành lập[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Các chúa Nguyễn đã lập ra đội Hoàng Sa và Bắc Hải, vừa để khai thác tài nguyên, vừa để kiểm soát, thực thi chủ quyền đối với quần đảo Hoàng Sa và Trường Sa[cite: 3]."
+        },
+        {
+          "type": "simulation_game",
+          "data": {
+            "task": "Đội dân binh biển đảo",
+            "instruction": "Điều khiển thuyền của đội Hoàng Sa thu lượm các hải sản quý (đồi mồi, hải sâm) và cắm cờ xác lập chủ quyền trên các đảo[cite: 3]."
+          }
+        }
+      ],
+      "quiz": {
+        "question": "Tổ chức nào được chúa Nguyễn lập ra để thực thi chủ quyền ở quần đảo Hoàng Sa và Trường Sa?",
+        "options": ["Đội Hoàng Sa và Bắc Hải", "Thủy quân lục chiến", "Tuần phủ Nam Kì", "Đội dân binh Thuận Hóa"],
+        "correct_answer": "Đội Hoàng Sa và Bắc Hải",
+        "explanation": "Đội Hoàng Sa và đội Bắc Hải là hai tổ chức dân binh có chức năng kiểm soát, quản lý biển đảo và xác lập chủ quyền[cite: 3]."
+      },
+      "rewards": {
+        "exp": 250,
+        "card_id": "CARD_NGUYEN_HOANG"
+      },
+      "prerequisite_node_ids": [
+        "NODE_TC_01"
+      ]
+    },
+    {
+      "_id": "NODE_TS_03",
+      "campaign_id": "CAMP_THCS_03",
+      "title": "Phong trào Tây Sơn",
+      "map_coordinates": {"x": 400, "y": 550},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Năm 1771, ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ dựng cờ khởi nghĩa với khẩu hiệu 'lấy của người giàu chia cho người nghèo'[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Nghĩa quân đã lập nên những chiến công hiển hách: Trận Rạch Gầm - Xoài Mút đánh tan 5 vạn quân Xiêm (1785) và trận Ngọc Hồi - Đống Đa đại phá 29 vạn quân Thanh (1789)[cite: 3]."
+        },
+        {
+          "type": "policy_game",
+          "data": {
+            "question": "Tết Kỷ Dậu (1789), bạn là Vua Quang Trung đối mặt với 29 vạn quân Thanh. Bạn sẽ chọn chiến thuật nào?",
+            "options": [
+              "Cố thủ tại Phú Xuân chờ địch rút",
+              "Hành quân thần tốc, đánh bất ngờ vào dịp Tết",
+              "Đàm phán chia cắt lãnh thổ"
+            ],
+            "correct_option": 1,
+            "effect": "Tuyệt vời! Cuộc hành quân thần tốc và tấn công bất ngờ vào đồn Ngọc Hồi - Đống Đa đã quét sạch quân Thanh chỉ trong 5 ngày Tết[cite: 3]."
+          }
+        }
+      ],
+      "quiz": {
+        "question": "Chiến thắng nào của quân Tây Sơn đã đánh tan 5 vạn quân Xiêm xâm lược?",
+        "options": ["Ngọc Hồi - Đống Đa", "Rạch Gầm - Xoài Mút", "Chi Lăng - Xương Giang", "Bạch Đằng"],
+        "correct_answer": "Rạch Gầm - Xoài Mút",
+        "explanation": "Trận Rạch Gầm - Xoài Mút diễn ra ngày 19-1-1785, dùng mưu nhử quân Xiêm vào trận địa mai phục và tiêu diệt gần hết quân địch[cite: 3]."
+      },
+      "rewards": {
+        "exp": 400,
+        "card_id": "CARD_QUANG_TRUNG"
+      },
+      "prerequisite_node_ids": [
+        "NODE_TC_02"
+      ]
+    },
+    {
+      "_id": "NODE_HCM_01",
+      "campaign_id": "CAMP_THCS_04",
+      "title": "Hành trình cứu nước & Thành lập Đảng",
+      "map_coordinates": {"x": 200, "y": 700},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Ngày 5-6-1911, Nguyễn Tất Thành ra đi tìm đường cứu nước từ bến Nhà Rồng[cite: 4]. Tháng 7-1920, Người đọc Sơ thảo Luận cương của V.I. Lênin, tìm ra con đường cách mạng vô sản cho dân tộc Việt Nam[cite: 4]."
+        },
+        {
+          "type": "text",
+          "data": "Đầu năm 1930, tại Hương Cảng (Trung Quốc), Nguyễn Ái Quốc đã chủ trì Hội nghị hợp nhất các tổ chức cộng sản, thành lập Đảng Cộng sản Việt Nam[cite: 4]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Tài liệu mật",
+            "task": "Giải mã văn kiện",
+            "items": [
+              {"id": "doc_1", "clue": "Đường lối chiến lược", "info": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản[cite: 4]."},
+              {"id": "doc_2", "clue": "Báo chí cách mạng", "info": "Báo 'Thanh niên' và tác phẩm 'Đường Kách mệnh' góp phần truyền bá chủ nghĩa Mác - Lênin vào trong nước[cite: 4]."}
+            ]
+          }
+        }
+      ],
+      "quiz": {
+        "question": "Sự kiện nào chấm dứt sự khủng hoảng về đường lối cứu nước và giai cấp lãnh đạo của cách mạng Việt Nam?",
+        "options": ["Khởi nghĩa Yên Bái", "Thành lập Đảng Cộng sản Việt Nam", "Phong trào Xô viết Nghệ - Tĩnh", "Cách mạng tháng Tám"],
+        "correct_answer": "Thành lập Đảng Cộng sản Việt Nam",
+        "explanation": "Đảng Cộng sản Việt Nam ra đời đầu năm 1930 đã chấm dứt sự khủng hoảng về đường lối cứu nước và giai cấp lãnh đạo[cite: 4]."
+      },
+      "rewards": {
+        "exp": 300,
+        "card_id": "CARD_NGUYEN_AI_QUOC"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_CM_02",
+      "campaign_id": "CAMP_THCS_04",
+      "title": "Cách mạng tháng Tám 1945",
+      "map_coordinates": {"x": 300, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Ngày 13-8-1945, khi thời cơ tổng khởi nghĩa đến, Ủy ban Khởi nghĩa toàn quốc ban bố Quân lệnh số 1[cite: 4]. Nhân dân cả nước đồng lòng nổi dậy giành chính quyền[cite: 4]."
+        },
+        {
+          "type": "text",
+          "data": "Ngày 2-9-1945, tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập khai sinh ra nước Việt Nam Dân chủ Cộng hòa[cite: 4]."
+        },
+        {
+          "type": "audio_story",
+          "data": {
+            "audio_url": "/assets/audio/tuyen_ngon_doc_lap.mp3",
+            "caption": "Trích đoạn Tuyên ngôn Độc lập: 'Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mệnh và của cải để giữ vững quyền tự do và độc lập ấy'[cite: 4]."
+          }
+        }
+      ],
+      "quiz": {
+        "question": "Cách mạng tháng Tám năm 1945 có ý nghĩa lịch sử như thế nào?",
+        "options": ["Mở ra kỷ nguyên đất nước độc lập, tự do dưới chế độ dân chủ cộng hòa", "Chỉ lật đổ được ách cai trị của phát xít Nhật", "Giải phóng hoàn toàn miền Nam", "Làm tan rã hệ thống thuộc địa kiểu cũ"],
+        "correct_answer": "Mở ra kỷ nguyên đất nước độc lập, tự do dưới chế độ dân chủ cộng hòa",
+        "explanation": "Cách mạng tháng Tám phá tan xiềng xích nô lệ của Pháp, Nhật và chế độ quân chủ, mở ra kỷ nguyên độc lập, tự do[cite: 4]."
+      },
+      "rewards": {
+        "exp": 350,
+        "artifact_id": "ARTIFACT_TUYEN_NGON"
+      },
+      "prerequisite_node_ids": [
+        "NODE_HCM_01"
+      ]
+    },
+    {
+      "_id": "NODE_DBP_03",
+      "campaign_id": "CAMP_THCS_04",
+      "title": "Chiến dịch Điện Biên Phủ",
+      "map_coordinates": {"x": 150, "y": 200},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Từ cuối năm 1953, Pháp - Mỹ xây dựng Điện Biên Phủ thành tập đoàn cứ điểm kiên cố, được mệnh danh là 'pháo đài bất khả xâm phạm'[cite: 4]."
+        },
+        {
+          "type": "simulation_game",
+          "data": {
+            "task": "Kéo pháo vào trận địa",
+            "instruction": "Bộ Chính trị quyết định đổi phương án tác chiến từ 'đánh nhanh, thắng nhanh' sang 'đánh chắc, tiến chắc'[cite: 4]. Hãy phân bổ dân công và bộ đội để kéo pháo qua đèo cao vực sâu an toàn."
+          }
+        },
+        {
+          "type": "text",
+          "data": "Sau 3 đợt tiến công (từ 13-3 đến 7-5-1954), quân ta tiêu diệt hoàn toàn cứ điểm, buộc Tướng Đờ Ca-xtơ-ri phải đầu hàng[cite: 4]."
+        }
+      ],
+      "quiz": {
+        "question": "Thắng lợi của chiến dịch Điện Biên Phủ có tác động trực tiếp đến sự kiện ngoại giao nào?",
+        "options": ["Hội nghị I-an-ta", "Ký kết Hiệp định Giơ-ne-vơ về lập lại hòa bình ở Đông Dương", "Ký kết Hiệp ước Pa-tơ-nốt", "Hội nghị Pa-ri"],
+        "correct_answer": "Ký kết Hiệp định Giơ-ne-vơ về lập lại hòa bình ở Đông Dương",
+        "explanation": "Chiến thắng Điện Biên Phủ tạo điều kiện quyết định buộc Pháp phải ký Hiệp định Giơ-ne-vơ (1954)[cite: 4]."
+      },
+      "rewards": {
+        "exp": 400,
+        "card_id": "CARD_VO_NGUYEN_GIAP"
+      },
+      "prerequisite_node_ids": [
+        "NODE_CM_02"
+      ]
+    },
+    {
+      "_id": "NODE_DBP_TK_04",
+      "campaign_id": "CAMP_THCS_04",
+      "title": "Điện Biên Phủ trên không & Hiệp định Pa-ri",
+      "map_coordinates": {"x": 300, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Tháng 12-1972, Mỹ mở cuộc tập kích chiến lược đường không bằng siêu pháo đài bay B52 vào Hà Nội, Hải Phòng trong 12 ngày đêm[cite: 4]."
+        },
+        {
+          "type": "text",
+          "data": "Quân dân miền Bắc đã đập tan cuộc tập kích, làm nên chiến thắng 'Điện Biên Phủ trên không', buộc Mỹ phải trở lại bàn đàm phán và ký Hiệp định Pa-ri (27-1-1973) chấm dứt chiến tranh[cite: 4]."
+        },
+        {
+          "type": "interactive_map",
+          "data": {
+            "image_url": "/assets/maps/tran_danh_b52.png",
+            "instruction": "Nhấp vào các tọa độ trận địa tên lửa phòng không để xem mạng lưới bảo vệ vùng trời Thủ đô[cite: 4]."
+          }
+        }
+      ],
+      "quiz": {
+        "question": "Điều khoản quan trọng nhất trong Hiệp định Pa-ri (1973) là gì?",
+        "options": ["Hoa Kỳ cam kết tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam", "Chia cắt đất nước ở vĩ tuyến 17", "Mỹ tăng cường viện trợ quân sự cho chính quyền Sài Gòn", "Pháp rút quân khỏi Đông Dương"],
+        "correct_answer": "Hoa Kỳ cam kết tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam",
+        "explanation": "Hiệp định Pa-ri (1973) buộc Hoa Kỳ và các nước cam kết tôn trọng độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam[cite: 4]."
+      },
+      "rewards": {
+        "exp": 500,
+        "artifact_id": "ARTIFACT_MANH_B52"
+      },
+      "prerequisite_node_ids": [
+        "NODE_DBP_03"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "_id": "CARD_HUNG_VUONG",
+      "name": "Hùng Vương",
+      "rarity": "Epic",
+      "era": "Văn Lang",
+      "stats": {
+        "leadership": 85,
+        "intelligence": 70,
+        "combat": 60
+      },
+      "historical_fact": "Đứng đầu liên minh 15 bộ, tương truyền trải qua 18 đời, cha truyền con nối, mở ra thời kì dựng nước đầu tiên của dân tộc[cite: 3].",
+      "image_url": "/assets/cards/card_hung_vuong.jpg"
+    },
+    {
+      "_id": "CARD_AN_DUONG_VUONG",
+      "name": "An Dương Vương (Thục Phán)",
+      "rarity": "Legendary",
+      "era": "Âu Lạc",
+      "stats": {
+        "leadership": 90,
+        "intelligence": 80,
+        "combat": 85
+      },
+      "historical_fact": "Lãnh đạo nhân dân đánh bại quân Tần, dời đô về Cổ Loa và tổ chức quân đội mạnh, vũ khí tốt[cite: 3].",
+      "image_url": "/assets/cards/card_an_duong_vuong.jpg"
+    },
+    {
+      "_id": "ARTIFACT_NO_CO_LOA",
+      "name": "Lẫy Nỏ Đồng",
+      "type": "Weapon",
+      "rarity": "Common",
+      "era": "Âu Lạc",
+      "description": "Chi tiết quan trọng của nỏ liên châu, bắn được nhiều mũi tên cùng lúc, minh chứng cho kỹ thuật quân sự tiên tiến của Âu Lạc[cite: 3].",
+      "image_url": "/assets/cards/card_no_co_loa.jpg"
+    },
+    {
+      "_id": "ARTIFACT_GOM_LUY_LAU",
+      "name": "Gốm men Luy Lâu",
+      "type": "Artifact",
+      "rarity": "Rare",
+      "model_url": "/models/gom_luy_lau.glb",
+      "historical_fact": "Thành cổ Luy Lâu (Bắc Ninh) từ thời Hán là trị sở của chính quyền đô hộ, đồng thời là một trung tâm kinh tế, văn hoá quan trọng. Nhiều mảnh gốm men và đất nung đã được tìm thấy tại di tích này[cite: 2].",
+      "image_url": "/assets/cards/card_gom_luy_lau.jpg"
+    },
+    {
+      "_id": "CARD_HAI_BA_TRUNG",
+      "name": "Hai Bà Trưng",
+      "rarity": "Legendary",
+      "era": "Bắc thuộc",
+      "stats": {"leadership": 95, "intelligence": 75, "combat": 90},
+      "historical_fact": "Hai bà Trưng Trắc và Trưng Nhị đã phất cờ tại Hát Môn, đánh đuổi thái thú Tô Định[cite: 2].",
+      "image_url": "/assets/cards/card_hai_ba_trung.jpg"
+    },
+    {
+      "_id": "CARD_NGO_QUYEN",
+      "name": "Ngô Quyền",
+      "rarity": "Legendary",
+      "era": "Bắc thuộc",
+      "stats": {"leadership": 98, "intelligence": 95, "combat": 92},
+      "historical_fact": "Người anh hùng dân tộc với trận Bạch Đằng lịch sử, kết thúc nghìn năm Bắc thuộc[cite: 2].",
+      "image_url": "/assets/cards/card_ngo_quyen.jpg"
+    },
+    {
+      "_id": "CARD_BA_TRIEU",
+      "name": "Bà Triệu (Triệu Thị Trinh)",
+      "rarity": "Legendary",
+      "era": "Bắc thuộc",
+      "stats": {
+        "leadership": 92,
+        "intelligence": 75,
+        "combat": 95
+      },
+      "historical_fact": "Năm 248, Bà Triệu cưỡi voi trắng lãnh đạo khởi nghĩa tại Cửu Chân, làm chấn động toàn thể Giao Châu với câu nói: 'Tôi muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ... chứ không chịu khom lưng làm tì thiếp cho người'[cite: 2].",
+      "image_url": "/assets/cards/card_ba_trieu.jpg"
+    },
+    {
+      "_id": "CARD_LY_BI",
+      "name": "Lý Bí (Lý Nam Đế)",
+      "rarity": "Epic",
+      "era": "Bắc thuộc",
+      "stats": {
+        "leadership": 88,
+        "intelligence": 85,
+        "combat": 80
+      },
+      "historical_fact": "Năm 544, Lý Bí lật đổ chính quyền đô hộ nhà Lương, xưng là Lý Nam Đế, lập ra nước Vạn Xuân và dựng chùa Khai Quốc[cite: 2].",
+      "image_url": "/assets/cards/card_ly_bi.jpg"
+    },
+    {
+      "_id": "CARD_KHUC_THUA_DU",
+      "name": "Khúc Thừa Dụ",
+      "rarity": "Epic",
+      "era": "Bắc thuộc",
+      "stats": {
+        "leadership": 85,
+        "intelligence": 90,
+        "combat": 70
+      },
+      "historical_fact": "Năm 905, nhân lúc nhà Đường suy yếu, hào trưởng Khúc Thừa Dụ đã nổi dậy chiếm thành Đại La, tự xưng Tiết độ sứ, đặt nền móng cho nền tự chủ của người Việt[cite: 2].",
+      "image_url": "/assets/cards/card_khuc_thua_du.jpg"
+    },
+    {
+      "_id": "ARTIFACT_TRONG_DONG",
+      "name": "Trống Đồng Đông Sơn",
+      "type": "Artifact",
+      "rarity": "Legendary",
+      "model_url": "/models/trong_dong_dong_son.glb",
+      "historical_fact": "Đỉnh cao về kỹ thuật và thẩm mỹ chế tác đồ đồng của người Việt cổ thời kỳ Văn hóa Đông Sơn, xuất hiện vào khoảng năm 700 TCN[cite: 2].",
+      "image_url": "/assets/cards/card_trong_dong.jpg"
+    },
+    {
+      "_id": "ARTIFACT_COC_BACH_DANG",
+      "name": "Cọc Gỗ Bạch Đằng",
+      "type": "Artifact",
+      "rarity": "Epic",
+      "model_url": "/models/coc_go_bach_dang.glb",
+      "historical_fact": "Vũ khí bí mật được Ngô Quyền sử dụng trong trận thủy chiến năm 938. Cọc được vạt nhọn, bịt sắt và cắm ngầm dưới lòng sông để tiêu diệt chiến thuyền Nam Hán[cite: 2].",
+      "image_url": "/assets/cards/card_coc_bach_dang.jpg"
+    },
+    {
+      "_id": "ARTIFACT_THAP_DAO_THINH",
+      "name": "Thạp đồng Đào Thịnh",
+      "type": "Artifact",
+      "rarity": "Rare",
+      "model_url": "/models/thap_dong.glb",
+      "historical_fact": "Một hiện vật tiêu biểu của nghề luyện kim đồng thau thời Văn Lang - Âu Lạc, thường được dùng trong các nghi lễ hoặc sinh hoạt[cite: 2].",
+      "image_url": "/assets/cards/card_thap_dao_thinh.jpg"
+    },
+    {
+      "_id": "CARD_LY_THAI_TO",
+      "name": "Lý Thái Tổ",
+      "rarity": "Legendary",
+      "era": "Thời Lý",
+      "stats": {
+        "leadership": 95,
+        "intelligence": 95,
+        "combat": 70
+      },
+      "historical_fact": "Vị vua sáng lập vương triều Lý, người có tầm nhìn chiến lược vĩ đại khi dời đô về Thăng Long năm 1010.",
+      "image_url": "/assets/cards/card_ly_thai_to.jpg"
+    },
+    {
+      "_id": "CARD_LY_THUONG_KIET",
+      "name": "Lý Thường Kiệt",
+      "rarity": "Legendary",
+      "era": "Thời Lý",
+      "stats": {
+        "leadership": 95,
+        "intelligence": 99,
+        "combat": 90
+      },
+      "historical_fact": "Vị tướng tài ba với kế sách 'Tiến công trước để tự vệ' và tác giả của bài thơ thần 'Nam quốc sơn hà' trên phòng tuyến Như Nguyệt.",
+      "image_url": "/assets/cards/card_ly_thuong_kiet.jpg"
+    },
+    {
+      "_id": "CARD_TRAN_HUNG_DAO",
+      "name": "Trần Hưng Đạo",
+      "rarity": "Legendary",
+      "era": "Thời Trần",
+      "stats": {
+        "leadership": 100,
+        "intelligence": 98,
+        "combat": 95
+      },
+      "historical_fact": "Tổng chỉ huy ba lần kháng chiến chống quân Mông - Nguyên, tác giả của 'Hịch tướng sĩ' khơi dậy hào khí Đông A.",
+      "image_url": "/assets/cards/card_tran_hung_dao.jpg"
+    },
+    {
+      "_id": "CARD_TRAN_NHAN_TONG",
+      "name": "Trần Nhân Tông",
+      "rarity": "Epic",
+      "era": "Thời Trần",
+      "stats": {
+        "leadership": 92,
+        "intelligence": 98,
+        "combat": 70
+      },
+      "historical_fact": "Vị vua anh minh lãnh đạo nhân dân trong cuộc kháng chiến chống Nguyên lần thứ hai và ba, là người sáng lập Thiền phái Trúc Lâm Yên Tử[cite: 4].",
+      "image_url": "/assets/cards/card_tran_nhan_tong.jpg"
+    },
+    {
+      "_id": "CARD_HO_QUY_LY",
+      "name": "Hồ Quý Ly",
+      "rarity": "Epic",
+      "era": "Thời Hồ",
+      "stats": {
+        "leadership": 85,
+        "intelligence": 95,
+        "combat": 80
+      },
+      "historical_fact": "Nhà cải cách táo bạo, thực hiện nhiều chính sách cải cách kinh tế, chính trị, quân sự nhưng không đủ sức ngăn chặn quân Minh xâm lược[cite: 4].",
+      "image_url": "/assets/cards/card_ho_quy_ly.jpg"
+    },
+    {
+      "_id": "ARTIFACT_HINH_THU",
+      "name": "Bộ Hình thư",
+      "type": "Artifact",
+      "rarity": "Rare",
+      "era": "Thời Lý",
+      "description": "Bộ luật thành văn đầu tiên của nước ta, ban hành năm 1042 dưới thời vua Lý Thái Tông[cite: 4].",
+      "image_url": "/assets/cards/card_hinh_thu.jpg"
+    },
+    {
+      "_id": "ARTIFACT_COC_BACH_DANG_1288",
+      "name": "Cọc gỗ Bạch Đằng",
+      "type": "Weapon",
+      "rarity": "Epic",
+      "era": "Thời Trần",
+      "description": "Biểu tượng của nghệ thuật quân sự tài tình thời Trần, giúp đại bại quân Nguyên trên sông Bạch Đằng năm 1288[cite: 4].",
+      "image_url": "/assets/cards/card_coc_bach_dang_1288.jpg"
+    },
+    {
+      "_id": "ARTIFACT_SUNG_THAN_CO",
+      "name": "Súng thần cơ",
+      "type": "Weapon",
+      "rarity": "Rare",
+      "era": "Thời Hồ",
+      "description": "Vũ khí hiện đại thời bấy giờ do Hồ Nguyên Trừng chế tạo, minh chứng cho trình độ kỹ thuật quân sự của nhà Hồ[cite: 4].",
+      "image_url": "/assets/cards/card_sung_than_co.jpg"
+    },
+    {
+      "_id": "CARD_NGUYEN_HOANG",
+      "name": "Chúa Nguyễn Hoàng",
+      "rarity": "Epic",
+      "era": "Thời Trịnh - Nguyễn",
+      "stats": {
+        "leadership": 92,
+        "intelligence": 90,
+        "combat": 75
+      },
+      "historical_fact": "Vào trấn thủ Thuận Hóa năm 1558, là người đặt nền móng cho công cuộc mở mang bờ cõi về phương Nam[cite: 3].",
+      "image_url": "/assets/cards/card_nguyen_hoang.jpg"
+    },
+    {
+      "_id": "CARD_QUANG_TRUNG",
+      "name": "Quang Trung (Nguyễn Huệ)",
+      "rarity": "Legendary",
+      "era": "Tây Sơn",
+      "stats": {
+        "leadership": 98,
+        "intelligence": 95,
+        "combat": 100
+      },
+      "historical_fact": "Vị anh hùng áo vải bách chiến bách thắng, người chỉ huy đánh tan quân Xiêm và đại phá quân Thanh bằng nghệ thuật hành quân thần tốc[cite: 3].",
+      "image_url": "/assets/cards/card_quang_trung.jpg"
+    },
+    {
+      "_id": "ARTIFACT_LUY_THAY",
+      "name": "Lũy Thầy",
+      "type": "Artifact",
+      "rarity": "Rare",
+      "era": "Thời Trịnh - Nguyễn",
+      "description": "Thành lũy kiên cố ở Quảng Bình do Đào Duy Từ chỉ huy xây dựng, là hàng rào phòng thủ vững chắc của chúa Nguyễn chống lại chúa Trịnh[cite: 3].",
+      "image_url": "/assets/cards/card_luy_thay.jpg"
+    },
+    {
+      "_id": "ARTIFACT_BAN_DO_DAI_NAM",
+      "name": "Đại Nam nhất thống toàn đồ",
+      "type": "Artifact",
+      "rarity": "Epic",
+      "era": "Thời Nguyễn",
+      "description": "Bản đồ được vẽ vào khoảng năm 1838 dưới thời nhà Nguyễn, thể hiện rõ quần đảo Hoàng Sa và Vạn lý Trường Sa thuộc lãnh thổ Việt Nam[cite: 3].",
+      "image_url": "/assets/cards/card_ban_do_dai_nam.jpg"
+    },
+    {
+      "_id": "CARD_NGUYEN_AI_QUOC",
+      "name": "Nguyễn Ái Quốc (Hồ Chí Minh)",
+      "rarity": "Legendary",
+      "era": "Kỷ nguyên Hồ Chí Minh",
+      "stats": {
+        "leadership": 100,
+        "intelligence": 100,
+        "combat": 90
+      },
+      "historical_fact": "Lãnh tụ thiên tài của cách mạng Việt Nam, người sáng lập Đảng Cộng sản Việt Nam và khai sinh ra nước Việt Nam Dân chủ Cộng hòa[cite: 4].",
+      "image_url": "/assets/cards/card_nguyen_ai_quoc.jpg"
+    },
+    {
+      "_id": "CARD_VO_NGUYEN_GIAP",
+      "name": "Đại tướng Võ Nguyên Giáp",
+      "rarity": "Legendary",
+      "era": "Kỷ nguyên Hồ Chí Minh",
+      "stats": {
+        "leadership": 95,
+        "intelligence": 98,
+        "combat": 100
+      },
+      "historical_fact": "Bí thư Đảng ủy kiêm Tư lệnh Mặt trận Điện Biên Phủ, người đã quyết định chuyển phương châm tác chiến sang 'đánh chắc, tiến chắc', dẫn đến chiến thắng lừng lẫy năm châu[cite: 4].",
+      "image_url": "/assets/cards/card_vo_nguyen_giap.jpg"
+    },
+    {
+      "_id": "ARTIFACT_TUYEN_NGON",
+      "name": "Tuyên ngôn Độc lập",
+      "type": "Artifact",
+      "rarity": "Legendary",
+      "era": "Cách mạng tháng Tám",
+      "description": "Bản Tuyên ngôn do Chủ tịch Hồ Chí Minh soạn thảo và đọc tại Quảng trường Ba Đình ngày 2/9/1945, khẳng định quyền tự do, độc lập của dân tộc Việt Nam trước toàn thế giới[cite: 4].",
+      "image_url": "/assets/cards/card_tuyen_ngon.jpg"
+    },
+    {
+      "_id": "ARTIFACT_MANH_B52",
+      "name": "Xác máy bay B52",
+      "type": "Artifact",
+      "rarity": "Epic",
+      "era": "Kháng chiến chống Mỹ",
+      "description": "Minh chứng cho sức mạnh phòng không nhân dân và ý chí kiên cường của quân dân miền Bắc trong trận chiến 'Điện Biên Phủ trên không' cuối năm 1972[cite: 4].",
+      "image_url": "/assets/cards/card_manh_b52.jpg"
+    }
+  ],
+  "historical_sources": [
+    {
+      "_id": "SRC_THCS_01",
+      "title": "Lời thề cứu nước của Bà Triệu",
+      "author": "Triệu Thị Trinh",
+      "context": "Câu nói nổi tiếng của Bà Triệu (Triệu Thị Trinh) trước khi dấy binh khởi nghĩa chống lại ách đô hộ của nhà Ngô năm 248 tại Cửu Chân[cite: 11].",
+      "excerpt": "Tôi muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ... chứ không chịu khom lưng làm tì thiếp cho người[cite: 11].",
+      "keywords": ["cưỡi cơn gió mạnh", "đạp luồng sóng dữ", "không chịu khom lưng"]
+    },
+    {
+      "_id": "SRC_THCS_02",
+      "title": "Khẩu hiệu của phong trào Tây Sơn",
+      "author": "Nghĩa quân Tây Sơn",
+      "context": "Khẩu hiệu đấu tranh cốt lõi khi ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ dựng cờ khởi nghĩa năm 1771[cite: 11].",
+      "excerpt": "Lấy của người giàu chia cho người nghèo[cite: 11].",
+      "keywords": ["người giàu", "chia cho người nghèo"]
+    },
+    {
+      "_id": "SRC_THCS_03",
+      "title": "Đường lối chiến lược giải phóng dân tộc",
+      "author": "Nguyễn Ái Quốc",
+      "context": "Trích Cương lĩnh chính trị đầu tiên do Nguyễn Ái Quốc soạn thảo tại Hội nghị thành lập Đảng Cộng sản Việt Nam đầu năm 1930[cite: 11].",
+      "excerpt": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản[cite: 11].",
+      "keywords": ["tư sản dân quyền cách mạng", "thổ địa cách mạng", "xã hội cộng sản"]
+    },
+    {
+      "_id": "SRC_THCS_04",
+      "title": "Lời thề Độc lập",
+      "author": "Hồ Chí Minh",
+      "context": "Trích đoạn cuối trong bản Tuyên ngôn Độc lập, đọc tại Quảng trường Ba Đình ngày 2-9-1945[cite: 11].",
+      "excerpt": "Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mệnh và của cải để giữ vững quyền tự do và độc lập ấy[cite: 11].",
+      "keywords": ["tinh thần và lực lượng", "tính mệnh và của cải", "giữ vững quyền tự do và độc lập"]
+    }
+  ],
+  "exam_questions": [
+    {
+        "_id": "Q_THCS_001",
+        "type": "multiple_choice",
+        "source_id": null,
+        "topic_id": "CAMP_THCS_01",
+        "difficulty": "Nhận biết",
+        "question": "Ai là người đứng đầu các bộ trong bộ máy nhà nước Văn Lang?",
+        "options": [
+        "Hùng Vương",
+        "Lạc tướng",
+        "Lạc hầu",
+        "Bồ chính"
+        ],
+        "correct_answer": "Lạc tướng",
+        "explanation": "Nước Văn Lang chia làm 15 bộ do Lạc tướng đứng đầu[cite: 11]."
+    },
+    {
+        "_id": "Q_THCS_002",
+        "type": "multiple_choice",
+        "source_id": null,
+        "topic_id": "CAMP_THCS_01",
+        "difficulty": "Thông hiểu",
+        "question": "Điểm khác biệt về kinh đô giữa nhà nước Văn Lang và Âu Lạc là gì?",
+        "options": [
+        "Chuyển từ miền núi xuống đồng bằng",
+        "Chuyển từ đồng bằng lên miền núi",
+        "Vẫn giữ nguyên ở Phong Châu",
+        "Chuyển ra sát biển"
+        ],
+        "correct_answer": "Chuyển từ miền núi xuống đồng bằng",
+        "explanation": "Kinh đô Âu Lạc chuyển từ vùng trung du Phong Châu xuống vùng đồng bằng Cổ Loa[cite: 11]."
+    },
+    {
+        "_id": "Q_THCS_003",
+        "type": "multiple_choice",
+        "source_id": null,
+        "topic_id": "CAMP_THCS_01",
+        "difficulty": "Nhận biết",
+        "question": "Về mặt kinh tế, chính quyền đô hộ phương Bắc đã nắm độc quyền những mặt hàng nào để bóc lột nhân dân ta?",
+        "options": [
+        "Sắt và muối",
+        "Lúa gạo và tơ lụa",
+        "Vàng và bạc",
+        "Vũ khí và ngựa"
+        ],
+        "correct_answer": "Sắt và muối",
+        "explanation": "Chính quyền đô hộ nắm độc quyền về sắt và muối, đồng thời áp đặt chính sách tô thuế nặng nề và bắt nhân dân cống nạp sản vật quý[cite: 11]."
+    },
+    {
+        "_id": "Q_THCS_004",
+        "type": "multiple_choice",
+        "source_id": null,
+        "topic_id": "CAMP_THCS_01",
+        "difficulty": "Thông hiểu",
+        "question": "Cuộc khởi nghĩa nào là cuộc đấu tranh giành độc lập thắng lợi đầu tiên của nhân dân ta thời Bắc thuộc?",
+        "options": [
+        "Khởi nghĩa Hai Bà Trưng",
+        "Khởi nghĩa Bà Triệu",
+        "Khởi nghĩa Lý Bí",
+        "Khởi nghĩa Mai Thúc Loan"
+        ],
+        "correct_answer": "Khởi nghĩa Hai Bà Trưng",
+        "explanation": "Khởi nghĩa Hai Bà Trưng năm 40 là cuộc khởi nghĩa thắng lợi đầu tiên, giành lại quyền tự chủ trong 3 năm[cite: 11]."
+    },
+    {
+        "_id": "Q_THCS_005",
+        "type": "multiple_choice",
+        "source_id": null,
+        "topic_id": "CAMP_THCS_01",
+        "difficulty": "Vận dụng",
+        "question": "Chiến thắng Bạch Đằng năm 938 có ý nghĩa lịch sử như thế nào?",
+        "options": [
+        "Kết thúc ách đô hộ của phương Bắc, mở ra kỷ nguyên độc lập",
+        "Đánh bại âm mưu xâm lược của quân Tần",
+        "Khẳng định sự tồn tại của nước Vạn Xuân",
+        "Buộc nhà Đường phải rút quân về nước"
+        ],
+        "correct_answer": "Kết thúc ách đô hộ của phương Bắc, mở ra kỷ nguyên độc lập",
+        "explanation": "Chiến thắng Bạch Đằng năm 938 đã chấm dứt hoàn toàn ách đô hộ của phong kiến phương Bắc, mở ra kỷ nguyên độc lập, tự chủ lâu dài[cite: 11]."
+    },
+    {
+        "_id": "Q_THCS_006",
+        "type": "multiple_choice",
+        "source_id": null,
+        "topic_id": "CAMP_THCS_02",
+        "difficulty": "Thông hiểu",
+        "question": "Chính sách 'Ngụ binh ư nông' thời Lý có ý nghĩa gì?",
+        "options": [
+        "Vừa sản xuất vừa sẵn sàng chiến đấu",
+        "Chỉ tập trung vào quân sự",
+        "Chỉ tập trung vào nông nghiệp",
+        "Gửi binh lính đi làm quan"
+        ],
+        "correct_answer": "Vừa sản xuất vừa sẵn sàng chiến đấu",
+        "explanation": "Chính sách này giúp tăng cường sức mạnh quân sự mà vẫn đảm bảo sản xuất nông nghiệp, đảm bảo tiềm lực lâu dài cho đất nước[cite: 11]."
+    },
+    {
+        "_id": "Q_THCS_007",
+        "type": "multiple_choice",
+        "source_id": "SRC_THCS_01",
+        "topic_id": "CAMP_THCS_01",
+        "difficulty": "Vận dụng",
+        "question": "Câu nói 'Tôi muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ...' của Bà Triệu phản ánh tinh thần gì của nhân dân ta thời Bắc thuộc?",
+        "options": [
+        "Tinh thần yêu nước, khát vọng độc lập tự do mãnh liệt",
+        "Mong muốn hòa hoãn để bảo vệ tính mạng",
+        "Khát vọng mở rộng lãnh thổ ra biển lớn",
+        "Sự phục tùng chính quyền đô hộ"
+        ],
+        "correct_answer": "Tinh thần yêu nước, khát vọng độc lập tự do mãnh liệt",
+        "explanation": "Câu nói thể hiện khí phách kiên cường, thà hy sinh chứ quyết không chịu làm nô lệ của dân tộc Việt Nam[cite: 11]."
+    },
+    {
+        "_id": "Q_THCS_008",
+        "type": "multiple_choice",
+        "source_id": null,
+        "topic_id": "CAMP_THCS_02",
+        "difficulty": "Thông hiểu",
+        "question": "Vì sao Lý Thường Kiệt chọn sông Như Nguyệt làm nơi xây dựng phòng tuyến chống Tống?",
+        "options": [
+        "Đây là con đường bộ duy nhất quân Tống có thể vào Thăng Long",
+        "Địa hình bằng phẳng dễ di chuyển",
+        "Gần biển dễ rút lui",
+        "Nhiều lương thực"
+        ],
+        "correct_answer": "Đây là con đường bộ duy nhất quân Tống có thể vào Thăng Long",
+        "explanation": "Phòng tuyến sông Như Nguyệt được xây dựng kiên cố để chặn con đường bộ duy nhất quân Tống có thể vào Thăng Long[cite: 11]."
+    },
+    {
+        "_id": "Q_THCS_009",
+        "type": "multiple_choice",
+        "source_id": null,
+        "topic_id": "CAMP_THCS_02",
+        "difficulty": "Nhận biết",
+        "question": "Chính sách 'Hạn điền' của Hồ Quý Ly nhằm mục đích gì?",
+        "options": [
+        "Hạn chế sở hữu ruộng đất tư",
+        "Tăng thuế nông nghiệp",
+        "Khuyến khích khai hoang",
+        "Mở rộng đất công"
+        ],
+        "correct_answer": "Hạn chế sở hữu ruộng đất tư",
+        "explanation": "Chính sách hạn điền quy định mức sở hữu ruộng đất tư tối đa, nhằm hạn chế quyền lực của tầng lớp quý tộc, địa chủ[cite: 11]."
+    },
+    {
+        "_id": "Q_THCS_010",
+        "type": "multiple_choice",
+        "source_id": null,
+        "topic_id": "CAMP_THCS_03",
+        "difficulty": "Nhận biết",
+        "question": "Con sông nào được lấy làm ranh giới chia cắt đất nước thành Đàng Trong và Đàng Ngoài vào thế kỷ XVII?",
+        "options": [
+        "Sông Gianh",
+        "Sông Hồng",
+        "Sông Bến Hải",
+        "Sông Mã"
+        ],
+        "correct_answer": "Sông Gianh",
+        "explanation": "Sau các cuộc xung đột, hai thế lực Trịnh - Nguyễn lấy sông Gianh (Quảng Bình) làm ranh giới chia cắt đất nước[cite: 11]."
+    },
+    {
+        "_id": "Q_THCS_011",
+        "type": "multiple_choice",
+        "source_id": null,
+        "topic_id": "CAMP_THCS_03",
+        "difficulty": "Nhận biết",
+        "question": "Chiến thắng nào của quân Tây Sơn đã đánh tan 5 vạn quân Xiêm xâm lược?",
+        "options": [
+        "Rạch Gầm - Xoài Mút",
+        "Ngọc Hồi - Đống Đa",
+        "Chi Lăng - Xương Giang",
+        "Bạch Đằng"
+        ],
+        "correct_answer": "Rạch Gầm - Xoài Mút",
+        "explanation": "Trận Rạch Gầm - Xoài Mút diễn ra ngày 19-1-1785, dùng mưu nhử quân Xiêm vào trận địa mai phục và tiêu diệt gần hết quân địch[cite: 11]."
+    },
+    {
+        "_id": "Q_THCS_012",
+        "type": "multiple_choice",
+        "source_id": null,
+        "topic_id": "CAMP_THCS_04",
+        "difficulty": "Thông hiểu",
+        "question": "Sự kiện nào chấm dứt sự khủng hoảng về đường lối cứu nước và giai cấp lãnh đạo của cách mạng Việt Nam?",
+        "options": [
+        "Thành lập Đảng Cộng sản Việt Nam",
+        "Khởi nghĩa Yên Bái",
+        "Phong trào Xô viết Nghệ - Tĩnh",
+        "Cách mạng tháng Tám"
+        ],
+        "correct_answer": "Thành lập Đảng Cộng sản Việt Nam",
+        "explanation": "Đảng Cộng sản Việt Nam ra đời đầu năm 1930 đã chấm dứt sự khủng hoảng về đường lối cứu nước và giai cấp lãnh đạo[cite: 11]."
+    },
+    {
+        "_id": "Q_THCS_013",
+        "type": "multiple_choice",
+        "source_id": null,
+        "topic_id": "CAMP_THCS_04",
+        "difficulty": "Vận dụng",
+        "question": "Thắng lợi của chiến dịch Điện Biên Phủ (1954) có tác động trực tiếp đến sự kiện ngoại giao nào?",
+        "options": [
+        "Ký kết Hiệp định Giơ-ne-vơ về lập lại hòa bình ở Đông Dương",
+        "Hội nghị I-an-ta",
+        "Ký kết Hiệp ước Pa-tơ-nốt",
+        "Hội nghị Pa-ri"
+        ],
+        "correct_answer": "Ký kết Hiệp định Giơ-ne-vơ về lập lại hòa bình ở Đông Dương",
+        "explanation": "Chiến thắng Điện Biên Phủ tạo điều kiện quyết định buộc Pháp phải ký Hiệp định Giơ-ne-vơ (1954)[cite: 11]."
+    },
+    {
+        "_id": "Q_THCS_014",
+        "type": "multiple_choice",
+        "source_id": null,
+        "topic_id": "CAMP_THCS_04",
+        "difficulty": "Nhận biết",
+        "question": "Điều khoản quan trọng nhất trong Hiệp định Pa-ri (1973) là gì?",
+        "options": [
+        "Hoa Kỳ cam kết tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam",
+        "Chia cắt đất nước ở vĩ tuyến 17",
+        "Mỹ tăng cường viện trợ quân sự cho chính quyền Sài Gòn",
+        "Pháp rút quân khỏi Đông Dương"
+        ],
+        "correct_answer": "Hoa Kỳ cam kết tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam",
+        "explanation": "Hiệp định Pa-ri (1973) buộc Hoa Kỳ và các nước cam kết tôn trọng độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam[cite: 11]."
+    }
+  ]
+}

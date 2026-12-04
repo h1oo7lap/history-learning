@@ -73,6 +73,8 @@ enum ExpType {
   QUIZ_COMPLETION
   QUIZ_PASS
   MISSION_COMPLETION
+  NODE_COMPLETION
+  CAMPAIGN_COMPLETION
   OTHER
 }
 
@@ -110,6 +112,12 @@ enum CardUnlockType {
 // ----------------------------------------------------------------------------
 
 model User {
+  videoProgress VideoProgress[]
+  videoFavorites VideoFavorite[]
+
+  campaignEnrollments CampaignEnrollment[]
+  lessonRevisionCompletions LessonRevisionCompletion[]
+  rewardGrants RewardGrant[]
   id           String     @id @default(cuid())
   email        String     @unique // always stored lowercase
   passwordHash String
@@ -140,6 +148,7 @@ model User {
 }
 
 model PasswordResetToken {
+
   id        String    @id @default(cuid())
   userId    String
   tokenHash String    @unique // SHA-256 of the random token sent by email
@@ -158,6 +167,7 @@ model PasswordResetToken {
 // ----------------------------------------------------------------------------
 
 model EducationLevel {
+
   id           String       @id @default(cuid())
   name         String
   code         String       @unique // PRIMARY | SECONDARY | HIGH_SCHOOL
@@ -173,6 +183,9 @@ model EducationLevel {
 }
 
 model Grade {
+  videos HistoricalVideo[]
+
+  campaigns Campaign[]
   id               String       @id @default(cuid())
   educationLevelId String
   name             String // "Lớp 7"
@@ -191,6 +204,8 @@ model Grade {
 }
 
 model Topic {
+  videos HistoricalVideo[]
+
   id           String       @id @default(cuid())
   name         String
   slug         String       @unique
@@ -202,11 +217,14 @@ model Topic {
   updatedAt    DateTime     @updatedAt
 
   lessons LessonTopic[]
+  revisionTopics LessonRevisionTopic[]
 
   @@map("topics")
 }
 
 model HistoricalPeriod {
+  videos HistoricalVideo[]
+
   id           String       @id @default(cuid())
   name         String
   slug         String       @unique
@@ -219,12 +237,15 @@ model HistoricalPeriod {
   updatedAt    DateTime     @updatedAt
 
   lessons LessonPeriod[]
+  revisionPeriods LessonRevisionPeriod[]
   cards   HistoryCard[]
 
   @@map("historical_periods")
 }
 
 model HistoricalCharacter {
+  videoLinks VideoCharacterLink[]
+
   id               String       @id @default(cuid())
   name             String
   slug             String       @unique
@@ -238,12 +259,15 @@ model HistoricalCharacter {
   updatedAt        DateTime     @updatedAt
 
   lessons        LessonCharacter[]
+  revisionCharacters LessonRevisionCharacter[]
   userCharacters UserCharacter[]
 
   @@map("historical_characters")
 }
 
 model HistoricalEvent {
+  videoLinks VideoEventLink[]
+
   id          String       @id @default(cuid())
   name        String
   slug        String       @unique
@@ -256,6 +280,7 @@ model HistoricalEvent {
   updatedAt   DateTime     @updatedAt
 
   lessons    LessonEvent[]
+  revisionEvents LessonRevisionEvent[]
   userEvents UserEvent[]
 
   @@map("historical_events")
@@ -266,6 +291,9 @@ model HistoricalEvent {
 // ----------------------------------------------------------------------------
 
 model Lesson {
+  videoLinks VideoLessonLink[]
+
+  revisions LessonRevision[]
   id            String        @id @default(cuid())
   title         String
   slug          String        @unique
@@ -291,7 +319,10 @@ model Lesson {
   progress      LessonProgress[]
   quiz          Quiz?
   chunks        LessonChunk[]
+  currentRevisionId String?
+  currentRevision LessonRevision? @relation("CurrentLessonRevision", fields: [currentRevisionId, id], references: [id, lessonId], onDelete: Restrict)
 
+  @@unique([currentRevisionId, id])
   @@index([gradeId])
   @@index([status, displayOrder])
   @@index([isFeatured])
@@ -299,6 +330,7 @@ model Lesson {
 }
 
 model LessonTopic {
+
   lessonId String
   topicId  String
 
@@ -311,6 +343,7 @@ model LessonTopic {
 }
 
 model LessonPeriod {
+
   lessonId String
   periodId String
 
@@ -323,6 +356,7 @@ model LessonPeriod {
 }
 
 model LessonCharacter {
+
   lessonId    String
   characterId String
   role        String?
@@ -336,6 +370,7 @@ model LessonCharacter {
 }
 
 model LessonEvent {
+
   lessonId String
   eventId  String
 
@@ -348,6 +383,7 @@ model LessonEvent {
 }
 
 model LessonMedia {
+
   id           String    @id @default(cuid())
   lessonId     String
   type         MediaType
@@ -364,6 +400,7 @@ model LessonMedia {
 }
 
 model LessonChunk {
+
   id             String                      @id @default(cuid())
   lessonId       String
   chunkIndex     Int
@@ -386,6 +423,7 @@ model LessonChunk {
 // ----------------------------------------------------------------------------
 
 model LessonProgress {
+
   id          String         @id @default(cuid())
   userId      String
   lessonId    String
@@ -409,6 +447,8 @@ model LessonProgress {
 // ----------------------------------------------------------------------------
 
 model Quiz {
+
+  revisions QuizRevision[]
   id          String        @id @default(cuid())
   lessonId    String        @unique // max one quiz per lesson in MVP
   title       String
@@ -422,11 +462,15 @@ model Quiz {
   lesson    Lesson        @relation(fields: [lessonId], references: [id], onDelete: Restrict)
   questions Question[]
   attempts  QuizAttempt[]
+  currentRevisionId String?
+  currentRevision QuizRevision? @relation("CurrentQuizRevision", fields: [currentRevisionId, id], references: [id, quizId], onDelete: Restrict)
 
+  @@unique([currentRevisionId, id])
   @@map("quizzes")
 }
 
 model Question {
+
   id           String       @id @default(cuid())
   quizId       String
   content      String
@@ -446,6 +490,7 @@ model Question {
 }
 
 model Answer {
+
   id           String  @id @default(cuid())
   questionId   String
   content      String
@@ -460,6 +505,11 @@ model Answer {
 }
 
 model QuizAttempt {
+
+  quizRevisionId String?
+  quizRevision QuizRevision? @relation(fields: [quizRevisionId, quizId], references: [id, quizId], onDelete: Restrict)
+  revisionAnswers RevisionAttemptAnswer[]
+  activityProgress NodeActivityProgress[]
   id               String    @id @default(cuid())
   userId           String
   quizId           String
@@ -475,12 +525,16 @@ model QuizAttempt {
   quiz    Quiz                @relation(fields: [quizId], references: [id], onDelete: Restrict)
   answers QuizAttemptAnswer[]
 
+  @@unique([id, quizRevisionId])
+  @@unique([id, userId])
+  @@index([userId, quizRevisionId])
   @@index([userId, quizId])
   @@index([quizId])
   @@map("quiz_attempts")
 }
 
 model QuizAttemptAnswer {
+
   id         String  @id @default(cuid())
   attemptId  String
   questionId String
@@ -501,6 +555,7 @@ model QuizAttemptAnswer {
 // ----------------------------------------------------------------------------
 
 model Level {
+
   id           String @id @default(cuid())
   name         String
   requiredExp  Int    @unique // Level 1 must be 0
@@ -510,6 +565,7 @@ model Level {
 }
 
 model ExpTransaction {
+
   id          String   @id @default(cuid())
   userId      String
   amount      Int
@@ -519,6 +575,7 @@ model ExpTransaction {
   createdAt   DateTime @default(now())
 
   user User @relation(fields: [userId], references: [id], onDelete: Restrict)
+  rewardGrant RewardGrant? @relation("RewardGrantExpTransaction")
 
   // Idempotency: the same reward can never be granted twice
   @@unique([userId, type, referenceId])
@@ -527,6 +584,7 @@ model ExpTransaction {
 }
 
 model Mission {
+
   id           String       @id @default(cuid())
   title        String
   description  String?
@@ -546,6 +604,7 @@ model Mission {
 }
 
 model UserMission {
+
   id          String    @id @default(cuid())
   userId      String
   missionId   String
@@ -567,6 +626,8 @@ model UserMission {
 // ----------------------------------------------------------------------------
 
 model HistoryCard {
+
+  rewardPolicies RewardPolicy[]
   id               String         @id @default(cuid())
   name             String
   slug             String         @unique
@@ -585,6 +646,7 @@ model HistoryCard {
   period         HistoricalPeriod? @relation(fields: [periodId], references: [id], onDelete: Restrict)
   userCards      UserCard[]
   rewardedByMission Mission[]      @relation("MissionRewardCard")
+  rewardGrants RewardGrant[] @relation("GrantedRewardCard")
 
   @@index([type])
   @@index([rarity])
@@ -593,6 +655,7 @@ model HistoryCard {
 }
 
 model UserCard {
+
   id         String   @id @default(cuid())
   userId     String
   cardId     String
@@ -607,6 +670,7 @@ model UserCard {
 }
 
 model UserCharacter {
+
   id          String   @id @default(cuid())
   userId      String
   characterId String
@@ -621,6 +685,7 @@ model UserCharacter {
 }
 
 model UserEvent {
+
   id         String   @id @default(cuid())
   userId     String
   eventId    String
@@ -632,4 +697,675 @@ model UserEvent {
   @@unique([userId, eventId])
   @@index([userId])
   @@map("user_events")
+}
+
+// PROPOSAL ONLY — requires review, SPEC update, Prisma validation, and SQL constraints.
+enum RevisionStatus {
+  DRAFT
+  PUBLISHED
+}
+enum CampaignStatus {
+  ACTIVE
+  ARCHIVED
+}
+enum CampaignReleaseStatus {
+  DRAFT
+  PUBLISHED
+  RETIRED
+}
+enum CampaignNodeType {
+  LEARNING
+  CHALLENGE
+  BOSS
+}
+enum NodeActivityType {
+  VIDEO
+  LESSON
+  QUIZ
+  TIMELINE
+  MATCHING
+  IDENTIFICATION
+  EXPLORATION
+  REFLECTION
+  MINIGAME
+  SIMULATION
+}
+enum EnrollmentStatus {
+  IN_PROGRESS
+  COMPLETED
+  ABANDONED
+}
+enum JourneyProgressStatus {
+  IN_PROGRESS
+  COMPLETED
+}
+enum RewardScope {
+  NODE
+  CAMPAIGN
+}
+
+model LessonRevision {
+
+  id String @id @default(cuid())
+  lessonId String
+  version Int
+  title String
+  summary String?
+  content String
+  contentJson Json?
+  thumbnail String?
+  difficulty Difficulty @default(EASY)
+  estimatedTime Int @default(10)
+  contentHash String
+  status RevisionStatus @default(DRAFT)
+  publishedAt DateTime?
+  createdAt DateTime @default(now())
+  lesson Lesson @relation(fields: [lessonId], references: [id], onDelete: Restrict)
+  currentFor Lesson? @relation("CurrentLessonRevision")
+  topics LessonRevisionTopic[]
+  periods LessonRevisionPeriod[]
+  characters LessonRevisionCharacter[]
+  events LessonRevisionEvent[]
+  media LessonRevisionMedia[]
+  activities NodeActivity[]
+  completions LessonRevisionCompletion[]
+  chunks LessonRevisionChunk[]
+  @@unique([lessonId, version])
+  @@unique([id, lessonId])
+  @@index([lessonId, status])
+  @@map("lesson_revisions")
+}
+model LessonRevisionMedia {
+
+  id String @id @default(cuid())
+  lessonRevisionId String
+  type MediaType
+  url String
+  title String?
+  description String?
+  displayOrder Int @default(0)
+  revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)
+  @@index([lessonRevisionId, displayOrder])
+  @@map("lesson_revision_media")
+}
+model LessonRevisionTopic {
+
+  lessonRevisionId String
+  topicId String
+  revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)
+  topic Topic @relation(fields: [topicId], references: [id], onDelete: Restrict)
+  @@id([lessonRevisionId, topicId])
+  @@map("lesson_revision_topics")
+}
+model LessonRevisionPeriod {
+
+  lessonRevisionId String
+  periodId String
+  revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)
+  period HistoricalPeriod @relation(fields: [periodId], references: [id], onDelete: Restrict)
+  @@id([lessonRevisionId, periodId])
+  @@map("lesson_revision_periods")
+}
+model LessonRevisionCharacter {
+
+  lessonRevisionId String
+  characterId String
+  role String?
+  revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)
+  character HistoricalCharacter @relation(fields: [characterId], references: [id], onDelete: Restrict)
+  @@id([lessonRevisionId, characterId])
+  @@map("lesson_revision_characters")
+}
+model LessonRevisionEvent {
+
+  lessonRevisionId String
+  eventId String
+  revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)
+  event HistoricalEvent @relation(fields: [eventId], references: [id], onDelete: Restrict)
+  @@id([lessonRevisionId, eventId])
+  @@map("lesson_revision_events")
+}
+model QuizRevision {
+
+  id String @id @default(cuid())
+  quizId String
+  version Int
+  title String
+  description String?
+  passScore Int @default(60)
+  timeLimit Int?
+  status RevisionStatus @default(DRAFT)
+  publishedAt DateTime?
+  createdAt DateTime @default(now())
+  quiz Quiz @relation(fields: [quizId], references: [id], onDelete: Restrict)
+  currentFor Quiz? @relation("CurrentQuizRevision")
+  questions RevisionQuestion[]
+  activities NodeActivity[]
+  attempts QuizAttempt[]
+  @@unique([quizId, version])
+  @@unique([id, quizId])
+  @@index([quizId, status])
+  @@map("quiz_revisions")
+}
+model RevisionQuestion {
+
+  id String @id @default(cuid())
+  quizRevisionId String
+  content String
+  type QuestionType
+  points Int @default(1)
+  explanation String?
+  displayOrder Int @default(0)
+  revision QuizRevision @relation(fields: [quizRevisionId], references: [id], onDelete: Restrict)
+  answers RevisionAnswer[]
+  selected RevisionAttemptAnswer[]
+  @@unique([id, quizRevisionId])
+  @@index([quizRevisionId, displayOrder])
+  @@map("revision_questions")
+}
+model RevisionAnswer {
+
+  id String @id @default(cuid())
+  revisionQuestionId String
+  content String
+  isCorrect Boolean @default(false)
+  displayOrder Int @default(0)
+  question RevisionQuestion @relation(fields: [revisionQuestionId], references: [id], onDelete: Restrict)
+  selected RevisionAttemptAnswer[]
+  @@unique([id, revisionQuestionId])
+  @@index([revisionQuestionId, displayOrder])
+  @@map("revision_answers")
+}
+model RevisionAttemptAnswer {
+
+  id String @id @default(cuid())
+  attemptId String
+  quizRevisionId String
+  revisionQuestionId String
+  revisionAnswerId String
+  isCorrect Boolean
+  attempt QuizAttempt @relation(fields: [attemptId, quizRevisionId], references: [id, quizRevisionId], onDelete: Restrict)
+  question RevisionQuestion @relation(fields: [revisionQuestionId, quizRevisionId], references: [id, quizRevisionId], onDelete: Restrict)
+  answer RevisionAnswer @relation(fields: [revisionAnswerId, revisionQuestionId], references: [id, revisionQuestionId], onDelete: Restrict)
+  @@unique([attemptId, revisionQuestionId, revisionAnswerId])
+  @@index([quizRevisionId])
+  @@map("revision_attempt_answers")
+}
+model LessonRevisionCompletion {
+
+  id String @id @default(cuid())
+  userId String
+  lessonRevisionId String
+  completedAt DateTime @default(now())
+  user User @relation(fields: [userId], references: [id], onDelete: Restrict)
+  revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)
+  activityProgress NodeActivityProgress[]
+  @@unique([userId, lessonRevisionId])
+  @@unique([id, userId])
+  @@map("lesson_revision_completions")
+}
+model LessonRevisionChunk {
+
+  id String @id @default(cuid())
+  lessonRevisionId String
+  chunkIndex Int
+  heading String?
+  content String
+  contentHash String
+  embedding Unsupported("vector(768)")?
+  embeddingModel String
+  createdAt DateTime @default(now())
+  revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)
+  @@unique([lessonRevisionId, chunkIndex])
+  @@map("lesson_revision_chunks")
+}
+model Campaign {
+
+  id String @id @default(cuid())
+  slug String @unique
+  gradeId String
+  status CampaignStatus @default(ACTIVE)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  grade Grade @relation(fields: [gradeId], references: [id], onDelete: Restrict)
+  releases CampaignRelease[]
+  identities CampaignNodeIdentity[]
+  enrollments CampaignEnrollment[]
+  grants RewardGrant[]
+  @@index([gradeId, status])
+  @@map("campaigns")
+}
+model CampaignRelease {
+
+  id String @id @default(cuid())
+  campaignId String
+  version Int
+  title String
+  description String?
+  thumbnail String?
+  status CampaignReleaseStatus @default(DRAFT)
+  publishedAt DateTime?
+  createdAt DateTime @default(now())
+  campaign Campaign @relation(fields: [campaignId], references: [id], onDelete: Restrict)
+  nodes CampaignNode[]
+  enrollments CampaignEnrollment[]
+  policies RewardPolicy[]
+  rewardGrants RewardGrant[]
+  @@unique([campaignId, version])
+  @@unique([id, campaignId])
+  @@index([campaignId, status])
+  @@map("campaign_releases")
+}
+model CampaignNodeIdentity {
+
+  id String @id @default(cuid())
+  campaignId String
+  stableKey String
+  createdAt DateTime @default(now())
+  campaign Campaign @relation(fields: [campaignId], references: [id], onDelete: Restrict)
+  nodes CampaignNode[]
+  grants RewardGrant[]
+  @@unique([campaignId, stableKey])
+  @@unique([id, campaignId])
+  @@map("campaign_node_identities")
+}
+model CampaignNode {
+
+  id String @id @default(cuid())
+  campaignId String
+  releaseId String
+  identityId String
+  title String
+  description String?
+  nodeType CampaignNodeType @default(LEARNING)
+  displayOrder Int
+  positionX Float?
+  positionY Float?
+  release CampaignRelease @relation(fields: [releaseId, campaignId], references: [id, campaignId], onDelete: Restrict)
+  identity CampaignNodeIdentity @relation(fields: [identityId, campaignId], references: [id, campaignId], onDelete: Restrict)
+  activities NodeActivity[]
+  prerequisites NodePrerequisite[] @relation("NodeDependencies")
+  requiredBy NodePrerequisite[] @relation("NodeRequiredBy")
+  progress NodeProgress[]
+  policies RewardPolicy[]
+  @@unique([releaseId, identityId])
+  @@unique([releaseId, displayOrder])
+  @@unique([id, releaseId])
+  @@map("campaign_nodes")
+}
+model NodePrerequisite {
+
+  id String @id @default(cuid())
+  releaseId String
+  nodeId String
+  prerequisiteNodeId String
+  node CampaignNode @relation("NodeDependencies", fields: [nodeId, releaseId], references: [id, releaseId], onDelete: Restrict)
+  prerequisite CampaignNode @relation("NodeRequiredBy", fields: [prerequisiteNodeId, releaseId], references: [id, releaseId], onDelete: Restrict)
+  @@unique([nodeId, prerequisiteNodeId])
+  @@index([prerequisiteNodeId])
+  @@map("node_prerequisites")
+}
+model NodeActivity {
+  videoId String?
+  video HistoricalVideo? @relation(fields: [videoId], references: [id], onDelete: Restrict)
+  videoProgress VideoProgress[]
+  @@index([videoId])
+  @@unique([id, videoId])
+
+  id String @id @default(cuid())
+  nodeId String
+  stableKey String
+  type NodeActivityType
+  title String
+  displayOrder Int
+  isRequired Boolean @default(true)
+  lessonRevisionId String?
+  quizRevisionId String?
+  config Json?
+  node CampaignNode @relation(fields: [nodeId], references: [id], onDelete: Restrict)
+  lessonRevision LessonRevision? @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)
+  quizRevision QuizRevision? @relation(fields: [quizRevisionId], references: [id], onDelete: Restrict)
+  progress NodeActivityProgress[]
+  attempts ActivityAttempt[]
+  timedSessions TimedActivitySession[]
+  @@unique([nodeId, stableKey])
+  @@unique([nodeId, displayOrder])
+  @@unique([id, nodeId])
+  @@map("node_activities")
+}
+model CampaignEnrollment {
+
+  id String @id @default(cuid())
+  userId String
+  campaignId String
+  releaseId String
+  status EnrollmentStatus @default(IN_PROGRESS)
+  startedAt DateTime @default(now())
+  completedAt DateTime?
+  user User @relation(fields: [userId], references: [id], onDelete: Restrict)
+  campaign Campaign @relation(fields: [campaignId], references: [id], onDelete: Restrict)
+  release CampaignRelease @relation(fields: [releaseId, campaignId], references: [id, campaignId], onDelete: Restrict)
+  nodes NodeProgress[]
+  @@unique([userId, releaseId])
+  @@unique([id, releaseId])
+  @@unique([id, userId])
+  @@unique([id, releaseId, userId])
+  @@index([userId, campaignId, status])
+  @@map("campaign_enrollments")
+}
+model NodeProgress {
+
+  id String @id @default(cuid())
+  enrollmentId String
+  userId String
+  releaseId String
+  nodeId String
+  status JourneyProgressStatus @default(IN_PROGRESS)
+  startedAt DateTime @default(now())
+  completedAt DateTime?
+  enrollment CampaignEnrollment @relation(fields: [enrollmentId, releaseId, userId], references: [id, releaseId, userId], onDelete: Restrict)
+  node CampaignNode @relation(fields: [nodeId, releaseId], references: [id, releaseId], onDelete: Restrict)
+  activities NodeActivityProgress[]
+  activityAttempts ActivityAttempt[]
+  timedSessions TimedActivitySession[]
+  @@unique([enrollmentId, nodeId])
+  @@unique([id, nodeId])
+  @@unique([id, userId])
+  @@unique([id, nodeId, userId])
+  @@map("node_progress")
+}
+model NodeActivityProgress {
+
+  id String @id @default(cuid())
+  nodeProgressId String
+  nodeId String
+  userId String
+  activityId String
+  status JourneyProgressStatus @default(IN_PROGRESS)
+  lessonCompletionId String?
+  quizAttemptId String?
+  activityAttemptId String?
+  startedAt DateTime @default(now())
+  completedAt DateTime?
+  nodeProgress NodeProgress @relation(fields: [nodeProgressId, nodeId, userId], references: [id, nodeId, userId], onDelete: Restrict)
+  activity NodeActivity @relation(fields: [activityId, nodeId], references: [id, nodeId], onDelete: Restrict)
+  lessonCompletion LessonRevisionCompletion? @relation(fields: [lessonCompletionId, userId], references: [id, userId], onDelete: Restrict)
+  quizAttempt QuizAttempt? @relation(fields: [quizAttemptId, userId], references: [id, userId], onDelete: Restrict)
+  activityAttempt ActivityAttempt? @relation(fields: [activityAttemptId, nodeProgressId, activityId, nodeId, userId], references: [id, nodeProgressId, activityId, nodeId, userId], onDelete: Restrict, map: "node_activity_progress_interactive_evidence_fkey")
+  @@unique([nodeProgressId, activityId])
+  @@index([activityId, status])
+  @@map("node_activity_progress")
+}
+model RewardPolicy {
+
+  id String @id @default(cuid())
+  releaseId String
+  nodeId String?
+  scope RewardScope
+  expAmount Int @default(0)
+  cardId String?
+  release CampaignRelease @relation(fields: [releaseId], references: [id], onDelete: Restrict)
+  node CampaignNode? @relation(fields: [nodeId, releaseId], references: [id, releaseId], onDelete: Restrict)
+  card HistoryCard? @relation(fields: [cardId], references: [id], onDelete: Restrict)
+  grants RewardGrant[]
+  @@unique([releaseId, nodeId])
+  @@unique([id, releaseId])
+  @@unique([id, releaseId, scope])
+  @@index([releaseId, scope])
+  @@map("reward_policies")
+}
+model RewardGrant {
+
+  id String @id @default(cuid())
+  userId String
+  campaignId String
+  releaseId String
+  nodeIdentityId String?
+  scope RewardScope
+  policyId String
+  grantedExp Int @default(0)
+  grantedAt DateTime @default(now())
+  user User @relation(fields: [userId], references: [id], onDelete: Restrict)
+  campaign Campaign @relation(fields: [campaignId], references: [id], onDelete: Restrict)
+  nodeIdentity CampaignNodeIdentity? @relation(fields: [nodeIdentityId, campaignId], references: [id, campaignId], onDelete: Restrict)
+  release CampaignRelease @relation(fields: [releaseId, campaignId], references: [id, campaignId], onDelete: Restrict)
+  policy RewardPolicy @relation(fields: [policyId, releaseId, scope], references: [id, releaseId, scope], onDelete: Restrict)
+  cardId String?
+  cardGranted Boolean @default(false)
+  expTransactionId String? @unique
+  card HistoryCard? @relation("GrantedRewardCard", fields: [cardId], references: [id], onDelete: Restrict)
+  expTransaction ExpTransaction? @relation("RewardGrantExpTransaction", fields: [expTransactionId], references: [id], onDelete: Restrict)
+  @@index([userId, grantedAt])
+  @@map("reward_grants")
+}
+
+model ActivityAttempt {
+  id String @id @default(cuid())
+  nodeProgressId String
+  activityId String
+  nodeId String
+  userId String
+  requestKey String
+  configHash String
+  submission Json
+  score Int
+  passed Boolean
+  submittedAt DateTime @default(now())
+  nodeProgress NodeProgress @relation(fields: [nodeProgressId, nodeId, userId], references: [id, nodeId, userId], onDelete: Restrict)
+  activity NodeActivity @relation(fields: [activityId, nodeId], references: [id, nodeId], onDelete: Restrict)
+  evidence NodeActivityProgress[]
+  timedSessions TimedActivitySession[]
+  @@unique([nodeProgressId, activityId, requestKey])
+  @@unique([id, nodeProgressId, activityId, nodeId, userId], map: "activity_attempts_evidence_key")
+  @@index([nodeProgressId, activityId, submittedAt])
+  @@map("activity_attempts")
+}
+
+
+enum TimedActivitySessionStatus {
+  ACTIVE
+  COMPLETED
+  EXPIRED
+  CANCELLED
+}
+
+model TimedActivitySession {
+  id String @id @default(cuid())
+  nodeProgressId String
+  activityId String
+  nodeId String
+  userId String
+  configHash String
+  startRequestKey String
+  status TimedActivitySessionStatus @default(ACTIVE)
+  startedAt DateTime @default(now())
+  expiresAt DateTime
+  finalizedAt DateTime?
+  attemptId String? @unique(map: "timed_sessions_attempt_key")
+  nodeProgress NodeProgress @relation(fields: [nodeProgressId, nodeId, userId], references: [id, nodeId, userId], onDelete: Restrict, map: "timed_sessions_progress_fkey")
+  activity NodeActivity @relation(fields: [activityId, nodeId], references: [id, nodeId], onDelete: Restrict, map: "timed_sessions_activity_fkey")
+  attempt ActivityAttempt? @relation(fields: [attemptId, nodeProgressId, activityId, nodeId, userId], references: [id, nodeProgressId, activityId, nodeId, userId], onDelete: Restrict, map: "timed_sessions_attempt_fkey")
+  events TimedActivityEvent[]
+  startRequests TimedActivityStartRequest[]
+  @@unique([id, nodeProgressId, activityId], map: "timed_sessions_mapping_scope_key")
+  @@unique([nodeProgressId, activityId, startRequestKey], map: "timed_sessions_start_key")
+  @@index([nodeProgressId, activityId, status], map: "timed_sessions_status_idx")
+  @@map("timed_activity_sessions")
+}
+
+model TimedActivityEvent {
+  id String @id @default(cuid())
+  sessionId String
+  requestKey String
+  actionId String
+  receivedAt DateTime @default(now())
+  session TimedActivitySession @relation(fields: [sessionId], references: [id], onDelete: Restrict, map: "timed_events_session_fkey")
+  @@unique([sessionId, requestKey], map: "timed_events_request_key")
+  @@index([sessionId, receivedAt], map: "timed_events_received_idx")
+  @@map("timed_activity_events")
+}
+
+model TimedActivityStartRequest {
+  nodeProgressId String
+  activityId String
+  requestKey String
+  sessionId String
+  session TimedActivitySession @relation(fields: [sessionId, nodeProgressId, activityId], references: [id, nodeProgressId, activityId], onDelete: Restrict, map: "timed_start_requests_session_fkey")
+  @@id([nodeProgressId, activityId, requestKey], map: "timed_start_requests_pkey")
+  @@index([sessionId], map: "timed_start_requests_session_idx")
+  @@map("timed_activity_start_requests")
+}
+
+model AtlasAlias {
+  key String @id
+  kind String
+  name String
+  targetId String
+  enabled Boolean @default(true)
+  @@map("atlas_aliases")
+}
+
+enum VideoProvider {
+  YOUTUBE
+  MP4
+  CLOUDINARY
+}
+
+enum HistoricalVideoKind {
+  DOCUMENTARY
+  ARCHIVE
+  ANIMATION
+  REENACTMENT
+  HERITAGE
+  RECONSTRUCTION
+  BIOGRAPHY
+  LECTURE
+  REVIEW
+}
+
+model HistoricalVideo {
+  id              String @id @default(cuid())
+  slug            String @unique
+  title           String
+  description     String
+  provider        VideoProvider @default(YOUTUBE)
+  playbackKey     String
+  sourceName      String
+  sourceUrl       String
+  publisher       String?
+  rightsNote      String?
+  durationSeconds Int?
+  thumbnailUrl    String?
+  language        String @default("vi")
+  kind            HistoricalVideoKind
+  gradeId         String
+  topicId         String?
+  periodId        String?
+  embedReviewed   Boolean @default(false)
+  featured        Boolean @default(false)
+  status          PublishStatus @default(DRAFT)
+  publishedAt     DateTime?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  grade      Grade @relation(fields: [gradeId], references: [id], onDelete: Restrict)
+  topic      Topic? @relation(fields: [topicId], references: [id], onDelete: SetNull)
+  period     HistoricalPeriod? @relation(fields: [periodId], references: [id], onDelete: SetNull)
+  transcript VideoTranscript?
+  progress   VideoProgress[]
+  favorites  VideoFavorite[]
+  lessons    VideoLessonLink[]
+  characters VideoCharacterLink[]
+  events     VideoEventLink[]
+  activities NodeActivity[]
+
+  @@unique([provider, playbackKey])
+  @@index([status, gradeId, publishedAt])
+  @@index([status, featured])
+  @@index([status, topicId])
+  @@index([status, periodId])
+  @@index([status, kind])
+  @@map("historical_videos")
+}
+
+model VideoProgress {
+  userId         String
+  videoId        String
+  scopeKey       String @default("")
+  activityId     String?
+  position       Int @default(0)
+  watchedSeconds Int @default(0)
+  coverage       Json @default("[]")
+  completedAt    DateTime?
+  sessionId      String
+  sequence       Int @default(0)
+  lastSampleAt   DateTime
+  playing        Boolean @default(false)
+  updatedAt      DateTime @updatedAt
+
+  user     User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  video    HistoricalVideo @relation(fields: [videoId], references: [id], onDelete: Restrict)
+  activity NodeActivity? @relation(fields: [activityId, videoId], references: [id, videoId], onDelete: Restrict)
+
+  @@id([userId, videoId, scopeKey])
+  @@index([userId, scopeKey, updatedAt])
+  @@index([videoId])
+  @@index([activityId])
+  @@map("video_progress")
+}
+
+model VideoFavorite {
+  userId    String
+  videoId   String
+  createdAt DateTime @default(now())
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  video     HistoricalVideo @relation(fields: [videoId], references: [id], onDelete: Restrict)
+
+  @@id([userId, videoId])
+  @@index([videoId])
+  @@map("video_favorites")
+}
+
+model VideoTranscript {
+  videoId    String @id
+  segments   Json
+  sourceUrl  String
+  verifiedAt DateTime?
+  updatedAt  DateTime @updatedAt
+  video      HistoricalVideo @relation(fields: [videoId], references: [id], onDelete: Restrict)
+
+  @@map("video_transcripts")
+}
+
+model VideoLessonLink {
+  videoId  String
+  lessonId String
+  video HistoricalVideo @relation(fields: [videoId], references: [id], onDelete: Restrict)
+  lesson Lesson @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@id([videoId, lessonId])
+  @@index([lessonId])
+  @@map("video_lesson_links")
+}
+
+model VideoCharacterLink {
+  videoId String
+  characterId String
+  video HistoricalVideo @relation(fields: [videoId], references: [id], onDelete: Restrict)
+  character HistoricalCharacter @relation(fields: [characterId], references: [id], onDelete: Cascade)
+
+  @@id([videoId, characterId])
+  @@index([characterId])
+  @@map("video_character_links")
+}
+
+model VideoEventLink {
+  videoId String
+  eventId String
+  video HistoricalVideo @relation(fields: [videoId], references: [id], onDelete: Restrict)
+  event HistoricalEvent @relation(fields: [eventId], references: [id], onDelete: Cascade)
+
+  @@id([videoId, eventId])
+  @@index([eventId])
+  @@map("video_event_links")
 }

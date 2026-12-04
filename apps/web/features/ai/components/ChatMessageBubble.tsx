@@ -3,7 +3,8 @@
 import React from 'react';
 import Link from 'next/link';
 import { Bot, User, BookOpen, AlertCircle, RotateCcw } from 'lucide-react';
-import type { AiSource } from '../api';
+import type { AiSource, AiChatResponseDto } from '../api';
+import { safeWebUrl } from '../web-search';
 import { Button } from '@/components/ui/Button';
 import { SafeMarkdown } from '@/lib/safe-markdown';
 
@@ -12,6 +13,8 @@ export interface ChatMessageItem {
   role: 'user' | 'model';
   content: string;
   sources?: AiSource[];
+  answerMode?: AiChatResponseDto['answerMode'];
+  webSources?: AiChatResponseDto['webSources'];
   isError?: boolean;
   errorMessage?: string;
 }
@@ -31,9 +34,9 @@ export function ChatMessageBubble({
 
   if (isUser) {
     return (
-      <div className="flex justify-end gap-3 max-w-3xl ml-auto">
+      <div className="heritage-chat-message flex justify-end gap-3 max-w-3xl ml-auto">
         <div className="flex flex-col items-end max-w-[85%] sm:max-w-[75%]">
-          <div className="bg-card border border-line text-ink rounded-2xl rounded-tr-sm px-4 py-3 shadow-card text-[15px] leading-relaxed break-words">
+          <div className="bg-[#192d29] border border-[#c6a15b]/40 text-[#fffdf7] whitespace-pre-wrap rounded-2xl rounded-tr-sm px-4 py-3 shadow-card text-[15px] leading-relaxed break-words">
             {message.content}
           </div>
           <span className="text-[11px] text-muted mt-1 px-1">Bạn</span>
@@ -47,12 +50,12 @@ export function ChatMessageBubble({
 
   // AI message
   return (
-    <div className="flex justify-start gap-3 max-w-3xl mr-auto">
+    <div className="heritage-chat-message flex justify-start gap-3 max-w-3xl mr-auto">
       <div className="w-8 h-8 rounded-full bg-seal text-paper flex items-center justify-center shrink-0 mt-0.5 shadow-card">
         <Bot size={16} aria-hidden="true" />
       </div>
 
-      <div className="flex flex-col items-start max-w-[90%] sm:max-w-[80%]">
+      <div className="flex flex-col items-start min-w-0 max-w-[85%] sm:max-w-[85%]">
         <div
           className={`w-full rounded-2xl rounded-tl-sm px-4 py-3.5 shadow-card ${
             message.isError
@@ -80,7 +83,7 @@ export function ChatMessageBubble({
                 >
                   <RotateCcw
                     size={13}
-                    className={isRetrying ? 'animate-spin' : ''}
+                    className={isRetrying ? 'motion-safe:animate-spin' : ''}
                     aria-hidden="true"
                   />
                   <span>Thử lại</span>
@@ -89,25 +92,40 @@ export function ChatMessageBubble({
             </div>
           ) : (
             <>
+              {message.answerMode === 'WEB' && (
+                <p className="mb-2 text-xs font-semibold text-ink-soft">Kiến thức từ Internet</p>
+              )}
               {/* Main serif answer text rendered with safe markdown */}
-              <div className="font-serif text-[15px] sm:text-base leading-relaxed text-ink break-words">
+              <div className="font-sans text-[15px] sm:text-base leading-relaxed text-ink break-words">
                 <SafeMarkdown content={message.content} />
               </div>
 
+              {message.answerMode === 'WEB' && !!message.webSources?.length && (
+                <div className="mt-3 pt-3 border-t border-line">
+                  <p className="text-xs font-semibold mb-2">Nguồn tham khảo từ Internet</p>
+                  <ul className="space-y-2 text-xs break-words">
+                    {message.webSources.map((source, i) => {
+                      const href = safeWebUrl(source.uri);
+                      return href ? <li key={i}><a href={href} target="_blank" rel="noopener noreferrer" className="text-seal underline">{source.title}</a></li> : null;
+                    })}
+                  </ul>
+                </div>
+              )}
               {/* Server-verified sources */}
               {message.sources && message.sources.length > 0 && (
                 <div className="mt-3.5 pt-3 border-t border-line/70">
                   <div className="flex items-center gap-1.5 text-xs font-sans font-semibold text-ink-soft mb-2">
                     <BookOpen size={13} className="text-seal" aria-hidden="true" />
-                    <span>Nguồn tham khảo:</span>
+                    <span>Bài học tham khảo</span>
                   </div>
 
-                  <ul className="flex flex-wrap gap-2 list-none p-0 m-0">
+                  <p className="text-xs text-muted mb-2">Các bài học được hệ thống truy xuất để hỗ trợ câu trả lời.</p>
+                  <ul className="grid gap-2 list-none p-0 m-0">
                     {message.sources.map((source) => (
                       <li key={source.lessonId}>
                         <Link
                           href={`/lessons/${source.slug}`}
-                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-paper hover:bg-card border border-line text-xs font-sans text-seal hover:text-seal-dark hover:border-seal transition-colors"
+                          className="flex items-center gap-1 px-3 py-2 rounded-lg bg-paper hover:bg-card border border-line text-xs font-sans text-seal hover:text-seal-dark hover:border-seal transition-colors"
                         >
                           <span className="underline-offset-2 hover:underline">{source.title}</span>
                         </Link>
@@ -120,7 +138,7 @@ export function ChatMessageBubble({
           )}
         </div>
 
-        <span className="text-[11px] text-muted mt-1 px-1">Trợ lý Lịch sử AI</span>
+        <span className="text-[11px] text-muted mt-1 px-1">Sử Quan AI</span>
       </div>
     </div>
   );

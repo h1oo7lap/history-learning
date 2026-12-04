@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Lễ hội Cồng chiêng Tây Nguyên",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Cồng chiêng thuộc loại hình nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Nhạc cụ. Cồng chiêng có vai trò quan trọng trong đời sống tinh thần của nhiều dân tộc Tây Nguyên. Âm nhạc cồng chiêng gắn với sinh hoạt cộng đồng và các nghi lễ truyền thống. Học cách lắng nghe, tôn trọng nghệ nhân và phong tục giúp bảo tồn di sản.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Đồ dùng viết chữ",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phương tiện giao thông",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhạc cụ",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Công cụ đo thời gian",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Lễ hội Cồng chiêng Tây Nguyên”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cồng chiêng có vai trò quan trọng trong đời sống tinh thần của nhiều dân tộc Tây Nguyên.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Trong thời Bắc thuộc, nhiều cuộc đấu tranh giành độc lập đã diễn ra.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nam Bộ có nhiều cộng đồng dân tộc và văn hóa gắn với sông nước.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chiến dịch Điện Biên Phủ diễn ra từ tháng 3 đến tháng 5 năm 1954.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cồng chiêng có vai trò quan trọng trong đời sống tinh thần của nhiều dân tộc Tây Nguyên.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Lễ hội Cồng chiêng Tây Nguyên”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Âm nhạc cồng chiêng gắn với sinh hoạt cộng đồng và các nghi lễ truyền thống.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Âm nhạc cồng chiêng gắn với sinh hoạt cộng đồng và các nghi lễ truyền thống.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Quân dân Việt Nam vượt nhiều khó khăn để bảo đảm hậu cần; Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Khởi nghĩa Hai Bà Trưng năm 40, Bà Triệu năm 248 và Lý Bí năm 542 là các mốc tiêu biểu.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chợ nổi và đờn ca tài tử là những nét văn hóa tiêu biểu.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Lễ hội Cồng chiêng Tây Nguyên”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Học cách lắng nghe, tôn trọng nghệ nhân và phong tục giúp bảo tồn di sản.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Chiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo mở ra thời kì độc lập lâu dài.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chiến thắng ngày 7 tháng 5 năm 1954 tạo điều kiện quan trọng cho việc kết thúc chiến tranh ở Đông Dương.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trương Định và Nguyễn Trung Trực là những nhân vật tiêu biểu trong phong trào chống thực dân Pháp ở Nam Bộ.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Học cách lắng nghe, tôn trọng nghệ nhân và phong tục giúp bảo tồn di sản.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

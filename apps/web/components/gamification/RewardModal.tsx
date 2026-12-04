@@ -47,12 +47,12 @@ export function RewardModal({
       role="dialog"
       aria-modal="true"
       aria-labelledby="reward-modal-title"
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/40 backdrop-blur-[1px] animate-in fade-in duration-200"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/40 backdrop-blur-[1px] motion-safe:animate-in motion-safe:fade-in duration-200"
       onClick={onClose}
     >
       <div
         className={cn(
-          'w-full max-w-md rounded-lg border-2 border-bronze/40 bg-card p-6 md:p-8 shadow-pop space-y-5 animate-in zoom-in-95 duration-200 text-center relative',
+          'w-full max-w-md rounded-3xl border-2 border-bronze/40 bg-card p-6 md:p-8 shadow-pop space-y-5 motion-safe:animate-in motion-safe:zoom-in-95 duration-300 text-center relative',
           className
         )}
         onClick={(e) => e.stopPropagation()}
@@ -68,14 +68,14 @@ export function RewardModal({
         </button>
 
         {/* Tiêu đề trang trọng phong cách sử học */}
-        <div className="space-y-1">
-          <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-seal uppercase tracking-widest">
-            <Sparkles size={14} className="text-seal" aria-hidden="true" />
+        <div className="space-y-3 rounded-2xl bg-[#173b33] p-5 text-[#fff7e8]">
+          <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#e7c47d] uppercase tracking-widest">
+            <Sparkles size={14} className="text-[#e7c47d]" aria-hidden="true" />
             <span>✦ HOÀN THÀNH BÀI HỌC ✦</span>
           </div>
           <h3
             id="reward-modal-title"
-            className="font-serif text-xl md:text-2xl font-bold text-ink tracking-tight"
+            className="font-serif text-xl md:text-2xl font-bold text-[#fff7e8] tracking-tight"
           >
             Chiến tích sử học
           </h3>

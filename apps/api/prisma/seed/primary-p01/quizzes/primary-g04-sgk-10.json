@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Văn hóa Đồng bằng Bắc Bộ",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Nghệ thuật nào sử dụng mặt nước làm sân khấu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Múa rối nước. Làng quê Đồng bằng Bắc Bộ có đình làng, lễ hội và nhiều nghề thủ công. Đình làng thường là nơi sinh hoạt cộng đồng và thờ thành hoàng. Múa rối nước là một nghệ thuật truyền thống gắn với môi trường sông nước.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Múa ballet",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Múa rối nước",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Xiếc trên dây",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hát opera",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn hóa Đồng bằng Bắc Bộ”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Làng quê Đồng bằng Bắc Bộ có đình làng, lễ hội và nhiều nghề thủ công.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Hội An từng là thương cảng quốc tế sầm uất ở miền Trung.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Làng quê Đồng bằng Bắc Bộ có đình làng, lễ hội và nhiều nghề thủ công.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sông Hồng bồi đắp phù sa cho đồng bằng và tạo điều kiện trồng lúa nước.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phù Nam là một quốc gia cổ hình thành ở khu vực hạ lưu sông Mê Công.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn hóa Đồng bằng Bắc Bộ”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đình làng thường là nơi sinh hoạt cộng đồng và thờ thành hoàng.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nhà cổ, hội quán và Chùa Cầu phản ánh sự giao lưu giữa nhiều cộng đồng thương nhân.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Cư dân xây dựng đê điều để hạn chế tác hại của lũ lụt.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cư dân có hoạt động sản xuất, thủ công và giao thương đường biển.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đình làng thường là nơi sinh hoạt cộng đồng và thờ thành hoàng.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn hóa Đồng bằng Bắc Bộ”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Múa rối nước là một nghệ thuật truyền thống gắn với môi trường sông nước.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Bảo tồn phố cổ cần giữ gìn kiến trúc và tôn trọng đời sống cư dân.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Di tích Óc Eo cùng các hiện vật khảo cổ giúp tìm hiểu đời sống và giao lưu của cư dân cổ.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trống đồng Đông Sơn là một dấu tích quan trọng giúp tìm hiểu đời sống cư dân cổ.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Múa rối nước là một nghệ thuật truyền thống gắn với môi trường sông nước.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

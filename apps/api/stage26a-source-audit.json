@@ -1,0 +1,1057 @@
+﻿{
+    "stage":  "26A",
+    "generatedAtUtc":  "2026-11-16T18:50:44.0284320Z",
+    "root":  "D:\\Downloads\\history_backend_stage9_complete\\api",
+    "mode":  "LOCAL_SOURCE_ONLY_NO_DB",
+    "schemaSha256":  "0479f12b80fdbbf803cc4abe2ef940ba66e52b40cfba58327431ad9a529cf88c",
+    "missingPaths":  [
+                         "src/campaigns"
+                     ],
+    "findings":  [
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  117,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "lessonRevisionCompletions LessonRevisionCompletion[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  152,
+                         "terms":  [
+                                       "sha-256"
+                                   ],
+                         "excerpt":  "tokenHash String    @unique // SHA-256 of the random token sent by email"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  216,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "revisionTopics LessonRevisionTopic[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  235,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "revisionPeriods LessonRevisionPeriod[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  256,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "revisionCharacters LessonRevisionCharacter[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  276,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "revisionEvents LessonRevisionEvent[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  288,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "revisions LessonRevision[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  314,
+                         "terms":  [
+                                       "currentRevisionId"
+                                   ],
+                         "excerpt":  "currentRevisionId String?"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  315,
+                         "terms":  [
+                                       "LessonRevision",
+                                       "currentRevisionId"
+                                   ],
+                         "excerpt":  "currentRevision LessonRevision? @relation(\"CurrentLessonRevision\", fields: [currentRevisionId, id], references: [id, lessonId], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  317,
+                         "terms":  [
+                                       "currentRevisionId"
+                                   ],
+                         "excerpt":  "@@unique([currentRevisionId, id])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  401,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "contentHash    String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  443,
+                         "terms":  [
+                                       "QuizRevision"
+                                   ],
+                         "excerpt":  "revisions QuizRevision[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  457,
+                         "terms":  [
+                                       "currentRevisionId"
+                                   ],
+                         "excerpt":  "currentRevisionId String?"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  458,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "currentRevisionId"
+                                   ],
+                         "excerpt":  "currentRevision QuizRevision? @relation(\"CurrentQuizRevision\", fields: [currentRevisionId, id], references: [id, quizId], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  460,
+                         "terms":  [
+                                       "currentRevisionId"
+                                   ],
+                         "excerpt":  "@@unique([currentRevisionId, id])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  501,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "quizRevisionId String?"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  502,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "quizRevision QuizRevision? @relation(fields: [quizRevisionId, quizId], references: [id, quizId], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  503,
+                         "terms":  [
+                                       "RevisionAnswer"
+                                   ],
+                         "excerpt":  "revisionAnswers RevisionAttemptAnswer[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  520,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "@@unique([id, quizRevisionId])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  522,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "@@index([userId, quizRevisionId])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  736,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "model LessonRevision {"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  748,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "contentHash String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  753,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "currentFor Lesson? @relation(\"CurrentLessonRevision\")"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  754,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "topics LessonRevisionTopic[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  755,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "periods LessonRevisionPeriod[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  756,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "characters LessonRevisionCharacter[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  757,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "events LessonRevisionEvent[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  758,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "media LessonRevisionMedia[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  760,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "completions LessonRevisionCompletion[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  761,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "chunks LessonRevisionChunk[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  767,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "model LessonRevisionMedia {"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  770,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "lessonRevisionId String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  776,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  777,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "@@index([lessonRevisionId, displayOrder])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  780,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "model LessonRevisionTopic {"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  782,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "lessonRevisionId String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  784,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  786,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "@@id([lessonRevisionId, topicId])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  789,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "model LessonRevisionPeriod {"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  791,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "lessonRevisionId String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  793,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  795,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "@@id([lessonRevisionId, periodId])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  798,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "model LessonRevisionCharacter {"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  800,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "lessonRevisionId String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  803,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  805,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "@@id([lessonRevisionId, characterId])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  808,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "model LessonRevisionEvent {"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  810,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "lessonRevisionId String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  812,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  814,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "@@id([lessonRevisionId, eventId])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  817,
+                         "terms":  [
+                                       "QuizRevision"
+                                   ],
+                         "excerpt":  "model QuizRevision {"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  830,
+                         "terms":  [
+                                       "QuizRevision"
+                                   ],
+                         "excerpt":  "currentFor Quiz? @relation(\"CurrentQuizRevision\")"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  831,
+                         "terms":  [
+                                       "RevisionQuestion"
+                                   ],
+                         "excerpt":  "questions RevisionQuestion[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  839,
+                         "terms":  [
+                                       "RevisionQuestion"
+                                   ],
+                         "excerpt":  "model RevisionQuestion {"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  842,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "quizRevisionId String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  848,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "revision QuizRevision @relation(fields: [quizRevisionId], references: [id], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  849,
+                         "terms":  [
+                                       "RevisionAnswer"
+                                   ],
+                         "excerpt":  "answers RevisionAnswer[]"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  851,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "@@unique([id, quizRevisionId])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  852,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "@@index([quizRevisionId, displayOrder])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  855,
+                         "terms":  [
+                                       "RevisionAnswer"
+                                   ],
+                         "excerpt":  "model RevisionAnswer {"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  858,
+                         "terms":  [
+                                       "RevisionQuestion"
+                                   ],
+                         "excerpt":  "revisionQuestionId String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  862,
+                         "terms":  [
+                                       "RevisionQuestion"
+                                   ],
+                         "excerpt":  "question RevisionQuestion @relation(fields: [revisionQuestionId], references: [id], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  864,
+                         "terms":  [
+                                       "RevisionQuestion"
+                                   ],
+                         "excerpt":  "@@unique([id, revisionQuestionId])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  865,
+                         "terms":  [
+                                       "RevisionQuestion"
+                                   ],
+                         "excerpt":  "@@index([revisionQuestionId, displayOrder])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  872,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "quizRevisionId String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  873,
+                         "terms":  [
+                                       "RevisionQuestion"
+                                   ],
+                         "excerpt":  "revisionQuestionId String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  874,
+                         "terms":  [
+                                       "RevisionAnswer"
+                                   ],
+                         "excerpt":  "revisionAnswerId String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  876,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "attempt QuizAttempt @relation(fields: [attemptId, quizRevisionId], references: [id, quizRevisionId], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  877,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "RevisionQuestion",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "question RevisionQuestion @relation(fields: [revisionQuestionId, quizRevisionId], references: [id, quizRevisionId], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  878,
+                         "terms":  [
+                                       "RevisionQuestion",
+                                       "RevisionAnswer"
+                                   ],
+                         "excerpt":  "answer RevisionAnswer @relation(fields: [revisionAnswerId, revisionQuestionId], references: [id, revisionQuestionId], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  879,
+                         "terms":  [
+                                       "RevisionQuestion",
+                                       "RevisionAnswer"
+                                   ],
+                         "excerpt":  "@@unique([attemptId, revisionQuestionId, revisionAnswerId])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  880,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "@@index([quizRevisionId])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  883,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "model LessonRevisionCompletion {"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  887,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "lessonRevisionId String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  890,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  892,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "@@unique([userId, lessonRevisionId])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  896,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "model LessonRevisionChunk {"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  899,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "lessonRevisionId String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  903,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "contentHash String"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  907,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "revision LessonRevision @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  908,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "@@unique([lessonRevisionId, chunkIndex])"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  1006,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "lessonRevisionId String?"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  1007,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "quizRevisionId String?"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  1010,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "lessonRevision LessonRevision? @relation(fields: [lessonRevisionId], references: [id], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  1011,
+                         "terms":  [
+                                       "QuizRevision",
+                                       "quizRevisionId"
+                                   ],
+                         "excerpt":  "quizRevision QuizRevision? @relation(fields: [quizRevisionId], references: [id], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "prisma\\schema.prisma",
+                         "line":  1071,
+                         "terms":  [
+                                       "LessonRevision"
+                                   ],
+                         "excerpt":  "lessonCompletion LessonRevisionCompletion? @relation(fields: [lessonCompletionId, userId], references: [id, userId], onDelete: Restrict)"
+                     },
+                     {
+                         "file":  "SPEC.md",
+                         "line":  86,
+                         "terms":  [
+                                       "LessonRevision",
+                                       "QuizRevision"
+                                   ],
+                         "excerpt":  "- Activity bắt buộc tham chiếu `LessonRevision` hoặc `QuizRevision` đã publish; công nhận kết quả chỉ khi cùng revision."
+                     },
+                     {
+                         "file":  "src\\ai\\chunker.spec.ts",
+                         "line":  41,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "expect(chunks[0]!.contentHash).toBeDefined();"
+                     },
+                     {
+                         "file":  "src\\ai\\chunker.ts",
+                         "line":  19,
+                         "terms":  [
+                                       "contentHash",
+                                       "sha256"
+                                   ],
+                         "excerpt":  "contentHash: string; // sha256"
+                     },
+                     {
+                         "file":  "src\\ai\\chunker.ts",
+                         "line":  236,
+                         "terms":  [
+                                       "contentHash",
+                                       "createHash",
+                                       "sha256"
+                                   ],
+                         "excerpt":  "const contentHash = crypto.createHash(\u0027sha256\u0027).update(embedText).digest(\u0027hex\u0027);"
+                     },
+                     {
+                         "file":  "src\\ai\\chunker.ts",
+                         "line":  243,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "contentHash,"
+                     },
+                     {
+                         "file":  "src\\ai\\embedding-cache.ts",
+                         "line":  40,
+                         "terms":  [
+                                       "createHash",
+                                       "sha256"
+                                   ],
+                         "excerpt":  "return crypto.createHash(\u0027sha256\u0027).update(raw).digest(\u0027hex\u0027);"
+                     },
+                     {
+                         "file":  "src\\ai\\embedding-cache.ts",
+                         "line":  114,
+                         "terms":  [
+                                       "JSON.stringify"
+                                   ],
+                         "excerpt":  "fs.writeFileSync(filePath, JSON.stringify(payload), \u0027utf-8\u0027);"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.spec.ts",
+                         "line":  78,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "it(\u0027skips chunk when contentHash AND embeddingModel match existing chunk with embedding\u0027, async () =\u003e {"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.spec.ts",
+                         "line":  83,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "capturedHash = values[5]; // contentHash parameter"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.spec.ts",
+                         "line":  94,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "contentHash: capturedHash,"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.spec.ts",
+                         "line":  108,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "it(\u0027re-embeds chunk when contentHash matches but embeddingModel differs\u0027, async () =\u003e {"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.spec.ts",
+                         "line":  113,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "contentHash: hash,"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.spec.ts",
+                         "line":  126,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "it(\u0027re-embeds chunk when contentHash differs even if embeddingModel matches\u0027, async () =\u003e {"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.spec.ts",
+                         "line":  130,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "contentHash: \u0027stale-outdated-hash\u0027,"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.ts",
+                         "line":  104,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "Array\u003c{ chunkIndex: number; contentHash: string; embeddingModel: string; hasEmbedding: boolean }\u003e"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.ts",
+                         "line":  106,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "SELECT \"chunkIndex\", \"contentHash\", \"embeddingModel\", (embedding IS NOT NULL) AS \"hasEmbedding\""
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.ts",
+                         "line":  111,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "const existingMap = new Map\u003cnumber, { contentHash: string; embeddingModel: string; hasEmbedding: boolean }\u003e();"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.ts",
+                         "line":  114,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "contentHash: r.contentHash,"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.ts",
+                         "line":  141,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "existing.contentHash === chunk.contentHash \u0026\u0026"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.ts",
+                         "line":  219,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "INSERT INTO lesson_chunks (id, \"lessonId\", \"chunkIndex\", heading, content, \"contentHash\", embedding, \"embeddingModel\", \"createdAt\")"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.ts",
+                         "line":  220,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "VALUES (${chunkId}, ${lessonId}, ${chunk.chunkIndex}, ${chunk.heading ?? null}, ${chunk.content}, ${chunk.contentHash}, ${vectorStr}::vector, ${modelIdentifier}, NOW())"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.ts",
+                         "line":  221,
+                         "terms":  [
+                                       "ON CONFLICT"
+                                   ],
+                         "excerpt":  "ON CONFLICT (\"lessonId\", \"chunkIndex\")"
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.ts",
+                         "line":  225,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "\"contentHash\" = EXCLUDED.\"contentHash\","
+                     },
+                     {
+                         "file":  "src\\ai\\lesson-indexing.service.ts",
+                         "line":  233,
+                         "terms":  [
+                                       "contentHash"
+                                   ],
+                         "excerpt":  "SET heading = ${chunk.heading ?? null}, content = ${chunk.content}, \"contentHash\" = ${chunk.contentHash}, \"embeddingModel\" = ${modelIdentifier}"
+                     },
+                     {
+                         "file":  "src\\ai\\scripts\\answer-eval.ts",
+                         "line":  318,
+                         "terms":  [
+                                       "JSON.stringify"
+                                   ],
+                         "excerpt":  "console.log(`  - Sources trả về  : ${item.sources.length === 0 ? \u0027[] (RỖNG - Đúng quy định)\u0027 : JSON.stringify(item.sources)}`);"
+                     },
+                     {
+                         "file":  "src\\ai\\scripts\\eval.ts",
+                         "line":  141,
+                         "terms":  [
+                                       "sha256"
+                                   ],
+                         "excerpt":  "console.log(`[Disk Cache]: .cache/embeddings (sha256 keying có định danh provider + model)`);"
+                     },
+                     {
+                         "file":  "prisma\\seed\\core.ts",
+                         "line":  8,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "const primary = await prisma.educationLevel.upsert({"
+                     },
+                     {
+                         "file":  "prisma\\seed\\core.ts",
+                         "line":  13,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "const secondary = await prisma.educationLevel.upsert({"
+                     },
+                     {
+                         "file":  "prisma\\seed\\core.ts",
+                         "line":  18,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "const highSchool = await prisma.educationLevel.upsert({"
+                     },
+                     {
+                         "file":  "prisma\\seed\\core.ts",
+                         "line":  44,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "await prisma.grade.upsert({"
+                     },
+                     {
+                         "file":  "prisma\\seed\\core.ts",
+                         "line":  61,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "await prisma.level.upsert({"
+                     },
+                     {
+                         "file":  "prisma\\seed\\core.ts",
+                         "line":  75,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "await prisma.user.upsert({"
+                     },
+                     {
+                         "file":  "prisma\\seed\\core.ts",
+                         "line":  88,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "await prisma.user.upsert({"
+                     },
+                     {
+                         "file":  "prisma\\seed\\gamification.ts",
+                         "line":  185,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "await prisma.historyCard.upsert({"
+                     },
+                     {
+                         "file":  "prisma\\seed\\lessons.ts",
+                         "line":  224,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "// 6. Upsert Lesson with Block Editor contentJson"
+                     },
+                     {
+                         "file":  "prisma\\seed\\lessons.ts",
+                         "line":  225,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "const lesson = await prisma.lesson.upsert({"
+                     },
+                     {
+                         "file":  "prisma\\seed\\quizzes.ts",
+                         "line":  109,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "// 5. Upsert Quiz"
+                     },
+                     {
+                         "file":  "prisma\\seed\\taxonomy.ts",
+                         "line":  22,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "await prisma.topic.upsert({"
+                     },
+                     {
+                         "file":  "prisma\\seed\\taxonomy.ts",
+                         "line":  41,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "await prisma.historicalPeriod.upsert({"
+                     },
+                     {
+                         "file":  "prisma\\seed\\taxonomy.ts",
+                         "line":  59,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "await prisma.historicalCharacter.upsert({"
+                     },
+                     {
+                         "file":  "prisma\\seed\\taxonomy.ts",
+                         "line":  77,
+                         "terms":  [
+                                       "upsert"
+                                   ],
+                         "excerpt":  "await prisma.historicalEvent.upsert({"
+                     }
+                 ],
+    "notes":  [
+                  "Matches are candidates, not proof of canonical hash implementation.",
+                  "Review referenced source code manually before production backfill.",
+                  "This script never reads .env or DATABASE_URL, never runs Prisma, Docker or SQL."
+              ]
+}

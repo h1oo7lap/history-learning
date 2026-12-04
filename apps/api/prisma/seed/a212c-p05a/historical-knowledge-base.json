@@ -1,0 +1,125 @@
+[
+    {
+        "lessonSlug":  "a212c-g09-hiep-dinh-gio-ne-vo-1954",
+        "gradeCode":  "GRADE_9",
+        "title":  "Hội nghị và Hiệp định Giơ-ne-vơ năm 1954",
+        "status":  "DRAFT",
+        "source":  {
+                       "verification":  "VERIFIED_SOURCE"
+                   },
+        "facts":  [
+                      {
+                          "id":  "a212c-g09-hiep-dinh-gio-ne-vo-1954-fact-1",
+                          "text":  "Hội nghị bàn về Đông Dương tại Giơ-ne-vơ diễn ra từ tháng 5 đến tháng 7 năm 1954.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+                                           "page":  "77",
+                                           "note":  "Mục 3 ghi thời gian và chủ đề của hội nghị."
+                                       }
+                      },
+                      {
+                          "id":  "a212c-g09-hiep-dinh-gio-ne-vo-1954-fact-2",
+                          "text":  "Các bên đạt thỏa thuận về đình chỉ chiến sự và lập lại hòa bình ở Đông Dương.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+                                           "page":  "77",
+                                           "note":  "Mục 3 nêu kết quả của hội nghị."
+                                       }
+                      },
+                      {
+                          "id":  "a212c-g09-hiep-dinh-gio-ne-vo-1954-fact-3",
+                          "text":  "Vĩ tuyến 17 được dùng làm giới tuyến quân sự tạm thời tại Việt Nam.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+                                           "page":  "77",
+                                           "note":  "Mục 3 nêu tính chất tạm thời của giới tuyến."
+                                       }
+                      }
+                  ]
+    },
+    {
+        "lessonSlug":  "a212c-g09-dong-khoi-ben-tre",
+        "gradeCode":  "GRADE_9",
+        "title":  "Phong trào Đồng khởi ở Bến Tre",
+        "status":  "DRAFT",
+        "source":  {
+                       "verification":  "VERIFIED_SOURCE"
+                   },
+        "facts":  [
+                      {
+                          "id":  "a212c-g09-dong-khoi-ben-tre-fact-1",
+                          "text":  "Ngày 17 tháng 1 năm 1960, cuộc Đồng khởi ở Bến Tre bắt đầu từ ba xã thuộc huyện Mỏ Cày.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+                                           "page":  "82",
+                                           "note":  "Trang 82 ghi ngày và địa bàn mở đầu."
+                                       }
+                      },
+                      {
+                          "id":  "a212c-g09-dong-khoi-ben-tre-fact-2",
+                          "text":  "Từ Bến Tre, phong trào Đồng khởi lan ra Nam Bộ, Tây Nguyên và một số nơi ở miền Trung Trung Bộ.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+                                           "page":  "82",
+                                           "note":  "Đoạn về kết quả nêu các khu vực phong trào lan tới."
+                                       }
+                      },
+                      {
+                          "id":  "a212c-g09-dong-khoi-ben-tre-fact-3",
+                          "text":  "Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời ngày 20 tháng 12 năm 1960, trong bối cảnh phong trào Đồng khởi giành thắng lợi.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+                                           "page":  "82",
+                                           "note":  "Cuối mục Phong trào Đồng khởi nêu mốc thành lập Mặt trận."
+                                       }
+                      }
+                  ]
+    },
+    {
+        "lessonSlug":  "a212c-g12-lien-hop-quoc-va-viet-nam",
+        "gradeCode":  "GRADE_12",
+        "title":  "Liên hợp quốc và Việt Nam gia nhập năm 1977",
+        "status":  "DRAFT",
+        "source":  {
+                       "verification":  "VERIFIED_SOURCE"
+                   },
+        "facts":  [
+                      {
+                          "id":  "a212c-g12-lien-hop-quoc-va-viet-nam-fact-1",
+                          "text":  "Đại hội đồng Liên hợp quốc gồm đại diện các quốc gia thành viên và là nơi thảo luận những vấn đề thuộc phạm vi Hiến chương.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "Lịch sử 12 nâng cao.pdf",
+                                           "page":  "7",
+                                           "note":  "Trang 7 mô tả thành phần và chức năng của Đại hội đồng."
+                                       }
+                      },
+                      {
+                          "id":  "a212c-g12-lien-hop-quoc-va-viet-nam-fact-2",
+                          "text":  "Hội đồng Bảo an có vai trò trọng yếu trong việc duy trì hòa bình và an ninh quốc tế.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "Lịch sử 12 nâng cao.pdf",
+                                           "page":  "7",
+                                           "note":  "Trang 7 nêu chức năng của Hội đồng Bảo an."
+                                       }
+                      },
+                      {
+                          "id":  "a212c-g12-lien-hop-quoc-va-viet-nam-fact-3",
+                          "text":  "Việt Nam gia nhập Liên hợp quốc ngày 20 tháng 9 năm 1977 và trở thành thành viên thứ 149.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "Lịch sử 12 nâng cao.pdf",
+                                           "page":  "8–11",
+                                           "note":  "Trang 8 ghi thứ tự thành viên, phần đọc thêm trang 11 ghi ngày gia nhập."
+                                       }
+                      }
+                  ]
+    }
+]

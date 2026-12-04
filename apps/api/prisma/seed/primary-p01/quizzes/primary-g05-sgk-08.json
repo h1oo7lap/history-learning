@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Đấu tranh giành độc lập thời Bắc thuộc",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Ai lãnh đạo chiến thắng Bạch Đằng năm 938?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Ngô Quyền. Trong thời Bắc thuộc, nhiều cuộc đấu tranh giành độc lập đã diễn ra. Khởi nghĩa Hai Bà Trưng năm 40, Bà Triệu năm 248 và Lý Bí năm 542 là các mốc tiêu biểu. Chiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo mở ra thời kì độc lập lâu dài.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Trần Quốc Tuấn",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lê Lợi",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lý Công Uẩn",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ngô Quyền",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Đấu tranh giành độc lập thời Bắc thuộc”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trong thời Bắc thuộc, nhiều cuộc đấu tranh giành độc lập đã diễn ra.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Trong thời Bắc thuộc, nhiều cuộc đấu tranh giành độc lập đã diễn ra.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chiến dịch Hồ Chí Minh là chiến dịch cuối cùng trong cuộc Tổng tiến công và nổi dậy mùa Xuân 1975.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trung du và miền núi phía Bắc có nhiều cộng đồng dân tộc với phong tục đa dạng.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhà Lý được thành lập năm 1009.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Đấu tranh giành độc lập thời Bắc thuộc”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khởi nghĩa Hai Bà Trưng năm 40, Bà Triệu năm 248 và Lý Bí năm 542 là các mốc tiêu biểu.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nhà sàn, trang phục truyền thống và chợ phiên thể hiện nét văn hóa của nhiều cộng đồng.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Khởi nghĩa Hai Bà Trưng năm 40, Bà Triệu năm 248 và Lý Bí năm 542 là các mốc tiêu biểu.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Năm 1010, Lý Công Uẩn chọn Đại La làm kinh đô và đặt tên Thăng Long.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ngày 30 tháng 4 năm 1975, chính quyền Sài Gòn tuyên bố đầu hàng.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Đấu tranh giành độc lập thời Bắc thuộc”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo mở ra thời kì độc lập lâu dài.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Thắng lợi kết thúc chiến tranh, mở đường cho thống nhất đất nước.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chiếu dời đô thể hiện mong muốn xây dựng kinh đô thuận lợi cho sự phát triển lâu dài.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo mở ra thời kì độc lập lâu dài.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tôn trọng sự khác biệt và tìm hiểu ý nghĩa của phong tục là cách giữ gìn văn hóa.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

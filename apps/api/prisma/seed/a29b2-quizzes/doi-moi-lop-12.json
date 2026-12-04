@@ -1,0 +1,81 @@
+{
+  "status": "PUBLISHED",
+  "title": "Ôn tập: Công cuộc Đổi mới từ năm 1986",
+  "description": "Ôn tập nội dung bài học",
+  "timeLimit": 600,
+  "passScore": 67,
+  "questions": [
+    {
+      "content": "Đại hội nào đề ra đường lối Đổi mới?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: VI.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "VI",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "IV",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "II",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Việt Nam gia nhập ASEAN năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 1995.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "1986",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "2007",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "1995",
+          "isCorrect": true,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Việt Nam gia nhập WTO năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 2007.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "1975",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "2007",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "1995",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    }
+  ]
+}

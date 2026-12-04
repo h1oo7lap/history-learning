@@ -1,0 +1,3206 @@
+[
+  {
+    "mode": "CREATE",
+    "lesson": {
+      "slug": "a212c-g04-lua-nuoc-va-de-dieu-bac-bo",
+      "title": "Lúa nước, đê điều và làng nghề ở Đồng bằng Bắc Bộ",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "displayOrder": 884,
+      "estimatedTime": 14,
+      "summary": "Ở Đồng bằng Bắc Bộ, đất màu mỡ và nguồn nước dồi dào tạo điều kiện cho nghề trồng lúa nước."
+    },
+    "facts": [
+      {
+        "id": "a212c-g04-lua-nuoc-va-de-dieu-bac-bo-fact-01",
+        "text": "## Vì sao làng quê gắn với ruộng lúa?\n\nỞ Đồng bằng Bắc Bộ, đất màu mỡ và nguồn nước dồi dào tạo điều kiện cho nghề trồng lúa nước. Người dân còn tích lũy kinh nghiệm qua nhiều thế hệ. Khi quan sát một cánh đồng, em có thể phân biệt hai nhóm điều kiện. Đất và nước là điều kiện tự nhiên. Kinh nghiệm làm ruộng là điều kiện do con người tạo ra. Cùng một vùng trồng lúa, người dân còn có thể trồng rau, nuôi gia súc, gia cầm hoặc nuôi thủy sản.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "43–45",
+          "note": "Trang in. Đối chiếu nội dung của phần “Vì sao làng quê gắn với ruộng lúa?” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g04-lua-nuoc-va-de-dieu-bac-bo-fact-02",
+        "text": "## Theo chân người trồng lúa\n\nHình minh họa trong sách cho thấy bốn công việc theo thứ tự: làm đất, cấy lúa, chăm sóc lúa và thu hoạch. Làm đất chuẩn bị mặt ruộng, còn cấy là đưa cây mạ xuống ruộng. Sau đó người dân chăm sóc cây cho tới khi lúa chín. Muốn kể lại chu trình, em có thể đặt tên cho từng bức ảnh theo việc người nông dân đang làm và xếp chúng từ lúc chuẩn bị cho tới lúc lấy hạt.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "43–45",
+          "note": "Trang in. Đối chiếu nội dung của phần “Theo chân người trồng lúa” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g04-lua-nuoc-va-de-dieu-bac-bo-fact-03",
+        "text": "## Đê điều giúp bảo vệ xóm làng\n\nSông cung cấp nước cho đời sống và sản xuất. Khi nước sông dâng cao, nguy cơ lũ lại đe dọa ruộng đồng và nhà cửa. Người dân đắp đê để hạn chế nước lũ tràn vào vùng được bảo vệ. Trên một sơ đồ, em hãy chỉ lòng sông, thân đê, ruộng và khu dân cư. Vị trí của thân đê giữa sông và khu dân cư giúp giải thích công dụng của công trình.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "43–45",
+          "note": "Trang in. Đối chiếu nội dung của phần “Đê điều giúp bảo vệ xóm làng” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g04-lua-nuoc-va-de-dieu-bac-bo-fact-04",
+        "text": "## Làng nghề và sản phẩm thủ công\n\nBên cạnh trồng lúa, cư dân còn có những nghề thủ công. Gốm Bát Tràng và đồ đồng Đại Bái là hai ví dụ. Em có thể đọc tên một làng nghề theo cặp địa danh và sản phẩm. Hai cặp này giúp thấy người dân trong vùng có nhiều cách làm ra sản phẩm. Một bức ảnh chụp sản phẩm cho thấy hình dáng hoặc chất liệu, còn chú thích cho biết sản phẩm gắn với làng nào.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "43–45",
+          "note": "Trang in. Đối chiếu nội dung của phần “Làng nghề và sản phẩm thủ công” với tài liệu."
+        }
+      }
+    ],
+    "activity": {
+      "title": "Thử làm sơ đồ kể chuyện",
+      "text": "Trên giấy, vẽ một con sông, một đoạn đê, cánh đồng và xóm làng. Dùng mũi tên để ghi hai mối liên hệ: nước sông giúp sản xuất và đê giúp bảo vệ khu vực phía trong khi có lũ. Bên cạnh sơ đồ, chọn một làng nghề và ghi sản phẩm của làng. Kết thúc bằng ba câu tóm tắt về điều kiện tự nhiên, kinh nghiệm lao động và cách người dân bảo vệ nơi ở."
+    },
+    "quiz": {
+      "title": "Ôn tập: Lúa nước, đê điều và làng nghề ở Đồng bằng Bắc Bộ",
+      "description": "10 câu trắc nghiệm có giải thích, gồm kiến thức và vận dụng.",
+      "timeLimit": 720,
+      "passScore": 60,
+      "questions": [
+        {
+          "content": "Điều kiện tự nhiên nào thuận lợi cho lúa nước?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Lúa nước cần nước và đất canh tác thuận lợi.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Tuyết phủ lâu ngày",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thiếu nước quanh năm",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đất màu mỡ và nước dồi dào",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Đất đóng băng",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Điều nào là kinh nghiệm do con người tích lũy?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Kinh nghiệm là hiểu biết từ quá trình làm ruộng.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Lượng mưa tự nhiên",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Chăm sóc ruộng lúa qua nhiều vụ",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Địa hình đồng bằng",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Dòng chảy của sông",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Công việc nào đứng đầu chuỗi trong bài?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Làm đất chuẩn bị mặt ruộng.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Làm đất",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thu hoạch",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Chăm sóc lúa",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Cấy lúa",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Sau khi cấy, bước nào diễn ra trước thu hoạch?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Lúa cần được chăm sóc trước khi chín.",
+          "displayOrder": 3,
+          "answers": [
+            {
+              "content": "Chăm sóc lúa",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Làm gốm",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Dệt lụa",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Đắp đê",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Khi nước sông dâng, công trình nào giúp bảo vệ nhà cửa?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Đê hạn chế nước lũ tràn vào.",
+          "displayOrder": 4,
+          "answers": [
+            {
+              "content": "Nhà kho",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Giếng",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Sân phơi",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Đê",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Trong sơ đồ chống lũ, thân đê nên nằm ở đâu?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Vị trí đó giúp đê ngăn nước tràn từ phía sông.",
+          "displayOrder": 5,
+          "answers": [
+            {
+              "content": "Trong nhà kho",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Trên sân phơi",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Giữa sông và khu vực cần bảo vệ",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Giữa hai ngôi nhà xa sông",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Bát Tràng gắn với sản phẩm nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Bát Tràng là ví dụ làng gốm trong bài.",
+          "displayOrder": 6,
+          "answers": [
+            {
+              "content": "Muối",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Giấy",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Lụa",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Gốm",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Vùng Đại Bái gắn với nghề nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Đại Bái là một làng nghề đúc đồng trong bài.",
+          "displayOrder": 7,
+          "answers": [
+            {
+              "content": "Đóng thuyền",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Đúc đồng",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Nuôi cá",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Làm gốm",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hai làng nghề cho thấy điều gì về sinh kế của vùng?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Gốm và đồ đồng là hai sản phẩm thủ công khác nhau.",
+          "displayOrder": 8,
+          "answers": [
+            {
+              "content": "Vùng không có sản xuất",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Người dân còn làm nghề thủ công",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Mọi làng làm cùng một mặt hàng",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Mọi người chỉ trồng lúa",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Cặp ghi chú nào thể hiện đúng hai mặt của sông?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Sông đem lại nguồn nước nhưng có thể dâng cao.",
+          "displayOrder": 9,
+          "answers": [
+            {
+              "content": "Chỉ có hại, không cho nước",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Chỉ dùng để phơi lúa",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Luôn khô cạn",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Cung cấp nước, có thể gây lũ",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "CREATE",
+    "lesson": {
+      "slug": "a212c-g05-viet-nam-trong-asean",
+      "title": "Việt Nam trong ASEAN qua bản đồ, biểu tượng và dòng thời gian",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "displayOrder": 885,
+      "estimatedTime": 14,
+      "summary": "Đông Nam Á nằm ở phía đông nam châu Á, tiếp giáp Thái Bình Dương và Ấn Độ Dương."
+    },
+    "facts": [
+      {
+        "id": "a212c-g05-viet-nam-trong-asean-fact-01",
+        "text": "## Từ bản đồ sang lịch sử\n\nĐông Nam Á nằm ở phía đông nam châu Á, tiếp giáp Thái Bình Dương và Ấn Độ Dương. Bản đồ trong sách cho thấy phần lục địa và phần hải đảo. Việt Nam và Lào là hai ví dụ ở phần lục địa. In-đô-nê-xi-a và Phi-líp-pin có lãnh thổ gồm nhiều đảo. Bản đồ giúp em trả lời các nước ở đâu. Để biết thời điểm một nước tham gia ASEAN, em cần đọc thêm tư liệu có ghi mốc thời gian.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "90–92",
+          "note": "Trang in. Đối chiếu nội dung của phần “Từ bản đồ sang lịch sử” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g05-viet-nam-trong-asean-fact-02",
+        "text": "## Vì sao các nước lập hiệp hội?\n\nNgày 8 tháng 8 năm 1967, tại Băng Cốc, Thái Lan, đại diện năm nước Thái Lan, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin và Xin-ga-po ký tuyên bố thành lập ASEAN. Các nước mong muốn hợp tác để giữ hòa bình, an ninh và ổn định, đồng thời phát triển kinh tế và xã hội. Hãy tìm các nước sáng lập trên bản đồ. Việc các nước nằm ở cả phần lục địa lẫn hải đảo cho thấy một hiệp hội có thể kết nối nhiều kiểu lãnh thổ trong cùng khu vực.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "90–92",
+          "note": "Trang in. Đối chiếu nội dung của phần “Vì sao các nước lập hiệp hội?” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g05-viet-nam-trong-asean-fact-03",
+        "text": "## Đọc một lá cờ\n\nLá cờ ASEAN có hình bó lúa nằm trong vòng tròn. Bó lúa gợi mong muốn gắn bó và đoàn kết của các nước trong khu vực. Theo sách, màu xanh tượng trưng cho hòa bình và ổn định, còn màu vàng gợi sự thịnh vượng. Khi giải thích biểu tượng, em có thể nói theo hai bước: mô tả thứ nhìn thấy rồi đối chiếu với phần chú giải để giải thích ý nghĩa.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "90–92",
+          "note": "Trang in. Đối chiếu nội dung của phần “Đọc một lá cờ” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g05-viet-nam-trong-asean-fact-04",
+        "text": "## Việt Nam tham gia và đóng góp\n\nNgày 28 tháng 7 năm 1995, Việt Nam trở thành thành viên thứ bảy của ASEAN. Việc tham gia hiệp hội mở thêm cơ hội trao đổi hàng hóa, tiếp nhận đầu tư và giao lưu văn hóa. Việt Nam cũng đảm nhiệm những công việc chung. Năm 1998, Hà Nội đăng cai Hội nghị cấp cao ASEAN lần thứ sáu. Việt Nam làm Chủ tịch ASEAN vào năm 2010 và 2020. Các ví dụ này minh họa cả cơ hội nhận được lẫn công việc Việt Nam tham gia.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "90–92",
+          "note": "Trang in. Đối chiếu nội dung của phần “Việt Nam tham gia và đóng góp” với tài liệu."
+        }
+      }
+    ],
+    "activity": {
+      "title": "Lập thẻ sự kiện",
+      "text": "Tạo ba tấm thẻ mang năm 1967, 1995 và 1998. Mỗi thẻ có tên sự kiện, nơi diễn ra nếu bài cung cấp và một câu giải thích ý nghĩa. Xếp thẻ theo chiều từ sớm tới muộn. Sau đó thử trình bày bằng lời: ASEAN được thành lập vì mục đích gì, Việt Nam gia nhập khi nào và một việc Việt Nam làm sau khi gia nhập là gì. Chỉ thêm chi tiết khi tìm được nguồn có thể kiểm tra."
+    },
+    "quiz": {
+      "title": "Ôn tập: Việt Nam trong ASEAN qua bản đồ, biểu tượng và dòng thời gian",
+      "description": "10 câu trắc nghiệm có giải thích, gồm kiến thức và vận dụng.",
+      "timeLimit": 720,
+      "passScore": 60,
+      "questions": [
+        {
+          "content": "Trên bản đồ, Việt Nam thuộc phần nào của Đông Nam Á?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Việt Nam nằm ở phần lục địa Đông Nam Á.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Lục địa",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Nam Á",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đông Bắc Á",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Hải đảo",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "ASEAN được thành lập tại thành phố nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Tuyên bố thành lập được ký tại Băng Cốc.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Ma-ni-la",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Hà Nội",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Băng Cốc",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Viêng Chăn",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Nước nào trong các lựa chọn là thành viên sáng lập?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Xin-ga-po là một trong năm nước sáng lập.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Lào",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Xin-ga-po",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Việt Nam",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Cam-pu-chia",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Mục tiêu nào phù hợp với điều các nước sáng lập mong muốn?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Mục tiêu bao gồm ổn định khu vực và phát triển.",
+          "displayOrder": 3,
+          "answers": [
+            {
+              "content": "Hợp tác để giữ hòa bình và phát triển",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Đóng cửa giao lưu",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Chỉ tổ chức thi đấu thể thao",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Hủy bỏ hợp tác khu vực",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Bó lúa trên cờ ASEAN gợi ý nghĩa gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Bó lúa tượng trưng cho mong muốn các nước gắn bó.",
+          "displayOrder": 4,
+          "answers": [
+            {
+              "content": "Tên một thủ đô",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Một mốc thời gian",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Sự gắn bó và đoàn kết",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Ranh giới trên bản đồ",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Việt Nam chính thức gia nhập ASEAN ngày nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Ngày 28/7/1995 là mốc Việt Nam gia nhập.",
+          "displayOrder": 5,
+          "answers": [
+            {
+              "content": "28/7/1998",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "8/8/1967",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "8/8/2010",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "28/7/1995",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Khi gia nhập, Việt Nam là thành viên thứ mấy?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Việt Nam trở thành thành viên thứ bảy.",
+          "displayOrder": 6,
+          "answers": [
+            {
+              "content": "Thứ sáu",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thứ bảy",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Thứ năm",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thứ tám",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Mốc nào cho thấy Việt Nam đăng cai Hội nghị cấp cao ASEAN lần thứ sáu?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Hội nghị lần thứ sáu diễn ra tại Hà Nội năm 1998.",
+          "displayOrder": 7,
+          "answers": [
+            {
+              "content": "Hà Nội, 1995",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Viêng Chăn, 2020",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Băng Cốc, 1967",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Hà Nội, 1998",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ví dụ nào nói về cơ hội kinh tế sau gia nhập?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Gia nhập tạo cơ hội tiếp cận thị trường rộng hơn.",
+          "displayOrder": 8,
+          "answers": [
+            {
+              "content": "Thay đổi vị trí địa lí",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Mở rộng thị trường bán hàng",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đổi màu cờ ASEAN",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Chấm dứt giao lưu khu vực",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Thứ tự nào đúng từ sớm đến muộn?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Ba mốc lần lượt là 1967, 1995 và 1998.",
+          "displayOrder": 9,
+          "answers": [
+            {
+              "content": "Việt Nam gia nhập → Hội nghị tại Hà Nội → Thành lập ASEAN",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Việt Nam gia nhập → Thành lập ASEAN → Hội nghị tại Hà Nội",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hội nghị tại Hà Nội → Việt Nam gia nhập → Thành lập ASEAN",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thành lập ASEAN → Việt Nam gia nhập → Hội nghị tại Hà Nội",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "CREATE",
+    "lesson": {
+      "slug": "a212c-g06-nguon-goc-loai-nguoi",
+      "title": "Nguồn gốc loài người qua hóa thạch, công cụ và lược đồ",
+      "grade": "GRADE_6",
+      "difficulty": "MEDIUM",
+      "displayOrder": 886,
+      "estimatedTime": 18,
+      "summary": "Hóa thạch giúp người học tìm hiểu lịch sử loài người từ rất lâu trước khi có chữ viết."
+    },
+    "facts": [
+      {
+        "id": "a212c-g06-nguon-goc-loai-nguoi-fact-01",
+        "text": "## Câu hỏi về nguồn gốc\n\nHóa thạch giúp người học tìm hiểu lịch sử loài người từ rất lâu trước khi có chữ viết. Sách giới thiệu một sơ đồ khái quát gồm vượn người cổ, Người tối cổ và Người tinh khôn. Sơ đồ là cách tóm tắt một quá trình kéo dài qua hàng triệu năm. Khi đọc, cần hiểu các hình là đại diện cho những giai đoạn lớn. Chúng không cho biết mọi nhánh tiến hóa hay toàn bộ lịch sử của từng nhóm người cổ.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "17–19",
+          "note": "Trang in. Đối chiếu nội dung của phần “Câu hỏi về nguồn gốc” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g06-nguon-goc-loai-nguoi-fact-02",
+        "text": "## Những thay đổi có thể quan sát\n\nKhi so sánh hình phục dựng, học sinh có thể chú ý tư thế, khả năng đi bằng hai chân và sự giải phóng của đôi tay để cầm nắm. Sách cũng nêu sự thay đổi về thể tích hộp sọ. Hình phục dựng giúp hình dung tổng thể. Còn dấu tích như mảnh sọ, răng và công cụ là chứng cứ vật chất có thể khảo sát. Vì vậy, nên phân biệt điều có thể quan sát trực tiếp trên hiện vật và điều được minh họa bằng bản phục dựng.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "17–19",
+          "note": "Trang in. Đối chiếu nội dung của phần “Những thay đổi có thể quan sát” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g06-nguon-goc-loai-nguoi-fact-03",
+        "text": "## Đọc lược đồ Đông Nam Á\n\nLược đồ trong sách dùng các kí hiệu khác nhau cho di cốt và di chỉ đồ đá. Ở đảo Gia-va của In-đô-nê-xi-a, các nhà nghiên cứu tìm thấy hóa thạch Người tối cổ. Ở hang Ni-a thuộc Ma-lai-xi-a có phát hiện sọ Người tinh khôn. Hai ví dụ lại khác nhau về địa điểm và loại dấu tích được nhắc đến. Muốn trình bày đúng, hãy đọc chú giải trước rồi nối từng kí hiệu với tên địa điểm trên lược đồ.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "17–19",
+          "note": "Trang in. Đối chiếu nội dung của phần “Đọc lược đồ Đông Nam Á” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g06-nguon-goc-loai-nguoi-fact-04",
+        "text": "## Dấu tích ở Việt Nam\n\nThẩm Khuyên và Thẩm Hai ở Lạng Sơn có phát hiện răng hóa thạch Người tối cổ. Núi Đọ ở Thanh Hóa và An Khê ở Gia Lai là những ví dụ sách nêu về phát hiện công cụ đá ghè đẽo. Một chiếc răng và một công cụ cung cấp các loại thông tin khác nhau. Răng là dấu tích cơ thể. Công cụ cho thấy dấu vết hoạt động chế tạo và sử dụng vật liệu.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "17–19",
+          "note": "Trang in. Đối chiếu nội dung của phần “Dấu tích ở Việt Nam” với tài liệu."
+        }
+      }
+    ],
+    "activity": {
+      "title": "Tự xây dựng bảng bằng chứng",
+      "text": "Tạo một bảng gồm địa điểm, loại dấu tích và điều có thể suy ra. Dùng bốn địa điểm: Gia-va, hang Ni-a, Thẩm Khuyên và Núi Đọ. Sau đó chọn một hàng và viết một câu phân biệt quan sát với suy luận. Ví dụ, ghi công cụ được chế tạo bằng đá vào cột quan sát, rồi giải thích việc công cụ được ghè đẽo cho thấy người xưa đã tác động lên vật liệu tự nhiên như thế nào."
+    },
+    "quiz": {
+      "title": "Ôn tập: Nguồn gốc loài người qua hóa thạch, công cụ và lược đồ",
+      "description": "10 câu trắc nghiệm có giải thích, gồm kiến thức và vận dụng.",
+      "timeLimit": 720,
+      "passScore": 60,
+      "questions": [
+        {
+          "content": "Vì sao hóa thạch quan trọng với chủ đề này?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Hóa thạch lưu giữ dấu tích vật chất của quá khứ xa xưa.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Giúp tìm hiểu thời kì trước khi có chữ viết",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Cho biết chính xác tên mọi cá nhân",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Thay thế toàn bộ việc nghiên cứu địa điểm",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Chứng minh mọi nhóm người sống cùng thời",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Sơ đồ trong bài thể hiện thứ tự khái quát nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Đây là thứ tự giản lược theo sách.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Vượn người cổ → Người tối cổ → Người tinh khôn",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Người tinh khôn → Người tối cổ → vượn người cổ",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Người tinh khôn → vượn người cổ → Người tối cổ",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Người tối cổ → Người tinh khôn → vượn người cổ",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Việc đi bằng hai chân có liên hệ gì với đôi tay?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Tư thế đi bằng hai chân giải phóng đôi tay.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Hai tay thay thế đôi chân để đi",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Hai tay có thể sử dụng để cầm nắm",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hai tay phải chống đất thường xuyên hơn",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Hai tay không còn chức năng",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Đâu là hiện vật có thể quan sát trực tiếp?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Răng hóa thạch là dấu tích vật chất.",
+          "displayOrder": 3,
+          "answers": [
+            {
+              "content": "Lời kể giả định",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Mô hình đồ họa",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hình vẽ tưởng tượng toàn thân",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Một chiếc răng hóa thạch",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Phát hiện ở Gia-va thuộc nước nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Gia-va là một đảo của In-đô-nê-xi-a.",
+          "displayOrder": 4,
+          "answers": [
+            {
+              "content": "In-đô-nê-xi-a",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Phi-líp-pin",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Ma-lai-xi-a",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Việt Nam",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Địa điểm nào gắn với sọ Người tinh khôn trong bài?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Sách nêu phát hiện ở hang Ni-a thuộc Ma-lai-xi-a.",
+          "displayOrder": 5,
+          "answers": [
+            {
+              "content": "Thẩm Hai",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "An Khê",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Núi Đọ",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Hang Ni-a",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Dấu tích nổi bật ở Thẩm Khuyên và Thẩm Hai là gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Hai địa điểm ở Lạng Sơn có phát hiện răng hóa thạch.",
+          "displayOrder": 6,
+          "answers": [
+            {
+              "content": "Bản đồ giấy",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Trống đồng",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Răng hóa thạch",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Văn bia",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Núi Đọ gắn với phát hiện loại dấu tích nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Sách liệt kê Núi Đọ trong các địa điểm có công cụ đá.",
+          "displayOrder": 7,
+          "answers": [
+            {
+              "content": "Đồ sứ tráng men",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Sách viết tay",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Công cụ đá ghè đẽo",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Hộp sọ hang Ni-a",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Nên làm gì trước khi đọc kí hiệu trên lược đồ?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Chú giải cho biết mỗi kí hiệu biểu thị loại dấu tích nào.",
+          "displayOrder": 8,
+          "answers": [
+            {
+              "content": "Đếm màu rồi đoán ý nghĩa",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Xếp các kí hiệu theo sở thích",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đọc bảng chú giải",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Đổi tên địa điểm",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Từ một công cụ đá đã ghè đẽo có thể suy ra điều gì phù hợp?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Dấu ghè đẽo cho thấy vật liệu đã được chế tác.",
+          "displayOrder": 9,
+          "answers": [
+            {
+              "content": "Tên người làm chắc chắn được biết",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Người xưa đã tác động lên đá để làm công cụ",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Mọi công cụ cùng một chức năng",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Người xưa đã có chữ viết",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "CREATE",
+    "lesson": {
+      "slug": "a212c-g07-trung-quoc-thoi-duong-minh-thanh",
+      "title": "Trung Quốc thời Đường và Minh – Thanh qua quản lí, sản xuất và giao thương",
+      "grade": "GRADE_7",
+      "difficulty": "MEDIUM",
+      "displayOrder": 887,
+      "estimatedTime": 18,
+      "summary": "Nhà Đường tồn tại từ năm 618 đến năm 907."
+    },
+    "facts": [
+      {
+        "id": "a212c-g07-trung-quoc-thoi-duong-minh-thanh-fact-01",
+        "text": "## Đặt các triều đại lên dòng thời gian\n\nNhà Đường tồn tại từ năm 618 đến năm 907. Sau đó là thời Ngũ đại, rồi các triều Tống, Nguyên, Minh và Thanh. Nhà Minh bắt đầu năm 1368, nhà Thanh bắt đầu năm 1644. Có thể đọc sơ đồ dưới hai dạng: một chuỗi các tên triều đại theo trật tự và một trục đánh dấu thời gian. Các triều như Tống và Nguyên có mốc thời gian chồng lấn, vì một triều mới có thể xuất hiện trước khi triều trước chấm dứt hoàn toàn.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 7 KNTT.pdf",
+          "page": "24–27",
+          "note": "Trang in. Đối chiếu nội dung của phần “Đặt các triều đại lên dòng thời gian” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g07-trung-quoc-thoi-duong-minh-thanh-fact-02",
+        "text": "## Quản lí và nông nghiệp thời Đường\n\nBộ máy nhà nước được hoàn thiện dưới thời Đường, nổi bật là giai đoạn trị vì của Đường Thái Tông. Nhà nước đặt khoa thi để tuyển người làm quan. Trong nông nghiệp, chính sách quân điền sử dụng ruộng công và ruộng bỏ hoang để chia cho nông dân. Chọn giống và xác định thời vụ là ví dụ về cải tiến canh tác. Khi phân tích, cần tách chính sách phân phối ruộng của nhà nước với kĩ thuật mà người sản xuất áp dụng.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 7 KNTT.pdf",
+          "page": "24–27",
+          "note": "Trang in. Đối chiếu nội dung của phần “Quản lí và nông nghiệp thời Đường” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g07-trung-quoc-thoi-duong-minh-thanh-fact-03",
+        "text": "## Thành thị và giao thương\n\nTrường An và Lạc Dương phát triển dưới thời Đường. Các xưởng luyện sắt và đóng thuyền là ví dụ về sản xuất thủ công. Những tuyến đường giao thương nối phương Đông và phương Tây, thường gọi là Con đường tơ lụa, phát triển mạnh. Tơ lụa là hàng hóa tiêu biểu, nhưng giá trị của các tuyến đường còn ở việc kết nối các khu vực. Hãy phân loại một ví dụ thành thị và một ví dụ tuyến đường để thấy vai trò khác nhau của chúng.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 7 KNTT.pdf",
+          "page": "24–27",
+          "note": "Trang in. Đối chiếu nội dung của phần “Thành thị và giao thương” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g07-trung-quoc-thoi-duong-minh-thanh-fact-04",
+        "text": "## Kinh tế thời Minh – Thanh\n\nThời Minh – Thanh, diện tích trồng trọt và sản lượng lương thực tăng. Nhiều xưởng thủ công thuê nhân công, một số nghề được chuyên môn hóa cao. Đồ sứ là ví dụ tiêu biểu, trong đó Cảnh Đức là một trung tâm nổi tiếng thời Minh. Thành thị và thương cảng sầm uất tạo điều kiện cho trao đổi trong và ngoài nước. Tài liệu nhận định các mầm mống kinh tế tư bản xuất hiện nhưng còn nhỏ, chưa chi phối mạnh nền kinh tế.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 7 KNTT.pdf",
+          "page": "24–27",
+          "note": "Trang in. Đối chiếu nội dung của phần “Kinh tế thời Minh – Thanh” với tài liệu."
+        }
+      }
+    ],
+    "activity": {
+      "title": "Đọc di sản văn hóa như bằng chứng",
+      "text": "Thơ thời Đường có các tác giả như Lý Bạch, Đỗ Phủ và Bạch Cư Dị. Tài liệu cũng cho thấy hoạt động chép sử và biên soạn các bộ sử. Tác phẩm thơ và bộ sử có mục đích khác nhau, vì vậy không nên dùng chúng để trả lời cùng một câu hỏi theo cùng một cách. Chọn một ví dụ sản xuất hoặc một tác phẩm văn học, ghi nó gắn với giai đoạn nào và giải thích nó giúp tìm hiểu khía cạnh nào của xã hội."
+    },
+    "quiz": {
+      "title": "Ôn tập: Trung Quốc thời Đường và Minh – Thanh qua quản lí, sản xuất và giao thương",
+      "description": "10 câu trắc nghiệm có giải thích, gồm kiến thức và vận dụng.",
+      "timeLimit": 720,
+      "passScore": 60,
+      "questions": [
+        {
+          "content": "Nhà Đường bắt đầu vào năm nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Sách ghi nhà Đường tồn tại từ 618 đến 907.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "1644",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "907",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "1368",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "618",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Triều nào bắt đầu vào năm 1368?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Năm 1368 mở đầu nhà Minh trong niên biểu bài học.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Minh",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Đường",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Thanh",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Tống",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Khoa thi thời Đường phục vụ việc gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Khoa thi giúp triều đình tuyển người có năng lực.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Phân loại đường thương mại",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tuyển chọn người làm quan",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Xếp lịch ra khơi",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Định giá đồ sứ",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Nội dung nào mô tả quân điền theo bài?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Đây là chính sách liên quan đến ruộng đất.",
+          "displayOrder": 3,
+          "answers": [
+            {
+              "content": "Chia ruộng công và ruộng bỏ hoang cho nông dân",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tổ chức thi thơ ở trung tâm thương mại",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Chia xưởng thủ công cho thương nhân",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Phát tiền cho đoàn buôn",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Trường An và Lạc Dương là ví dụ của loại địa điểm nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Cả hai là thành thị nổi bật dưới thời Đường.",
+          "displayOrder": 4,
+          "answers": [
+            {
+              "content": "Hai cảng ở Tây Âu",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Hai địa danh của Đông Nam Á",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hai làng gốm thời Minh",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thành thị thời Đường",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Vai trò của Con đường tơ lụa được hiểu đúng thế nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Mạng lưới giúp các khu vực giao lưu và buôn bán.",
+          "displayOrder": 5,
+          "answers": [
+            {
+              "content": "Là tên một trường thi",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Là ranh giới giữa hai triều đại",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Kết nối giao thương giữa phương Đông và phương Tây",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Là nơi chỉ trao đổi trong một làng",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Cảnh Đức thời Minh nổi tiếng về mặt hàng nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Cảnh Đức gắn với sản xuất đồ sứ.",
+          "displayOrder": 6,
+          "answers": [
+            {
+              "content": "Giấy bạc",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Đồ sứ",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Ô tô",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Máy hơi nước",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Chi tiết nào cho thấy làm thủ công thời Minh – Thanh có quy mô lớn hơn?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Việc thuê nhân công thể hiện hình thức tổ chức sản xuất.",
+          "displayOrder": 7,
+          "answers": [
+            {
+              "content": "Có xưởng thuê nhiều nhân công",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Không tồn tại xưởng thủ công",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Mọi vật phẩm được nhập khẩu",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Mỗi nơi chỉ làm cho một gia đình",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ai là nhà thơ tiêu biểu thời Đường trong các lựa chọn?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Đỗ Phủ được nêu cùng các nhà thơ nổi tiếng thời Đường.",
+          "displayOrder": 8,
+          "answers": [
+            {
+              "content": "Mô-li-e",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Nguyễn Du",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đỗ Phủ",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Lê Quý Đôn",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Đọc nhận định về kinh tế Minh – Thanh thế nào là phù hợp?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Sự xuất hiện của yếu tố mới khác với việc yếu tố ấy đã trở thành chủ đạo.",
+          "displayOrder": 9,
+          "answers": [
+            {
+              "content": "Đã trở thành nền kinh tế công nghiệp hiện đại",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Có mầm mống kinh tế tư bản nhưng chưa chi phối mạnh",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Thành thị suy tàn và mọi cảng đóng cửa",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Toàn bộ nông nghiệp biến mất",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "CREATE",
+    "lesson": {
+      "slug": "a212c-g08-khai-pha-vung-dat-phia-nam",
+      "title": "Khai phá vùng đất phía Nam và tổ chức hoạt động trên biển thế kỉ XVI–XVIII",
+      "grade": "GRADE_8",
+      "difficulty": "MEDIUM",
+      "displayOrder": 888,
+      "estimatedTime": 18,
+      "summary": "Năm 1558, Nguyễn Hoàng vào trấn thủ Thuận Hóa."
+    },
+    "facts": [
+      {
+        "id": "a212c-g08-khai-pha-vung-dat-phia-nam-fact-01",
+        "text": "## Bối cảnh và mốc năm 1558\n\nNăm 1558, Nguyễn Hoàng vào trấn thủ Thuận Hóa. Từ đây, quá trình di dân và khai phá về phía Nam được đẩy mạnh. Tài liệu cho biết đến cuối thế kỉ XVI, vùng Thuận – Quảng đã có nhiều xã, thôn. Đây là một quá trình kéo dài. Khi đọc sơ đồ, nên phân biệt mốc đưa người đứng đầu đến một vùng với việc dân cư sinh sống, sản xuất và xây dựng làng xóm trong nhiều năm tiếp theo.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 8 KNTT.pdf",
+          "page": "27–29",
+          "note": "Trang in. Đối chiếu nội dung của phần “Bối cảnh và mốc năm 1558” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g08-khai-pha-vung-dat-phia-nam-fact-02",
+        "text": "## Mở rộng khai phá đi kèm tổ chức quản lí\n\nNhững người kế nghiệp Nguyễn Hoàng tiếp tục khai hoang và củng cố bộ máy ở Đàng Trong. Sơ đồ sách nêu việc lập phủ Phú Yên, dinh Thái Khang và phủ Gia Định. Chính quyền đặt đơn vị hành chính, lập sổ quản lí dân đinh và ruộng đất, đồng thời quy định thuế. Những việc này cho thấy khai phá gắn với tổ chức đời sống và quản lí, bên cạnh sự mở rộng về địa bàn.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 8 KNTT.pdf",
+          "page": "27–29",
+          "note": "Trang in. Đối chiếu nội dung của phần “Mở rộng khai phá đi kèm tổ chức quản lí” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g08-khai-pha-vung-dat-phia-nam-fact-03",
+        "text": "## Nhìn từ đất liền ra biển\n\nTài liệu mô tả việc các chúa Nguyễn tổ chức các hoạt động liên quan đến Hoàng Sa và Trường Sa. Hai tổ chức được nêu là đội Hoàng Sa và đội Bắc Hải. Hoạt động của các đội vừa mang ý nghĩa kinh tế, như thu lượm sản vật, vừa thể hiện việc quản lí trên biển, đảo. Để trả lời câu hỏi về tính tổ chức, hãy chú ý các chi tiết như có đơn vị được giao nhiệm vụ và có giấy sai đi.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 8 KNTT.pdf",
+          "page": "27–29",
+          "note": "Trang in. Đối chiếu nội dung của phần “Nhìn từ đất liền ra biển” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g08-khai-pha-vung-dat-phia-nam-fact-04",
+        "text": "## Đối chiếu hai loại tư liệu\n\nBài học có hình bản đồ của Đỗ Bá và dẫn tư liệu Phủ biên tạp lục của Lê Quý Đôn. Bản đồ cung cấp tên gọi và cách thể hiện không gian. Tư liệu chữ viết giúp tìm hiểu việc tổ chức đội Bắc Hải và cấp giấy sai đi. Một câu trình bày có căn cứ nên gắn nhận xét với chi tiết hỗ trợ. Chẳng hạn, có thể dùng ghi chép về giấy sai đi để giải thích vì sao chuyến đi có sự tổ chức.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 8 KNTT.pdf",
+          "page": "27–29",
+          "note": "Trang in. Đối chiếu nội dung của phần “Đối chiếu hai loại tư liệu” với tài liệu."
+        }
+      }
+    ],
+    "activity": {
+      "title": "Tổng hợp bằng một bảng hai cột",
+      "text": "Dùng một cột cho đất liền và một cột cho biển, đảo. Ở cột đất liền, điền một ví dụ khai hoang hoặc lập đơn vị hành chính. Ở cột biển, đảo, điền một tên đội và một nhiệm vụ được tài liệu ghi lại. Kết thúc bằng một câu giải thích sự khác nhau giữa bằng chứng về địa danh và bằng chứng về hoạt động quản lí. Cách làm này giúp tránh dùng một hình hoặc một đoạn ghi chép để suy ra mọi chi tiết."
+    },
+    "quiz": {
+      "title": "Ôn tập: Khai phá vùng đất phía Nam và tổ chức hoạt động trên biển thế kỉ XVI–XVIII",
+      "description": "10 câu trắc nghiệm có giải thích, gồm kiến thức và vận dụng.",
+      "timeLimit": 720,
+      "passScore": 60,
+      "questions": [
+        {
+          "content": "Năm 1558, Nguyễn Hoàng được giao trấn thủ vùng nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Mốc 1558 gắn với việc Nguyễn Hoàng vào Thuận Hóa.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Thăng Long",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thuận Hóa",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Gia Định",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Cao Bằng",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hoạt động nào được đẩy mạnh cùng với di dân?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Di dân đi cùng khai hoang và lập làng.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Chuyển toàn bộ dân cư ra ngoài khu vực",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Dỡ bỏ mọi làng xã",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Ngừng sản xuất nông nghiệp",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Khai phá vùng đất mới",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Tên nào trên sơ đồ là một phủ được thành lập?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Phủ Gia Định là một ví dụ về tổ chức hành chính.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Gia Định",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "NATO",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Bắc Hải",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thẩm Khuyên",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Việc lập sổ dân đinh và ruộng đất thể hiện điều gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Sổ sách phục vụ quản lí dân cư và ruộng đất.",
+          "displayOrder": 3,
+          "answers": [
+            {
+              "content": "Đặt tên một tuyến biển",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Sáng tác văn học",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Tổ chức quản lí hành chính",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Đo độ sâu dòng sông",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hai tổ chức nào được nêu trong phần biển, đảo?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Bài học nhắc tới hai đội Hoàng Sa và Bắc Hải.",
+          "displayOrder": 4,
+          "answers": [
+            {
+              "content": "Đội Nhật Bản và đội Triều Tiên",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Đội Thuận Hóa và đội Gia Định",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đội Hoàng Sa và đội Bắc Hải",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Đội Cảnh Đức và đội Nam Kinh",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hoạt động nào là ví dụ về nhiệm vụ kinh tế của các đội?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Thu lượm sản vật thuộc hoạt động khai thác kinh tế.",
+          "displayOrder": 5,
+          "answers": [
+            {
+              "content": "Cải cách tiền tệ Nhật Bản",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Lập nghị viện",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Tổ chức khoa thi",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thu lượm sản vật biển",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ai là tác giả Phủ biên tạp lục?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Bài học trích Phủ biên tạp lục của Lê Quý Đôn.",
+          "displayOrder": 6,
+          "answers": [
+            {
+              "content": "Nguyễn Hoàng",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Nguyễn Du",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Lê Quý Đôn",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Đỗ Bá",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Bản đồ của Đỗ Bá giúp người học đọc loại thông tin nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Bản đồ đưa ra địa danh và thông tin không gian.",
+          "displayOrder": 7,
+          "answers": [
+            {
+              "content": "Quy trình làm ruộng chi tiết",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Địa danh và cách thể hiện không gian",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Mức thuế chính xác của từng người",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Danh sách ngày đi của từng thành viên",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Chi tiết nào hỗ trợ nhận xét các chuyến đi có tổ chức?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Giấy sai đi cho thấy sự giao nhiệm vụ có tổ chức.",
+          "displayOrder": 8,
+          "answers": [
+            {
+              "content": "Chỉ biết màu nước biển",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Có giấy sai đi cấp cho người tham gia",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Chỉ nhìn thấy hướng gió",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Chỉ có tên một ngọn núi",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ghép ví dụ nào đúng theo hai nhóm đất liền và biển đảo?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Hai ví dụ tương ứng với quản lí đất liền và hoạt động trên biển.",
+          "displayOrder": 9,
+          "answers": [
+            {
+              "content": "Cả hai đều là khoa thi",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Cả hai đều là kiểu tiền tệ",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Lập phủ Gia Định và lập nhà Đường",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Lập phủ Gia Định và hoạt động của đội Hoàng Sa",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "CREATE",
+    "lesson": {
+      "slug": "a212c-g09-chien-tranh-lanh-1947-1989",
+      "title": "Chiến tranh lạnh: từ đối đầu sau năm 1945 đến cuộc gặp Man-ta",
+      "grade": "GRADE_9",
+      "difficulty": "MEDIUM",
+      "displayOrder": 889,
+      "estimatedTime": 18,
+      "summary": "Trong Chiến tranh thế giới thứ hai, Mỹ và Liên Xô cùng đứng trong phe chống phát xít."
+    },
+    "facts": [
+      {
+        "id": "a212c-g09-chien-tranh-lanh-1947-1989-fact-01",
+        "text": "## Từ đồng minh đến đối đầu\n\nTrong Chiến tranh thế giới thứ hai, Mỹ và Liên Xô cùng đứng trong phe chống phát xít. Khi chiến tranh kết thúc, mục tiêu chung ấy mất đi, khác biệt về chế độ và lợi ích chiến lược trở nên nổi bật. Mỹ muốn mở rộng ảnh hưởng trên thế giới. Liên Xô hỗ trợ lực lượng cộng sản và sự ra đời của các nhà nước dân chủ nhân dân ở Đông Âu. Tháng 3 năm 1947, Tổng thống Mỹ Tơ-ru-man công khai đường lối đối đầu với Liên Xô và các nước xã hội chủ nghĩa.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+          "page": "41–43",
+          "note": "Trang in. Đối chiếu nội dung của phần “Từ đồng minh đến đối đầu” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g09-chien-tranh-lanh-1947-1989-fact-02",
+        "text": "## Một cuộc đối đầu trên nhiều mặt\n\nKế hoạch Mác-san năm 1947 giúp nhiều nước Tây Âu phục hồi kinh tế và tăng liên kết với Mỹ. Hội đồng Tương trợ kinh tế, gọi tắt là SEV, ra đời năm 1949 để thúc đẩy hợp tác giữa các nước xã hội chủ nghĩa. Về quân sự, NATO thành lập năm 1949, còn Tổ chức Hiệp ước Vác-sa-va thành lập năm 1955. Một cách đọc bảng niên biểu là xếp các ví dụ theo hai cột kinh tế và quân sự rồi so sánh mục đích của mỗi tổ chức.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+          "page": "41–43",
+          "note": "Trang in. Đối chiếu nội dung của phần “Một cuộc đối đầu trên nhiều mặt” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g09-chien-tranh-lanh-1947-1989-fact-03",
+        "text": "## Biểu hiện ở từng khu vực\n\nCạnh tranh ảnh hưởng thể hiện khác nhau tùy khu vực. Tại Đức, năm 1949 có hai nhà nước ra đời. Bức tường Béc-lin trở thành một biểu tượng của chia cắt. Ở bán đảo Triều Tiên, chiến tranh diễn ra trong giai đoạn 1950–1953. Tại Cu-ba, cuộc khủng hoảng tháng 10 năm 1962 làm tăng nguy cơ xung đột trực tiếp giữa hai siêu cường. Ba ví dụ lần lượt giúp nhận ra sự chia cắt, chiến tranh cục bộ và khủng hoảng quốc tế.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+          "page": "41–43",
+          "note": "Trang in. Đối chiếu nội dung của phần “Biểu hiện ở từng khu vực” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g09-chien-tranh-lanh-1947-1989-fact-04",
+        "text": "## Hậu quả và điểm kết thúc\n\nMỹ và Liên Xô chạy đua vũ trang, đồng thời tranh đua ở những lĩnh vực như khoa học và công nghệ. Các cuộc xung đột cục bộ để lại hậu quả trực tiếp cho cư dân tại nhiều khu vực. Chia cắt lãnh thổ cũng có thể kéo theo chia rẽ xã hội và tình cảm dân tộc kéo dài. Tại cuộc gặp không chính thức ở Man-ta tháng 12 năm 1989, lãnh đạo Mỹ và Liên Xô tuyên bố chấm dứt Chiến tranh lạnh.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+          "page": "41–43",
+          "note": "Trang in. Đối chiếu nội dung của phần “Hậu quả và điểm kết thúc” với tài liệu."
+        }
+      }
+    ],
+    "activity": {
+      "title": "Lập bảng phân tích",
+      "text": "Hãy đặt bốn thẻ 1947, 1949, 1962 và 1989 lên một dòng thời gian. Ở mốc 1949, thử gắn hai nhãn khác nhau cho NATO và SEV. Tiếp theo, viết một đoạn giải thích vì sao thuật ngữ “lạnh” có thể gây hiểu nhầm nếu chỉ hiểu là hoàn toàn không có chiến tranh. Dùng ví dụ Triều Tiên để phân biệt đối đầu giữa các siêu cường với chiến tranh có thật tại khu vực."
+    },
+    "quiz": {
+      "title": "Ôn tập: Chiến tranh lạnh: từ đối đầu sau năm 1945 đến cuộc gặp Man-ta",
+      "description": "10 câu trắc nghiệm có giải thích, gồm kiến thức và vận dụng.",
+      "timeLimit": 720,
+      "passScore": 60,
+      "questions": [
+        {
+          "content": "Điều gì thay đổi trong quan hệ Mỹ – Liên Xô sau Thế chiến II?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Sự hợp tác thời chiến nhường chỗ cho đối đầu.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Gia nhập chung một khối quân sự",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Chuyển thành một nhà nước",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Cắt mọi quan hệ với thế giới",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Từ đồng minh chuyển sang đối đầu",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Mốc tháng 3 năm 1947 gắn với ai?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Tơ-ru-man công khai đường lối đối đầu vào mốc này.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Tổng thống Ken-nơ-đi",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tổng thống Tơ-ru-man",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Tổng thống Oa-sinh-tơn",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thủ tướng Sớc-sin",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Kế hoạch Mác-san thuộc lĩnh vực nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Kế hoạch hỗ trợ phục hồi kinh tế Tây Âu.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Giáo dục phổ thông",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thống nhất lãnh thổ Đức",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Chấm dứt cuộc chiến ở Triều Tiên",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Phục hồi và liên kết kinh tế",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Chức năng chính của SEV là gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "SEV là Hội đồng Tương trợ kinh tế.",
+          "displayOrder": 3,
+          "answers": [
+            {
+              "content": "Quản lý thành phố Béc-lin",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tổ chức phong tỏa Cu-ba",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Ký hòa ước với Nhật Bản",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thúc đẩy hợp tác kinh tế giữa các nước xã hội chủ nghĩa",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Cặp tổ chức quân sự nào được hình thành trong hai phe?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Hai tổ chức quân sự thành lập năm 1949 và 1955.",
+          "displayOrder": 4,
+          "answers": [
+            {
+              "content": "SEV và ASEAN",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "NATO và Vác-sa-va",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "SEV và NATO",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Mác-san và SEV",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hình ảnh nào tiêu biểu cho sự chia cắt ở Đức?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Bức tường thể hiện sự chia cắt ở Béc-lin.",
+          "displayOrder": 5,
+          "answers": [
+            {
+              "content": "Bức tường Béc-lin",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Kênh đào Xuy-ê",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Cảng Man-ta",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Cầu Long Biên",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ví dụ nào cho thấy đối đầu quốc tế đi kèm chiến tranh cục bộ?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Xung đột vũ trang thật diễn ra trên bán đảo Triều Tiên.",
+          "displayOrder": 6,
+          "answers": [
+            {
+              "content": "Chiến tranh Triều Tiên 1950–1953",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Ký kết Kế hoạch Mác-san",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Cuộc gặp Man-ta",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thành lập SEV",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Tình huống nào vào tháng 10 năm 1962 làm nguy cơ đối đầu trực tiếp tăng cao?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Căng thẳng quanh Cu-ba tăng mạnh trong tháng 10/1962.",
+          "displayOrder": 7,
+          "answers": [
+            {
+              "content": "Thành lập SEV",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tuyên bố tại Man-ta",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Khủng hoảng Cu-ba",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thành lập NATO",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Tuyên bố chấm dứt Chiến tranh lạnh gắn với đâu?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Lãnh đạo hai nước tuyên bố tại cuộc gặp ở Man-ta.",
+          "displayOrder": 8,
+          "answers": [
+            {
+              "content": "Thành lập NATO năm 1949",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Cuộc gặp Man-ta tháng 12/1989",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hội nghị Giơ-ne-vơ năm 1954",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Tuyên bố Băng Cốc tháng 8/1967",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Cách phân loại nào đúng cho SEV, NATO và cuộc khủng hoảng Cu-ba?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Ba ví dụ cho thấy những mặt khác nhau của đối đầu.",
+          "displayOrder": 9,
+          "answers": [
+            {
+              "content": "Cả ba là hiệp định kinh tế",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Quân sự, kinh tế, hiệp định thương mại",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Kinh tế, quân sự, khủng hoảng khu vực",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Văn hóa, giáo dục, kinh tế",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "CREATE",
+    "lesson": {
+      "slug": "a212c-g10-su-hoc-va-nghien-cuu-lien-nganh",
+      "title": "Sử học liên ngành: từ định tuổi hiện vật đến đọc số liệu và văn học",
+      "grade": "GRADE_10",
+      "difficulty": "MEDIUM",
+      "displayOrder": 890,
+      "estimatedTime": 18,
+      "summary": "Lịch sử nghiên cứu đời sống con người trong quá khứ."
+    },
+    "facts": [
+      {
+        "id": "a212c-g10-su-hoc-va-nghien-cuu-lien-nganh-fact-01",
+        "text": "## Vì sao một câu hỏi lịch sử cần nhiều ngành?\n\nLịch sử nghiên cứu đời sống con người trong quá khứ. Cùng một câu hỏi có thể cần hiện vật, tài liệu chữ viết và số liệu. Mỗi loại chứng cứ đòi hỏi những cách xử lí khác nhau. Để hiểu một di chỉ, người nghiên cứu có thể nhờ khảo cổ học xác định bối cảnh, dùng phương pháp khoa học tự nhiên để xem xét niên đại và đối chiếu với kết quả ở những nơi khác. Các phương pháp trả lời những phần khác nhau của câu hỏi.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử 10 - Kết Nối Tri Thức.pdf",
+          "page": "20–24",
+          "note": "Trang in. Đối chiếu nội dung của phần “Vì sao một câu hỏi lịch sử cần nhiều ngành?” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g10-su-hoc-va-nghien-cuu-lien-nganh-fact-02",
+        "text": "## Định tuổi và đọc bảng niên đại\n\nSách minh họa việc dùng đồng vị phóng xạ cacbon-14 trong nghiên cứu các di vật của văn hóa Đông Sơn. Bảng nêu kết quả tại nhiều địa điểm, trong đó có Đông Sơn ở Thanh Hóa và Việt Khê ở Hải Phòng. Khi đọc bảng, cần phân biệt kết quả đo theo số năm với cách diễn đạt xấp xỉ theo thế kỉ trước Công nguyên. Một phép đo có phạm vi sai số. Vì thế, khi ghi niên đại hãy giữ mức độ chính xác mà dữ liệu cho phép.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử 10 - Kết Nối Tri Thức.pdf",
+          "page": "20–24",
+          "note": "Trang in. Đối chiếu nội dung của phần “Định tuổi và đọc bảng niên đại” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g10-su-hoc-va-nghien-cuu-lien-nganh-fact-03",
+        "text": "## Ruộng đất qua số liệu\n\nMột bảng tỉ lệ ruộng công và ruộng tư ở các địa phương dưới thời Nguyễn cho phép so sánh cơ cấu ruộng đất. Tỉ lệ cho biết phần chiếm trong tổng số, chứ không tự cho biết diện tích tuyệt đối. Trước khi so sánh, hãy kiểm tra cùng một đơn vị và cùng cách phân loại đã được dùng hay chưa. Sau khi quan sát sự khác biệt, người nghiên cứu cần những tư liệu khác để giải thích nguyên nhân của khác biệt đó.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử 10 - Kết Nối Tri Thức.pdf",
+          "page": "20–24",
+          "note": "Trang in. Đối chiếu nội dung của phần “Ruộng đất qua số liệu” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g10-su-hoc-va-nghien-cuu-lien-nganh-fact-04",
+        "text": "## Văn học giúp đặt câu hỏi về xã hội\n\nSách dẫn các tác phẩm như Tắt đèn của Ngô Tất Tố và Số đỏ của Vũ Trọng Phụng để gợi mở việc tìm hiểu đời sống nông thôn và thành thị. Nhân vật và tình huống văn học giúp người đọc nhận ra vấn đề xã hội cần tìm hiểu sâu hơn. Khi cần kiểm tra một thông tin cụ thể về thuế hoặc đời sống, nên đặt tác phẩm cạnh tài liệu khác. Mục đích sáng tác của tác phẩm khác mục đích của hồ sơ hành chính.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử 10 - Kết Nối Tri Thức.pdf",
+          "page": "20–24",
+          "note": "Trang in. Đối chiếu nội dung của phần “Văn học giúp đặt câu hỏi về xã hội” với tài liệu."
+        }
+      }
+    ],
+    "activity": {
+      "title": "Chọn phương pháp phù hợp với câu hỏi",
+      "text": "Hãy lập ba dòng trong sổ học. Với câu hỏi về độ tuổi của mẫu, ghi phương pháp định tuổi và loại dữ liệu cần có. Với câu hỏi về cơ cấu ruộng đất, ghi bảng số liệu và phép so sánh tỉ lệ. Với câu hỏi về đời sống xã hội, ghi một tác phẩm và ít nhất một loại tài liệu có thể dùng để đối chiếu. Ở mỗi dòng, nêu một kết luận có thể rút ra và một điều cần kiểm tra thêm."
+    },
+    "quiz": {
+      "title": "Ôn tập: Sử học liên ngành: từ định tuổi hiện vật đến đọc số liệu và văn học",
+      "description": "10 câu trắc nghiệm có giải thích, gồm kiến thức và vận dụng.",
+      "timeLimit": 720,
+      "passScore": 60,
+      "questions": [
+        {
+          "content": "Vì sao sử học dùng phương pháp của nhiều ngành?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Bài học cho thấy giá trị của việc kết hợp phương pháp.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Mỗi phương pháp làm rõ một phần khác nhau của vấn đề",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Các ngành dùng cùng một loại chứng cứ trong mọi trường hợp",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Một nguồn luôn cho đầy đủ mọi câu trả lời",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Mọi hiện vật có thể giải thích chỉ bằng một phép tính",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ví dụ định tuổi trong sách liên quan đến nền văn hóa nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Bảng được dùng khi tìm hiểu văn hóa Đông Sơn.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Phù Nam",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Phục hưng",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đông Sơn",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "La Mã",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Địa điểm Việt Khê trong bảng thuộc địa phương nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Sách ghi Việt Khê ở Hải Phòng.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Gia Lai",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Hải Phòng",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hà Nội",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thanh Hóa",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Kí hiệu cacbon-14 trong bài gắn với mục đích nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Phương pháp hỗ trợ định tuổi mẫu phù hợp.",
+          "displayOrder": 3,
+          "answers": [
+            {
+              "content": "Tính giá bán hiện vật",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tìm tên tác giả một tiểu thuyết",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hỗ trợ ước định niên đại",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Đếm số sách trong thư viện",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Nên trình bày thế nào khi kết quả đo có sai số?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Sai số giới hạn độ chính xác của kết luận.",
+          "displayOrder": 4,
+          "answers": [
+            {
+              "content": "Tự chọn một năm duy nhất và gọi là chắc chắn",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Làm tròn thành một triều đại bất kỳ",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Bỏ đơn vị thời gian",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Ghi thời gian xấp xỉ phù hợp mức độ chính xác",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hai nơi có cùng tỉ lệ ruộng công. Có thể suy ra ngay điều gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Tỉ lệ bằng nhau chưa đủ để biết diện tích tuyệt đối.",
+          "displayOrder": 5,
+          "answers": [
+            {
+              "content": "Phần ruộng công trong tổng diện tích của hai nơi bằng nhau về tỉ lệ",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Hai nơi có tổng diện tích ruộng đất bằng nhau",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hai nơi có số dân bằng nhau",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Hai nơi có diện tích ruộng công bằng nhau",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Trước khi so sánh hai cột tỉ lệ, nên kiểm tra gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Cách đo và phân loại phải có ý nghĩa tương ứng.",
+          "displayOrder": 6,
+          "answers": [
+            {
+              "content": "Độ dài của tên địa phương",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Người đọc thích bảng nào",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đơn vị và cách phân loại",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Màu nền của trang",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Tắt đèn là tác phẩm của ai?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Tác phẩm được nêu như một ví dụ khai thác văn học.",
+          "displayOrder": 7,
+          "answers": [
+            {
+              "content": "Nam Cao",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Vũ Trọng Phụng",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Nguyên Hồng",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Ngô Tất Tố",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Cách nào phù hợp khi kiểm tra một chi tiết về thuế xuất hiện trong tác phẩm?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Tác phẩm gợi câu hỏi và hồ sơ có thể bổ sung căn cứ.",
+          "displayOrder": 8,
+          "answers": [
+            {
+              "content": "Đổi tên nhân vật để kiểm tra",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Đối chiếu với hồ sơ hoặc tư liệu khác",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đo chiều dài tác phẩm",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Dùng lời thoại làm bằng chứng duy nhất",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Để so sánh cơ cấu ruộng công và tư, nguồn nào trực tiếp nhất trong bài?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Bảng tỉ lệ cung cấp đúng đại lượng cần so sánh.",
+          "displayOrder": 9,
+          "answers": [
+            {
+              "content": "Bảng tỉ lệ ruộng đất theo địa phương",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Bảng định tuổi mẫu Đông Sơn",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đoạn giới thiệu tác giả Số đỏ",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Bản phục dựng một hiện vật",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "CREATE",
+    "lesson": {
+      "slug": "a212c-g11-duy-tan-minh-tri",
+      "title": "Duy tân Minh Trị: từ khủng hoảng Mạc phủ đến hiện đại hóa Nhật Bản",
+      "grade": "GRADE_11",
+      "difficulty": "MEDIUM",
+      "displayOrder": 891,
+      "estimatedTime": 18,
+      "summary": "Giữa thế kỉ XIX, Thiên hoàng có địa vị cao nhưng quyền điều hành thực tế nằm trong tay Tướng quân của Mạc phủ Tô-ku-ga-oa."
+    },
+    "facts": [
+      {
+        "id": "a212c-g11-duy-tan-minh-tri-fact-01",
+        "text": "## Khủng hoảng dưới thời Mạc phủ\n\nGiữa thế kỉ XIX, Thiên hoàng có địa vị cao nhưng quyền điều hành thực tế nằm trong tay Tướng quân của Mạc phủ Tô-ku-ga-oa. Ở nông thôn, tô thuế và mất mùa gây khó khăn cho nông dân. Trong khi đó, thủ công nghiệp và thương nghiệp phát triển ở một số vùng nhưng việc chia cắt theo lãnh địa làm nảy sinh nhiều rào cản buôn bán. Sự kết hợp giữa khó khăn xã hội và trở ngại kinh tế giải thích vì sao trật tự cũ ngày càng khó duy trì.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "Lịch sử 11 nâng cao.pdf",
+          "page": "88–91",
+          "note": "Trang in. Đối chiếu nội dung của phần “Khủng hoảng dưới thời Mạc phủ” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g11-duy-tan-minh-tri-fact-02",
+        "text": "## Sức ép mở cửa và bước ngoặt năm 1868\n\nNăm 1853, hạm đội Mỹ do Đô đốc Pe-ri chỉ huy tới vùng biển Nhật Bản. Năm 1854, Mạc phủ ký hiệp ước cho tàu Mỹ tiếp cận hai cảng. Việc mở cửa dưới sức ép làm tăng bất mãn với Mạc phủ và thúc đẩy phong trào Đảo Mạc. Ngày 3 tháng 1 năm 1868, Thiên hoàng Minh Trị lập chính phủ mới. Mốc này đánh dấu thay đổi về quyền lực và mở đường cho một loạt cải cách.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "Lịch sử 11 nâng cao.pdf",
+          "page": "88–91",
+          "note": "Trang in. Đối chiếu nội dung của phần “Sức ép mở cửa và bước ngoặt năm 1868” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g11-duy-tan-minh-tri-fact-03",
+        "text": "## Cải cách chính trị và kinh tế\n\nChính phủ mới củng cố quyền lực trung ương, xóa tình trạng cát cứ, chuyển kinh đô từ Ki-ô-tô tới Ê-đô, sau đổi tên là Tô-ki-ô. Hiến pháp năm 1889 thiết lập chế độ quân chủ lập hiến, trong đó Thiên hoàng vẫn giữ quyền hạn lớn. Trên phương diện kinh tế, nhà nước thống nhất tiền tệ và thị trường, cho phép mua bán ruộng đất, đồng thời đầu tư hạ tầng. Cầu đường tốt hơn làm việc vận chuyển và trao đổi hàng hóa thuận tiện hơn.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "Lịch sử 11 nâng cao.pdf",
+          "page": "88–91",
+          "note": "Trang in. Đối chiếu nội dung của phần “Cải cách chính trị và kinh tế” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g11-duy-tan-minh-tri-fact-04",
+        "text": "## Giáo dục phục vụ hiện đại hóa\n\nChính phủ xem giáo dục là nền tảng của hiện đại hóa. Chế độ giáo dục bắt buộc được thực hiện, nội dung khoa học và kĩ thuật được chú trọng, và một số thanh niên được cử đi học ở nước ngoài. Có thể liên hệ những chính sách này với nhu cầu đào tạo người làm việc trong bộ máy hành chính và các ngành sản xuất mới. Khi phân loại chính sách, hãy ghi giáo dục bắt buộc vào nhóm phát triển nguồn nhân lực.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "Lịch sử 11 nâng cao.pdf",
+          "page": "88–91",
+          "note": "Trang in. Đối chiếu nội dung của phần “Giáo dục phục vụ hiện đại hóa” với tài liệu."
+        }
+      }
+    ],
+    "activity": {
+      "title": "Kết quả và cách đánh giá",
+      "text": "Công thương nghiệp Nhật Bản phát triển nhanh trong các thập niên sau năm 1868. Khi đánh giá cải cách, cần xét cả điều thay đổi lẫn điều tiếp tục tồn tại. Chẳng hạn, có Hiến pháp và nghị viện nhưng quyền của Thiên hoàng vẫn rất lớn và quyền bầu cử còn hạn chế. Hãy lập bảng gồm ba cột: vấn đề trước cải cách, chính sách đáp ứng và tác động. Dùng thống nhất thị trường, đầu tư hạ tầng hoặc giáo dục để minh họa."
+    },
+    "quiz": {
+      "title": "Ôn tập: Duy tân Minh Trị: từ khủng hoảng Mạc phủ đến hiện đại hóa Nhật Bản",
+      "description": "10 câu trắc nghiệm có giải thích, gồm kiến thức và vận dụng.",
+      "timeLimit": 720,
+      "passScore": 60,
+      "questions": [
+        {
+          "content": "Ai nắm thực quyền trước cải cách?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Quyền điều hành thực tế nằm trong tay Tướng quân.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Đô đốc Pe-ri",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Quốc hội do toàn dân bầu",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Tướng quân của Mạc phủ",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Chính phủ Minh Trị",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Vì sao cát cứ cản trở công thương nghiệp?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Rào cản theo lãnh địa hạn chế lưu thông.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Cát cứ làm mọi vùng dùng chung một thị trường",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Cát cứ làm mất nhu cầu buôn bán",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Rào cản giữa các lãnh địa gây khó cho trao đổi",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Cát cứ tự động xây thêm cầu đường",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hạm đội của Đô đốc Pe-ri tới Nhật Bản năm nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Pe-ri đến năm 1853, trước hiệp ước mở cửa năm 1854.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "1854",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "1853",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "1889",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "1868",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Sự kiện ngày 3/1/1868 đánh dấu điều gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Việc lập chính phủ mới mở đầu giai đoạn cải cách.",
+          "displayOrder": 3,
+          "answers": [
+            {
+              "content": "Thiên hoàng lập chính phủ mới",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tàu Mỹ đến lần đầu",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Ban hành Hiến pháp",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Khởi đầu Mạc phủ Tô-ku-ga-oa",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Kinh đô được chuyển theo hướng nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Ê-đô sau đó được đổi tên thành Tô-ki-ô.",
+          "displayOrder": 4,
+          "answers": [
+            {
+              "content": "Từ Ê-đô tới Ô-sa-ca",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Từ Ê-đô tới Ki-ô-tô",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Từ Ô-sa-ca tới Ki-ô-tô",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Từ Ki-ô-tô tới Ê-đô",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hiến pháp năm 1889 đặt cơ sở cho thể chế nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Thiên hoàng tiếp tục giữ quyền hạn lớn.",
+          "displayOrder": 5,
+          "answers": [
+            {
+              "content": "Cộng hòa tổng thống",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Quân chủ lập hiến",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Liên bang các lãnh địa độc lập",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Phục hồi Mạc phủ",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Biện pháp nào trực tiếp làm thị trường thống nhất hơn?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Đồng tiền chung giảm trở ngại trao đổi.",
+          "displayOrder": 6,
+          "answers": [
+            {
+              "content": "Giải tán trường học",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Phục hồi hàng rào lãnh địa",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đóng toàn bộ tuyến đường",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Dùng tiền tệ thống nhất",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Cặp nào là chính sách phát triển nguồn nhân lực?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Hai biện pháp đào tạo người có kiến thức và kĩ năng.",
+          "displayOrder": 7,
+          "answers": [
+            {
+              "content": "Đóng cảng và tăng tô ruộng",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Giáo dục bắt buộc và cử người đi du học",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Lập Mạc phủ và chia lãnh địa",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Chuyển kinh đô và cải cách tiền tệ",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Nhận xét nào phù hợp với Hiến pháp 1889?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Thiết chế mới cùng tồn tại với quyền lực lớn của Thiên hoàng.",
+          "displayOrder": 8,
+          "answers": [
+            {
+              "content": "Thiên hoàng lập tức mất mọi quyền lực",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Cải cách xóa bỏ mọi hạn chế chính trị",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Có nghị viện nhưng quyền bầu cử hạn chế",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Tướng quân được trao lại thực quyền",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Trật tự thời gian nào đúng?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Ba mốc lần lượt là 1853, 1868 và 1889.",
+          "displayOrder": 9,
+          "answers": [
+            {
+              "content": "Lập chính phủ mới → Pe-ri đến → ban hành Hiến pháp",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Ban hành Hiến pháp → Pe-ri đến → lập chính phủ mới",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Lập chính phủ mới → ban hành Hiến pháp → Pe-ri đến",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Pe-ri đến → lập chính phủ mới → ban hành Hiến pháp",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "CREATE",
+    "lesson": {
+      "slug": "a212c-g12-nhat-ban-phuc-hoi-va-tang-truong",
+      "title": "Nhật Bản 1945–1973: cải cách sau chiến tranh và tăng trưởng kinh tế",
+      "grade": "GRADE_12",
+      "difficulty": "MEDIUM",
+      "displayOrder": 892,
+      "estimatedTime": 18,
+      "summary": "Nhật Bản bước ra khỏi Chiến tranh thế giới thứ hai với thiệt hại lớn về người, đô thị và năng lực sản xuất."
+    },
+    "facts": [
+      {
+        "id": "a212c-g12-nhat-ban-phuc-hoi-va-tang-truong-fact-01",
+        "text": "## Điểm xuất phát năm 1945\n\nNhật Bản bước ra khỏi Chiến tranh thế giới thứ hai với thiệt hại lớn về người, đô thị và năng lực sản xuất. Thất nghiệp và thiếu thốn ảnh hưởng trực tiếp tới đời sống. Trong giai đoạn 1945–1952, lực lượng Đồng minh, do Mỹ giữ vai trò chính, chiếm đóng Nhật Bản. Chính phủ Nhật vẫn tồn tại. Để phân tích giai đoạn này, hãy phân biệt khó khăn phải giải quyết với điều kiện chính trị trong đó các biện pháp phục hồi được thực hiện.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "Lịch sử 12 nâng cao.pdf",
+          "page": "76–79",
+          "note": "Trang in. Đối chiếu nội dung của phần “Điểm xuất phát năm 1945” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g12-nhat-ban-phuc-hoi-va-tang-truong-fact-02",
+        "text": "## Thay đổi thể chế và đời sống kinh tế\n\nHiến pháp mới có hiệu lực ngày 3 tháng 5 năm 1947, xác định chủ quyền thuộc về nhân dân và vai trò tượng trưng của Thiên hoàng. Cùng thời gian đó, cải cách kinh tế hướng vào ba việc: hạn chế sự tập trung quyền lực của các tập đoàn độc quyền, cải cách ruộng đất và dân chủ hóa quan hệ lao động. Mỗi biện pháp tác động tới một nhóm khác nhau, từ doanh nghiệp và địa chủ tới nông dân và người làm công ăn lương.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "Lịch sử 12 nâng cao.pdf",
+          "page": "76–79",
+          "note": "Trang in. Đối chiếu nội dung của phần “Thay đổi thể chế và đời sống kinh tế” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g12-nhat-ban-phuc-hoi-va-tang-truong-fact-03",
+        "text": "## Hòa ước và bước chuyển ra khỏi thời chiếm đóng\n\nNhật Bản ký Hòa ước Xan Phran-xi-xcô ngày 8 tháng 9 năm 1951. Thời chiếm đóng kết thúc vào năm 1952. Cùng ngày ký hòa ước, Nhật Bản và Mỹ ký hiệp ước an ninh, đặt nền tảng cho quan hệ an ninh song phương. Khi trình bày niên biểu, cần tách ngày ký văn kiện với thời điểm chấm dứt chiếm đóng. Hai mốc gần nhau nhưng chỉ hai sự kiện khác nhau.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "Lịch sử 12 nâng cao.pdf",
+          "page": "76–79",
+          "note": "Trang in. Đối chiếu nội dung của phần “Hòa ước và bước chuyển ra khỏi thời chiếm đóng” với tài liệu."
+        }
+      },
+      {
+        "id": "a212c-g12-nhat-ban-phuc-hoi-va-tang-truong-fact-04",
+        "text": "## Phục hồi, tăng trưởng và tiếp nhận công nghệ\n\nKhoảng 1950–1951, kinh tế đã phục hồi tới mức trước chiến tranh theo tài liệu. Từ năm 1952 đến 1960, nền kinh tế tiếp tục phát triển nhanh, sau đó bước vào giai đoạn tăng trưởng cao từ năm 1960 đến 1973. Giáo dục, lao động có tay nghề và khả năng tiếp nhận công nghệ góp phần nâng năng lực sản xuất. Mua bằng sáng chế và chuyển giao công nghệ là hai cách rút ngắn thời gian để tiếp cận kỹ thuật mới.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "Lịch sử 12 nâng cao.pdf",
+          "page": "76–79",
+          "note": "Trang in. Đối chiếu nội dung của phần “Phục hồi, tăng trưởng và tiếp nhận công nghệ” với tài liệu."
+        }
+      }
+    ],
+    "activity": {
+      "title": "Phân tích nhiều nguyên nhân",
+      "text": "Tăng trưởng là kết quả của nhiều yếu tố cùng tác động. Có thể nhóm các yếu tố thành năng lực trong nước, như lao động có tay nghề và tổ chức sản xuất, và điều kiện bên ngoài, như nguồn công nghệ tiếp nhận. Hãy lập niên biểu bốn mốc 1945, 1947, 1951–1952 và 1960–1973. Viết một đoạn dùng hai dẫn chứng để giải thích chuyển biến từ phục hồi sản xuất tới tăng trưởng cao, đồng thời phân biệt bằng chứng về thời điểm với bằng chứng về nguyên nhân."
+    },
+    "quiz": {
+      "title": "Ôn tập: Nhật Bản 1945–1973: cải cách sau chiến tranh và tăng trưởng kinh tế",
+      "description": "10 câu trắc nghiệm có giải thích, gồm kiến thức và vận dụng.",
+      "timeLimit": 720,
+      "passScore": 60,
+      "questions": [
+        {
+          "content": "Khó khăn nào mô tả đúng điểm xuất phát năm 1945?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Hậu quả chiến tranh ảnh hưởng cả sản xuất và đời sống.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Đô thị hoàn toàn nguyên vẹn",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Kinh tế đã tăng trưởng cao hơn trước chiến tranh",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Thiệt hại sản xuất và thất nghiệp lớn",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thừa lao động có việc làm ổn định",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Chính phủ Nhật Bản trong thời chiếm đóng có tình trạng nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Chính phủ Nhật tiếp tục hoạt động trong thời chiếm đóng.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Chuyển trụ sở sang Mỹ",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thay bằng Mạc phủ",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Vẫn được duy trì hoạt động",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Bị giải thể trong toàn bộ giai đoạn",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hiến pháp mới có hiệu lực vào năm nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Ngày có hiệu lực là 3/5/1947.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "1947",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "1945",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "1952",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "1951",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Hiến pháp mới xác định vai trò nào cho Thiên hoàng?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Chủ quyền thuộc về nhân dân, Thiên hoàng giữ vai trò tượng trưng.",
+          "displayOrder": 3,
+          "answers": [
+            {
+              "content": "Nắm toàn bộ quyền hành pháp",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Vai trò tượng trưng",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Nắm toàn bộ quyền lập pháp",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Chỉ huy lực lượng chiếm đóng",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Biện pháp nào thuộc cải cách kinh tế thời chiếm đóng?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Cải cách ruộng đất là một trong ba nhóm biện pháp lớn.",
+          "displayOrder": 4,
+          "answers": [
+            {
+              "content": "Bãi bỏ mọi luật lao động",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thiết lập lãnh địa phong kiến",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Khôi phục chế độ Mạc phủ",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Cải cách ruộng đất",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Cặp mốc nào phân biệt đúng ngày ký hòa ước và kết thúc chiếm đóng?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Hai mốc diễn ra trong hai năm liền nhau.",
+          "displayOrder": 5,
+          "answers": [
+            {
+              "content": "Ký năm 1951, kết thúc năm 1952",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Ký năm 1952, kết thúc năm 1951",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Ký năm 1973, kết thúc năm 1960",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Cả hai đều năm 1947",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Giai đoạn nào nổi bật với tăng trưởng cao sau phục hồi?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Tài liệu xác định giai đoạn tăng trưởng cao từ 1960 đến 1973.",
+          "displayOrder": 6,
+          "answers": [
+            {
+              "content": "1947–1951",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "1960–1973",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "1945–1947",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "1853–1868",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Biện pháp nào giúp rút ngắn khoảng cách công nghệ?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Nhật Bản sử dụng cả tiếp nhận công nghệ và phát triển năng lực trong nước.",
+          "displayOrder": 7,
+          "answers": [
+            {
+              "content": "Ngừng đào tạo tay nghề",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Chỉ mở rộng sản xuất thủ công",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hạn chế nghiên cứu kĩ thuật",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Mua bằng sáng chế và tiếp nhận chuyển giao công nghệ",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Cặp yếu tố nào gồm một yếu tố trong nước và một yếu tố tiếp nhận từ bên ngoài?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Cặp này kết nối năng lực lao động và nguồn kĩ thuật tiếp nhận.",
+          "displayOrder": 8,
+          "answers": [
+            {
+              "content": "Lao động có tay nghề và công nghệ chuyển giao",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Hai loại tiền trong nước",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hai năm trong cùng một giai đoạn",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Hai điều khoản trong cùng một hiến pháp",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Chuỗi mốc nào đúng?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Các mốc tương ứng là 1945, 1947, 1952 và giai đoạn 1960–1973.",
+          "displayOrder": 9,
+          "answers": [
+            {
+              "content": "Tăng trưởng cao → kết thúc chiến tranh → Hiến pháp mới → kết thúc chiếm đóng",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Hiến pháp mới → tăng trưởng cao → kết thúc chiến tranh → kết thúc chiếm đóng",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Kết thúc chiếm đóng → Hiến pháp mới → tăng trưởng cao → kết thúc chiến tranh",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Kết thúc chiến tranh → Hiến pháp mới → kết thúc chiếm đóng → tăng trưởng cao",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

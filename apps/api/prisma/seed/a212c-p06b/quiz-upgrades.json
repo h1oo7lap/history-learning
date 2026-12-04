@@ -1,0 +1,2404 @@
+[
+  {
+    "slug": "primary-g04-sgk-25",
+    "grade": "GRADE_4",
+    "baseline": [
+      {
+        "content": "Tên gọi nào từng được dùng cho Thành phố Hồ Chí Minh?",
+        "points": 1,
+        "type": "SINGLE_CHOICE",
+        "displayOrder": 0,
+        "explanation": "Thành phố Hồ Chí Minh từng được biết đến với tên Sài Gòn.",
+        "answers": [
+          {
+            "content": "Sài Gòn",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Phú Xuân",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Đại La",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Hoa Lư",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Nguyễn Tất Thành rời bến Nhà Rồng vào ngày nào?",
+        "points": 1,
+        "type": "SINGLE_CHOICE",
+        "displayOrder": 1,
+        "explanation": "Ngày 5 tháng 6 năm 1911, Nguyễn Tất Thành rời bến Nhà Rồng để tìm đường cứu nước.",
+        "answers": [
+          {
+            "content": "2 tháng 9 năm 1945",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "5 tháng 6 năm 1911",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "19 tháng 8 năm 1945",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "30 tháng 4 năm 1975",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Thành phố chính thức mang tên Hồ Chí Minh từ năm nào?",
+        "points": 1,
+        "type": "SINGLE_CHOICE",
+        "displayOrder": 2,
+        "explanation": "Năm 1976, thành phố chính thức mang tên Hồ Chí Minh.",
+        "answers": [
+          {
+            "content": "1911",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "1945",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "1976",
+            "isCorrect": true,
+            "displayOrder": 2
+          },
+          {
+            "content": "1954",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      }
+    ],
+    "additional": [
+      {
+        "content": "Sự kiện nào gắn với bến Nhà Rồng trong bài?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Nguyễn Tất Thành rời bến Nhà Rồng để tìm đường cứu nước.",
+        "displayOrder": 3,
+        "answers": [
+          {
+            "content": "Nguyễn Tất Thành ra đi tìm đường cứu nước",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Lý Công Uẩn dời đô",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Lê Lợi lên ngôi",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Mục đích chuyến đi năm 1911 của Nguyễn Tất Thành là gì?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Bài học nêu mục đích là tìm đường cứu nước.",
+        "displayOrder": 4,
+        "answers": [
+          {
+            "content": "Tìm nơi đặt kinh đô",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Tìm đường cứu nước",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Mở một trường học",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Tấm thẻ ghi “5/6/1911” nên xếp cạnh hình địa điểm nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Ngày này gắn với việc Nguyễn Tất Thành rời bến Nhà Rồng.",
+        "displayOrder": 5,
+        "answers": [
+          {
+            "content": "Văn Miếu",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Kinh thành Huế",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Bến Nhà Rồng",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Một tư liệu cũ ghi tên “Sài Gòn”. Tên này liên hệ với bài như thế nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Thành phố Hồ Chí Minh từng được biết đến với tên Sài Gòn.",
+        "displayOrder": 6,
+        "answers": [
+          {
+            "content": "Đó là tên từng dùng của thành phố",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Đó là tên một vị vua",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Đó là tên của bến tàu trong bài",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Việc thành phố chính thức mang tên Hồ Chí Minh xảy ra trước hay sau chuyến đi năm 1911?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Chuyến đi diễn ra năm 1911, còn thành phố chính thức mang tên Hồ Chí Minh năm 1976.",
+        "displayOrder": 7,
+        "answers": [
+          {
+            "content": "Trước chuyến đi",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Sau chuyến đi",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Cùng năm với chuyến đi",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Ai rời bến Nhà Rồng trong sự kiện được nêu ở bài?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Nhân vật được nêu trong sự kiện ngày 5 tháng 6 năm 1911 là Nguyễn Tất Thành.",
+        "displayOrder": 8,
+        "answers": [
+          {
+            "content": "Nguyễn Trãi",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Nguyễn Huệ",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Nguyễn Tất Thành",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Cặp ghi chú nào đúng cho trục thời gian của bài?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Hai mốc ghi hai sự kiện khác nhau, theo thứ tự là chuyến đi và việc đặt tên thành phố.",
+        "displayOrder": 9,
+        "answers": [
+          {
+            "content": "1911: chuyến đi tìm đường cứu nước; 1976: thành phố chính thức mang tên Hồ Chí Minh",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "1911: đổi tên thành phố; 1976: chuyến đi tìm đường cứu nước",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Cả hai mốc đều ghi việc đổi tên thành phố",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "primary-g05-sgk-06",
+    "grade": "GRADE_5",
+    "baseline": [
+      {
+        "content": "Phù Nam ra đời vào khoảng thời gian nào theo bài học?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Vương quốc Phù Nam ra đời vào khoảng thế kỉ I. Địa bàn cư trú chủ yếu của cư dân thuộc khu vực Nam Bộ Việt Nam ngày nay.",
+        "displayOrder": 0,
+        "answers": [
+          {
+            "content": "Thế kỉ X",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Thế kỉ XV",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Thế kỉ I",
+            "isCorrect": true,
+            "displayOrder": 2
+          },
+          {
+            "content": "Thế kỉ XIX",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Hiện vật nào được nêu trong mục đời sống vật chất Phù Nam?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Đồ gốm, bếp đất nung và tiền kim loại là những hiện vật giúp tìm hiểu đời sống vật chất của cư dân Phù Nam.",
+        "displayOrder": 1,
+        "answers": [
+          {
+            "content": "Tem phiếu bao cấp",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Bia tiến sĩ",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Máy hơi nước",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Tiền kim loại",
+            "isCorrect": true,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Di tích khảo cổ nào được nêu trong bài Phù Nam?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Dấu tích ở Gò Cây Thị và Nền Chùa là những tư liệu khảo cổ giúp tìm hiểu Vương quốc Phù Nam.",
+        "displayOrder": 2,
+        "answers": [
+          {
+            "content": "Gò Cây Thị",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Văn Miếu",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Ngọ Môn",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Chùa Cầu",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      }
+    ],
+    "additional": [
+      {
+        "content": "Cư dân Phù Nam sinh sống chủ yếu ở khu vực nào của Việt Nam ngày nay?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Bài học xác định địa bàn cư trú chủ yếu của cư dân Phù Nam ở Nam Bộ.",
+        "displayOrder": 3,
+        "answers": [
+          {
+            "content": "Đồng bằng Bắc Bộ",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Nam Bộ",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Tây Bắc",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Nếu làm thẻ trưng bày về đồ dùng nấu ăn của cư dân Phù Nam, em chọn hiện vật nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Bếp đất nung gắn trực tiếp với việc đun nấu.",
+        "displayOrder": 4,
+        "answers": [
+          {
+            "content": "Tiền kim loại",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Cọc gỗ",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Bếp đất nung",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Gò Cây Thị và Nền Chùa có điểm chung nào trong bài?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Dấu tích tìm được ở hai địa điểm là tư liệu khảo cổ về Phù Nam.",
+        "displayOrder": 5,
+        "answers": [
+          {
+            "content": "Đều có dấu tích khảo cổ giúp tìm hiểu Phù Nam",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Đều là tên các đồng tiền",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Đều là tên các vị vua",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Nhóm hiện vật nào đều được bài nêu khi tìm hiểu đời sống vật chất?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Ba loại hiện vật trong đáp án đều được nêu trong bài.",
+        "displayOrder": 6,
+        "answers": [
+          {
+            "content": "Trống đá, áo giáp, bia tiến sĩ",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Đồ gốm, bếp đất nung, tiền kim loại",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Máy hơi nước, sách in, tem phiếu",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Phát hiện đồ gốm và bếp đất nung giúp tìm hiểu trước hết về điều gì?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Hiện vật cho biết về đồ dùng và đời sống vật chất.",
+        "displayOrder": 7,
+        "answers": [
+          {
+            "content": "Ngày sinh chính xác của mọi cư dân",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Tên của tất cả người làm gốm",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Đồ dùng và sinh hoạt của cư dân",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Cặp ghi chú nào phù hợp với bài?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Một dữ kiện là mốc thời gian, dữ kiện kia là địa bàn cư trú.",
+        "displayOrder": 8,
+        "answers": [
+          {
+            "content": "Khoảng thế kỉ I — thời điểm Phù Nam ra đời; Nam Bộ — địa bàn cư trú chủ yếu",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Thế kỉ I — vị trí địa lí; Nam Bộ — niên đại",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Khoảng thế kỉ I — thời điểm phát hiện mọi hiện vật; Nam Bộ — tên đồng tiền",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Nền Chùa nên đặt ở mục nào trong sơ đồ ôn tập?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Nền Chùa là địa điểm khảo cổ được nhắc đến trong bài.",
+        "displayOrder": 9,
+        "answers": [
+          {
+            "content": "Đồ gốm và bếp",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Địa điểm có dấu tích khảo cổ",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Niên đại thành lập vương quốc",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "a212c-g06-thoi-gian-trong-lich-su",
+    "grade": "GRADE_6",
+    "baseline": [
+      {
+        "content": "Khi biết hai sự kiện xảy ra theo thứ tự nào, em đã xác định được điều gì?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Khi chỉ có tên sự kiện, em dễ nhầm việc nào xảy ra trước. Hãy thử lấy hai mốc giả định: một trường học được xây vào năm 1995 và thư viện của trường khai trương năm 2003. Đặt hai mốc theo đúng thứ tự giúp em đọc được mối liên hệ thời gian. Từ đó, em có thể đặt câu hỏi về nguyên nhân và kết quả rồi dùng tư liệu để kiểm tra. Hai sự kiện đứng cạnh nhau trên trục mới cho biết thứ tự, còn mối quan hệ giữa chúng cần được giải thích bằng bằng chứng.",
+        "displayOrder": 0,
+        "answers": [
+          {
+            "content": "Sự kiện nào chắc chắn là nguyên nhân của sự kiện kia",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Số người tham gia mỗi sự kiện",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Sự kiện nào xảy ra trước và sự kiện nào xảy ra sau",
+            "isCorrect": true,
+            "displayOrder": 2
+          },
+          {
+            "content": "Mọi kết quả của hai sự kiện",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Mốc nào xảy ra sớm hơn?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Trên trục thời gian, các năm trước Công nguyên đứng trước các năm Công nguyên. Trong nhóm trước Công nguyên, số lớn hơn nằm xa mốc bắt đầu Công nguyên hơn. Vì vậy, năm 300 trước Công nguyên xảy ra trước năm 200 trước Công nguyên. Theo cách đánh số năm dùng trong bài, năm 1 trước Công nguyên liền trước năm 1 Công nguyên. Mỗi khi sắp xếp mốc, hãy kiểm tra phần ghi trước Công nguyên trước rồi mới so sánh con số.",
+        "displayOrder": 1,
+        "answers": [
+          {
+            "content": "Năm 200 trước Công nguyên",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Hai mốc cùng năm",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Hai mốc không thể xếp thứ tự",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Năm 300 trước Công nguyên",
+            "isCorrect": true,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Năm 2001 là năm đầu của thế kỉ nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Một thập kỉ gồm 10 năm, một thế kỉ gồm 100 năm và một thiên niên kỉ gồm 1.000 năm. Với các năm Công nguyên, thế kỉ I tính từ năm 1 đến năm 100, thế kỉ II từ năm 101 đến năm 200. Áp dụng cùng quy tắc, thế kỉ XX tính từ năm 1901 đến năm 2000, nên năm 1954 thuộc thế kỉ XX. Năm 2000 vẫn thuộc thế kỉ XX. Năm 2001 là năm đầu của thế kỉ XXI.",
+        "displayOrder": 2,
+        "answers": [
+          {
+            "content": "Thế kỉ XXI",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Thế kỉ XIX",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Thế kỉ XX",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Thế kỉ XXII",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Âm lịch trong bài được giải thích dựa vào chu kì của thiên thể nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "SGK giải thích âm lịch dựa vào chu kì của Mặt Trăng, còn dương lịch dựa vào chu kì Trái Đất chuyển động quanh Mặt Trời. Ở Việt Nam, cùng một tờ lịch thường có cả hai cách ghi ngày. Khi ghi ngày lễ hoặc ngày xảy ra sự kiện, hãy ghi rõ em đang dùng loại lịch nào. Bài tập: sắp xếp bốn mốc 300 trước Công nguyên, 200 trước Công nguyên, năm 1 Công nguyên và năm 1954 theo trật tự từ sớm đến muộn. Sau đó ghi thế kỉ của mốc 1954.",
+        "displayOrder": 3,
+        "answers": [
+          {
+            "content": "Sao Hỏa",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Mặt Trăng",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Sao Kim",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Sao Mộc",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      }
+    ],
+    "additional": [
+      {
+        "content": "Một thiên niên kỉ dài bao nhiêu năm?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Một thiên niên kỉ gồm 1.000 năm.",
+        "displayOrder": 4,
+        "answers": [
+          {
+            "content": "1.000 năm",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "100 năm",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "10 năm",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Năm 1954 thuộc thế kỉ nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Thế kỉ XX tính từ năm 1901 đến năm 2000.",
+        "displayOrder": 5,
+        "answers": [
+          {
+            "content": "Thế kỉ XIX",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Thế kỉ XX",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Thế kỉ XXI",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Năm nào liền trước năm 1 Công nguyên theo cách ghi trong bài?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Theo quy ước trong bài, năm 1 trước Công nguyên đứng ngay trước năm 1 Công nguyên.",
+        "displayOrder": 6,
+        "answers": [
+          {
+            "content": "Năm 0 Công nguyên",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Năm 2 Công nguyên",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Năm 1 trước Công nguyên",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Một bảng ghi năm 95, 100 và 101 Công nguyên. Mốc nào thuộc thế kỉ khác hai mốc còn lại?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Năm 101 mở đầu thế kỉ II, hai mốc còn lại thuộc thế kỉ I.",
+        "displayOrder": 7,
+        "answers": [
+          {
+            "content": "Năm 101",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Năm 100",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Năm 95",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Dương lịch được giải thích dựa vào chuyển động nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Dương lịch dựa vào chu kì Trái Đất chuyển động quanh Mặt Trời.",
+        "displayOrder": 8,
+        "answers": [
+          {
+            "content": "Mặt Trăng chuyển động quanh Trái Đất",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Trái Đất chuyển động quanh Mặt Trời",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Trái Đất tự quay quanh trục",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Hai sự kiện đứng liền nhau trên trục thời gian. Muốn kết luận sự kiện trước gây ra sự kiện sau, em cần gì?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Trục thời gian xác định thứ tự, còn quan hệ nguyên nhân cần bằng chứng.",
+        "displayOrder": 9,
+        "answers": [
+          {
+            "content": "Chỉ cần khoảng cách giữa hai mốc ngắn",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Chỉ cần viết hai mốc cùng dòng",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Tìm tư liệu chứng minh mối liên hệ",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "a212c-g07-lanh-dia-va-thanh-thi-tay-au",
+    "grade": "GRADE_7",
+    "baseline": [
+      {
+        "content": "Sự kiện nào gắn với năm 476 trong bài?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Năm 476 thường được lấy làm mốc chấm dứt Đế quốc Tây La Mã. Trong quá trình người Giéc-man tiến vào lãnh thổ cũ của La Mã, nhiều vương quốc mới xuất hiện. Vương quốc Phơ-răng giữ vai trò quan trọng ở Tây Âu và mở rộng dưới thời Sác-lơ-ma-nhơ. Khi đọc sơ đồ về Phơ-răng, em hãy chú ý đến việc phân chia ruộng đất. Quý tộc nắm nhiều đất trở thành lãnh chúa, còn nhiều người mất ruộng phải nhận đất canh tác và phụ thuộc vào lãnh chúa. Đó là một cách giải thích sự hình thành hai tầng lớp chính trong xã hội phong kiến.",
+        "displayOrder": 0,
+        "answers": [
+          {
+            "content": "Sự chấm dứt của Đế quốc Tây La Mã",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Đại học Bô-lô-na ra đời",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Hành trình vòng quanh thế giới hoàn thành",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Phong trào Cải cách tôn giáo bắt đầu",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Lực lượng nào trực tiếp sản xuất chủ yếu trong lãnh địa?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Lãnh địa là khu đất rộng do lãnh chúa cai quản, gồm phần đất của lãnh chúa và phần giao cho nông nô canh tác. Nông nô là lực lượng sản xuất chính. Họ nhận ruộng và nộp tô, thuế cho lãnh chúa. Nông nghiệp giữ vai trò chủ đạo và người trong lãnh địa tự làm ra phần lớn lương thực cùng đồ dùng cần thiết. Một số mặt hàng như sắt và muối vẫn được mua từ bên ngoài. Vì vậy, khi SGK gọi kinh tế lãnh địa là tự cấp tự túc, em có thể hiểu rằng phần lớn nhu cầu được đáp ứng tại chỗ.",
+        "displayOrder": 1,
+        "answers": [
+          {
+            "content": "Thương nhân đường biển",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Nông nô",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Sinh viên đại học",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Chủ xưởng thành thị",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Vì sao thợ thủ công đến nơi đông người qua lại?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Từ cuối thế kỉ XI, thủ công nghiệp phát triển và nhu cầu trao đổi hàng hóa tăng lên. Một số thợ thủ công rời lãnh địa tới nơi đông người qua lại, mở xưởng và bán sản phẩm. Một số thành thị còn do lãnh chúa lập hoặc được khôi phục từ đô thị cổ. Thợ thủ công và thương nhân là những nhóm cư dân chủ yếu. Chợ và xưởng ở thành thị tạo điều kiện để hàng hóa lưu thông rộng hơn. Thành thị còn là nơi phát triển văn hóa và giáo dục. Đại học Bô-lô-na ở I-ta-li-a là một ví dụ được SGK giới thiệu.",
+        "displayOrder": 2,
+        "answers": [
+          {
+            "content": "Để thu tô ruộng của lãnh chúa",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Để thay thế hội đồng nhà vua",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Để mở xưởng và bán sản phẩm",
+            "isCorrect": true,
+            "displayOrder": 2
+          },
+          {
+            "content": "Để tránh mọi hoạt động mua bán",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Ví dụ nào cho thấy thành thị còn là nơi phát triển giáo dục?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Từ cuối thế kỉ XI, thủ công nghiệp phát triển và nhu cầu trao đổi hàng hóa tăng lên. Một số thợ thủ công rời lãnh địa tới nơi đông người qua lại, mở xưởng và bán sản phẩm. Một số thành thị còn do lãnh chúa lập hoặc được khôi phục từ đô thị cổ. Thợ thủ công và thương nhân là những nhóm cư dân chủ yếu. Chợ và xưởng ở thành thị tạo điều kiện để hàng hóa lưu thông rộng hơn. Thành thị còn là nơi phát triển văn hóa và giáo dục. Đại học Bô-lô-na ở I-ta-li-a là một ví dụ được SGK giới thiệu.",
+        "displayOrder": 3,
+        "answers": [
+          {
+            "content": "Nông nô nộp tô cho lãnh chúa",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Lãnh địa mua muối từ bên ngoài",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Quý tộc sở hữu nhiều ruộng đất",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Đại học Bô-lô-na được thành lập",
+            "isCorrect": true,
+            "displayOrder": 3
+          }
+        ]
+      }
+    ],
+    "additional": [
+      {
+        "content": "Vương quốc nào được bài dùng để giải thích sự hình thành lãnh chúa và nông nô?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Sơ đồ của bài trình bày quá trình hình thành các tầng lớp ở Vương quốc Phơ-răng.",
+        "displayOrder": 4,
+        "answers": [
+          {
+            "content": "Tây La Mã",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Phơ-răng",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Anh thời cận đại",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Nông nô nhận ruộng của lãnh chúa và có nghĩa vụ gì?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Nông nô canh tác ruộng được giao và nộp tô, thuế cho lãnh chúa.",
+        "displayOrder": 5,
+        "answers": [
+          {
+            "content": "Quản lí trường đại học",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Đặt thuế cho thương nhân ở mọi thành thị",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Nộp tô và thuế",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Tự cấp tự túc trong lãnh địa có nghĩa gần nhất với ý nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Sản xuất trong lãnh địa đáp ứng phần lớn nhu cầu của cư dân.",
+        "displayOrder": 6,
+        "answers": [
+          {
+            "content": "Phần lớn nhu cầu được đáp ứng tại chỗ",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Mọi đồ dùng đều nhập từ xa",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Lãnh địa sống chủ yếu bằng bán hàng ra ngoài",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Mặt hàng nào được nêu là vẫn phải mua từ bên ngoài lãnh địa?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Muối và sắt là hai ví dụ được bài nêu.",
+        "displayOrder": 7,
+        "answers": [
+          {
+            "content": "Lương thực thông thường",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Muối",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Đồ dùng được làm tại chỗ",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Nhóm nào là cư dân chủ yếu của thành thị trung đại theo bài?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Hoạt động làm hàng và mua bán khiến thợ thủ công và thương nhân là hai nhóm chủ yếu.",
+        "displayOrder": 8,
+        "answers": [
+          {
+            "content": "Nông nô và lãnh chúa",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Chỉ có giáo sĩ",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Thợ thủ công và thương nhân",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Một người muốn bán đồ thủ công cho khách nhiều vùng nên chọn nơi nào theo lập luận trong bài?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Chợ và mạng lưới trao đổi ở thành thị giúp người thợ tiếp cận nhiều khách.",
+        "displayOrder": 9,
+        "answers": [
+          {
+            "content": "Thành thị có chợ và nhiều người qua lại",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Nơi chỉ sản xuất để tự dùng",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Khu đất không có trao đổi hàng hóa",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "a212c-g08-cach-mang-cong-nghiep",
+    "grade": "GRADE_8",
+    "baseline": [
+      {
+        "content": "Máy kéo sợi Gien-ni gắn với công đoạn nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Giữa thế kỉ XVIII, Anh có vốn, nhân công và điều kiện kĩ thuật thuận lợi cho việc cơ giới hóa. Các phát minh trong ngành dệt tác động đến những công đoạn khác nhau. Máy kéo sợi Gien-ni giúp tăng lượng sợi làm ra, còn máy dệt cơ giới giúp biến sợi thành vải nhanh hơn. Một xưởng kéo sợi chạy bằng sức nước thường phải đặt ở nơi có dòng nước phù hợp. Những cải tiến đối với máy hơi nước gắn với Giêm Oát giúp nhà máy linh hoạt hơn khi chọn vị trí. Khi đọc về một phát minh, hãy xem nó giải quyết công việc nào trong chuỗi sản xuất.",
+        "displayOrder": 0,
+        "answers": [
+          {
+            "content": "Kéo sợi",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Dệt sợi thành vải",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Vận chuyển vải bằng đường sắt",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Luyện kim",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Theo bài học, nhóm ngành nào giữ vai trò nổi bật ở Đức?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Đầu máy xe lửa chạy bằng hơi nước và mạng lưới đường sắt giúp vận chuyển người, nguyên liệu và hàng hóa. Công nghiệp hóa sau đó lan sang nhiều nước với những trọng tâm khác nhau. Ở Pháp, quá trình này diễn ra trước trong công nghiệp nhẹ rồi mở rộng sang công nghiệp nặng. Ở Đức, luyện kim và hóa chất có vai trò nổi bật. Ở Mỹ, máy móc phục vụ ngành bông là một ví dụ về tăng năng suất. Khi so sánh, hãy chọn cùng một tiêu chí, chẳng hạn ngành phát triển sớm, để thấy điểm chung và khác biệt giữa các nước.",
+        "displayOrder": 1,
+        "answers": [
+          {
+            "content": "Chỉ kéo sợi và dệt len",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Luyện kim và hóa chất",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Chủ yếu đóng tàu gỗ",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Chỉ sản xuất hàng thủ công gia đình",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Chi tiết nào trong tư liệu giúp đánh giá điều kiện lao động?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Nhà máy tập trung máy móc và người lao động, nhờ đó một số ngành sản xuất được nhiều hàng hóa hơn. Các khu công nghiệp và thành phố đông dân phát triển. Chủ nhà máy và người làm thuê có lợi ích khác nhau. Tư liệu trong SGK về xưởng dệt mô tả không khí nhiều bụi và việc trẻ em làm việc gần máy móc. Chi tiết ấy đặt ra câu hỏi về sức khỏe và an toàn của công nhân. Một bài phân tích đầy đủ cần xem xét cả năng lực sản xuất mới, điều kiện lao động và tình trạng ô nhiễm.",
+        "displayOrder": 2,
+        "answers": [
+          {
+            "content": "Nhiều nước xây dựng đường sắt",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Các nhà máy có thể chọn vị trí linh hoạt hơn",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Xưởng dệt nhiều bụi và trẻ em làm việc gần máy móc",
+            "isCorrect": true,
+            "displayOrder": 2
+          },
+          {
+            "content": "Năng suất trong một số ngành tăng lên",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Khi đánh giá ảnh hưởng của nhà máy từ một tư liệu, nên làm gì?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Lập bảng hai cột gồm thay đổi trong sản xuất và thay đổi trong đời sống. Ở cột thứ nhất, ghi một lợi ích của cơ giới hóa, chẳng hạn tăng lượng sản phẩm. Ở cột thứ hai, ghi một khó khăn của công nhân được mô tả trong tư liệu. Sau đó viết ba câu trả lời: ai hưởng lợi, ai chịu rủi ro và chi tiết nào trong nguồn giúp em nhận ra điều đó. Hãy ghi rõ khi em đang mô tả một xưởng cụ thể.",
+        "displayOrder": 3,
+        "answers": [
+          {
+            "content": "Suy ra mọi nhà máy có cùng điều kiện",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Chỉ ghi tên máy móc",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Chỉ nêu mặt có lợi",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Nêu cả lợi ích sản xuất và rủi ro lao động có căn cứ",
+            "isCorrect": true,
+            "displayOrder": 3
+          }
+        ]
+      }
+    ],
+    "additional": [
+      {
+        "content": "Theo bài, Cách mạng công nghiệp bắt đầu ở nước nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Anh là nơi quá trình cơ giới hóa được trình bày trước tiên.",
+        "displayOrder": 4,
+        "answers": [
+          {
+            "content": "Pháp",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Đức",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Anh",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Máy dệt cơ giới thay đổi công đoạn nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Kéo sợi và dệt sợi thành vải là hai công đoạn khác nhau.",
+        "displayOrder": 5,
+        "answers": [
+          {
+            "content": "Biến sợi thành vải",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Vận chuyển vải đến cảng",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Luyện kim làm đường ray",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Vì sao cải tiến máy hơi nước giúp nhà máy linh hoạt hơn khi chọn vị trí?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Xưởng dùng sức nước phụ thuộc dòng chảy, còn hơi nước tạo thêm lựa chọn.",
+        "displayOrder": 6,
+        "answers": [
+          {
+            "content": "Mọi nhà máy phải đặt sát suối",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Giảm phụ thuộc vào nơi có dòng nước phù hợp",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Mọi nhà máy phải chuyển vào cảng",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Mạng lưới đường sắt hỗ trợ công nghiệp như thế nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Đường sắt hỗ trợ vận chuyển thường xuyên giữa nơi sản xuất và thị trường.",
+        "displayOrder": 7,
+        "answers": [
+          {
+            "content": "Thay thế máy kéo sợi trong xưởng",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Làm công nghiệp nhẹ biến mất",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Giúp vận chuyển nguyên liệu và hàng hóa",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Ở Pháp, bài mô tả công nghiệp hóa bắt đầu chủ yếu từ đâu?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Quá trình diễn ra trước trong công nghiệp nhẹ rồi mở rộng sang công nghiệp nặng.",
+        "displayOrder": 8,
+        "answers": [
+          {
+            "content": "Công nghiệp nhẹ",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Chỉ từ luyện kim nặng",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Chỉ từ vận tải đường biển",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Tư liệu về bụi ở một xưởng dệt cho phép kết luận ở mức nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Một trường hợp giúp nêu ví dụ nhưng chưa đại diện cho mọi nhà máy.",
+        "displayOrder": 9,
+        "answers": [
+          {
+            "content": "Chứng minh mọi nhà máy có cùng mức bụi",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Cho biết điều kiện của nơi được mô tả, cần thêm nguồn để khái quát",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Chứng minh toàn bộ công nhân cùng độ tuổi",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "a212c-g09-mien-bac-khoi-phuc-va-xay-dung",
+    "grade": "GRADE_9",
+    "baseline": [
+      {
+        "content": "Nhiệm vụ nào thuộc giai đoạn 1954–1957?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Sau Hiệp định Giơ-ne-vơ, miền Bắc được giải phóng và phải giải quyết nhiều khó khăn do chiến tranh để lại. Trong giai đoạn 1954–1957, các nhiệm vụ gồm hoàn thành cải cách ruộng đất, khôi phục sản xuất và sửa chữa giao thông. SGK ghi nhận ruộng đất được chia cho nhiều hộ nông dân, đồng thời nêu những sai lầm trong quá trình thực hiện và chủ trương sửa sai. Khi đọc phần này, hãy ghi riêng mục tiêu, kết quả và vấn đề phát sinh để thấy một chính sách có thể tạo ra nhiều tác động.",
+        "displayOrder": 0,
+        "answers": [
+          {
+            "content": "Khôi phục kinh tế và hàn gắn hậu quả chiến tranh",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Thực hiện kế hoạch 5 năm lần thứ nhất",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Thành lập ASEAN",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Kí Hiệp định Pa-ri",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Hình thức nào được mở rộng trong nông nghiệp giai đoạn 1958–1960?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Trong những năm 1958–1960, miền Bắc phát triển kinh tế quốc doanh và kinh tế tập thể. Hợp tác xã nông nghiệp là một hình thức tổ chức được mở rộng. So với giai đoạn trước, câu hỏi trọng tâm chuyển từ làm thế nào để phục hồi hoạt động sản xuất sang sản xuất sẽ được tổ chức ra sao. Thay đổi kinh tế cũng đi cùng những chuyển biến trong giáo dục và y tế. Khi đọc số liệu, hãy chú ý chỉ tiêu đang nói về số cơ sở, số người tham gia hay kết quả của hoạt động.",
+        "displayOrder": 1,
+        "answers": [
+          {
+            "content": "Công ty thương mại thuộc địa",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Hợp tác xã nông nghiệp",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Lãnh địa phong kiến",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Đồn điền do thực dân quản lí",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Kế hoạch 5 năm lần thứ nhất diễn ra trong giai đoạn nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Giai đoạn 1961–1965 thực hiện kế hoạch 5 năm lần thứ nhất nhằm xây dựng cơ sở vật chất và kĩ thuật. Nông trường, lâm trường và các ngành công nghiệp được đầu tư phát triển. Mạng lưới giao thông phục vụ trao đổi kinh tế và chi viện cho miền Nam. Một tuyến đường có thể thực hiện cả hai chức năng, tùy loại hàng hóa và nơi đến. Để giải thích ý nghĩa của giao thông trong giai đoạn này, cần đặt công trình vào bối cảnh xây dựng miền Bắc và thực hiện nhiệm vụ với miền Nam.",
+        "displayOrder": 2,
+        "answers": [
+          {
+            "content": "1954–1957",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "1958–1960",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "1961–1965",
+            "isCorrect": true,
+            "displayOrder": 2
+          },
+          {
+            "content": "1976–1980",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Khi so sánh ba giai đoạn, cách nào giúp thấy rõ sự khác nhau?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Kẻ bảng ba hàng cho các giai đoạn 1954–1957, 1958–1960 và 1961–1965. Ở mỗi hàng ghi nhiệm vụ, một hoạt động tiêu biểu và một kết quả có thể kiểm tra từ bài. Sau đó viết hai câu giải thích vì sao sửa đường, khôi phục nhà máy và thực hiện kế hoạch 5 năm thuộc những nhiệm vụ khác nhau. Nếu chọn dẫn chứng về giao thông, nêu rõ em đang nói về khôi phục tuyến cũ hay mở rộng mạng lưới để đáp ứng nhu cầu mới.",
+        "displayOrder": 3,
+        "answers": [
+          {
+            "content": "Chỉ chép một năm cho cả ba",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Gộp tất cả thành một kế hoạch",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Chỉ so độ dài của các đoạn SGK",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Ghi mục tiêu, hoạt động và kết quả theo cùng tiêu chí",
+            "isCorrect": true,
+            "displayOrder": 3
+          }
+        ]
+      }
+    ],
+    "additional": [
+      {
+        "content": "Điều gì được SGK nêu cùng với kết quả chia ruộng đất?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Bài trình bày cả kết quả và những sai lầm cần sửa.",
+        "displayOrder": 4,
+        "answers": [
+          {
+            "content": "Sai lầm trong thực hiện và chủ trương sửa sai",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Hoàn tất kế hoạch 1961–1965 ngay lúc đó",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Miền Bắc chấm dứt khôi phục sản xuất",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Giai đoạn 1958–1960 chú trọng tổ chức sản xuất theo hướng nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Bài nêu sự phát triển của hai thành phần này.",
+        "displayOrder": 5,
+        "answers": [
+          {
+            "content": "Chuyển hẳn sang đồn điền ngoại quốc",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Phát triển kinh tế quốc doanh và kinh tế tập thể",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Xóa mọi hình thức tổ chức sản xuất",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Mục tiêu trực tiếp của kế hoạch 1961–1965 trong bài là gì?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Kế hoạch nhằm xây dựng cơ sở vật chất và kĩ thuật.",
+        "displayOrder": 6,
+        "answers": [
+          {
+            "content": "Chỉ sửa các tuyến đường cũ",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Chuẩn bị ký Hiệp định Giơ-ne-vơ",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Xây dựng cơ sở vật chất và kĩ thuật",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Giao thông giai đoạn 1961–1965 phục vụ hai nhiệm vụ nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Bài chỉ ra vai trò trong cả trao đổi kinh tế và chi viện.",
+        "displayOrder": 7,
+        "answers": [
+          {
+            "content": "Trao đổi kinh tế và chi viện cho miền Nam",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Chỉ thăm quan và du lịch",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Chỉ chuyển thư cá nhân",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Xếp các trọng tâm theo thứ tự thời gian nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Ba trọng tâm lần lượt gắn với 1954–1957, 1958–1960 và 1961–1965.",
+        "displayOrder": 8,
+        "answers": [
+          {
+            "content": "Tổ chức lại → xây dựng → khôi phục",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Khôi phục kinh tế → tổ chức lại sản xuất → xây dựng cơ sở vật chất",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Xây dựng → khôi phục → tổ chức lại",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Khi thấy số cơ sở y tế tăng, kết luận nào bám sát chỉ tiêu đó nhất?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Số lượng cơ sở và chất lượng phục vụ là hai chỉ tiêu khác nhau.",
+        "displayOrder": 9,
+        "answers": [
+          {
+            "content": "Mọi cơ sở đều có chất lượng như nhau",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Có thể suy ra ngay tổng sản lượng công nghiệp",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Số cơ sở thay đổi, cần dữ kiện khác để nói về chất lượng",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "a212c-g10-hien-thuc-va-nhan-thuc-lich-su",
+    "grade": "GRADE_10",
+    "baseline": [
+      {
+        "content": "Trong ví dụ, điều nào thuộc hiện thực lịch sử?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Giả sử một trường chuyển từ địa điểm cũ sang cơ sở mới. Việc chuyển địa điểm đã diễn ra là một phần của hiện thực lịch sử. Bài viết về buổi chuyển trường là cách người viết ghi lại và giải thích sự kiện. Một cựu học sinh có thể nhớ không khí buổi đầu, còn biên bản của trường có thể ghi thời gian và phần việc đã hoàn thành. Hai nguồn trả lời những câu hỏi khác nhau. Khi đọc, hãy nhận diện sự việc mà nguồn nói đến và cách người tạo nguồn lựa chọn chi tiết để kể về sự việc ấy.",
+        "displayOrder": 0,
+        "answers": [
+          {
+            "content": "Việc trường đã chuyển sang cơ sở mới",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Cách cựu học sinh kể về buổi chuyển trường",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Nhận xét của người viết về sự kiện",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Bài phân tích so sánh hai nguồn",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Điều gì có thể làm nhận thức về một sự việc thay đổi?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Nếu ban đầu chỉ có lời kể của một người, em có thể biết họ nhớ gì nhưng chưa đủ căn cứ để kết luận chính xác về thời gian. Sau đó, em tìm được biên bản bàn giao và ngày tháng trên ảnh. Hai nguồn mới giúp kiểm tra lời kể và có thể làm rõ rằng việc bàn giao, chuyển đồ và dạy buổi đầu diễn ra vào các ngày khác nhau. Việc cập nhật kết luận thể hiện nguyên tắc trung thực với nguồn. Hãy ghi rõ điều nào đã được chứng minh và điều nào còn là giả thuyết.",
+        "displayOrder": 1,
+        "answers": [
+          {
+            "content": "Chép lại lời kể cũ nhiều lần",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Tìm được nguồn mới giúp kiểm tra kết luận cũ",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Chỉ đổi cách trình bày bài viết",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Bỏ qua các mốc thời gian khác nhau",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Lịch học ghi ngày dự kiến. Nguồn nào phù hợp để kiểm tra buổi học đã diễn ra?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Trước hết, xác định em muốn biết điều gì, chẳng hạn buổi học đầu tiên ở cơ sở mới diễn ra khi nào. Sau đó, ghi ai tạo nguồn, nguồn được tạo lúc nào và để làm gì. Một tấm ảnh có thể cho thấy lớp học đã có học sinh, nhưng ngày in ở mặt sau có thể là ngày rửa ảnh. Một lịch học có thể cho biết ngày dự kiến. Đối chiếu thêm sổ đầu bài giúp em xác định buổi học có diễn ra theo dự kiến hay không. Khi các nguồn khác nhau, cần giải thích sự khác biệt trước khi chọn kết luận.",
+        "displayOrder": 2,
+        "answers": [
+          {
+            "content": "Bản thiết kế cổng trường",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Ảnh chân dung của người kể",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Sổ đầu bài có ghi buổi học",
+            "isCorrect": true,
+            "displayOrder": 2
+          },
+          {
+            "content": "Thông báo về một sự kiện khác",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Nếu hai nguồn ghi hai mốc khác nhau, em nên làm gì trước khi kết luận?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Chọn hai tư liệu có thể tiếp cận về cùng một sự việc ở trường hoặc địa phương. Với mỗi tư liệu, ghi người tạo, thời điểm và thông tin liên quan. Sau đó viết ba câu gồm kết luận tạm thời, bằng chứng hỗ trợ và một điều cần kiểm tra thêm. Nếu hai nguồn ghi hai mốc khác nhau, hãy thử xem chúng có đang nói về hai việc khác nhau hay không. Cách làm này giúp biến việc sưu tầm thông tin thành một câu trả lời có thể kiểm chứng.",
+        "displayOrder": 3,
+        "answers": [
+          {
+            "content": "Chọn mốc có con số lớn hơn",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Lấy trung bình hai ngày",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Bỏ cả hai nguồn rồi tự chọn ngày khác",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Xem hai nguồn đang nói về việc nào và đối chiếu bằng chứng",
+            "isCorrect": true,
+            "displayOrder": 3
+          }
+        ]
+      }
+    ],
+    "additional": [
+      {
+        "content": "Lời kể của cựu học sinh giúp trả lời trực tiếp nhất câu hỏi nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Lời kể cho biết kí ức của người kể về sự việc.",
+        "displayOrder": 4,
+        "answers": [
+          {
+            "content": "Chính xác hồ sơ bàn giao ký giờ nào?",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Người đó nhớ gì về không khí buổi đầu?",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Giấy tờ đã được lưu ở bao nhiêu nơi?",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Vì sao ngày in sau một tấm ảnh cần được xem xét trước khi dùng?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Mốc ghi trên ảnh cần được xác định là mốc của việc gì.",
+        "displayOrder": 5,
+        "answers": [
+          {
+            "content": "Ngày in luôn là ngày bàn giao",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Ảnh không chứa thông tin gì về lớp học",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Đó có thể là ngày rửa ảnh thay vì ngày chụp",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Khi ghi “có thể buổi học bắt đầu sau ngày bàn giao”, câu này đang ở dạng nào nếu thiếu sổ đầu bài?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Cụm từ “có thể” biểu thị nhận định chưa được kiểm tra đầy đủ.",
+        "displayOrder": 6,
+        "answers": [
+          {
+            "content": "Giả thuyết cần kiểm tra",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Sự kiện đã được chứng minh đầy đủ",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Lỗi cần xóa không được nhắc đến",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Nguồn nào phù hợp nhất để tìm ngày bàn giao cơ sở?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Biên bản có nội dung trực tiếp liên quan tới việc bàn giao.",
+        "displayOrder": 7,
+        "answers": [
+          {
+            "content": "Lời nhận xét về không khí lớp",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Biên bản bàn giao có ghi ngày",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Bản vẽ sân trường không ghi ngày",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Vì sao cần ghi mục đích tạo ra một tư liệu?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Mục đích giúp đánh giá sự phù hợp của tư liệu với câu hỏi.",
+        "displayOrder": 8,
+        "answers": [
+          {
+            "content": "Để tự thay đổi thông tin trong tư liệu",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Để chọn nguồn viết bằng nhiều từ nhất",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Để biết tư liệu được lập để ghi nhận việc gì",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Một kết luận có thể kiểm chứng nên đi kèm gì?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Bài vận dụng yêu cầu nêu kết luận, dẫn chứng và điều cần kiểm tra.",
+        "displayOrder": 9,
+        "answers": [
+          {
+            "content": "Dẫn chứng hỗ trợ và phần cần kiểm tra thêm",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Một ngày tự chọn và không ghi nguồn",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Các chi tiết chỉ dựa vào suy đoán",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "a212c-g11-doc-lap-bac-my",
+    "grade": "GRADE_11",
+    "baseline": [
+      {
+        "content": "Mâu thuẫn nào được nêu trong bối cảnh thuộc địa?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Mười ba thuộc địa ở Bắc Mỹ nằm dưới quyền vua Anh, với những hình thức cai trị khác nhau. Ở miền Bắc, công trường thủ công và thương mại phát triển. Ở miền Nam, đồn điền dựa nhiều vào lao động nô lệ. Chính quốc muốn kiểm soát hoạt động thương mại và thu thuế, trong khi giới sản xuất và buôn bán ở thuộc địa muốn mở rộng hoạt động. Bối cảnh ấy cũng gắn với việc người bản địa mất đất và người châu Phi bị đưa sang làm nô lệ. Khi đọc về kinh tế thuộc địa, hãy xem hàng hóa được sản xuất ở đâu và bằng lao động của ai.",
+        "displayOrder": 0,
+        "answers": [
+          {
+            "content": "Thuộc địa đã được công nhận độc lập trước khi có tranh chấp",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Chính quốc kiểm soát thương mại trong khi thuộc địa muốn mở rộng kinh doanh",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Chính quốc bãi bỏ tất cả thuế từ đầu",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Các thuộc địa đều có cơ cấu kinh tế giống hệt nhau",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Ngày 4 tháng 7 năm 1776 gắn với sự kiện nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Cuối năm 1773, sự kiện chè Bô-xtơn thể hiện phản đối chính sách thuế. Đại biểu thuộc địa họp năm 1774 để nêu yêu cầu với chính quyền Anh. Sang năm 1775, xung đột chuyển thành chiến tranh. Ngày 4 tháng 7 năm 1776, đại biểu các thuộc địa thông qua Tuyên ngôn Độc lập. Văn kiện khẳng định quyền của con người và nêu rằng chính quyền có quyền lực chính đáng nhờ sự đồng thuận của nhân dân. Hãy đặt các sự kiện này lên cùng một trục để thấy yêu cầu ban đầu đối với chính quốc đã chuyển thành mục tiêu độc lập.",
+        "displayOrder": 1,
+        "answers": [
+          {
+            "content": "Anh công nhận độc lập",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Thông qua Hiến pháp liên bang",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Thông qua Tuyên ngôn Độc lập",
+            "isCorrect": true,
+            "displayOrder": 2
+          },
+          {
+            "content": "Đại hội lục địa lần thứ nhất khai mạc",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Mốc nào đánh dấu Anh công nhận nền độc lập của các thuộc địa?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Các thắng lợi quân sự làm thay đổi cục diện chiến tranh. Năm 1783, Anh công nhận nền độc lập của mười ba thuộc địa. Đến năm 1787, Hiến pháp xác lập cơ cấu của nước cộng hòa liên bang. Tuyên ngôn năm 1776 trả lời câu hỏi vì sao các thuộc địa tuyên bố độc lập. Sự công nhận năm 1783 đánh dấu thay đổi trong quan hệ với Anh. Hiến pháp năm 1787 trả lời câu hỏi bộ máy nhà nước sẽ được tổ chức thế nào. Ba văn kiện và mốc thời gian giúp phân biệt ba bước trong quá trình hình thành quốc gia mới.",
+        "displayOrder": 2,
+        "answers": [
+          {
+            "content": "1773",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "1776",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "1787",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "1783",
+            "isCorrect": true,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Chi tiết nào cho thấy quyền chính trị thời kì đầu còn giới hạn?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "SGK nêu rằng ở thời kì đầu, phụ nữ chưa được tham gia bầu cử và chế độ nô lệ vẫn tồn tại. Đặt các giới hạn ấy cạnh nguyên tắc bình đẳng trong Tuyên ngôn giúp em đánh giá cả ý nghĩa của văn kiện lẫn phạm vi thực hiện các quyền lúc bấy giờ. Hãy lập bảng gồm ba mốc 1776, 1783 và 1787, rồi viết một câu giải thích vì sao việc tuyên bố quyền và việc mở rộng quyền trong thực tế là những quá trình cần được xem xét riêng.",
+        "displayOrder": 3,
+        "answers": [
+          {
+            "content": "Phụ nữ chưa được tham gia bầu cử",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Mỗi người đều lập được chính quyền riêng",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Tuyên ngôn được thông qua năm 1776",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Hiến pháp quy định cơ cấu liên bang",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      }
+    ],
+    "additional": [
+      {
+        "content": "Kinh tế miền Nam thuộc địa gắn với hình thức lao động nào trong bài?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Đồn điền miền Nam dựa nhiều vào lao động nô lệ.",
+        "displayOrder": 4,
+        "answers": [
+          {
+            "content": "Chỉ có thợ tự do ở xưởng đô thị",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Chủ yếu là viên chức chính quốc",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Lao động nô lệ ở đồn điền",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Sự kiện chè Bô-xtơn thể hiện phản đối điều gì?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Sự kiện năm 1773 thể hiện phản đối chính sách thuế.",
+        "displayOrder": 5,
+        "answers": [
+          {
+            "content": "Chính sách thuế của Anh",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Việc thông qua Hiến pháp liên bang",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Việc Anh công nhận độc lập",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Năm nào xung đột chuyển thành chiến tranh theo bài?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Bài nêu xung đột chuyển thành chiến tranh năm 1775.",
+        "displayOrder": 6,
+        "answers": [
+          {
+            "content": "1773",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "1775",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "1787",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Tuyên ngôn nêu quyền lực chính đáng của chính quyền dựa vào điều gì?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Tuyên ngôn đặt tính chính đáng của chính quyền trên sự đồng thuận.",
+        "displayOrder": 7,
+        "answers": [
+          {
+            "content": "Quyền độc quyền buôn bán của vua Anh",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Việc kiểm soát các đồn điền",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Sự đồng thuận của nhân dân",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Hiến pháp năm 1787 xác lập hình thức thể chế nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Hiến pháp năm 1787 xác lập cơ cấu cộng hòa liên bang.",
+        "displayOrder": 8,
+        "answers": [
+          {
+            "content": "Cộng hòa liên bang",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Quân chủ chuyên chế",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Liên minh dưới quyền vua Anh",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Hai mốc 1776 và 1783 nên được phân biệt thế nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Tuyên bố của các thuộc địa và công nhận từ Anh là hai bước khác nhau.",
+        "displayOrder": 9,
+        "answers": [
+          {
+            "content": "Công nhận độc lập và bắt đầu phản đối thuế",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Tuyên bố độc lập và được Anh công nhận độc lập",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Thông qua Hiến pháp và bùng nổ chiến tranh",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "a212c-g12-lien-xo-khoi-phuc-va-khoa-hoc",
+    "grade": "GRADE_12",
+    "baseline": [
+      {
+        "content": "Kế hoạch 5 năm khôi phục kinh tế sau chiến tranh diễn ra khi nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Chiến tranh gây thiệt hại lớn về người, thành phố, làng mạc và nhà máy. Công cuộc khôi phục vì thế phải xử lí nhiều nhiệm vụ cùng lúc: đưa cơ sở sản xuất trở lại hoạt động, khôi phục việc làm và bảo đảm nhu cầu đời sống. Liên Xô triển khai kế hoạch 5 năm 1946–1950. SGK nêu rằng sản xuất công nghiệp đạt lại mức trước chiến tranh vào năm 1947. Với mốc này, hãy phân biệt việc sản lượng phục hồi với việc mọi hậu quả xã hội của chiến tranh đã được giải quyết.",
+        "displayOrder": 0,
+        "answers": [
+          {
+            "content": "1939–1945",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "1957–1961",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "1946–1950",
+            "isCorrect": true,
+            "displayOrder": 2
+          },
+          {
+            "content": "1971–1975",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Số liệu công nghiệp năm 1950 trong bài được so với mốc nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Sau khi đạt mức trước chiến tranh, sản xuất tiếp tục tăng. SGK ghi tổng sản lượng công nghiệp năm 1950 tăng 73 phần trăm so với mức trước chiến tranh. Khi trình bày số liệu, cần ghi rõ năm và mốc so sánh. Về sau, Liên Xô tiếp tục đầu tư cho chế tạo máy, điện lực và các ngành công nghiệp nặng. Một số liệu về tổng sản lượng giúp nhận ra quy mô thay đổi, còn các ví dụ theo ngành cho biết tăng trưởng tập trung vào đâu. Hai cách đọc bổ sung cho nhau.",
+        "displayOrder": 1,
+        "answers": [
+          {
+            "content": "Sản lượng của mọi nước cộng lại",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Số vệ tinh năm 1957",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Dân số năm 1961",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Mức trước chiến tranh",
+            "isCorrect": true,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Năm 1961 gắn với thành tựu nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Năm 1957, Liên Xô phóng thành công vệ tinh nhân tạo đầu tiên. Năm 1961, tàu Phương Đông đưa I-u-ri Ga-ga-rin bay vòng quanh Trái Đất. Hãy ghi mỗi mốc với một mô tả cụ thể: mốc thứ nhất là đưa vệ tinh nhân tạo lên quỹ đạo, mốc thứ hai là chuyến bay quỹ đạo có người. Cả hai phản ánh bước tiến khoa học và kĩ thuật. Khi liên hệ với phần kinh tế, có thể đặt câu hỏi các ngành chế tạo, điện tử và nghiên cứu đã hỗ trợ cho những chương trình khoa học lớn như thế nào.",
+        "displayOrder": 2,
+        "answers": [
+          {
+            "content": "Ga-ga-rin bay vòng quanh Trái Đất",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Liên Xô bắt đầu kế hoạch 1946–1950",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Vệ tinh nhân tạo đầu tiên được phóng",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Sản xuất công nghiệp đạt lại mức trước chiến tranh",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      },
+      {
+        "content": "Vì sao niên biểu tách tuyến kinh tế và tuyến khoa học?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Vẽ hai tuyến trên cùng một trục thời gian. Tuyến kinh tế ghi kế hoạch 1946–1950 và mốc khôi phục sản lượng năm 1947. Tuyến khoa học ghi năm 1957 và 1961. Với mỗi mốc, ghi một câu giải thích em dựa vào tiêu chí nào để gọi đó là thành tựu. Cuối cùng, nêu một câu hỏi cần thêm tư liệu để trả lời, chẳng hạn mức tăng sản lượng công nghiệp đã ảnh hưởng thế nào đến đời sống người dân.",
+        "displayOrder": 3,
+        "answers": [
+          {
+            "content": "Để coi mọi mốc là số liệu công nghiệp",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Để theo dõi từng loại thành tựu và đặt chúng trên cùng trục thời gian",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Để bỏ qua mốc năm 1957",
+            "isCorrect": false,
+            "displayOrder": 2
+          },
+          {
+            "content": "Để xếp sự kiện theo tên nhân vật",
+            "isCorrect": false,
+            "displayOrder": 3
+          }
+        ]
+      }
+    ],
+    "additional": [
+      {
+        "content": "Theo SGK, năm nào sản xuất công nghiệp đạt lại mức trước chiến tranh?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "SGK ghi mức sản xuất công nghiệp trước chiến tranh được khôi phục vào năm 1947.",
+        "displayOrder": 4,
+        "answers": [
+          {
+            "content": "1947",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "1957",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "1961",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Con số 73 phần trăm năm 1950 được dùng với ý nghĩa nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Đây là tỉ lệ tăng sản lượng so với mốc trước chiến tranh.",
+        "displayOrder": 5,
+        "answers": [
+          {
+            "content": "Tỉ lệ số nhà máy bị phá hủy",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Mức tăng của tổng sản lượng công nghiệp so với trước chiến tranh",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Tỉ trọng dân số sống ở thành phố",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Ngành nào được nêu trong nhóm tiếp tục được đầu tư sau phục hồi?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Chế tạo máy và điện lực là những ngành được nêu trong bài.",
+        "displayOrder": 6,
+        "answers": [
+          {
+            "content": "Sản xuất thủ công kiểu lãnh địa",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Chế tác bia đá",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Chế tạo máy",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Mốc 1957 thuộc tuyến khoa học vì gắn với điều gì?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Thành tựu năm 1957 là phóng vệ tinh nhân tạo.",
+        "displayOrder": 7,
+        "answers": [
+          {
+            "content": "Phóng thành công vệ tinh nhân tạo đầu tiên",
+            "isCorrect": true,
+            "displayOrder": 0
+          },
+          {
+            "content": "Kết thúc kế hoạch 1946–1950",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Khôi phục mức sản lượng trước chiến tranh",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Năm 1957 và 1961 khác nhau ở đối tượng được đưa lên quỹ đạo như thế nào?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Chuyến bay năm 1961 đưa Ga-ga-rin bay quanh Trái Đất.",
+        "displayOrder": 8,
+        "answers": [
+          {
+            "content": "Hai chuyến bay đều chở người",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Một vệ tinh nhân tạo và một chuyến bay có người",
+            "isCorrect": true,
+            "displayOrder": 1
+          },
+          {
+            "content": "Cả hai chỉ ghi số liệu sản xuất",
+            "isCorrect": false,
+            "displayOrder": 2
+          }
+        ]
+      },
+      {
+        "content": "Sản lượng công nghiệp tăng có đủ để kết luận đời sống mọi người đã hồi phục không?",
+        "type": "SINGLE_CHOICE",
+        "points": 1,
+        "explanation": "Sản lượng công nghiệp và đời sống là những khía cạnh cần chứng cứ riêng.",
+        "displayOrder": 9,
+        "answers": [
+          {
+            "content": "Đủ vì hai chỉ tiêu luôn tăng cùng tốc độ",
+            "isCorrect": false,
+            "displayOrder": 0
+          },
+          {
+            "content": "Đủ nếu số liệu chỉ ghi một năm",
+            "isCorrect": false,
+            "displayOrder": 1
+          },
+          {
+            "content": "Cần thêm tư liệu về đời sống và điều kiện xã hội",
+            "isCorrect": true,
+            "displayOrder": 2
+          }
+        ]
+      }
+    ]
+  }
+]

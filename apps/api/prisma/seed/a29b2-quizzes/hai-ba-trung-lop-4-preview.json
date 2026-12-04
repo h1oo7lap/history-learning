@@ -1,0 +1,81 @@
+{
+  "status": "PUBLISHED",
+  "title": "Ôn tập: Hai Bà Trưng và cuộc khởi nghĩa năm 40",
+  "description": "Ôn tập nội dung bài học",
+  "timeLimit": 600,
+  "passScore": 67,
+  "questions": [
+    {
+      "content": "Khởi nghĩa bắt đầu năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 40.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "40",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "938",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "1010",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Hai Bà Trưng chống chính quyền nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Đông Hán.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Nhà Minh",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhà Thanh",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đông Hán",
+          "isCorrect": true,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Ý nghĩa nổi bật là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Thể hiện ý chí tự chủ.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Mở trường học",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thể hiện ý chí tự chủ",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Dời đô",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    }
+  ]
+}

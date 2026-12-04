@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Truyền thống yêu nước ở miền Trung",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Phan Bội Châu quê ở đâu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Nghệ An. Miền Trung có nhiều địa danh gắn với truyền thống đấu tranh bảo vệ đất nước. Phan Bội Châu quê ở Nghệ An, là một nhà yêu nước đầu thế kỉ XX. Tìm hiểu di tích và câu chuyện về người đi trước giúp học sinh hiểu giá trị của độc lập.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Lạng Sơn",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nghệ An",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cà Mau",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phú Thọ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Truyền thống yêu nước ở miền Trung”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Miền Trung có nhiều địa danh gắn với truyền thống đấu tranh bảo vệ đất nước.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Huế từng là kinh đô của triều Nguyễn từ năm 1802 đến năm 1945.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lê Lợi lãnh đạo khởi nghĩa Lam Sơn bắt đầu năm 1418.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Văn Lang gắn với thời đại các vua Hùng; Âu Lạc gắn với An Dương Vương.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Miền Trung có nhiều địa danh gắn với truyền thống đấu tranh bảo vệ đất nước.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Truyền thống yêu nước ở miền Trung”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phan Bội Châu quê ở Nghệ An, là một nhà yêu nước đầu thế kỉ XX.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Phan Bội Châu quê ở Nghệ An, là một nhà yêu nước đầu thế kỉ XX.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Kinh thành, các lăng vua Nguyễn và chùa Thiên Mụ là những công trình tiêu biểu.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cư dân cổ trồng lúa nước và chế tác đồ đồng; thành Cổ Loa là dấu tích quan trọng của Âu Lạc.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nguyễn Trãi góp phần quan trọng vào sự nghiệp kháng chiến; chiến thắng Chi Lăng năm 1427 là một mốc lớn.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Truyền thống yêu nước ở miền Trung”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tìm hiểu di tích và câu chuyện về người đi trước giúp học sinh hiểu giá trị của độc lập.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Tìm hiểu di tích và câu chuyện về người đi trước giúp học sinh hiểu giá trị của độc lập.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sông Hương và núi Ngự Bình góp phần tạo nên cảnh quan đặc trưng của Huế.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Truyền thuyết nỏ thần là câu chuyện dân gian, không phải bằng chứng trực tiếp cho mọi chi tiết lịch sử.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Năm 1428, Lê Lợi lên ngôi, mở đầu triều Hậu Lê.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Vương quốc Chăm-pa",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Quần thể đền tháp nào gắn với Chăm-pa?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Mỹ Sơn. Chăm-pa là một vương quốc cổ phát triển ở miền Trung Việt Nam. Các đền tháp bằng gạch thể hiện nghệ thuật kiến trúc và tín ngưỡng của cư dân Chăm. Thánh địa Mỹ Sơn là một quần thể di tích tiêu biểu cần được bảo tồn.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Củ Chi",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hoàng thành Thăng Long",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Mỹ Sơn",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đền Hùng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Vương quốc Chăm-pa”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chăm-pa là một vương quốc cổ phát triển ở miền Trung Việt Nam.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Chiến dịch Điện Biên Phủ diễn ra từ tháng 3 đến tháng 5 năm 1954.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Trong thời Bắc thuộc, nhiều cuộc đấu tranh giành độc lập đã diễn ra.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lịch sử địa phương là những câu chuyện về con người, sự kiện và di tích nơi em sinh sống.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chăm-pa là một vương quốc cổ phát triển ở miền Trung Việt Nam.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Vương quốc Chăm-pa”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các đền tháp bằng gạch thể hiện nghệ thuật kiến trúc và tín ngưỡng của cư dân Chăm.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Quân dân Việt Nam vượt nhiều khó khăn để bảo đảm hậu cần; Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Các đền tháp bằng gạch thể hiện nghệ thuật kiến trúc và tín ngưỡng của cư dân Chăm.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Khởi nghĩa Hai Bà Trưng năm 40, Bà Triệu năm 248 và Lý Bí năm 542 là các mốc tiêu biểu.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Có thể tìm hiểu qua bảo tàng, bia đá, ảnh cũ và lời kể của người dân.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Vương quốc Chăm-pa”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thánh địa Mỹ Sơn là một quần thể di tích tiêu biểu cần được bảo tồn.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Chiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo mở ra thời kì độc lập lâu dài.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chiến thắng ngày 7 tháng 5 năm 1954 tạo điều kiện quan trọng cho việc kết thúc chiến tranh ở Đông Dương.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cần đối chiếu lời kể với tư liệu và giữ gìn di tích.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thánh địa Mỹ Sơn là một quần thể di tích tiêu biểu cần được bảo tồn.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

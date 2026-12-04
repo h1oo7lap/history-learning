@@ -1,0 +1,32 @@
+{
+  "title": "Sông Hồng và văn minh sông Hồng",
+  "slug": "primary-g04-sgk-11",
+  "summary": "Sông Hồng bồi đắp phù sa cho đồng bằng và tạo điều kiện trồng lúa nước.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 6,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-11-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nSông Hồng bồi đắp phù sa cho đồng bằng và tạo điều kiện trồng lúa nước."
+    },
+    {
+      "id": "primary-g04-sgk-11-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nCư dân xây dựng đê điều để hạn chế tác hại của lũ lụt."
+    },
+    {
+      "id": "primary-g04-sgk-11-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nTrống đồng Đông Sơn là một dấu tích quan trọng giúp tìm hiểu đời sống cư dân cổ."
+    }
+  ]
+}

@@ -1,0 +1,975 @@
+[
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-01",
+      "title": "Làm quen với phương tiện học lịch sử",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 1
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-01-fact-1",
+        "text": "Bản đồ, lược đồ, tranh ảnh và hiện vật giúp chúng ta tìm hiểu quá khứ.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "6",
+          "note": "Các phương tiện gồm bản đồ, lược đồ, hình ảnh và hiện vật."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-01-fact-2",
+        "text": "Đường thời gian giúp sắp xếp sự kiện theo thứ tự trước sau.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "9",
+          "note": "Mục Trục thời gian mô tả chuỗi sự kiện theo thứ tự."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-01-fact-3",
+        "text": "Khi đọc bản đồ hoặc lược đồ, trước hết đọc tên để biết nội dung, rồi xem chú giải để hiểu các kí hiệu.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "8",
+          "note": "Hình 3 hướng dẫn đọc tên và xem chú giải."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Làm quen với phương tiện học lịch sử",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Phương tiện nào giúp em xác định vị trí của một địa danh lịch sử?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Bản đồ, lược đồ, tranh ảnh và hiện vật giúp chúng ta tìm hiểu quá khứ.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Lược đồ",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Phiếu điểm",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Mục lục",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Bảng chữ cái",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Trục thời gian sắp xếp sự kiện theo cách nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Đường thời gian giúp sắp xếp sự kiện theo thứ tự trước sau.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Theo tên sự kiện",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Theo thứ tự thời gian",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Theo số chữ",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Theo màu sắc",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Em xem phần nào để hiểu các kí hiệu trên lược đồ?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Khi đọc bản đồ hoặc lược đồ, trước hết đọc tên để biết nội dung, rồi xem chú giải để hiểu các kí hiệu.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Mục lục",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Bìa sách",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Chú giải",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Lời nói đầu",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g04-sgk-19",
+      "title": "Cố đô Huế",
+      "grade": "GRADE_4",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 11
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-19-fact-1",
+        "text": "Kinh thành Huế được xây dựng từ thời Nguyễn và gắn với sự kiện vua Bảo Đại thoái vị vào tháng 8 năm 1945.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "90",
+          "note": "Mục 2 nêu thời xây dựng Kinh thành và kể lễ thoái vị ở Ngọ Môn."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-19-fact-2",
+        "text": "Kinh thành, các lăng vua Nguyễn và chùa Thiên Mụ là những công trình tiêu biểu.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "89",
+          "note": "Mục vẻ đẹp Cố đô kể tên chùa Thiên Mụ, lăng vua Nguyễn, Kinh thành Huế."
+        }
+      },
+      {
+        "id": "primary-g04-sgk-19-fact-3",
+        "text": "Sông Hương và núi Ngự Bình góp phần tạo nên cảnh quan đặc trưng của Huế.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "89",
+          "note": "Mục cảnh quan mô tả sông Hương và núi Ngự Bình."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Cố đô Huế",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Kinh thành Huế được xây dựng từ thời nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Kinh thành Huế được xây dựng từ thời Nguyễn và gắn với sự kiện vua Bảo Đại thoái vị vào tháng 8 năm 1945.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Thời Lý",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thời Nguyễn",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Thời Trần",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Thời Hậu Lê",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Công trình nào thuộc quần thể di tích Cố đô Huế?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Kinh thành, các lăng vua Nguyễn và chùa Thiên Mụ là những công trình tiêu biểu.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Chùa Cầu",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Văn Miếu – Quốc Tử Giám",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Chùa Thiên Mụ",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Đền Hùng",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Dòng sông nào gắn với cảnh quan Cố đô Huế?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Sông Hương và núi Ngự Bình góp phần tạo nên cảnh quan đặc trưng của Huế.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Sông Hồng",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Sông Thu Bồn",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Sông Đà",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Sông Hương",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-07",
+      "title": "Vương quốc Chăm-pa",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 19
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-07-fact-1",
+        "text": "Chăm-pa là một vương quốc cổ phát triển ở miền Trung Việt Nam.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "32",
+          "note": "Đoạn mở đầu nêu địa bàn chính thuộc Bắc Trung Bộ và Nam Trung Bộ ngày nay."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-07-fact-2",
+        "text": "Các đền tháp bằng gạch thể hiện nghệ thuật kiến trúc và tín ngưỡng của cư dân Chăm.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "33–34",
+          "note": "Mục đền tháp Mỹ Sơn mô tả vật liệu xây dựng và chức năng thờ thần."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-07-fact-3",
+        "text": "Thánh địa Mỹ Sơn là quần thể đền tháp Chăm, từng là nơi thờ phụng và tổ chức lễ tế.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "32–33",
+          "note": "Mục 1 giới thiệu Mỹ Sơn và chức năng của quần thể."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Vương quốc Chăm-pa",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Địa bàn chính của Chăm-pa xưa thuộc khu vực nào của Việt Nam ngày nay?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Chăm-pa là một vương quốc cổ phát triển ở miền Trung Việt Nam.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Đồng bằng Bắc Bộ",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Đông Nam Bộ",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Miền Trung",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Đồng bằng sông Cửu Long",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Vật liệu phổ biến trong các đền tháp Mỹ Sơn là gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Các đền tháp bằng gạch thể hiện nghệ thuật kiến trúc và tín ngưỡng của cư dân Chăm.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Tấm kính",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Thép và bê tông",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Tre và lá cọ",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Gạch",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Thánh địa Mỹ Sơn từng được dùng để làm gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Thánh địa Mỹ Sơn là quần thể đền tháp Chăm, từng là nơi thờ phụng và tổ chức lễ tế.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Thờ phụng và tổ chức lễ tế",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tổ chức khoa thi tiến sĩ",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Làm thương cảng",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Làm nơi họp chợ nổi",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-13",
+      "title": "Triều Nguyễn",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 24
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-13-fact-1",
+        "text": "Triều Nguyễn được thành lập năm 1802, đặt kinh đô ở Huế.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "56",
+          "note": "Mục 1 ghi Nguyễn Ánh lập triều Nguyễn năm 1802, định đô ở Phú Xuân."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-13-fact-2",
+        "text": "Trong các năm 1831–1832, vua Minh Mạng cải cách hành chính, chia cả nước thành 30 tỉnh và 1 phủ.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "57",
+          "note": "Trang 57 ghi thời gian và kết quả cuộc cải cách."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-13-fact-3",
+        "text": "Ngày 30 tháng 8 năm 1945, vua Bảo Đại đọc chiếu thoái vị trước Ngọ Môn ở Huế.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 4.pdf",
+          "page": "90",
+          "note": "SGK lớp 4, bài Cố đô Huế, mô tả thời gian, địa điểm và lễ thoái vị."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Triều Nguyễn",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Ai lập ra Triều Nguyễn năm 1802?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Triều Nguyễn được thành lập năm 1802, đặt kinh đô ở Huế.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Lê Lợi",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Lý Công Uẩn",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Trần Cảnh",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Nguyễn Ánh",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Vị vua nào tiến hành cải cách hành chính năm 1831–1832?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Trong các năm 1831–1832, vua Minh Mạng cải cách hành chính, chia cả nước thành 30 tỉnh và 1 phủ.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Minh Mạng",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Lý Thái Tổ",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Trần Nhân Tông",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Lê Thánh Tông",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Ai đọc chiếu thoái vị trước Ngọ Môn năm 1945?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Ngày 30 tháng 8 năm 1945, vua Bảo Đại đọc chiếu thoái vị trước Ngọ Môn ở Huế.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Gia Long",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Bảo Đại",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Minh Mạng",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Hàm Nghi",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-17",
+      "title": "Đất nước Đổi mới",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 28
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-17-fact-1",
+        "text": "Trước Đổi mới, nhiều hàng hóa được phân phối bằng tem phiếu trong thời bao cấp.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "72–73",
+          "note": "Mục thời bao cấp mô tả phân phối bằng tem phiếu."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-17-fact-2",
+        "text": "Việt Nam bước vào thời kì Đổi mới từ năm 1986.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "74",
+          "note": "Mục Đất nước thời kì Đổi mới nêu mốc 1986."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-17-fact-3",
+        "text": "Trong thời kì Đổi mới, hàng hóa dồi dào hơn, Việt Nam xuất khẩu gạo và đời sống người dân được cải thiện.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "74",
+          "note": "Trang 74 nêu hàng hóa, xuất khẩu gạo và cải thiện đời sống."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Đất nước Đổi mới",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Trong thời bao cấp, nhiều mặt hàng được phân phối bằng gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Trước Đổi mới, nhiều hàng hóa được phân phối bằng tem phiếu trong thời bao cấp.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Tem phiếu",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Hộ chiếu",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Thẻ thư viện",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Vé tham quan",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Việt Nam bước vào thời kì Đổi mới từ năm nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Việt Nam bước vào thời kì Đổi mới từ năm 1986.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "1975",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "1986",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "1954",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "1945",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Sản phẩm nào được nêu làm ví dụ về xuất khẩu thời Đổi mới?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Trong thời kì Đổi mới, hàng hóa dồi dào hơn, Việt Nam xuất khẩu gạo và đời sống người dân được cải thiện.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Trống đồng",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tem phiếu",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Gạo",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Bia đá",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-24",
+      "title": "Văn minh Ai Cập",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 29
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-24-fact-1",
+        "text": "Văn minh Ai Cập cổ đại phát triển bên sông Nin.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "101–102",
+          "note": "Mục vị trí và thành tựu đặt văn minh Ai Cập bên sông Nin."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-24-fact-2",
+        "text": "Người Ai Cập cổ đại xây kim tự tháp và sử dụng đồng hồ mặt trời.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "102",
+          "note": "Mục thành tựu nêu kim tự tháp và đồng hồ mặt trời."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-24-fact-3",
+        "text": "Nhiều kim tự tháp Ai Cập là lăng mộ của các pha-ra-ông và hoàng hậu.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "102",
+          "note": "Mục Kim tự tháp giải thích chức năng lăng mộ."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Văn minh Ai Cập",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Dòng sông nào gắn với văn minh Ai Cập cổ đại?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Văn minh Ai Cập cổ đại phát triển bên sông Nin.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Sông Hồng",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Sông Nin",
+              "isCorrect": true,
+              "displayOrder": 1
+            },
+            {
+              "content": "Sông Mê Công",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Sông Hương",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Thành tựu nào dùng để xác định thời gian trong bài?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Người Ai Cập cổ đại xây kim tự tháp và sử dụng đồng hồ mặt trời.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Kim tự tháp",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Tượng Nhân sư",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Đồng hồ mặt trời",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Giấy pa-pi-rút",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Nhiều kim tự tháp Ai Cập được xây để làm gì?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Nhiều kim tự tháp Ai Cập là lăng mộ của các pha-ra-ông và hoàng hậu.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Tổ chức lễ hội Olympic",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Làm bến cảng",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Làm trường học",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Làm lăng mộ",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "UPDATE_P02",
+    "lesson": {
+      "slug": "primary-g05-sgk-25",
+      "title": "Văn minh Hy Lạp",
+      "grade": "GRADE_5",
+      "difficulty": "EASY",
+      "estimatedTime": 8,
+      "displayOrder": 30
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-25-fact-1",
+        "text": "Thế giới Hy Lạp cổ đại trải rộng ở phía nam bán đảo Ban-căng, các đảo ở biển Ê-giê và vùng ven biển phía tây Tiểu Á.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "105",
+          "note": "Ô kiến thức địa lí trang 105 nêu ba khu vực."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-25-fact-2",
+        "text": "Đền Pác-tê-nông được xây trên đồi A-crô-pôn và thờ nữ thần A-tê-na.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "106",
+          "note": "Mục Kiến trúc nêu vị trí ngôi đền và vị thần được thờ."
+        }
+      },
+      {
+        "id": "primary-g05-sgk-25-fact-3",
+        "text": "Người Hy Lạp cổ đại để lại các tác phẩm điêu khắc như tượng lực sĩ ném đĩa và truyền thống thi đấu Olympic.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK LỊCH SỬ VÀ ĐỊA LÍ 5.pdf",
+          "page": "107–108",
+          "note": "Mục Điêu khắc giới thiệu pho tượng; câu chuyện trang 108 trình bày lễ hội Olympic."
+        }
+      }
+    ],
+    "quiz": {
+      "title": "Ôn tập: Văn minh Hy Lạp",
+      "description": "Kiểm tra kiến thức cơ bản của bài học.",
+      "timeLimit": 360,
+      "passScore": 75,
+      "status": "DRAFT",
+      "questions": [
+        {
+          "content": "Vùng biển nào có các đảo thuộc thế giới Hy Lạp cổ đại?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Thế giới Hy Lạp cổ đại trải rộng ở phía nam bán đảo Ban-căng, các đảo ở biển Ê-giê và vùng ven biển phía tây Tiểu Á.",
+          "displayOrder": 0,
+          "answers": [
+            {
+              "content": "Biển Đỏ",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "Biển Đông",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Biển Ê-giê",
+              "isCorrect": true,
+              "displayOrder": 2
+            },
+            {
+              "content": "Biển Ả Rập",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Đền Pác-tê-nông thờ vị thần nào?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Đền Pác-tê-nông được xây trên đồi A-crô-pôn và thờ nữ thần A-tê-na.",
+          "displayOrder": 1,
+          "answers": [
+            {
+              "content": "Pô-xê-đông",
+              "isCorrect": false,
+              "displayOrder": 0
+            },
+            {
+              "content": "A-pô-lô",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Hê-ra",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "A-tê-na",
+              "isCorrect": true,
+              "displayOrder": 3
+            }
+          ]
+        },
+        {
+          "content": "Truyền thống thi đấu nào bắt nguồn từ Hy Lạp cổ đại?",
+          "type": "SINGLE_CHOICE",
+          "points": 1,
+          "explanation": "Người Hy Lạp cổ đại để lại các tác phẩm điêu khắc như tượng lực sĩ ném đĩa và truyền thống thi đấu Olympic.",
+          "displayOrder": 2,
+          "answers": [
+            {
+              "content": "Olympic",
+              "isCorrect": true,
+              "displayOrder": 0
+            },
+            {
+              "content": "Hội Lim",
+              "isCorrect": false,
+              "displayOrder": 1
+            },
+            {
+              "content": "Lễ hội Đền Hùng",
+              "isCorrect": false,
+              "displayOrder": 2
+            },
+            {
+              "content": "Lễ hội Cồng chiêng",
+              "isCorrect": false,
+              "displayOrder": 3
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

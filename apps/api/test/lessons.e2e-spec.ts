@@ -10,7 +10,7 @@
  *  - Public vs admin visibility
  */
 import { INestApplication } from '@nestjs/common';
-import request from 'supertest';
+import request from './web-request';
 import { createTestApp, clearAuthTables } from './setup';
 import { PrismaService } from '../src/common/prisma/prisma.service';
 

@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Thăng Long – Hà Nội",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Ai quyết định dời đô năm 1010?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Lý Công Uẩn. Năm 1010, Lý Công Uẩn dời đô từ Hoa Lư đến Đại La và đổi tên thành Thăng Long. Hà Nội ngày nay lưu giữ nhiều di tích như Hoàng thành Thăng Long và Văn Miếu. Hà Nội là thủ đô, đồng thời là trung tâm văn hóa và giáo dục quan trọng.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Gia Long",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lý Công Uẩn",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lê Lợi",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ngô Quyền",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Thăng Long – Hà Nội”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1010, Lý Công Uẩn dời đô từ Hoa Lư đến Đại La và đổi tên thành Thăng Long.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Văn Miếu được xây dựng năm 1070 dưới thời Lý; Quốc Tử Giám được lập năm 1076.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nam Bộ có nhiều cộng đồng dân tộc và văn hóa gắn với sông nước.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Năm 1010, Lý Công Uẩn dời đô từ Hoa Lư đến Đại La và đổi tên thành Thăng Long.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Trong thời Bắc thuộc, nhiều cuộc đấu tranh giành độc lập đã diễn ra.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Thăng Long – Hà Nội”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hà Nội ngày nay lưu giữ nhiều di tích như Hoàng thành Thăng Long và Văn Miếu.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Khởi nghĩa Hai Bà Trưng năm 40, Bà Triệu năm 248 và Lý Bí năm 542 là các mốc tiêu biểu.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chợ nổi và đờn ca tài tử là những nét văn hóa tiêu biểu.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hà Nội ngày nay lưu giữ nhiều di tích như Hoàng thành Thăng Long và Văn Miếu.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bia tiến sĩ ghi danh những người đỗ đạt trong các khoa thi thời xưa.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Thăng Long – Hà Nội”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hà Nội là thủ đô, đồng thời là trung tâm văn hóa và giáo dục quan trọng.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Hà Nội là thủ đô, đồng thời là trung tâm văn hóa và giáo dục quan trọng.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Trương Định và Nguyễn Trung Trực là những nhân vật tiêu biểu trong phong trào chống thực dân Pháp ở Nam Bộ.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Khu di tích nhắc nhở chúng ta về truyền thống hiếu học và tôn trọng tri thức.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo mở ra thời kì độc lập lâu dài.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

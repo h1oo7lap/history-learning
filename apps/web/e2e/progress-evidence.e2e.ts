@@ -1,0 +1,27 @@
+import {test,expect} from '@playwright/test';
+import {randomUUID} from 'node:crypto';
+import {assertE2eEnvironment} from './support/environment';
+import {createUserFixture} from './support/fixtures';
+import {registerAndLogin} from './support/auth';
+import {readApiData} from './support/api';
+test('F01-F07 F16 required evidence',async({context,page,browser,browserName})=>{
+ test.setTimeout(120000);assertE2eEnvironment();
+ const tag=process.env.HL_E2E_RUN_ID;if(!tag||!/^hl-e2e-f2-[a-f0-9]{32}$/.test(tag))throw Error('Invalid run ID');
+ const id=(s:string)=>`${tag}-${s}`;const headers={Origin:'http://localhost:3002'};
+ const setup=async(c:typeof context)=>{await registerAndLogin(c,createUserFixture());await readApiData(await c.request.patch('/api/users/me',{headers,data:{gradeId:id('grade')}}),200);};
+ await setup(context);
+ const root=`/api/campaigns/nodes/${id('node-a')}`;const api=(k:string)=>`${root}/activities/${id(k)}`;
+ const log=(s:string)=>console.log('EVIDENCE PASS',browserName,s);
+ const syncNode=async()=>readApiData<any>(await context.request.post(`${root}/sync`,{headers}),201);
+ const data={requestKey:randomUUID(),optionId:'a'};
+ expect((await context.request.get(api('a1'))).status()).toBe(404);expect((await context.request.post(api('a1')+'/submit',{headers,data})).status()).toBe(404);log('F01');
+ await readApiData(await context.request.post(`/api/campaigns/${id('campaign')}/enroll`,{headers}),201);
+ expect((await context.request.post(api('a1')+'/submit',{headers,data})).status()).toBe(409);log('F02');
+ await readApiData(await context.request.post(root+'/start',{headers}),201);
+ const submit=async(k:string,good:boolean)=>{await page.goto(`/campaigns/${id('campaign')}/nodes/${id('node-a')}/activities/${id(k)}`);await expect(page.getByRole('heading',{name:'E2E '+k,exact:true})).toBeVisible();await page.getByRole('radio',{name:good?'Item A':'Item B'}).check();const response=page.waitForResponse(r=>new URL(r.url()).pathname===api(k)+'/submit'&&r.request().method()==='POST');await page.getByRole('button',{name:'Nộp đáp án',exact:true}).click();const result=await response;expect(result.ok()).toBe(true);const body=await result.json();expect(body.success).toBe(true);expect(body.data.passed).toBe(good);expect(body.data.score).toBe(good?100:0);await expect(page.getByText(`Điểm: ${good?100:0}/100`,{exact:true})).toBeVisible();return body.data;};
+ await submit('a1',false);expect((await readApiData<any>(await context.request.get(api('a1')),200)).completed).toBe(false);expect((await syncNode()).nodeCompleted).toBe(false);log('F03');
+ const pass=await submit('a1',true);const state=await readApiData<any>(await context.request.get(api('a1')),200);expect(state.completed).toBe(true);expect(state.reviewAttemptId).toBe(pass.attemptId);log('F04');
+ const partial=await syncNode();expect(partial.nodeCompleted).toBe(false);expect(partial.activities).toContainEqual({activityId:id('a2'),required:true,completed:false});log('F05');
+ await submit('a2',true);const final=await syncNode();expect(final.nodeCompleted).toBe(true);expect(final.campaignCompleted).toBe(false);expect((await readApiData<any>(await context.request.get(api('a3')),200)).completed).toBe(false);log('F06');log('F07');
+ const outsider=await browser.newContext({baseURL:'http://localhost:3002'});try{await setup(outsider);expect((await outsider.request.get(`/api/campaigns/activities/attempts/${pass.attemptId}`)).status()).toBe(404);}finally{await outsider.close();}log('F16');
+});

@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Làm quen với phương tiện học lịch sử",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Công cụ nào giúp sắp xếp sự kiện theo thời gian?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Đường thời gian. Bản đồ, lược đồ, tranh ảnh và hiện vật giúp chúng ta tìm hiểu quá khứ. Đường thời gian giúp sắp xếp sự kiện theo thứ tự trước sau. Khi đọc tư liệu, cần chú ý tên, thời gian và nguồn gốc của tư liệu.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Thước đo",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đường thời gian",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "La bàn",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhiệt kế",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Làm quen với phương tiện học lịch sử”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bản đồ, lược đồ, tranh ảnh và hiện vật giúp chúng ta tìm hiểu quá khứ.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Nam Bộ có nhiều cộng đồng dân tộc và văn hóa gắn với sông nước.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Bản đồ, lược đồ, tranh ảnh và hiện vật giúp chúng ta tìm hiểu quá khứ.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Văn Miếu được xây dựng năm 1070 dưới thời Lý; Quốc Tử Giám được lập năm 1076.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Lịch sử địa phương là những câu chuyện về con người, sự kiện và di tích nơi em sinh sống.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Làm quen với phương tiện học lịch sử”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đường thời gian giúp sắp xếp sự kiện theo thứ tự trước sau.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Có thể tìm hiểu qua bảo tàng, bia đá, ảnh cũ và lời kể của người dân.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Bia tiến sĩ ghi danh những người đỗ đạt trong các khoa thi thời xưa.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chợ nổi và đờn ca tài tử là những nét văn hóa tiêu biểu.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đường thời gian giúp sắp xếp sự kiện theo thứ tự trước sau.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Làm quen với phương tiện học lịch sử”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khi đọc tư liệu, cần chú ý tên, thời gian và nguồn gốc của tư liệu.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Trương Định và Nguyễn Trung Trực là những nhân vật tiêu biểu trong phong trào chống thực dân Pháp ở Nam Bộ.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Khi đọc tư liệu, cần chú ý tên, thời gian và nguồn gốc của tư liệu.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Khu di tích nhắc nhở chúng ta về truyền thống hiếu học và tôn trọng tri thức.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cần đối chiếu lời kể với tư liệu và giữ gìn di tích.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Văn minh Hy Lạp",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Hoạt động thể thao nào có nguồn gốc từ Hy Lạp cổ đại?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Olympic. Văn minh Hy Lạp cổ đại phát triển ở khu vực Địa Trung Hải. Các thành bang như Athens và Sparta có tổ chức xã hội riêng. Người Hy Lạp cổ đại để lại nhiều thành tựu về triết học, kiến trúc và thể thao, trong đó có truyền thống Olympic.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Khúc côn cầu trên băng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Olympic",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bóng chày hiện đại",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đua xe công thức 1",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn minh Hy Lạp”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Văn minh Hy Lạp cổ đại phát triển ở khu vực Địa Trung Hải.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Bản đồ, lược đồ, tranh ảnh và hiện vật giúp chúng ta tìm hiểu quá khứ.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Văn minh Hy Lạp cổ đại phát triển ở khu vực Địa Trung Hải.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Năm 1010, Lý Công Uẩn dời đô từ Hoa Lư đến Đại La và đổi tên thành Thăng Long.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cồng chiêng có vai trò quan trọng trong đời sống tinh thần của nhiều dân tộc Tây Nguyên.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn minh Hy Lạp”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các thành bang như Athens và Sparta có tổ chức xã hội riêng.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Hà Nội ngày nay lưu giữ nhiều di tích như Hoàng thành Thăng Long và Văn Miếu.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Các thành bang như Athens và Sparta có tổ chức xã hội riêng.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Âm nhạc cồng chiêng gắn với sinh hoạt cộng đồng và các nghi lễ truyền thống.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đường thời gian giúp sắp xếp sự kiện theo thứ tự trước sau.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn minh Hy Lạp”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Hy Lạp cổ đại để lại nhiều thành tựu về triết học, kiến trúc và thể thao, trong đó có truyền thống Olympic.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Hà Nội là thủ đô, đồng thời là trung tâm văn hóa và giáo dục quan trọng.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Người Hy Lạp cổ đại để lại nhiều thành tựu về triết học, kiến trúc và thể thao, trong đó có truyền thống Olympic.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Khi đọc tư liệu, cần chú ý tên, thời gian và nguồn gốc của tư liệu.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Học cách lắng nghe, tôn trọng nghệ nhân và phong tục giúp bảo tồn di sản.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

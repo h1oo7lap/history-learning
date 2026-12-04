@@ -78,13 +78,13 @@ export function RegisterForm() {
   return (
     <AuthShell
       title="Tạo tài khoản mới"
-      description="Tham gia cùng hàng nghìn học sinh đang học lịch sử mỗi ngày"
+      description="Bắt đầu hành trình học lịch sử theo chương trình của bạn"
     >
       <form
         onSubmit={handleSubmit(onSubmit)}
         style={{ display: 'flex', flexDirection: 'column', gap: '1.125rem' }}
       >
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: '0.75rem' }}>
           <div>
             <label className="label" htmlFor="register-lastname">Họ & tên đệm</label>
             <input

@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Đất nước Đổi mới",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Đường lối Đổi mới được đề ra tại Đại hội VI năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 1986. Trước Đổi mới, nhiều hàng hóa được phân phối bằng tem phiếu trong thời bao cấp. Đại hội VI năm 1986 đề ra đường lối Đổi mới. Những thay đổi về kinh tế và xã hội góp phần cải thiện đời sống, đồng thời đặt ra các nhiệm vụ phát triển mới.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "1954",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "1986",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "1945",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "1975",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Đất nước Đổi mới”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trước Đổi mới, nhiều hàng hóa được phân phối bằng tem phiếu trong thời bao cấp.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Trước Đổi mới, nhiều hàng hóa được phân phối bằng tem phiếu trong thời bao cấp.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Văn minh Ai Cập cổ đại phát triển bên sông Nin.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Làng quê Đồng bằng Bắc Bộ có đình làng, lễ hội và nhiều nghề thủ công.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Huế từng là kinh đô của triều Nguyễn từ năm 1802 đến năm 1945.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Đất nước Đổi mới”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đại hội VI năm 1986 đề ra đường lối Đổi mới.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Đình làng thường là nơi sinh hoạt cộng đồng và thờ thành hoàng.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đại hội VI năm 1986 đề ra đường lối Đổi mới.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cư dân Ai Cập xây dựng kim tự tháp và sử dụng chữ tượng hình.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Kinh thành, các lăng vua Nguyễn và chùa Thiên Mụ là những công trình tiêu biểu.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Đất nước Đổi mới”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Những thay đổi về kinh tế và xã hội góp phần cải thiện đời sống, đồng thời đặt ra các nhiệm vụ phát triển mới.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Sông Hương và núi Ngự Bình góp phần tạo nên cảnh quan đặc trưng của Huế.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Những thay đổi về kinh tế và xã hội góp phần cải thiện đời sống, đồng thời đặt ra các nhiệm vụ phát triển mới.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Múa rối nước là một nghệ thuật truyền thống gắn với môi trường sông nước.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Các di tích và hiện vật giúp tìm hiểu kiến thức toán học, kiến trúc và tín ngưỡng cổ đại.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Văn hóa Trung du và miền núi phía Bắc",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Kiểu nhà truyền thống thường gặp ở nhiều cộng đồng miền núi là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Nhà sàn. Trung du và miền núi phía Bắc có nhiều cộng đồng dân tộc với phong tục đa dạng. Nhà sàn, trang phục truyền thống và chợ phiên thể hiện nét văn hóa của nhiều cộng đồng. Tôn trọng sự khác biệt và tìm hiểu ý nghĩa của phong tục là cách giữ gìn văn hóa.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Nhà băng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhà sàn",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Kim tự tháp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhà nổi giữa biển",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn hóa Trung du và miền núi phía Bắc”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trung du và miền núi phía Bắc có nhiều cộng đồng dân tộc với phong tục đa dạng.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Trung du và miền núi phía Bắc có nhiều cộng đồng dân tộc với phong tục đa dạng.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Miền Trung có nhiều địa danh gắn với truyền thống đấu tranh bảo vệ đất nước.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Địa đạo Củ Chi là hệ thống đường hầm dưới lòng đất gắn với lịch sử kháng chiến.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đền Hùng ở Phú Thọ là nơi tưởng nhớ các vua Hùng.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn hóa Trung du và miền núi phía Bắc”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà sàn, trang phục truyền thống và chợ phiên thể hiện nét văn hóa của nhiều cộng đồng.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Đường hầm từng phục vụ việc trú ẩn, sinh hoạt và liên lạc.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phan Bội Châu quê ở Nghệ An, là một nhà yêu nước đầu thế kỉ XX.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhà sàn, trang phục truyền thống và chợ phiên thể hiện nét văn hóa của nhiều cộng đồng.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Giỗ Tổ Hùng Vương diễn ra vào ngày 10 tháng 3 âm lịch.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn hóa Trung du và miền núi phía Bắc”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tôn trọng sự khác biệt và tìm hiểu ý nghĩa của phong tục là cách giữ gìn văn hóa.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Lễ hội nhắc nhở con cháu nhớ về cội nguồn; truyền thuyết về vua Hùng cần phân biệt với bằng chứng khảo cổ.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Di tích giúp người học hiểu sự bền bỉ và sáng tạo của cư dân trong chiến tranh.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tôn trọng sự khác biệt và tìm hiểu ý nghĩa của phong tục là cách giữ gìn văn hóa.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tìm hiểu di tích và câu chuyện về người đi trước giúp học sinh hiểu giá trị của độc lập.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

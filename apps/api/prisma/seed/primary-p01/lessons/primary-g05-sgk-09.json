@@ -1,0 +1,32 @@
+{
+  "title": "Nhà Lý và việc định đô ở Thăng Long",
+  "slug": "primary-g05-sgk-09",
+  "summary": "Nhà Lý được thành lập năm 1009.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 21,
+  "status": "DRAFT",
+  "grade": "GRADE_5",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g05-sgk-09-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nNhà Lý được thành lập năm 1009."
+    },
+    {
+      "id": "primary-g05-sgk-09-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nNăm 1010, Lý Công Uẩn chọn Đại La làm kinh đô và đặt tên Thăng Long."
+    },
+    {
+      "id": "primary-g05-sgk-09-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nChiếu dời đô thể hiện mong muốn xây dựng kinh đô thuận lợi cho sự phát triển lâu dài."
+    }
+  ]
+}

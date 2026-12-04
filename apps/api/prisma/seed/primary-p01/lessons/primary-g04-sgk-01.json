@@ -1,0 +1,32 @@
+{
+  "title": "Làm quen với phương tiện học lịch sử",
+  "slug": "primary-g04-sgk-01",
+  "summary": "Bản đồ, lược đồ, tranh ảnh và hiện vật giúp chúng ta tìm hiểu quá khứ.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 1,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-01-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nBản đồ, lược đồ, tranh ảnh và hiện vật giúp chúng ta tìm hiểu quá khứ."
+    },
+    {
+      "id": "primary-g04-sgk-01-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nĐường thời gian giúp sắp xếp sự kiện theo thứ tự trước sau."
+    },
+    {
+      "id": "primary-g04-sgk-01-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nKhi đọc tư liệu, cần chú ý tên, thời gian và nguồn gốc của tư liệu."
+    }
+  ]
+}

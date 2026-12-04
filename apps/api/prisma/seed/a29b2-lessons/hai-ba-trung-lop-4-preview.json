@@ -1,0 +1,35 @@
+{
+  "slug": "hai-ba-trung-lop-4-preview",
+  "grade": "GRADE_4",
+  "title": "Hai Bà Trưng và cuộc khởi nghĩa năm 40",
+  "summary": "Năm 40, Trưng Trắc và Trưng Nhị lãnh đạo cuộc khởi nghĩa chống chính quyền Đông Hán. Nhân dân nhiều nơi hưởng ứng.",
+  "difficulty": "EASY",
+  "estimatedTime": 10,
+  "displayOrder": 90,
+  "status": "PUBLISHED",
+  "topics": [
+    "thoi-ky-bac-thuoc"
+  ],
+  "periods": [
+    "bac-thuoc-lan-thu-nhat"
+  ],
+  "characters": [],
+  "events": [],
+  "blocks": [
+    {
+      "id": "hai-ba-trung-lop-4-preview-1",
+      "type": "text",
+      "text": "## Bối cảnh\n\nNăm 40, Trưng Trắc và Trưng Nhị lãnh đạo cuộc khởi nghĩa chống chính quyền Đông Hán. Nhân dân nhiều nơi hưởng ứng."
+    },
+    {
+      "id": "hai-ba-trung-lop-4-preview-2",
+      "type": "text",
+      "text": "## Kiến thức trọng tâm\n\nSau thắng lợi, Trưng Trắc lên ngôi. Nhà Đông Hán đưa quân sang đàn áp; cuộc khởi nghĩa kết thúc năm 43."
+    },
+    {
+      "id": "hai-ba-trung-lop-4-preview-3",
+      "type": "text",
+      "text": "## Ý nghĩa và ghi nhớ\n\nCuộc khởi nghĩa thể hiện ý chí tự chủ và vai trò của phụ nữ trong lịch sử Việt Nam."
+    }
+  ]
+}

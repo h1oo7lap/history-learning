@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Cố đô Huế",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Triều đại nào đặt kinh đô tại Huế từ năm 1802?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Nguyễn. Huế từng là kinh đô của triều Nguyễn từ năm 1802 đến năm 1945. Kinh thành, các lăng vua Nguyễn và chùa Thiên Mụ là những công trình tiêu biểu. Sông Hương và núi Ngự Bình góp phần tạo nên cảnh quan đặc trưng của Huế.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Nguyễn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Trần",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ngô",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Lý",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Cố đô Huế”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Huế từng là kinh đô của triều Nguyễn từ năm 1802 đến năm 1945.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Huế từng là kinh đô của triều Nguyễn từ năm 1802 đến năm 1945.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Triều Nguyễn được thành lập năm 1802, đặt kinh đô ở Huế.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phù Nam là một quốc gia cổ hình thành ở khu vực hạ lưu sông Mê Công.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hội An từng là thương cảng quốc tế sầm uất ở miền Trung.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Cố đô Huế”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Kinh thành, các lăng vua Nguyễn và chùa Thiên Mụ là những công trình tiêu biểu.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Kinh thành, các lăng vua Nguyễn và chùa Thiên Mụ là những công trình tiêu biểu.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vua Minh Mệnh tiến hành cải cách hành chính; nhiều công trình cung đình còn được lưu giữ.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cư dân có hoạt động sản xuất, thủ công và giao thương đường biển.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhà cổ, hội quán và Chùa Cầu phản ánh sự giao lưu giữa nhiều cộng đồng thương nhân.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Cố đô Huế”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sông Hương và núi Ngự Bình góp phần tạo nên cảnh quan đặc trưng của Huế.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Bảo tồn phố cổ cần giữ gìn kiến trúc và tôn trọng đời sống cư dân.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sông Hương và núi Ngự Bình góp phần tạo nên cảnh quan đặc trưng của Huế.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Di tích Óc Eo cùng các hiện vật khảo cổ giúp tìm hiểu đời sống và giao lưu của cư dân cổ.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Triều Nguyễn kết thúc năm 1945 khi vua Bảo Đại thoái vị.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

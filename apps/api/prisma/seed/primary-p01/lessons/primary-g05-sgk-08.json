@@ -1,0 +1,32 @@
+{
+  "title": "Đấu tranh giành độc lập thời Bắc thuộc",
+  "slug": "primary-g05-sgk-08",
+  "summary": "Trong thời Bắc thuộc, nhiều cuộc đấu tranh giành độc lập đã diễn ra.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 20,
+  "status": "DRAFT",
+  "grade": "GRADE_5",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g05-sgk-08-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nTrong thời Bắc thuộc, nhiều cuộc đấu tranh giành độc lập đã diễn ra."
+    },
+    {
+      "id": "primary-g05-sgk-08-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nKhởi nghĩa Hai Bà Trưng năm 40, Bà Triệu năm 248 và Lý Bí năm 542 là các mốc tiêu biểu."
+    },
+    {
+      "id": "primary-g05-sgk-08-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nChiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo mở ra thời kì độc lập lâu dài."
+    }
+  ]
+}

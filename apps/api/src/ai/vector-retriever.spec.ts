@@ -19,6 +19,21 @@ describe('VectorRetriever (Unit)', () => {
     retriever = new VectorRetriever(mockPrisma, fakeEmbedder);
   });
 
+  it('restricts SQL to current published revisions and matching embedding model', async () => {
+    mockPrisma.$queryRaw.mockResolvedValue([]);
+    await retriever.retrieve({ question: 'Lich su' });
+    const [strings, ...values] = mockPrisma.$queryRaw.mock.calls[0];
+    const sql = strings.join('?');
+    expect(sql).toContain('l."currentRevisionId" IS NULL');
+    expect(sql).toContain('l."currentRevisionId" = r.id');
+    expect(sql).toContain("r.status = 'PUBLISHED'");
+    expect(sql).toContain('lc."embeddingModel" = ?');
+    expect(values).toContain(fakeEmbedder.modelIdentifier);
+    expect(sql).toContain('ts_rank_cd');
+    expect(sql).toContain('score + 0.10');
+    expect(values).toContain('Lich su');
+  });
+
   it('throws 404 LESSON_NOT_FOUND when lessonId does not exist', async () => {
     mockPrisma.lesson.findUnique.mockResolvedValue(null);
 
@@ -200,6 +215,32 @@ describe('VectorRetriever (Unit)', () => {
         slug: 'bai-1',
       },
     ]);
+  });
+
+  it('expands scoped evidence only after a relevant anchor', async () => {
+    mockPrisma.lesson.findUnique.mockResolvedValue({ id: 'l1', status: 'PUBLISHED' });
+    const row = { lessonId: 'l1', title: 'Bạch Đằng', slug: 'bach-dang', gradeId: 'g1', heading: null };
+    mockPrisma.$queryRaw.mockResolvedValue([
+      { ...row, chunkId: 'c1', chunkIndex: 0, content: 'Bối cảnh', score: 0.85, rn: 1 },
+      { ...row, chunkId: 'c2', chunkIndex: 1, content: 'Chiến thuật', score: 0.55, rn: 2 },
+      { ...row, chunkId: 'c3', chunkIndex: 2, content: 'Kết quả', score: 0.50, rn: 3 },
+    ]);
+    const result = await retriever.retrieve({ question: 'Vì sao Ngô Quyền thắng?', lessonId: 'l1' });
+    expect(result.segments).toHaveLength(3);
+    expect(result.sources).toHaveLength(1);
+    mockPrisma.$queryRaw.mockResolvedValue([{ ...row, score: 0.2 }]);
+    expect((await retriever.retrieve({ question: 'JavaScript', lessonId: 'l1' })).accepted).toBe(false);
+  });
+
+  it('uses the maximum cosine score even when lexical ranking changes row order', async () => {
+    const row = { lessonId: 'l1', title: 'Bạch Đằng', slug: 'bach-dang', gradeId: 'g1', heading: null, content: 'Evidence', rn: 1 };
+    mockPrisma.$queryRaw.mockResolvedValue([
+      { ...row, chunkId: 'c1', chunkIndex: 0, score: 0.78, lexicalScore: 0.9 },
+      { ...row, chunkId: 'c2', chunkIndex: 1, score: 0.85, lexicalScore: 0 },
+      { ...row, chunkId: 'c3', chunkIndex: 2, score: 0.70, lexicalScore: 0 },
+    ]);
+    const result = await retriever.retrieve({ question: 'Bạch Đằng 938' });
+    expect(result.segments.map(s => s.score)).toEqual([0.78, 0.85]);
   });
 
   it('honors AI_SIMILARITY_THRESHOLD override from ConfigService', async () => {

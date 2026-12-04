@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Văn minh Ai Cập",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Văn minh Ai Cập cổ đại gắn với dòng sông nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Sông Nin. Văn minh Ai Cập cổ đại phát triển bên sông Nin. Cư dân Ai Cập xây dựng kim tự tháp và sử dụng chữ tượng hình. Các di tích và hiện vật giúp tìm hiểu kiến thức toán học, kiến trúc và tín ngưỡng cổ đại.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Sông Hương",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sông Nin",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sông Hồng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sông Mê Công",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn minh Ai Cập”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Văn minh Ai Cập cổ đại phát triển bên sông Nin.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Hội An từng là thương cảng quốc tế sầm uất ở miền Trung.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sông Hồng bồi đắp phù sa cho đồng bằng và tạo điều kiện trồng lúa nước.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Văn minh Hy Lạp cổ đại phát triển ở khu vực Địa Trung Hải.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Văn minh Ai Cập cổ đại phát triển bên sông Nin.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn minh Ai Cập”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cư dân Ai Cập xây dựng kim tự tháp và sử dụng chữ tượng hình.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nhà cổ, hội quán và Chùa Cầu phản ánh sự giao lưu giữa nhiều cộng đồng thương nhân.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Các thành bang như Athens và Sparta có tổ chức xã hội riêng.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cư dân xây dựng đê điều để hạn chế tác hại của lũ lụt.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cư dân Ai Cập xây dựng kim tự tháp và sử dụng chữ tượng hình.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn minh Ai Cập”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các di tích và hiện vật giúp tìm hiểu kiến thức toán học, kiến trúc và tín ngưỡng cổ đại.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Trống đồng Đông Sơn là một dấu tích quan trọng giúp tìm hiểu đời sống cư dân cổ.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Người Hy Lạp cổ đại để lại nhiều thành tựu về triết học, kiến trúc và thể thao, trong đó có truyền thống Olympic.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bảo tồn phố cổ cần giữ gìn kiến trúc và tôn trọng đời sống cư dân.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Các di tích và hiện vật giúp tìm hiểu kiến thức toán học, kiến trúc và tín ngưỡng cổ đại.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

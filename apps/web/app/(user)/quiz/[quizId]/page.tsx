@@ -1,7 +1,7 @@
 'use client';
 
-import React, { use, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import React, { use, useState, useEffect } from 'react';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { toast } from 'sonner';
 import { useQuizzes, useStartQuiz } from '@/features/quizzes/hooks';
 import type { StartQuizResponseDto } from '@/features/quizzes/api';
@@ -10,7 +10,7 @@ import { QuizTaking } from '@/features/quizzes/components/QuizTaking';
 import { ErrorState } from '@/components/ui/ErrorState';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { Card, CardHeader, CardContent } from '@/components/ui/Card';
-import { ApiClientError } from '@/lib/api-client';
+import { api, ApiClientError } from '@/lib/api-client';
 
 export default function StudentQuizRunnerPage({
   params,
@@ -19,21 +19,59 @@ export default function StudentQuizRunnerPage({
 }) {
   const { quizId } = use(params);
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const nodeId = searchParams.get('campaignNodeId');
+  const gradeId = nodeId ? undefined : searchParams.get('gradeId') || undefined;
 
   // Dữ liệu intro lấy từ cache useQuizzes (Adjustment 5)
-  const { data: quizzes, isLoading: isQuizzesLoading } = useQuizzes();
+  const { data: quizzes, isLoading: isQuizzesLoading } = useQuizzes(gradeId);
   const quiz = quizzes?.find((q) => q.id === quizId);
 
   const startQuizMutation = useStartQuiz();
   const [activeAttemptData, setActiveAttemptData] = useState<StartQuizResponseDto | null>(null);
   const [errorCode, setErrorCode] = useState<string | null>(null);
 
+  const recoveryKey = `quiz_active_${quizId}_${nodeId ?? 'standalone'}`;
+  const [recovering, setRecovering] = useState(true);
+  const [recoveryFailed, setRecoveryFailed] = useState(false);
+  const [retryRecovery, setRetryRecovery] = useState(0);
+  const forgetAttempt = () => { try { sessionStorage.removeItem(recoveryKey); } catch {} };
+  useEffect(() => {
+    let cancelled = false;
+    setRecovering(true);
+    setRecoveryFailed(false);
+    setActiveAttemptData(null);
+    async function recover() {
+      try {
+        const id = sessionStorage.getItem(recoveryKey);
+        if (!id) return;
+        const data = await api.get<StartQuizResponseDto | null>(`quizzes/attempts/${encodeURIComponent(id)}/recovery`, { quizId, ...(nodeId ? { nodeId } : {}) });
+        if (cancelled) return;
+        if (data) setActiveAttemptData(data);
+        else sessionStorage.removeItem(recoveryKey);
+      } catch {
+        if (!cancelled) setRecoveryFailed(true);
+      } finally {
+        if (!cancelled) setRecovering(false);
+      }
+    }
+    void recover();
+    return () => { cancelled = true; };
+  }, [recoveryKey, quizId, nodeId, retryRecovery]);
+
   // Bấm bắt đầu làm bài mới gọi startQuiz (Adjustment 5)
   const handleStart = async () => {
     setErrorCode(null);
+    if (nodeId) {
+      try {
+        const lesson = await api.get<{ quiz?: { id: string } | null }>(`campaigns/nodes/${encodeURIComponent(nodeId)}/lesson`);
+        if (lesson.quiz?.id !== quizId) { toast.error('Quiz không thuộc Node này.'); return; }
+      } catch { toast.error('Không thể xác minh Quiz của Campaign.'); return; }
+    }
 
-    startQuizMutation.mutate(quizId, {
+    startQuizMutation.mutate(nodeId ? { quizId, nodeId } : quizId, {
       onSuccess: (data) => {
+        try { sessionStorage.setItem(recoveryKey, data.attemptId); } catch {}
         setActiveAttemptData(data);
       },
       onError: (err: unknown) => {
@@ -53,8 +91,11 @@ export default function StudentQuizRunnerPage({
     });
   };
 
+  if (recovering) return <div role="status" className="p-6">Đang kiểm tra phiên làm bài…</div>;
+  if (recoveryFailed) return <div className="p-6 space-y-3"><p>Không thể kiểm tra phiên làm bài.</p><button type="button" onClick={() => setRetryRecovery(n => n + 1)}>Thử lại</button></div>;
+
   // Trạng thái 1: Đang tải thông tin quiz từ danh sách
-  if (isQuizzesLoading) {
+  if (!nodeId && isQuizzesLoading) {
     return (
       <div className="max-w-2xl mx-auto py-12 px-4">
         <Card className="border-line">
@@ -77,7 +118,7 @@ export default function StudentQuizRunnerPage({
   }
 
   // Trạng thái 2: Không tìm thấy quiz trong danh sách khả dụng
-  if (!quiz && !isQuizzesLoading) {
+  if (!nodeId && !quiz && !isQuizzesLoading) {
     return (
       <div className="max-w-xl mx-auto py-16 px-4">
         <ErrorState
@@ -96,10 +137,22 @@ export default function StudentQuizRunnerPage({
       <QuizTaking
         quizId={quizId}
         attemptData={activeAttemptData}
-        onSubmitted={(attemptId) => router.push(`/quiz/attempts/${attemptId}`)}
-        onExpired={() => router.push('/quiz')}
+        onSubmitted={(attemptId) => { forgetAttempt(); router.push(`/quiz/attempts/${attemptId}`); }}
+        onExpired={() => { forgetAttempt(); router.push('/quiz'); }}
       />
     );
+  }
+
+  if (nodeId) {
+    return <div className="max-w-xl mx-auto py-12 px-4">
+      <Card className="p-6 space-y-4">
+        <h1 className="text-xl font-bold">Bài kiểm tra Campaign</h1>
+        <p>Hệ thống sẽ sử dụng phiên bản bài kiểm tra được liên kết với Node.</p>
+        <button type="button" disabled={startQuizMutation.isPending} onClick={handleStart} className="rounded-md border px-4 py-2">
+          {startQuizMutation.isPending ? 'Đang tải…' : 'Bắt đầu làm bài'}
+        </button>
+      </Card>
+    </div>;
   }
 
   // Trạng thái 4: Màn hình giới thiệu thể lệ bài quiz

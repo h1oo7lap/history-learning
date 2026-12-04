@@ -1,0 +1,32 @@
+{
+  "title": "Thăng Long – Hà Nội",
+  "slug": "primary-g04-sgk-12",
+  "summary": "Năm 1010, Lý Công Uẩn dời đô từ Hoa Lư đến Đại La và đổi tên thành Thăng Long.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 7,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-12-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nNăm 1010, Lý Công Uẩn dời đô từ Hoa Lư đến Đại La và đổi tên thành Thăng Long."
+    },
+    {
+      "id": "primary-g04-sgk-12-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nHà Nội ngày nay lưu giữ nhiều di tích như Hoàng thành Thăng Long và Văn Miếu."
+    },
+    {
+      "id": "primary-g04-sgk-12-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nHà Nội là thủ đô, đồng thời là trung tâm văn hóa và giáo dục quan trọng."
+    }
+  ]
+}

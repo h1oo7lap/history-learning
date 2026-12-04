@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Nhà nước Văn Lang và Âu Lạc",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Thành Cổ Loa gắn với nhà nước nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Âu Lạc. Văn Lang gắn với thời đại các vua Hùng; Âu Lạc gắn với An Dương Vương. Cư dân cổ trồng lúa nước và chế tác đồ đồng; thành Cổ Loa là dấu tích quan trọng của Âu Lạc. Truyền thuyết nỏ thần là câu chuyện dân gian, không phải bằng chứng trực tiếp cho mọi chi tiết lịch sử.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Đại Nam",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phù Nam",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chăm-pa",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Âu Lạc",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Nhà nước Văn Lang và Âu Lạc”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Văn Lang gắn với thời đại các vua Hùng; Âu Lạc gắn với An Dương Vương.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Văn minh Hy Lạp cổ đại phát triển ở khu vực Địa Trung Hải.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Văn Lang gắn với thời đại các vua Hùng; Âu Lạc gắn với An Dương Vương.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Triều Nguyễn được thành lập năm 1802, đặt kinh đô ở Huế.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phù Nam là một quốc gia cổ hình thành ở khu vực hạ lưu sông Mê Công.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Nhà nước Văn Lang và Âu Lạc”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cư dân cổ trồng lúa nước và chế tác đồ đồng; thành Cổ Loa là dấu tích quan trọng của Âu Lạc.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Cư dân có hoạt động sản xuất, thủ công và giao thương đường biển.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Các thành bang như Athens và Sparta có tổ chức xã hội riêng.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vua Minh Mệnh tiến hành cải cách hành chính; nhiều công trình cung đình còn được lưu giữ.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cư dân cổ trồng lúa nước và chế tác đồ đồng; thành Cổ Loa là dấu tích quan trọng của Âu Lạc.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Nhà nước Văn Lang và Âu Lạc”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Truyền thuyết nỏ thần là câu chuyện dân gian, không phải bằng chứng trực tiếp cho mọi chi tiết lịch sử.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Di tích Óc Eo cùng các hiện vật khảo cổ giúp tìm hiểu đời sống và giao lưu của cư dân cổ.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Truyền thuyết nỏ thần là câu chuyện dân gian, không phải bằng chứng trực tiếp cho mọi chi tiết lịch sử.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Triều Nguyễn kết thúc năm 1945 khi vua Bảo Đại thoái vị.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Người Hy Lạp cổ đại để lại nhiều thành tựu về triết học, kiến trúc và thể thao, trong đó có truyền thống Olympic.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

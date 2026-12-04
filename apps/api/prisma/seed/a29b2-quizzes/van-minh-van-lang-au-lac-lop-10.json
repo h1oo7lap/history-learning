@@ -1,0 +1,81 @@
+{
+  "status": "PUBLISHED",
+  "title": "Ôn tập: Văn minh Văn Lang – Âu Lạc",
+  "description": "Ôn tập nội dung bài học",
+  "timeLimit": 600,
+  "passScore": 67,
+  "questions": [
+    {
+      "content": "Nguồn nào giúp nghiên cứu kỹ thuật luyện kim?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Hiện vật khảo cổ.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Hiện vật khảo cổ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tin đồn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tiểu thuyết hiện đại",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Cơ sở kinh tế quan trọng?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Nông nghiệp lúa nước.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Công nghiệp ô tô",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Kinh tế số",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nông nghiệp lúa nước",
+          "isCorrect": true,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Cách đánh giá truyền thuyết phù hợp?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Đối chiếu với chứng cứ khác.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Bỏ qua mọi nguồn khác",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đối chiếu với chứng cứ khác",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Coi mọi chi tiết là sự thật",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    }
+  ]
+}

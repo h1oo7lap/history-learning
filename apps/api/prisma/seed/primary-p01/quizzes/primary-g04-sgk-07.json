@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Đền Hùng và lễ giỗ Tổ Hùng Vương",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Giỗ Tổ Hùng Vương vào ngày nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 10 tháng 3 âm lịch. Đền Hùng ở Phú Thọ là nơi tưởng nhớ các vua Hùng. Giỗ Tổ Hùng Vương diễn ra vào ngày 10 tháng 3 âm lịch. Lễ hội nhắc nhở con cháu nhớ về cội nguồn; truyền thuyết về vua Hùng cần phân biệt với bằng chứng khảo cổ.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "1 tháng 1 dương lịch",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "10 tháng 3 âm lịch",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "30 tháng 4",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "2 tháng 9",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Đền Hùng và lễ giỗ Tổ Hùng Vương”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đền Hùng ở Phú Thọ là nơi tưởng nhớ các vua Hùng.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Huế từng là kinh đô của triều Nguyễn từ năm 1802 đến năm 1945.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Văn Lang gắn với thời đại các vua Hùng; Âu Lạc gắn với An Dương Vương.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Làng quê Đồng bằng Bắc Bộ có đình làng, lễ hội và nhiều nghề thủ công.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đền Hùng ở Phú Thọ là nơi tưởng nhớ các vua Hùng.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Đền Hùng và lễ giỗ Tổ Hùng Vương”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Giỗ Tổ Hùng Vương diễn ra vào ngày 10 tháng 3 âm lịch.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Đình làng thường là nơi sinh hoạt cộng đồng và thờ thành hoàng.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Kinh thành, các lăng vua Nguyễn và chùa Thiên Mụ là những công trình tiêu biểu.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cư dân cổ trồng lúa nước và chế tác đồ đồng; thành Cổ Loa là dấu tích quan trọng của Âu Lạc.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Giỗ Tổ Hùng Vương diễn ra vào ngày 10 tháng 3 âm lịch.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Đền Hùng và lễ giỗ Tổ Hùng Vương”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lễ hội nhắc nhở con cháu nhớ về cội nguồn; truyền thuyết về vua Hùng cần phân biệt với bằng chứng khảo cổ.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Truyền thuyết nỏ thần là câu chuyện dân gian, không phải bằng chứng trực tiếp cho mọi chi tiết lịch sử.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lễ hội nhắc nhở con cháu nhớ về cội nguồn; truyền thuyết về vua Hùng cần phân biệt với bằng chứng khảo cổ.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sông Hương và núi Ngự Bình góp phần tạo nên cảnh quan đặc trưng của Huế.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Múa rối nước là một nghệ thuật truyền thống gắn với môi trường sông nước.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

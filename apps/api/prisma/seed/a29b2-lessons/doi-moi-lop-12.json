@@ -1,0 +1,33 @@
+{
+  "slug": "doi-moi-lop-12",
+  "grade": "GRADE_12",
+  "title": "Công cuộc Đổi mới từ năm 1986",
+  "summary": "Trước năm 1986, Việt Nam gặp nhiều khó khăn kinh tế và xã hội. Đại hội VI của Đảng tháng 12 năm 1986 đề ra đường lối Đổi mới.",
+  "difficulty": "MEDIUM",
+  "estimatedTime": 10,
+  "displayOrder": 90,
+  "status": "PUBLISHED",
+  "topics": [
+    "lich-su-the-gioi-hien-dai"
+  ],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "blocks": [
+    {
+      "id": "doi-moi-lop-12-1",
+      "type": "text",
+      "text": "## Bối cảnh\n\nTrước năm 1986, Việt Nam gặp nhiều khó khăn kinh tế và xã hội. Đại hội VI của Đảng tháng 12 năm 1986 đề ra đường lối Đổi mới."
+    },
+    {
+      "id": "doi-moi-lop-12-2",
+      "type": "text",
+      "text": "## Kiến thức trọng tâm\n\nĐổi mới kinh tế từng bước phát triển nền kinh tế nhiều thành phần, đổi mới cơ chế quản lý và mở rộng quan hệ kinh tế đối ngoại."
+    },
+    {
+      "id": "doi-moi-lop-12-3",
+      "type": "text",
+      "text": "## Ý nghĩa và ghi nhớ\n\nViệt Nam gia nhập ASEAN năm 1995 và WTO năm 2007. Hội nhập tạo cơ hội phát triển đồng thời đặt ra yêu cầu nâng cao năng lực cạnh tranh và bảo đảm phát triển bền vững."
+    }
+  ]
+}

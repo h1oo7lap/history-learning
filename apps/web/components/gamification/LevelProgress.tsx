@@ -66,7 +66,7 @@ export function LevelProgress({
             aria-valuemin={0}
             aria-valuemax={100}
             className={cn(
-              'h-full rounded-full transition-all duration-300',
+              'h-full rounded-full motion-safe:transition-all duration-500',
               isMaxLevel ? 'bg-seal' : 'bg-bronze'
             )}
             style={{ width: `${progressPercentage}%` }}
@@ -97,7 +97,7 @@ export function LevelProgress({
       role="region"
       aria-label="Tiến trình cấp độ người dùng"
       className={cn(
-        'rounded-md border border-line bg-card p-4 shadow-card text-ink space-y-3',
+        'rounded-2xl border border-bronze/30 bg-card p-5 shadow-card text-ink space-y-3',
         className
       )}
     >
@@ -133,7 +133,7 @@ export function LevelProgress({
             aria-valuemin={0}
             aria-valuemax={100}
             className={cn(
-              'h-full rounded-full transition-all duration-300',
+              'h-full rounded-full motion-safe:transition-all duration-500',
               isMaxLevel ? 'bg-seal' : 'bg-bronze'
             )}
             style={{ width: `${progressPercentage}%` }}

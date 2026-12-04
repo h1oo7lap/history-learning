@@ -1,0 +1,33 @@
+{
+  "slug": "van-lang-au-lac-lop-4",
+  "grade": "GRADE_4",
+  "title": "Văn Lang và Âu Lạc",
+  "summary": "Văn Lang gắn với thời các vua Hùng. Cư dân trồng lúa nước, làm đồ gốm và đúc đồng. Trống đồng là hiện vật tiêu biểu của văn hóa Đông Sơn.",
+  "difficulty": "EASY",
+  "estimatedTime": 10,
+  "displayOrder": 90,
+  "status": "PUBLISHED",
+  "topics": [
+    "lich-su-viet-nam-co-dai"
+  ],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "blocks": [
+    {
+      "id": "van-lang-au-lac-lop-4-1",
+      "type": "text",
+      "text": "## Bối cảnh\n\nVăn Lang gắn với thời các vua Hùng. Cư dân trồng lúa nước, làm đồ gốm và đúc đồng. Trống đồng là hiện vật tiêu biểu của văn hóa Đông Sơn."
+    },
+    {
+      "id": "van-lang-au-lac-lop-4-2",
+      "type": "text",
+      "text": "## Kiến thức trọng tâm\n\nÂu Lạc gắn với An Dương Vương và thành Cổ Loa. Di tích Cổ Loa ở Hà Nội giúp tìm hiểu kỹ thuật xây thành và đời sống xưa."
+    },
+    {
+      "id": "van-lang-au-lac-lop-4-3",
+      "type": "text",
+      "text": "## Ý nghĩa và ghi nhớ\n\nTruyền thuyết giúp lưu giữ ký ức cộng đồng, nhưng cần phân biệt với chứng cứ khảo cổ."
+    }
+  ]
+}

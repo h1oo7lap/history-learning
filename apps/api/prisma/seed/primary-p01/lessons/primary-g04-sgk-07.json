@@ -1,0 +1,32 @@
+{
+  "title": "Đền Hùng và lễ giỗ Tổ Hùng Vương",
+  "slug": "primary-g04-sgk-07",
+  "summary": "Đền Hùng ở Phú Thọ là nơi tưởng nhớ các vua Hùng.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 4,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-07-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nĐền Hùng ở Phú Thọ là nơi tưởng nhớ các vua Hùng."
+    },
+    {
+      "id": "primary-g04-sgk-07-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nGiỗ Tổ Hùng Vương diễn ra vào ngày 10 tháng 3 âm lịch."
+    },
+    {
+      "id": "primary-g04-sgk-07-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nLễ hội nhắc nhở con cháu nhớ về cội nguồn; truyền thuyết về vua Hùng cần phân biệt với bằng chứng khảo cổ."
+    }
+  ]
+}

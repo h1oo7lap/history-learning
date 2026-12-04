@@ -1,0 +1,37 @@
+{
+  "slug": "van-minh-dai-viet-lop-10",
+  "grade": "GRADE_10",
+  "title": "Văn minh Đại Việt",
+  "summary": "Các triều đại độc lập phát triển thiết chế nhà nước, nông nghiệp, thủ công nghiệp và giao thương. Thăng Long trở thành trung tâm chính trị và văn hóa từ năm 1010.",
+  "difficulty": "MEDIUM",
+  "estimatedTime": 10,
+  "displayOrder": 90,
+  "status": "PUBLISHED",
+  "topics": [
+    "doc-lap-va-phong-kien"
+  ],
+  "periods": [
+    "trieu-ly",
+    "trieu-tran",
+    "trieu-le-so"
+  ],
+  "characters": [],
+  "events": [],
+  "blocks": [
+    {
+      "id": "van-minh-dai-viet-lop-10-1",
+      "type": "text",
+      "text": "## Bối cảnh\n\nCác triều đại độc lập phát triển thiết chế nhà nước, nông nghiệp, thủ công nghiệp và giao thương. Thăng Long trở thành trung tâm chính trị và văn hóa từ năm 1010."
+    },
+    {
+      "id": "van-minh-dai-viet-lop-10-2",
+      "type": "text",
+      "text": "## Kiến thức trọng tâm\n\nVăn Miếu được xây dựng năm 1070, Quốc Tử Giám được lập năm 1076. Giáo dục và khoa cử góp phần đào tạo nhân lực cho nhà nước."
+    },
+    {
+      "id": "van-minh-dai-viet-lop-10-3",
+      "type": "text",
+      "text": "## Ý nghĩa và ghi nhớ\n\nVăn hóa Đại Việt thể hiện sự tiếp biến nhiều truyền thống. Kiến trúc, văn học, luật pháp và di sản vật chất là những nguồn để nghiên cứu."
+    }
+  ]
+}

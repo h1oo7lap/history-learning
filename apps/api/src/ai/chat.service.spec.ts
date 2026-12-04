@@ -404,6 +404,23 @@ describe('ChatService (Unit)', () => {
     });
   });
 
+  it('returns no sources for an empty model answer and personalizes the prompt', async () => {
+    vi.mocked(mockPrisma.grade.findUnique).mockResolvedValue({
+      code: 'GRADE_4', displayOrder: 1, educationLevel: { displayOrder: 1 },
+    });
+    vi.mocked(mockRetriever.retrieve).mockResolvedValue({
+      accepted: true, effectiveQuery: 'Bạch Đằng',
+      segments: [{ lessonId: 'l1', slug: 'bach-dang', title: 'Bạch Đằng', content: 'Năm 938', score: 0.9 }],
+      sources: [{ lessonId: 'l1', slug: 'bach-dang', title: 'Bạch Đằng' }],
+    });
+    fakeAi.setMockAnswer('   ');
+    const result = await chatService.chat({ question: 'Bạch Đằng?', history: [] },
+      { gradeId: 'g4', role: 'USER' });
+    expect(result).toEqual({ answer: AI.MODEL_REFUSAL_MESSAGE, sources: [] });
+    expect(fakeAi.lastChatParams?.systemPrompt).toContain('học sinh lớp 4');
+    expect(mockRetriever.retrieve).toHaveBeenCalledWith(expect.objectContaining({ maxGradeRank: 101 }));
+  });
+
   describe('buildChatSystemPrompt', () => {
     it('instructs model to answer concisely, use simple format (- and **), and omit greetings', () => {
       const prompt = buildChatSystemPrompt('Ngữ cảnh mẫu');

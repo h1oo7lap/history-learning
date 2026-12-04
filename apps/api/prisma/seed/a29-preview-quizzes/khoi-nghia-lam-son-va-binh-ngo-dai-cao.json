@@ -1,0 +1,81 @@
+{
+  "status": "PUBLISHED",
+  "title": "Ôn tập: Khởi nghĩa Lam Sơn và khúc ca khải hoàn Bình Ngô Đại Cáo",
+  "description": "Câu hỏi ôn tập từ nội dung bài học.",
+  "timeLimit": 600,
+  "passScore": 67,
+  "questions": [
+    {
+      "content": "Ai lãnh đạo khởi nghĩa Lam Sơn?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Lê Lợi.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Lê Lợi",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ngô Quyền",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Quang Trung",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Khởi nghĩa bắt đầu năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 1418.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "1010",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "1789",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "1418",
+          "isCorrect": true,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Ai soạn Bình Ngô đại cáo?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Nguyễn Trãi.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Lý Công Uẩn",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nguyễn Trãi",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trần Quốc Tuấn",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    }
+  ]
+}

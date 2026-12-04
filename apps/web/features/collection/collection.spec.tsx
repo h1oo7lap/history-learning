@@ -224,7 +224,8 @@ describe('Collection Feature', () => {
 
       expect(html).toContain('data-testid="collection-empty"');
       expect(html).toContain('Chưa có tư liệu nào được mở khóa.');
-      expect(html).toContain('Khám phá bài học');
+      expect(html).toContain('Khám phá hành trình');
+      expect(html).toContain('href="/campaigns"');
     });
 
     it('trạng thái có dữ liệu: hiển thị các tab và danh sách nhân vật đã mở khóa', () => {
@@ -245,14 +246,33 @@ describe('Collection Feature', () => {
 
       const html = renderToStaticMarkup(<CollectionPageClient />);
 
-      // Badge tổng số
-      expect(html).toContain('Đã sưu tầm <strong>2</strong> tư liệu');
+      // Thống kê theo từng loại trong giao diện mới
+      expect(html).toMatch(/>1<\/p><p[^>]*>Nhân vật<\/p>/);
+      expect(html).toMatch(/>1<\/p><p[^>]*>Sự kiện<\/p>/);
+      expect(html).toMatch(/>0<\/p><p[^>]*>Thẻ lịch sử<\/p>/);
       // Tabs
       expect(html).toContain('Nhân vật');
       expect(html).toContain('Sự kiện');
       // Character Card xuất hiện trong tab mặc định
       expect(html).toContain('Ngô Quyền');
       expect(html).toContain('898 – 944');
+    });
+
+    it('shows history cards when no legacy items exist', () => {
+      const data = {
+        characters: [], events: [], totalCharacters: 0, totalEvents: 0, totalCards: 0,
+        historyCards: [{ id: 'card-1', name: 'Trống đồng', slug: 'trong-dong',
+          type: 'ARTIFACT', rarity: 'EPIC', image: null, shortDescription: null,
+          description: null, periodId: null, status: 'ACTIVE', obtainedAt: '2026-11-25' }],
+        totalHistoryCards: 1, totalCollectionItems: 1,
+      };
+      vi.spyOn(collectionHooks, 'useMyCollection').mockReturnValue({
+        data, isLoading: false, isError: false, refetch: vi.fn(),
+      } as unknown as ReturnType<typeof collectionHooks.useMyCollection>);
+      const html = renderToStaticMarkup(<CollectionPageClient />);
+      expect(html).toContain('history-cards-grid');
+      expect(html).toContain('Trống đồng');
+      expect(html).not.toContain('data-testid="collection-empty"');
     });
 
     it('trạng thái tab nhân vật rỗng khi chỉ có sự kiện', () => {

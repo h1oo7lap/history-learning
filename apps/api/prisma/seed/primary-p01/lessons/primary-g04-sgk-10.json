@@ -1,0 +1,32 @@
+{
+  "title": "Văn hóa Đồng bằng Bắc Bộ",
+  "slug": "primary-g04-sgk-10",
+  "summary": "Làng quê Đồng bằng Bắc Bộ có đình làng, lễ hội và nhiều nghề thủ công.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 5,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-10-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nLàng quê Đồng bằng Bắc Bộ có đình làng, lễ hội và nhiều nghề thủ công."
+    },
+    {
+      "id": "primary-g04-sgk-10-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nĐình làng thường là nơi sinh hoạt cộng đồng và thờ thành hoàng."
+    },
+    {
+      "id": "primary-g04-sgk-10-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nMúa rối nước là một nghệ thuật truyền thống gắn với môi trường sông nước."
+    }
+  ]
+}

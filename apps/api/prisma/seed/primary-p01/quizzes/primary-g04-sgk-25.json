@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Thành phố Hồ Chí Minh",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Nguyễn Tất Thành ra đi tìm đường cứu nước từ địa điểm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Bến Nhà Rồng. Thành phố Hồ Chí Minh từng được biết đến với tên Sài Gòn. Ngày 5 tháng 6 năm 1911, Nguyễn Tất Thành rời bến Nhà Rồng để tìm đường cứu nước. Năm 1976, thành phố chính thức mang tên Hồ Chí Minh.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Chùa Cầu",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đền Hùng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Văn Miếu",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bến Nhà Rồng",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Thành phố Hồ Chí Minh”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thành phố Hồ Chí Minh từng được biết đến với tên Sài Gòn.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Trước Đổi mới, nhiều hàng hóa được phân phối bằng tem phiếu trong thời bao cấp.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Địa đạo Củ Chi là hệ thống đường hầm dưới lòng đất gắn với lịch sử kháng chiến.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhà Trần được thành lập năm 1226 và tổ chức ba cuộc kháng chiến chống quân Mông – Nguyên.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thành phố Hồ Chí Minh từng được biết đến với tên Sài Gòn.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Thành phố Hồ Chí Minh”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 5 tháng 6 năm 1911, Nguyễn Tất Thành rời bến Nhà Rồng để tìm đường cứu nước.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Trần Quốc Tuấn là vị chỉ huy tiêu biểu trong các cuộc kháng chiến.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đường hầm từng phục vụ việc trú ẩn, sinh hoạt và liên lạc.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ngày 5 tháng 6 năm 1911, Nguyễn Tất Thành rời bến Nhà Rồng để tìm đường cứu nước.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đại hội VI năm 1986 đề ra đường lối Đổi mới.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Thành phố Hồ Chí Minh”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1976, thành phố chính thức mang tên Hồ Chí Minh.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Những thay đổi về kinh tế và xã hội góp phần cải thiện đời sống, đồng thời đặt ra các nhiệm vụ phát triển mới.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chiến thắng Bạch Đằng năm 1288 góp phần bảo vệ nền độc lập của Đại Việt.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Năm 1976, thành phố chính thức mang tên Hồ Chí Minh.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Di tích giúp người học hiểu sự bền bỉ và sáng tạo của cư dân trong chiến tranh.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

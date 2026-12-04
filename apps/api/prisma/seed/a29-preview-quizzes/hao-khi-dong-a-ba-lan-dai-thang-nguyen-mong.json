@@ -1,0 +1,81 @@
+{
+  "status": "PUBLISHED",
+  "title": "Ôn tập: Hào khí Đông A: Ba lần đại thắng quân xâm lược Mông - Nguyên",
+  "description": "Câu hỏi ôn tập từ nội dung bài học.",
+  "timeLimit": 600,
+  "passScore": 67,
+  "questions": [
+    {
+      "content": "Ba cuộc kháng chiến chống Mông – Nguyên diễn ra vào thế kỷ nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: XIII.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "XIII",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "XI",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "XV",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Ai là tác giả Hịch tướng sĩ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Trần Quốc Tuấn.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Nguyễn Trãi",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lý Công Uẩn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trần Quốc Tuấn",
+          "isCorrect": true,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Chiến thắng Bạch Đằng thời Trần diễn ra năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 1288.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "1428",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "1288",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "938",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    }
+  ]
+}

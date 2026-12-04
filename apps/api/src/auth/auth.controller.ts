@@ -1,13 +1,14 @@
-import { Controller, Post, Get, Body, Res, HttpCode } from '@nestjs/common';
+import { Controller, Post, Get, Body, Res, HttpCode, UseGuards } from '@nestjs/common';
 import type { Response } from 'express';
 import { ApiTags, ApiOperation } from '@nestjs/swagger';
 import { ConfigService } from '@nestjs/config';
-import { Throttle } from '@nestjs/throttler';
+import { Throttle, ThrottlerGuard } from '@nestjs/throttler';
 import { ZodValidationPipe } from 'nestjs-zod';
 import { AuthService } from './auth.service';
 import { Public } from '../common/decorators/public';
 import { CurrentUser } from '../common/decorators/current-user';
 import { COOKIE_NAME } from '../common/config/constants';
+import { jwtDurationToMs } from '../common/config/jwt-duration';
 import {
   RegisterSchema,
   LoginSchema,
@@ -20,14 +21,14 @@ import {
 } from '@history-learning/shared';
 import type { User } from '../generated/prisma/client';
 
-const SEVEN_DAYS_MS = 7 * 24 * 60 * 60 * 1000;
-
 @ApiTags('Auth')
+@UseGuards(ThrottlerGuard)
 @Controller('auth')
 export class AuthController {
   private readonly cookieName: string;
   private readonly isProd: boolean;
   private readonly cookieDomain: string | undefined;
+  private readonly cookieMaxAgeMs: number;
 
   constructor(
     private readonly auth: AuthService,
@@ -36,6 +37,10 @@ export class AuthController {
     this.cookieName = config.get<string>('COOKIE_NAME') ?? COOKIE_NAME;
     this.isProd = config.get<string>('NODE_ENV') === 'production';
     this.cookieDomain = config.get<string>('COOKIE_DOMAIN') || undefined;
+
+    this.cookieMaxAgeMs = jwtDurationToMs(
+      config.get<string>('JWT_EXPIRES_IN') ?? '7d',
+    );
   }
 
   private baseCookieOptions() {
@@ -49,7 +54,7 @@ export class AuthController {
   }
 
   @Public()
-  @Throttle({ default: { limit: 10, ttl: 60000 } })
+  @Throttle({ global: { limit: 10, ttl: 60000 } })
   @Post('register')
   @ApiOperation({ summary: 'Register a new user' })
   async register(@Body(new ZodValidationPipe(RegisterSchema)) dto: RegisterDto) {
@@ -57,7 +62,7 @@ export class AuthController {
   }
 
   @Public()
-  @Throttle({ default: { limit: 10, ttl: 60000 } })
+  @Throttle({ global: { limit: 10, ttl: 60000 } })
   @Post('login')
   @HttpCode(200)
   @ApiOperation({ summary: 'Login and receive a session cookie' })
@@ -66,7 +71,7 @@ export class AuthController {
     @Res({ passthrough: true }) res: Response,
   ) {
     const { token } = await this.auth.login(dto);
-    res.cookie(this.cookieName, token, { ...this.baseCookieOptions(), maxAge: SEVEN_DAYS_MS });
+    res.cookie(this.cookieName, token, { ...this.baseCookieOptions(), maxAge: this.cookieMaxAgeMs, });
     return { message: 'Logged in successfully' };
   }
 
@@ -88,7 +93,7 @@ export class AuthController {
   }
 
   @Public()
-  @Throttle({ default: { limit: 3, ttl: 3600000 } })
+  @Throttle({ global: { limit: 3, ttl: 3600000 } })
   @Post('forgot-password')
   @HttpCode(200)
   @ApiOperation({ summary: 'Request a password reset email' })
@@ -98,7 +103,7 @@ export class AuthController {
   }
 
   @Public()
-  @Throttle({ default: { limit: 10, ttl: 60000 } })
+  @Throttle({ global: { limit: 10, ttl: 60000 } })
   @Post('reset-password')
   @HttpCode(200)
   @ApiOperation({ summary: 'Reset password with a valid token' })

@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Triều Nguyễn",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Vị vua mở đầu triều Nguyễn là ai?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Gia Long. Triều Nguyễn được thành lập năm 1802, đặt kinh đô ở Huế. Vua Minh Mệnh tiến hành cải cách hành chính; nhiều công trình cung đình còn được lưu giữ. Triều Nguyễn kết thúc năm 1945 khi vua Bảo Đại thoái vị.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Trần Nhân Tông",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Gia Long",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lý Thái Tổ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Lê Thánh Tông",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Triều Nguyễn”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Triều Nguyễn được thành lập năm 1802, đặt kinh đô ở Huế.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Bản đồ, lược đồ, tranh ảnh và hiện vật giúp chúng ta tìm hiểu quá khứ.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tháng Tám năm 1945, nhân dân Việt Nam giành chính quyền tại nhiều địa phương.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Năm 1010, Lý Công Uẩn dời đô từ Hoa Lư đến Đại La và đổi tên thành Thăng Long.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Triều Nguyễn được thành lập năm 1802, đặt kinh đô ở Huế.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Triều Nguyễn”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Vua Minh Mệnh tiến hành cải cách hành chính; nhiều công trình cung đình còn được lưu giữ.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Hà Nội giành chính quyền ngày 19 tháng 8; Huế và Sài Gòn tiếp nối thắng lợi.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hà Nội ngày nay lưu giữ nhiều di tích như Hoàng thành Thăng Long và Văn Miếu.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vua Minh Mệnh tiến hành cải cách hành chính; nhiều công trình cung đình còn được lưu giữ.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đường thời gian giúp sắp xếp sự kiện theo thứ tự trước sau.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Triều Nguyễn”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Triều Nguyễn kết thúc năm 1945 khi vua Bảo Đại thoái vị.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Hà Nội là thủ đô, đồng thời là trung tâm văn hóa và giáo dục quan trọng.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Triều Nguyễn kết thúc năm 1945 khi vua Bảo Đại thoái vị.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Khi đọc tư liệu, cần chú ý tên, thời gian và nguồn gốc của tư liệu.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ngày 2 tháng 9 năm 1945, Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Ba Đình.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

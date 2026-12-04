@@ -1,0 +1,81 @@
+{
+  "status": "PUBLISHED",
+  "title": "Ôn tập: Đinh Bộ Lĩnh dẹp loạn 12 sứ quân – Thống nhất giang sơn",
+  "description": "Câu hỏi ôn tập từ nội dung bài học.",
+  "timeLimit": 600,
+  "passScore": 67,
+  "questions": [
+    {
+      "content": "Đinh Bộ Lĩnh lên ngôi năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 968.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "968",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "938",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "1010",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Kinh đô triều Đinh đặt ở đâu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Hoa Lư.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đại La",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phú Xuân",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hoa Lư",
+          "isCorrect": true,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Tên nước thời Đinh là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Đại Cồ Việt.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Âu Lạc",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đại Cồ Việt",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Văn Lang",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    }
+  ]
+}

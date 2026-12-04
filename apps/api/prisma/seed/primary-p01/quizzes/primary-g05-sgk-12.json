@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Khởi nghĩa Lam Sơn và Triều Hậu Lê",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Ai lãnh đạo khởi nghĩa Lam Sơn?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Lê Lợi. Lê Lợi lãnh đạo khởi nghĩa Lam Sơn bắt đầu năm 1418. Nguyễn Trãi góp phần quan trọng vào sự nghiệp kháng chiến; chiến thắng Chi Lăng năm 1427 là một mốc lớn. Năm 1428, Lê Lợi lên ngôi, mở đầu triều Hậu Lê.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Lý Bí",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lê Lợi",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Gia Long",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ngô Quyền",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Khởi nghĩa Lam Sơn và Triều Hậu Lê”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lê Lợi lãnh đạo khởi nghĩa Lam Sơn bắt đầu năm 1418.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Văn minh Hy Lạp cổ đại phát triển ở khu vực Địa Trung Hải.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lê Lợi lãnh đạo khởi nghĩa Lam Sơn bắt đầu năm 1418.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sông Hồng bồi đắp phù sa cho đồng bằng và tạo điều kiện trồng lúa nước.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Triều Nguyễn được thành lập năm 1802, đặt kinh đô ở Huế.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Khởi nghĩa Lam Sơn và Triều Hậu Lê”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nguyễn Trãi góp phần quan trọng vào sự nghiệp kháng chiến; chiến thắng Chi Lăng năm 1427 là một mốc lớn.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Các thành bang như Athens và Sparta có tổ chức xã hội riêng.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vua Minh Mệnh tiến hành cải cách hành chính; nhiều công trình cung đình còn được lưu giữ.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cư dân xây dựng đê điều để hạn chế tác hại của lũ lụt.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nguyễn Trãi góp phần quan trọng vào sự nghiệp kháng chiến; chiến thắng Chi Lăng năm 1427 là một mốc lớn.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Khởi nghĩa Lam Sơn và Triều Hậu Lê”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1428, Lê Lợi lên ngôi, mở đầu triều Hậu Lê.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Năm 1428, Lê Lợi lên ngôi, mở đầu triều Hậu Lê.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Trống đồng Đông Sơn là một dấu tích quan trọng giúp tìm hiểu đời sống cư dân cổ.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Triều Nguyễn kết thúc năm 1945 khi vua Bảo Đại thoái vị.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Người Hy Lạp cổ đại để lại nhiều thành tựu về triết học, kiến trúc và thể thao, trong đó có truyền thống Olympic.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

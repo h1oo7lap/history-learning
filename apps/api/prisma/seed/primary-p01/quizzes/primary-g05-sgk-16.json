@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Chiến dịch Hồ Chí Minh năm 1975",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Chiến dịch Hồ Chí Minh kết thúc thắng lợi vào năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 1975. Chiến dịch Hồ Chí Minh là chiến dịch cuối cùng trong cuộc Tổng tiến công và nổi dậy mùa Xuân 1975. Ngày 30 tháng 4 năm 1975, chính quyền Sài Gòn tuyên bố đầu hàng. Thắng lợi kết thúc chiến tranh, mở đường cho thống nhất đất nước.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "1945",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "1986",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "1975",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "1954",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Chiến dịch Hồ Chí Minh năm 1975”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến dịch Hồ Chí Minh là chiến dịch cuối cùng trong cuộc Tổng tiến công và nổi dậy mùa Xuân 1975.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Trước Đổi mới, nhiều hàng hóa được phân phối bằng tem phiếu trong thời bao cấp.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đền Hùng ở Phú Thọ là nơi tưởng nhớ các vua Hùng.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chiến dịch Hồ Chí Minh là chiến dịch cuối cùng trong cuộc Tổng tiến công và nổi dậy mùa Xuân 1975.",
+          "isCorrect": true,
+          "displayOrder": 3
+        },
+        {
+          "content": "Miền Trung có nhiều địa danh gắn với truyền thống đấu tranh bảo vệ đất nước.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Chiến dịch Hồ Chí Minh năm 1975”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 30 tháng 4 năm 1975, chính quyền Sài Gòn tuyên bố đầu hàng.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Ngày 30 tháng 4 năm 1975, chính quyền Sài Gòn tuyên bố đầu hàng.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đại hội VI năm 1986 đề ra đường lối Đổi mới.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phan Bội Châu quê ở Nghệ An, là một nhà yêu nước đầu thế kỉ XX.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Giỗ Tổ Hùng Vương diễn ra vào ngày 10 tháng 3 âm lịch.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Chiến dịch Hồ Chí Minh năm 1975”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thắng lợi kết thúc chiến tranh, mở đường cho thống nhất đất nước.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Thắng lợi kết thúc chiến tranh, mở đường cho thống nhất đất nước.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lễ hội nhắc nhở con cháu nhớ về cội nguồn; truyền thuyết về vua Hùng cần phân biệt với bằng chứng khảo cổ.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Những thay đổi về kinh tế và xã hội góp phần cải thiện đời sống, đồng thời đặt ra các nhiệm vụ phát triển mới.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tìm hiểu di tích và câu chuyện về người đi trước giúp học sinh hiểu giá trị của độc lập.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "status": "PUBLISHED",
+  "title": "Ôn tập: Văn Lang và Âu Lạc",
+  "description": "Ôn tập nội dung bài học",
+  "timeLimit": 600,
+  "passScore": 67,
+  "questions": [
+    {
+      "content": "Văn Lang gắn với ai?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Các vua Hùng.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Các vua Hùng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Quang Trung",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lý Thái Tổ",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Cổ Loa gắn với nhà nước nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Âu Lạc.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đại Cồ Việt",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đại Nam",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Âu Lạc",
+          "isCorrect": true,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Hiện vật tiêu biểu của Đông Sơn?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Trống đồng.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Máy ảnh",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Trống đồng",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Máy hơi nước",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    }
+  ]
+}

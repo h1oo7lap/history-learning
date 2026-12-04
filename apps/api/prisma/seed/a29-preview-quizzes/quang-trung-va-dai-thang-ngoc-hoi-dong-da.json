@@ -1,0 +1,81 @@
+{
+  "status": "PUBLISHED",
+  "title": "Ôn tập: Quang Trung và đại thắng mùa xuân Kỷ Dậu 1789 (Ngọc Hồi - Đống Đa)",
+  "description": "Câu hỏi ôn tập từ nội dung bài học.",
+  "timeLimit": 600,
+  "passScore": 67,
+  "questions": [
+    {
+      "content": "Quang Trung là niên hiệu của ai?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Nguyễn Huệ.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Nguyễn Huệ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nguyễn Nhạc",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lê Lợi",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Quân Tây Sơn tiến vào Thăng Long vào dịp nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Tết Kỷ Dậu.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Tết Trung thu",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tết Đoan ngọ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tết Kỷ Dậu",
+          "isCorrect": true,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Ngọc Hồi – Đống Đa gắn với cuộc kháng chiến chống quân nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Thanh.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nam Hán",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thanh",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Minh",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    }
+  ]
+}

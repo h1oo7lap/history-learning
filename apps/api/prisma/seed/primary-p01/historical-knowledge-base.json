@@ -1,0 +1,932 @@
+[
+  {
+    "catalogId": "G04-SGK-01",
+    "lessonSlug": "primary-g04-sgk-01",
+    "gradeCode": "GRADE_4",
+    "title": "Làm quen với phương tiện học lịch sử",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 1,
+        "pageStart": 6
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-01-fact-1",
+        "text": "Bản đồ, lược đồ, tranh ảnh và hiện vật giúp chúng ta tìm hiểu quá khứ."
+      },
+      {
+        "id": "primary-g04-sgk-01-fact-2",
+        "text": "Đường thời gian giúp sắp xếp sự kiện theo thứ tự trước sau."
+      },
+      {
+        "id": "primary-g04-sgk-01-fact-3",
+        "text": "Khi đọc tư liệu, cần chú ý tên, thời gian và nguồn gốc của tư liệu."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-03",
+    "lessonSlug": "primary-g04-sgk-03",
+    "gradeCode": "GRADE_4",
+    "title": "Lịch sử và văn hóa địa phương",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 3,
+        "pageStart": 16
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-03-fact-1",
+        "text": "Lịch sử địa phương là những câu chuyện về con người, sự kiện và di tích nơi em sinh sống."
+      },
+      {
+        "id": "primary-g04-sgk-03-fact-2",
+        "text": "Có thể tìm hiểu qua bảo tàng, bia đá, ảnh cũ và lời kể của người dân."
+      },
+      {
+        "id": "primary-g04-sgk-03-fact-3",
+        "text": "Cần đối chiếu lời kể với tư liệu và giữ gìn di tích."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-06",
+    "lessonSlug": "primary-g04-sgk-06",
+    "gradeCode": "GRADE_4",
+    "title": "Văn hóa Trung du và miền núi phía Bắc",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 6,
+        "pageStart": 28
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-06-fact-1",
+        "text": "Trung du và miền núi phía Bắc có nhiều cộng đồng dân tộc với phong tục đa dạng."
+      },
+      {
+        "id": "primary-g04-sgk-06-fact-2",
+        "text": "Nhà sàn, trang phục truyền thống và chợ phiên thể hiện nét văn hóa của nhiều cộng đồng."
+      },
+      {
+        "id": "primary-g04-sgk-06-fact-3",
+        "text": "Tôn trọng sự khác biệt và tìm hiểu ý nghĩa của phong tục là cách giữ gìn văn hóa."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-07",
+    "lessonSlug": "primary-g04-sgk-07",
+    "gradeCode": "GRADE_4",
+    "title": "Đền Hùng và lễ giỗ Tổ Hùng Vương",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 7,
+        "pageStart": 32
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-07-fact-1",
+        "text": "Đền Hùng ở Phú Thọ là nơi tưởng nhớ các vua Hùng."
+      },
+      {
+        "id": "primary-g04-sgk-07-fact-2",
+        "text": "Giỗ Tổ Hùng Vương diễn ra vào ngày 10 tháng 3 âm lịch."
+      },
+      {
+        "id": "primary-g04-sgk-07-fact-3",
+        "text": "Lễ hội nhắc nhở con cháu nhớ về cội nguồn; truyền thuyết về vua Hùng cần phân biệt với bằng chứng khảo cổ."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-10",
+    "lessonSlug": "primary-g04-sgk-10",
+    "gradeCode": "GRADE_4",
+    "title": "Văn hóa Đồng bằng Bắc Bộ",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 10,
+        "pageStart": 46
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-10-fact-1",
+        "text": "Làng quê Đồng bằng Bắc Bộ có đình làng, lễ hội và nhiều nghề thủ công."
+      },
+      {
+        "id": "primary-g04-sgk-10-fact-2",
+        "text": "Đình làng thường là nơi sinh hoạt cộng đồng và thờ thành hoàng."
+      },
+      {
+        "id": "primary-g04-sgk-10-fact-3",
+        "text": "Múa rối nước là một nghệ thuật truyền thống gắn với môi trường sông nước."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-11",
+    "lessonSlug": "primary-g04-sgk-11",
+    "gradeCode": "GRADE_4",
+    "title": "Sông Hồng và văn minh sông Hồng",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 11,
+        "pageStart": 50
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-11-fact-1",
+        "text": "Sông Hồng bồi đắp phù sa cho đồng bằng và tạo điều kiện trồng lúa nước."
+      },
+      {
+        "id": "primary-g04-sgk-11-fact-2",
+        "text": "Cư dân xây dựng đê điều để hạn chế tác hại của lũ lụt."
+      },
+      {
+        "id": "primary-g04-sgk-11-fact-3",
+        "text": "Trống đồng Đông Sơn là một dấu tích quan trọng giúp tìm hiểu đời sống cư dân cổ."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-12",
+    "lessonSlug": "primary-g04-sgk-12",
+    "gradeCode": "GRADE_4",
+    "title": "Thăng Long – Hà Nội",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 12,
+        "pageStart": 54
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-12-fact-1",
+        "text": "Năm 1010, Lý Công Uẩn dời đô từ Hoa Lư đến Đại La và đổi tên thành Thăng Long."
+      },
+      {
+        "id": "primary-g04-sgk-12-fact-2",
+        "text": "Hà Nội ngày nay lưu giữ nhiều di tích như Hoàng thành Thăng Long và Văn Miếu."
+      },
+      {
+        "id": "primary-g04-sgk-12-fact-3",
+        "text": "Hà Nội là thủ đô, đồng thời là trung tâm văn hóa và giáo dục quan trọng."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-13",
+    "lessonSlug": "primary-g04-sgk-13",
+    "gradeCode": "GRADE_4",
+    "title": "Văn Miếu – Quốc Tử Giám",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 13,
+        "pageStart": 59
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-13-fact-1",
+        "text": "Văn Miếu được xây dựng năm 1070 dưới thời Lý; Quốc Tử Giám được lập năm 1076."
+      },
+      {
+        "id": "primary-g04-sgk-13-fact-2",
+        "text": "Bia tiến sĩ ghi danh những người đỗ đạt trong các khoa thi thời xưa."
+      },
+      {
+        "id": "primary-g04-sgk-13-fact-3",
+        "text": "Khu di tích nhắc nhở chúng ta về truyền thống hiếu học và tôn trọng tri thức."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-17",
+    "lessonSlug": "primary-g04-sgk-17",
+    "gradeCode": "GRADE_4",
+    "title": "Văn hóa Bắc Trung Bộ và Nam Trung Bộ",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 17,
+        "pageStart": 78
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-17-fact-1",
+        "text": "Miền Trung có nhiều di sản văn hóa của các cộng đồng dân cư."
+      },
+      {
+        "id": "primary-g04-sgk-17-fact-2",
+        "text": "Nhã nhạc cung đình Huế và các đền tháp Chăm là những ví dụ tiêu biểu."
+      },
+      {
+        "id": "primary-g04-sgk-17-fact-3",
+        "text": "Lễ hội, nghề thủ công và nghệ thuật dân gian cần được gìn giữ với sự tham gia của cộng đồng."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-18",
+    "lessonSlug": "primary-g04-sgk-18",
+    "gradeCode": "GRADE_4",
+    "title": "Truyền thống yêu nước ở miền Trung",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 18,
+        "pageStart": 84
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-18-fact-1",
+        "text": "Miền Trung có nhiều địa danh gắn với truyền thống đấu tranh bảo vệ đất nước."
+      },
+      {
+        "id": "primary-g04-sgk-18-fact-2",
+        "text": "Phan Bội Châu quê ở Nghệ An, là một nhà yêu nước đầu thế kỉ XX."
+      },
+      {
+        "id": "primary-g04-sgk-18-fact-3",
+        "text": "Tìm hiểu di tích và câu chuyện về người đi trước giúp học sinh hiểu giá trị của độc lập."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-19",
+    "lessonSlug": "primary-g04-sgk-19",
+    "gradeCode": "GRADE_4",
+    "title": "Cố đô Huế",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 19,
+        "pageStart": 88
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-19-fact-1",
+        "text": "Huế từng là kinh đô của triều Nguyễn từ năm 1802 đến năm 1945."
+      },
+      {
+        "id": "primary-g04-sgk-19-fact-2",
+        "text": "Kinh thành, các lăng vua Nguyễn và chùa Thiên Mụ là những công trình tiêu biểu."
+      },
+      {
+        "id": "primary-g04-sgk-19-fact-3",
+        "text": "Sông Hương và núi Ngự Bình góp phần tạo nên cảnh quan đặc trưng của Huế."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-20",
+    "lessonSlug": "primary-g04-sgk-20",
+    "gradeCode": "GRADE_4",
+    "title": "Phố cổ Hội An",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 20,
+        "pageStart": 92
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-20-fact-1",
+        "text": "Hội An từng là thương cảng quốc tế sầm uất ở miền Trung."
+      },
+      {
+        "id": "primary-g04-sgk-20-fact-2",
+        "text": "Nhà cổ, hội quán và Chùa Cầu phản ánh sự giao lưu giữa nhiều cộng đồng thương nhân."
+      },
+      {
+        "id": "primary-g04-sgk-20-fact-3",
+        "text": "Bảo tồn phố cổ cần giữ gìn kiến trúc và tôn trọng đời sống cư dân."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-21",
+    "lessonSlug": "primary-g04-sgk-21",
+    "gradeCode": "GRADE_4",
+    "title": "Lễ hội Cồng chiêng Tây Nguyên",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 21,
+        "pageStart": 96
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-21-fact-1",
+        "text": "Cồng chiêng có vai trò quan trọng trong đời sống tinh thần của nhiều dân tộc Tây Nguyên."
+      },
+      {
+        "id": "primary-g04-sgk-21-fact-2",
+        "text": "Âm nhạc cồng chiêng gắn với sinh hoạt cộng đồng và các nghi lễ truyền thống."
+      },
+      {
+        "id": "primary-g04-sgk-21-fact-3",
+        "text": "Học cách lắng nghe, tôn trọng nghệ nhân và phong tục giúp bảo tồn di sản."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-24",
+    "lessonSlug": "primary-g04-sgk-24",
+    "gradeCode": "GRADE_4",
+    "title": "Văn hóa và truyền thống yêu nước Nam Bộ",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 24,
+        "pageStart": 107
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-24-fact-1",
+        "text": "Nam Bộ có nhiều cộng đồng dân tộc và văn hóa gắn với sông nước."
+      },
+      {
+        "id": "primary-g04-sgk-24-fact-2",
+        "text": "Chợ nổi và đờn ca tài tử là những nét văn hóa tiêu biểu."
+      },
+      {
+        "id": "primary-g04-sgk-24-fact-3",
+        "text": "Trương Định và Nguyễn Trung Trực là những nhân vật tiêu biểu trong phong trào chống thực dân Pháp ở Nam Bộ."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-25",
+    "lessonSlug": "primary-g04-sgk-25",
+    "gradeCode": "GRADE_4",
+    "title": "Thành phố Hồ Chí Minh",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 25,
+        "pageStart": 111
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-25-fact-1",
+        "text": "Thành phố Hồ Chí Minh từng được biết đến với tên Sài Gòn."
+      },
+      {
+        "id": "primary-g04-sgk-25-fact-2",
+        "text": "Ngày 5 tháng 6 năm 1911, Nguyễn Tất Thành rời bến Nhà Rồng để tìm đường cứu nước."
+      },
+      {
+        "id": "primary-g04-sgk-25-fact-3",
+        "text": "Năm 1976, thành phố chính thức mang tên Hồ Chí Minh."
+      }
+    ]
+  },
+  {
+    "catalogId": "G04-SGK-26",
+    "lessonSlug": "primary-g04-sgk-26",
+    "gradeCode": "GRADE_4",
+    "title": "Địa đạo Củ Chi",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 4",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 26,
+        "pageStart": 117
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g04-sgk-26-fact-1",
+        "text": "Địa đạo Củ Chi là hệ thống đường hầm dưới lòng đất gắn với lịch sử kháng chiến."
+      },
+      {
+        "id": "primary-g04-sgk-26-fact-2",
+        "text": "Đường hầm từng phục vụ việc trú ẩn, sinh hoạt và liên lạc."
+      },
+      {
+        "id": "primary-g04-sgk-26-fact-3",
+        "text": "Di tích giúp người học hiểu sự bền bỉ và sáng tạo của cư dân trong chiến tranh."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-05",
+    "lessonSlug": "primary-g05-sgk-05",
+    "gradeCode": "GRADE_5",
+    "title": "Nhà nước Văn Lang và Âu Lạc",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 5,
+        "pageStart": 25
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-05-fact-1",
+        "text": "Văn Lang gắn với thời đại các vua Hùng; Âu Lạc gắn với An Dương Vương."
+      },
+      {
+        "id": "primary-g05-sgk-05-fact-2",
+        "text": "Cư dân cổ trồng lúa nước và chế tác đồ đồng; thành Cổ Loa là dấu tích quan trọng của Âu Lạc."
+      },
+      {
+        "id": "primary-g05-sgk-05-fact-3",
+        "text": "Truyền thuyết nỏ thần là câu chuyện dân gian, không phải bằng chứng trực tiếp cho mọi chi tiết lịch sử."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-06",
+    "lessonSlug": "primary-g05-sgk-06",
+    "gradeCode": "GRADE_5",
+    "title": "Vương quốc Phù Nam",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 6,
+        "pageStart": 29
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-06-fact-1",
+        "text": "Phù Nam là một quốc gia cổ hình thành ở khu vực hạ lưu sông Mê Công."
+      },
+      {
+        "id": "primary-g05-sgk-06-fact-2",
+        "text": "Cư dân có hoạt động sản xuất, thủ công và giao thương đường biển."
+      },
+      {
+        "id": "primary-g05-sgk-06-fact-3",
+        "text": "Di tích Óc Eo cùng các hiện vật khảo cổ giúp tìm hiểu đời sống và giao lưu của cư dân cổ."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-07",
+    "lessonSlug": "primary-g05-sgk-07",
+    "gradeCode": "GRADE_5",
+    "title": "Vương quốc Chăm-pa",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 7,
+        "pageStart": 32
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-07-fact-1",
+        "text": "Chăm-pa là một vương quốc cổ phát triển ở miền Trung Việt Nam."
+      },
+      {
+        "id": "primary-g05-sgk-07-fact-2",
+        "text": "Các đền tháp bằng gạch thể hiện nghệ thuật kiến trúc và tín ngưỡng của cư dân Chăm."
+      },
+      {
+        "id": "primary-g05-sgk-07-fact-3",
+        "text": "Thánh địa Mỹ Sơn là một quần thể di tích tiêu biểu cần được bảo tồn."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-08",
+    "lessonSlug": "primary-g05-sgk-08",
+    "gradeCode": "GRADE_5",
+    "title": "Đấu tranh giành độc lập thời Bắc thuộc",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 8,
+        "pageStart": 36
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-08-fact-1",
+        "text": "Trong thời Bắc thuộc, nhiều cuộc đấu tranh giành độc lập đã diễn ra."
+      },
+      {
+        "id": "primary-g05-sgk-08-fact-2",
+        "text": "Khởi nghĩa Hai Bà Trưng năm 40, Bà Triệu năm 248 và Lý Bí năm 542 là các mốc tiêu biểu."
+      },
+      {
+        "id": "primary-g05-sgk-08-fact-3",
+        "text": "Chiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo mở ra thời kì độc lập lâu dài."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-09",
+    "lessonSlug": "primary-g05-sgk-09",
+    "gradeCode": "GRADE_5",
+    "title": "Nhà Lý và việc định đô ở Thăng Long",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 9,
+        "pageStart": 40
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-09-fact-1",
+        "text": "Nhà Lý được thành lập năm 1009."
+      },
+      {
+        "id": "primary-g05-sgk-09-fact-2",
+        "text": "Năm 1010, Lý Công Uẩn chọn Đại La làm kinh đô và đặt tên Thăng Long."
+      },
+      {
+        "id": "primary-g05-sgk-09-fact-3",
+        "text": "Chiếu dời đô thể hiện mong muốn xây dựng kinh đô thuận lợi cho sự phát triển lâu dài."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-10",
+    "lessonSlug": "primary-g05-sgk-10",
+    "gradeCode": "GRADE_5",
+    "title": "Nhà Trần và kháng chiến chống Mông – Nguyên",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 10,
+        "pageStart": 44
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-10-fact-1",
+        "text": "Nhà Trần được thành lập năm 1226 và tổ chức ba cuộc kháng chiến chống quân Mông – Nguyên."
+      },
+      {
+        "id": "primary-g05-sgk-10-fact-2",
+        "text": "Trần Quốc Tuấn là vị chỉ huy tiêu biểu trong các cuộc kháng chiến."
+      },
+      {
+        "id": "primary-g05-sgk-10-fact-3",
+        "text": "Chiến thắng Bạch Đằng năm 1288 góp phần bảo vệ nền độc lập của Đại Việt."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-12",
+    "lessonSlug": "primary-g05-sgk-12",
+    "gradeCode": "GRADE_5",
+    "title": "Khởi nghĩa Lam Sơn và Triều Hậu Lê",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 12,
+        "pageStart": 51
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-12-fact-1",
+        "text": "Lê Lợi lãnh đạo khởi nghĩa Lam Sơn bắt đầu năm 1418."
+      },
+      {
+        "id": "primary-g05-sgk-12-fact-2",
+        "text": "Nguyễn Trãi góp phần quan trọng vào sự nghiệp kháng chiến; chiến thắng Chi Lăng năm 1427 là một mốc lớn."
+      },
+      {
+        "id": "primary-g05-sgk-12-fact-3",
+        "text": "Năm 1428, Lê Lợi lên ngôi, mở đầu triều Hậu Lê."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-13",
+    "lessonSlug": "primary-g05-sgk-13",
+    "gradeCode": "GRADE_5",
+    "title": "Triều Nguyễn",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 13,
+        "pageStart": 56
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-13-fact-1",
+        "text": "Triều Nguyễn được thành lập năm 1802, đặt kinh đô ở Huế."
+      },
+      {
+        "id": "primary-g05-sgk-13-fact-2",
+        "text": "Vua Minh Mệnh tiến hành cải cách hành chính; nhiều công trình cung đình còn được lưu giữ."
+      },
+      {
+        "id": "primary-g05-sgk-13-fact-3",
+        "text": "Triều Nguyễn kết thúc năm 1945 khi vua Bảo Đại thoái vị."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-14",
+    "lessonSlug": "primary-g05-sgk-14",
+    "gradeCode": "GRADE_5",
+    "title": "Cách mạng tháng Tám năm 1945",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 14,
+        "pageStart": 61
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-14-fact-1",
+        "text": "Tháng Tám năm 1945, nhân dân Việt Nam giành chính quyền tại nhiều địa phương."
+      },
+      {
+        "id": "primary-g05-sgk-14-fact-2",
+        "text": "Hà Nội giành chính quyền ngày 19 tháng 8; Huế và Sài Gòn tiếp nối thắng lợi."
+      },
+      {
+        "id": "primary-g05-sgk-14-fact-3",
+        "text": "Ngày 2 tháng 9 năm 1945, Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Ba Đình."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-15",
+    "lessonSlug": "primary-g05-sgk-15",
+    "gradeCode": "GRADE_5",
+    "title": "Chiến dịch Điện Biên Phủ năm 1954",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 15,
+        "pageStart": 65
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-15-fact-1",
+        "text": "Chiến dịch Điện Biên Phủ diễn ra từ tháng 3 đến tháng 5 năm 1954."
+      },
+      {
+        "id": "primary-g05-sgk-15-fact-2",
+        "text": "Quân dân Việt Nam vượt nhiều khó khăn để bảo đảm hậu cần; Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch."
+      },
+      {
+        "id": "primary-g05-sgk-15-fact-3",
+        "text": "Chiến thắng ngày 7 tháng 5 năm 1954 tạo điều kiện quan trọng cho việc kết thúc chiến tranh ở Đông Dương."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-16",
+    "lessonSlug": "primary-g05-sgk-16",
+    "gradeCode": "GRADE_5",
+    "title": "Chiến dịch Hồ Chí Minh năm 1975",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 16,
+        "pageStart": 69
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-16-fact-1",
+        "text": "Chiến dịch Hồ Chí Minh là chiến dịch cuối cùng trong cuộc Tổng tiến công và nổi dậy mùa Xuân 1975."
+      },
+      {
+        "id": "primary-g05-sgk-16-fact-2",
+        "text": "Ngày 30 tháng 4 năm 1975, chính quyền Sài Gòn tuyên bố đầu hàng."
+      },
+      {
+        "id": "primary-g05-sgk-16-fact-3",
+        "text": "Thắng lợi kết thúc chiến tranh, mở đường cho thống nhất đất nước."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-17",
+    "lessonSlug": "primary-g05-sgk-17",
+    "gradeCode": "GRADE_5",
+    "title": "Đất nước Đổi mới",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 17,
+        "pageStart": 72
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-17-fact-1",
+        "text": "Trước Đổi mới, nhiều hàng hóa được phân phối bằng tem phiếu trong thời bao cấp."
+      },
+      {
+        "id": "primary-g05-sgk-17-fact-2",
+        "text": "Đại hội VI năm 1986 đề ra đường lối Đổi mới."
+      },
+      {
+        "id": "primary-g05-sgk-17-fact-3",
+        "text": "Những thay đổi về kinh tế và xã hội góp phần cải thiện đời sống, đồng thời đặt ra các nhiệm vụ phát triển mới."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-24",
+    "lessonSlug": "primary-g05-sgk-24",
+    "gradeCode": "GRADE_5",
+    "title": "Văn minh Ai Cập",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 24,
+        "pageStart": 101
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-24-fact-1",
+        "text": "Văn minh Ai Cập cổ đại phát triển bên sông Nin."
+      },
+      {
+        "id": "primary-g05-sgk-24-fact-2",
+        "text": "Cư dân Ai Cập xây dựng kim tự tháp và sử dụng chữ tượng hình."
+      },
+      {
+        "id": "primary-g05-sgk-24-fact-3",
+        "text": "Các di tích và hiện vật giúp tìm hiểu kiến thức toán học, kiến trúc và tín ngưỡng cổ đại."
+      }
+    ]
+  },
+  {
+    "catalogId": "G05-SGK-25",
+    "lessonSlug": "primary-g05-sgk-25",
+    "gradeCode": "GRADE_5",
+    "title": "Văn minh Hy Lạp",
+    "status": "DRAFT",
+    "source": {
+      "catalogReference": {
+        "book": "Lịch sử và Địa lí 5",
+        "series": "Kết nối tri thức với cuộc sống",
+        "lessonNumber": 25,
+        "pageStart": 105
+      },
+      "verification": "PENDING_PAGE_CHECK",
+      "basis": "Chương trình GDPT 2018 và kiến thức lịch sử biên soạn bổ sung; chưa đối chiếu từng trang SGK"
+    },
+    "facts": [
+      {
+        "id": "primary-g05-sgk-25-fact-1",
+        "text": "Văn minh Hy Lạp cổ đại phát triển ở khu vực Địa Trung Hải."
+      },
+      {
+        "id": "primary-g05-sgk-25-fact-2",
+        "text": "Các thành bang như Athens và Sparta có tổ chức xã hội riêng."
+      },
+      {
+        "id": "primary-g05-sgk-25-fact-3",
+        "text": "Người Hy Lạp cổ đại để lại nhiều thành tựu về triết học, kiến trúc và thể thao, trong đó có truyền thống Olympic."
+      }
+    ]
+  }
+]

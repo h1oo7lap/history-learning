@@ -1,0 +1,32 @@
+{
+  "title": "Phố cổ Hội An",
+  "slug": "primary-g04-sgk-20",
+  "summary": "Hội An từng là thương cảng quốc tế sầm uất ở miền Trung.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 12,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-20-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nHội An từng là thương cảng quốc tế sầm uất ở miền Trung."
+    },
+    {
+      "id": "primary-g04-sgk-20-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nNhà cổ, hội quán và Chùa Cầu phản ánh sự giao lưu giữa nhiều cộng đồng thương nhân."
+    },
+    {
+      "id": "primary-g04-sgk-20-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nBảo tồn phố cổ cần giữ gìn kiến trúc và tôn trọng đời sống cư dân."
+    }
+  ]
+}

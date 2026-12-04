@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "a212c-p07a-g05-dung-nuoc-den-thang-long",
+    "grade": "GRADE_5",
+    "title": "Từ buổi đầu dựng nước đến Thăng Long",
+    "description": "Tìm hiểu Văn Lang và Âu Lạc, theo dõi các cuộc đấu tranh giành độc lập rồi khám phá quyết định dời đô thời Lý.",
+    "lessonSlugs": [
+      "primary-g05-sgk-05",
+      "primary-g05-sgk-08",
+      "primary-g05-sgk-09"
+    ]
+  },
+  {
+    "slug": "a212c-p07a-g09-tu-gio-ne-vo-den-dong-khoi",
+    "grade": "GRADE_9",
+    "title": "Từ Hiệp định Giơ-ne-vơ đến phong trào Đồng khởi",
+    "description": "Đọc Hiệp định Giơ-ne-vơ, tìm hiểu công cuộc khôi phục và xây dựng ở miền Bắc, rồi khảo sát phong trào Đồng khởi ở Bến Tre.",
+    "lessonSlugs": [
+      "a212c-g09-hiep-dinh-gio-ne-vo-1954",
+      "a212c-g09-mien-bac-khoi-phuc-va-xay-dung",
+      "a212c-g09-dong-khoi-ben-tre"
+    ]
+  },
+  {
+    "slug": "a212c-p07a-g11-cac-cuoc-cach-mang-can-dai",
+    "grade": "GRADE_11",
+    "title": "Ba cuộc cách mạng thời cận đại",
+    "description": "So sánh Cách mạng tư sản Anh, cuộc đấu tranh giành độc lập ở Bắc Mỹ và Cách mạng Pháp qua bối cảnh, diễn biến và kết quả.",
+    "lessonSlugs": [
+      "a212c-g11-cach-mang-tu-san-anh",
+      "a212c-g11-doc-lap-bac-my",
+      "a212c-g11-cach-mang-tu-san-phap"
+    ]
+  }
+]

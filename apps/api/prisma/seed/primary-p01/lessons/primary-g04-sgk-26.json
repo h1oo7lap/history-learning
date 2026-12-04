@@ -1,0 +1,32 @@
+{
+  "title": "Địa đạo Củ Chi",
+  "slug": "primary-g04-sgk-26",
+  "summary": "Địa đạo Củ Chi là hệ thống đường hầm dưới lòng đất gắn với lịch sử kháng chiến.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 16,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-26-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nĐịa đạo Củ Chi là hệ thống đường hầm dưới lòng đất gắn với lịch sử kháng chiến."
+    },
+    {
+      "id": "primary-g04-sgk-26-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nĐường hầm từng phục vụ việc trú ẩn, sinh hoạt và liên lạc."
+    },
+    {
+      "id": "primary-g04-sgk-26-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nDi tích giúp người học hiểu sự bền bỉ và sáng tạo của cư dân trong chiến tranh."
+    }
+  ]
+}

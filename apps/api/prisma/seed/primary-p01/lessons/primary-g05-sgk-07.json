@@ -1,0 +1,32 @@
+{
+  "title": "Vương quốc Chăm-pa",
+  "slug": "primary-g05-sgk-07",
+  "summary": "Chăm-pa là một vương quốc cổ phát triển ở miền Trung Việt Nam.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 19,
+  "status": "DRAFT",
+  "grade": "GRADE_5",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g05-sgk-07-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nChăm-pa là một vương quốc cổ phát triển ở miền Trung Việt Nam."
+    },
+    {
+      "id": "primary-g05-sgk-07-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nCác đền tháp bằng gạch thể hiện nghệ thuật kiến trúc và tín ngưỡng của cư dân Chăm."
+    },
+    {
+      "id": "primary-g05-sgk-07-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nThánh địa Mỹ Sơn là một quần thể di tích tiêu biểu cần được bảo tồn."
+    }
+  ]
+}

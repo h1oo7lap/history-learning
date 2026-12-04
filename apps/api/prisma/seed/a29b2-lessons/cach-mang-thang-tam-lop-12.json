@@ -1,0 +1,35 @@
+{
+  "slug": "cach-mang-thang-tam-lop-12",
+  "grade": "GRADE_12",
+  "title": "Cách mạng tháng Tám năm 1945",
+  "summary": "Tháng 8 năm 1945, Nhật Bản đầu hàng Đồng minh, tạo thời cơ cho phong trào giành chính quyền ở Việt Nam. Việt Minh tổ chức và huy động lực lượng quần chúng.",
+  "difficulty": "MEDIUM",
+  "estimatedTime": 10,
+  "displayOrder": 90,
+  "status": "PUBLISHED",
+  "topics": [
+    "khang-chien-chong-phap"
+  ],
+  "periods": [
+    "thoi-ky-phap-thuoc"
+  ],
+  "characters": [],
+  "events": [],
+  "blocks": [
+    {
+      "id": "cach-mang-thang-tam-lop-12-1",
+      "type": "text",
+      "text": "## Bối cảnh\n\nTháng 8 năm 1945, Nhật Bản đầu hàng Đồng minh, tạo thời cơ cho phong trào giành chính quyền ở Việt Nam. Việt Minh tổ chức và huy động lực lượng quần chúng."
+    },
+    {
+      "id": "cach-mang-thang-tam-lop-12-2",
+      "type": "text",
+      "text": "## Kiến thức trọng tâm\n\nKhởi nghĩa giành chính quyền thắng lợi tại Hà Nội ngày 19 tháng 8, Huế ngày 23 tháng 8 và Sài Gòn ngày 25 tháng 8."
+    },
+    {
+      "id": "cach-mang-thang-tam-lop-12-3",
+      "type": "text",
+      "text": "## Ý nghĩa và ghi nhớ\n\nNgày 2 tháng 9 năm 1945, Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Ba Đình, tuyên bố thành lập nước Việt Nam Dân chủ Cộng hòa."
+    }
+  ]
+}

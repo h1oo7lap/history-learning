@@ -1,4 +1,5 @@
-import { Controller, Get, Patch, Param, Body } from '@nestjs/common';
+import { Controller, Get, Patch, Param, Body, Query } from '@nestjs/common';
+import { scopeFilters } from '../common/admin-scope';
 import { ApiTags } from '@nestjs/swagger';
 import { Roles } from '../common/decorators/roles';
 import { PrismaService } from '../common/prisma/prisma.service';
@@ -25,8 +26,9 @@ export class AdminUsersController {
   constructor(private readonly prisma: PrismaService) {}
 
   @Get()
-  async list() {
+  async list(@Query('scope') scope?: string) {
     return this.prisma.user.findMany({
+      where: scopeFilters(scope).user,
       select: ADMIN_USER_SELECT,
       orderBy: { createdAt: 'desc' },
     });

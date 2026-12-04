@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Nhà Lý và việc định đô ở Thăng Long",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Nhà Lý dời đô vào năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 1010. Nhà Lý được thành lập năm 1009. Năm 1010, Lý Công Uẩn chọn Đại La làm kinh đô và đặt tên Thăng Long. Chiếu dời đô thể hiện mong muốn xây dựng kinh đô thuận lợi cho sự phát triển lâu dài.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "938",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "1428",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "1802",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "1010",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Nhà Lý và việc định đô ở Thăng Long”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà Lý được thành lập năm 1009.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đền Hùng ở Phú Thọ là nơi tưởng nhớ các vua Hùng.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhà Trần được thành lập năm 1226 và tổ chức ba cuộc kháng chiến chống quân Mông – Nguyên.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trước Đổi mới, nhiều hàng hóa được phân phối bằng tem phiếu trong thời bao cấp.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhà Lý được thành lập năm 1009.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Nhà Lý và việc định đô ở Thăng Long”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1010, Lý Công Uẩn chọn Đại La làm kinh đô và đặt tên Thăng Long.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Năm 1010, Lý Công Uẩn chọn Đại La làm kinh đô và đặt tên Thăng Long.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Trần Quốc Tuấn là vị chỉ huy tiêu biểu trong các cuộc kháng chiến.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đại hội VI năm 1986 đề ra đường lối Đổi mới.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Giỗ Tổ Hùng Vương diễn ra vào ngày 10 tháng 3 âm lịch.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Nhà Lý và việc định đô ở Thăng Long”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiếu dời đô thể hiện mong muốn xây dựng kinh đô thuận lợi cho sự phát triển lâu dài.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Những thay đổi về kinh tế và xã hội góp phần cải thiện đời sống, đồng thời đặt ra các nhiệm vụ phát triển mới.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chiến thắng Bạch Đằng năm 1288 góp phần bảo vệ nền độc lập của Đại Việt.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lễ hội nhắc nhở con cháu nhớ về cội nguồn; truyền thuyết về vua Hùng cần phân biệt với bằng chứng khảo cổ.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chiếu dời đô thể hiện mong muốn xây dựng kinh đô thuận lợi cho sự phát triển lâu dài.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

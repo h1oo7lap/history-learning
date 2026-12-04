@@ -1,0 +1,21 @@
+import { describe, it, expect } from 'vitest';
+import { assignPair, canSubmitMatching, resolveRenderer, rendererContracts, type MatchingConfig } from './renderer-registry';
+import { GenericSubmissionGuard } from './submission';
+const config: MatchingConfig = {schemaVersion:1, kind:'matching', instructions:'Match', payload:{leftItems:[{id:'l1',label:'A'},{id:'l2',label:'B'}],rightItems:[{id:'r1',label:'X'},{id:'r2',label:'Y'}]}};
+const pairs = [{leftId:'l1',rightId:'r2'},{leftId:'l2',rightId:'r1'}];
+const key = '91e60eda-f803-4ecc-af4d-a99e9a5492bf';
+const c = rendererContracts.matching;
+describe('Matching renderer', () => {
+  it('resolves public config', () => expect(resolveRenderer(config)?.kind).toBe('matching'));
+  it('rejects private config', () => expect(resolveRenderer({...config, validation:{}})).toBeNull());
+  it('rejects unknown version', () => expect(resolveRenderer({...config,schemaVersion:2})).toBeNull());
+  it('blocks incomplete answer', () => expect(canSubmitMatching(config,pairs.slice(0,1))).toBe(false));
+  it('allows complete answer', () => expect(canSubmitMatching(config,pairs)).toBe(true));
+  it('blocks duplicate right IDs', () => expect(canSubmitMatching(config,[pairs[0],{leftId:'l2',rightId:'r2'}])).toBe(false));
+  it('blocks unknown IDs', () => expect(canSubmitMatching(config,[pairs[0],{leftId:'l2',rightId:'missing'}])).toBe(false));
+  it('reassigns occupied right item', () => expect(assignPair(pairs,'l2','r2')).toEqual([{leftId:'l2',rightId:'r2'}]));
+  it('removes pair', () => expect(assignPair(pairs,'l1','')).toEqual([pairs[1]]));
+  it('restores pending answer', () => expect(c.restoreAnswer(c.submissionSchema.parse({requestKey:key,pairs}))).toEqual(pairs));
+  it('retries reordered pairs with same key', () => {const g = new GenericSubmissionGuard(c.submissionSchema,c.buildSubmission,()=>key); const first=g.begin(pairs); g.uncertain(); expect(g.begin([...pairs].reverse())).toEqual(first);});
+  it('rejects changed pending answer', () => {const g = new GenericSubmissionGuard(c.submissionSchema,c.buildSubmission,()=>key); g.begin(pairs); g.uncertain(); expect(()=>g.begin([{leftId:'l1',rightId:'r1'},{leftId:'l2',rightId:'r2'}])).toThrow();});
+});

@@ -1,3 +1,5 @@
+import { scopeFilters } from '../common/admin-scope';
+import { resolveCampaignRevision } from '../campaign/campaign-revision-access';
 import { Injectable } from '@nestjs/common';
 import {
   PublishStatus,
@@ -37,6 +39,7 @@ const QUIZ_LIST_SELECT = {
   createdAt: true,
   updatedAt: true,
   lesson: { select: { id: true, title: true, slug: true } },
+  currentRevision: { select: { _count: { select: { questions: true } } } },
   _count: { select: { questions: true } },
 } as const;
 
@@ -51,13 +54,14 @@ export class QuizzesService {
   // Admin methods (unchanged)
   // =========================================================================
 
-  async adminFindAll(query: { page?: number; pageSize?: number; search?: string; status?: string; gradeId?: string }) {
+  async adminFindAll(query: { page?: number; pageSize?: number; search?: string; status?: string; gradeId?: string; scope?: string }) {
     const pageSize = Math.min(query.pageSize ?? PAGINATION.DEFAULT_PAGE_SIZE, PAGINATION.MAX_PAGE_SIZE);
     const page = Math.max(query.page ?? 1, 1);
     const skip = (page - 1) * pageSize;
     const take = pageSize;
 
     const where = {
+      AND: [scopeFilters(query.scope).quiz],
       ...(query.status && query.status !== '' ? { status: query.status as PublishStatus } : {}),
       ...(query.search
         ? { title: { contains: query.search, mode: 'insensitive' as const } }
@@ -76,7 +80,12 @@ export class QuizzesService {
       this.prisma.quiz.count({ where }),
     ]);
 
-    return paginate(items, total, { page, pageSize });
+    const quizzes = items.map(({ currentRevision, ...quiz }) => ({
+      ...quiz,
+      _count: currentRevision?._count ?? quiz._count,
+    }));
+
+    return paginate(quizzes, total, { page, pageSize });
   }
 
   async adminFindOne(id: string) {
@@ -320,6 +329,7 @@ export class QuizzesService {
         timeLimit: true,
         lessonId: true,
         lesson: { select: { id: true, title: true, slug: true } },
+        currentRevision: { select: { _count: { select: { questions: true } } } },
         _count: { select: { questions: true } },
       },
       orderBy: { createdAt: 'desc' },
@@ -374,7 +384,7 @@ export class QuizzesService {
         title: q.title,
         description: q.description,
         timeLimit: q.timeLimit,
-        questionCount: q._count.questions,
+        questionCount: q.currentRevision?._count.questions ?? q._count.questions,
         lessonId: q.lessonId,
         lesson: q.lesson,
         status,
@@ -386,8 +396,55 @@ export class QuizzesService {
   /**
    * Q1, Q2, Q3, Q12: Start or reuse an open unexpired quiz attempt.
    */
-  async startQuiz(userId: string, userRole: string, quizId: string) {
-    const quiz = await this.prisma.quiz.findUnique({
+  async startQuiz(userId: string, userRole: string, quizId: string, campaignNodeId?: string) {
+    if (!campaignNodeId) return this.startResolvedQuiz(this.prisma, userId, userRole, quizId);
+    return this.prisma.$transaction(async (tx) => {
+      const access = await resolveCampaignRevision(tx, userId, campaignNodeId, 'QUIZ');
+      if (access.type !== 'QUIZ') throw new Error('Invalid quiz activity');
+      const lessonActivity = await tx.nodeActivity.findMany({ where: { nodeId: campaignNodeId, type: 'LESSON', isRequired: true }, select: { lessonRevisionId: true } });
+      for (const activity of lessonActivity) {
+        if (!activity.lessonRevisionId || !await tx.lessonRevisionCompletion.findUnique({ where: { userId_lessonRevisionId: { userId, lessonRevisionId: activity.lessonRevisionId } } })) {
+          throw new AppError(ErrorCodes.LESSON_NOT_COMPLETED, 403, 'Bạn cần hoàn thành đúng phiên bản bài học trước khi làm quiz');
+        }
+      }
+      return this.startResolvedQuiz(tx, userId, userRole, access.quizId, access.revisionId);
+    });
+  }
+
+  async recoverAttempt(userId: string, userRole: string, attemptId: string, quizId: string, nodeId?: string) {
+    return this.prisma.$transaction(async (tx) => {
+      const attempt = await tx.quizAttempt.findFirst({ where: { id: attemptId, userId, quizId, submittedAt: null } });
+      if (!attempt) return null;
+      if (nodeId) {
+        const access = await resolveCampaignRevision(tx, userId, nodeId, 'QUIZ');
+        if (access.type !== 'QUIZ' || access.quizId !== quizId || access.revisionId !== attempt.quizRevisionId) return null;
+        const lessons = await tx.nodeActivity.findMany({ where: { nodeId, type: 'LESSON', isRequired: true }, select: { lessonRevisionId: true } });
+        for (const lesson of lessons) {
+          if (!lesson.lessonRevisionId || !await tx.lessonRevisionCompletion.findUnique({ where: { userId_lessonRevisionId: { userId, lessonRevisionId: lesson.lessonRevisionId } } })) return null;
+        }
+      }
+      const quiz = await tx.quiz.findUnique({ where: { id: quizId }, include: { lesson: true, questions: QUIZ_INCLUDE.questions } });
+      if (!quiz || quiz.status !== PublishStatus.PUBLISHED || quiz.lesson.status !== PublishStatus.PUBLISHED) return null;
+      if (userRole !== 'ADMIN') {
+        const progress = await tx.lessonProgress.findUnique({ where: { userId_lessonId: { userId, lessonId: quiz.lessonId } } });
+        if (progress?.status !== ProgressStatus.COMPLETED) return null;
+      }
+      const revision = attempt.quizRevisionId ? await tx.quizRevision.findFirst({ where: { id: attempt.quizRevisionId, quizId, status: 'PUBLISHED' }, include: { questions: QUIZ_INCLUDE.questions } }) : null;
+      if (attempt.quizRevisionId && !revision) return null;
+      const timeLimit = revision ? revision.timeLimit : quiz.timeLimit;
+      const serverTime = new Date();
+      const expiresAt = timeLimit ? new Date(attempt.startedAt.getTime() + timeLimit * 1000) : null;
+      if (expiresAt && expiresAt <= serverTime) return null;
+      const questions = revision?.questions ?? quiz.questions;
+      if (!questions.length) return null;
+      return { attemptId: attempt.id, startedAt: attempt.startedAt, serverTime, expiresAt, timeLimit,
+        questions: questions.map(q => ({ id: q.id, content: q.content, type: q.type, points: q.points, displayOrder: q.displayOrder,
+          answers: q.answers.map(a => ({ id: a.id, content: a.content, displayOrder: a.displayOrder })) })) };
+    });
+  }
+
+  private async startResolvedQuiz(db: import('../generated/prisma/client').Prisma.TransactionClient, userId: string, userRole: string, quizId: string, revisionId?: string) {
+    const quiz = await db.quiz.findUnique({
       where: { id: quizId },
       include: {
         lesson: true,
@@ -402,8 +459,23 @@ export class QuizzesService {
       throw new AppError(ErrorCodes.QUIZ_NOT_PUBLISHED, 400, 'Quiz không tồn tại hoặc chưa xuất bản');
     }
 
+    // Revision pointer is authoritative when present. Legacy quizzes remain on legacy path.
+    const selectedRevisionId = revisionId ?? quiz.currentRevisionId;
+    const currentRevision = selectedRevisionId
+      ? await db.quizRevision.findFirst({
+          where: { id: selectedRevisionId, quizId, status: 'PUBLISHED' },
+          include: { questions: { include: { answers: { orderBy: { displayOrder: 'asc' } } }, orderBy: { displayOrder: 'asc' } } },
+        })
+      : null;
+    if (selectedRevisionId && !currentRevision) {
+      throw new AppError(ErrorCodes.QUIZ_NOT_PUBLISHED, 400, 'Current quiz revision chưa được publish');
+    }
+    if (currentRevision && currentRevision.questions.length === 0) {
+      throw new AppError(ErrorCodes.QUIZ_NO_QUESTIONS, 422, 'Revision chưa có câu hỏi');
+    }
+
     if (userRole !== 'ADMIN') {
-      const progress = await this.prisma.lessonProgress.findUnique({
+      const progress = await db.lessonProgress.findUnique({
         where: { userId_lessonId: { userId, lessonId: quiz.lessonId } },
       });
       if (!progress || progress.status !== ProgressStatus.COMPLETED) {
@@ -412,39 +484,56 @@ export class QuizzesService {
     }
 
     const serverTime = new Date();
-    const openAttempt = await this.prisma.quizAttempt.findFirst({
-      where: { userId, quizId, submittedAt: null },
+    const openAttempt = await db.quizAttempt.findFirst({
+      where: { userId, quizId, submittedAt: null, ...(revisionId ? { quizRevisionId: revisionId } : {}) },
       orderBy: { startedAt: 'desc' },
     });
 
     let attempt = openAttempt;
     let isExpired = false;
-    if (attempt && quiz.timeLimit) {
-      const maxDurationMs = quiz.timeLimit * 1000;
-      if (serverTime.getTime() - attempt.startedAt.getTime() > maxDurationMs) {
+    if (attempt) {
+      const openRevision = attempt.quizRevisionId
+        ? await db.quizRevision.findFirst({ where: { id: attempt.quizRevisionId, quizId }, select: { timeLimit: true } })
+        : null;
+      const openLimit = openRevision ? openRevision.timeLimit : quiz.timeLimit;
+      const maxDurationMs = openLimit ? openLimit * 1000 : null;
+      if (maxDurationMs !== null && serverTime.getTime() - attempt.startedAt.getTime() > maxDurationMs) {
         isExpired = true;
       }
     }
 
     if (!attempt || isExpired) {
-      attempt = await this.prisma.quizAttempt.create({
+      attempt = await db.quizAttempt.create({
         data: {
           userId,
           quizId,
+          ...(currentRevision ? { quizRevisionId: currentRevision.id } : {}),
           startedAt: serverTime,
         },
       });
     }
 
-    const expiresAt = quiz.timeLimit ? new Date(attempt.startedAt.getTime() + quiz.timeLimit * 1000) : null;
+    // Reused attempts must always render their originally pinned revision.
+    const pinnedRevision = attempt.quizRevisionId
+      ? (currentRevision?.id === attempt.quizRevisionId ? currentRevision :
+          await db.quizRevision.findFirst({
+            where: { id: attempt.quizRevisionId, quizId },
+            include: { questions: { include: { answers: { orderBy: { displayOrder: 'asc' } } }, orderBy: { displayOrder: 'asc' } } },
+          }))
+      : null;
+    if (attempt.quizRevisionId && !pinnedRevision) {
+      throw new AppError(ErrorCodes.QUIZ_NOT_FOUND, 404, 'Attempt revision không tồn tại');
+    }
+    const effectiveTimeLimit = pinnedRevision ? pinnedRevision.timeLimit : quiz.timeLimit;
+    const expiresAt = effectiveTimeLimit ? new Date(attempt.startedAt.getTime() + effectiveTimeLimit * 1000) : null;
 
     return {
       attemptId: attempt.id,
       startedAt: attempt.startedAt,
       expiresAt,
       serverTime,
-      timeLimit: quiz.timeLimit,
-      questions: quiz.questions.map((q) => ({
+      timeLimit: effectiveTimeLimit,
+      questions: (pinnedRevision?.questions ?? quiz.questions).map((q) => ({
         id: q.id,
         content: q.content,
         type: q.type,
@@ -509,16 +598,25 @@ export class QuizzesService {
 
       const now = new Date(); // ONE now variable (Addition 4)
 
-      // Q6: Time expired check (+10s grace period)
-      if (attempt.quiz.timeLimit) {
-        const maxAllowedMs = attempt.startedAt.getTime() + (attempt.quiz.timeLimit + 10) * 1000;
+      const pinnedRevision = attempt.quizRevisionId
+        ? await tx.quizRevision.findFirst({ where: { id: attempt.quizRevisionId, quizId } })
+        : null;
+      if (attempt.quizRevisionId && !pinnedRevision) {
+        throw new AppError(ErrorCodes.ATTEMPT_NOT_FOUND, 404, 'Attempt revision không tồn tại');
+      }
+      // Q6: Time expired check (+10s grace period); pinned revision owns its limit.
+      const effectiveTimeLimit = pinnedRevision ? pinnedRevision.timeLimit : attempt.quiz.timeLimit;
+      if (effectiveTimeLimit) {
+        const maxAllowedMs = attempt.startedAt.getTime() + (effectiveTimeLimit + 10) * 1000;
         if (now.getTime() > maxAllowedMs) {
           throw new AppError(ErrorCodes.QUIZ_TIME_EXPIRED, 400, 'Thời gian làm bài đã kết thúc');
         }
       }
 
       // Grade attempt (Q7-Q9)
-      const grading = await this.gradeSubmission(tx, quizId, dto.answers);
+      const grading = attempt.quizRevisionId
+        ? await this.gradeRevisionSubmission(tx, quizId, attempt.quizRevisionId, dto.answers)
+        : await this.gradeSubmission(tx, quizId, dto.answers);
 
       // Atomic lock (Q5)
       const updateRes = await tx.quizAttempt.updateMany({
@@ -533,20 +631,15 @@ export class QuizzesService {
         },
       });
 
-      // If count === 0: concurrent submit won race, return values from DB (Addition 4)
+      // Losing a concurrent submit must never issue rewards or write answers.
+      // Return only the committed winner's persisted result.
       if (updateRes.count === 0) {
-        let reward = null;
-        if (this.gamificationService) {
-          reward = await this.gamificationService.awardQuizReward(
-            tx,
-            userId,
-            quizId,
-            grading.passed,
-          );
-        }
         const alreadySubmitted = await tx.quizAttempt.findUniqueOrThrow({
           where: { id: dto.attemptId },
         });
+        if (alreadySubmitted.submittedAt === null) {
+          throw new AppError(ErrorCodes.VALIDATION_ERROR, 409, 'Concurrent submit chưa hoàn tất; vui lòng thử lại');
+        }
         return {
           attemptId: alreadySubmitted.id,
           score: alreadySubmitted.score!,
@@ -554,8 +647,7 @@ export class QuizzesService {
           correctAnswers: alreadySubmitted.correctAnswers!,
           totalQuestions: alreadySubmitted.totalQuestions!,
           passed: alreadySubmitted.passed!,
-          submittedAt: alreadySubmitted.submittedAt!,
-          ...(reward ? { reward } : {}),
+          submittedAt: alreadySubmitted.submittedAt,
         };
       }
 
@@ -571,14 +663,26 @@ export class QuizzesService {
 
       // Insert attempt answers in same transaction
       if (grading.attemptAnswersToInsert.length > 0) {
-        await tx.quizAttemptAnswer.createMany({
-          data: grading.attemptAnswersToInsert.map((a) => ({
-            attemptId: dto.attemptId,
-            questionId: a.questionId,
-            answerId: a.answerId,
-            isCorrect: a.isCorrect,
-          })),
-        });
+        if (attempt.quizRevisionId) {
+          await tx.revisionAttemptAnswer.createMany({
+            data: grading.attemptAnswersToInsert.map((a) => ({
+              attemptId: dto.attemptId,
+              quizRevisionId: attempt.quizRevisionId!,
+              revisionQuestionId: a.questionId,
+              revisionAnswerId: a.answerId,
+              isCorrect: a.isCorrect,
+            })),
+          });
+        } else {
+          await tx.quizAttemptAnswer.createMany({
+            data: grading.attemptAnswersToInsert.map((a) => ({
+              attemptId: dto.attemptId,
+              questionId: a.questionId,
+              answerId: a.answerId,
+              isCorrect: a.isCorrect,
+            })),
+          });
+        }
       }
 
       return {
@@ -690,6 +794,58 @@ export class QuizzesService {
     };
   }
 
+  /** Grade exclusively against the revision pinned when the attempt started. */
+  private async gradeRevisionSubmission(
+    tx: Parameters<Parameters<PrismaService['$transaction']>[0]>[0],
+    quizId: string,
+    quizRevisionId: string,
+    answers: SubmitQuizDto['answers'],
+  ) {
+    const revision = await tx.quizRevision.findFirst({
+      where: { id: quizRevisionId, quizId },
+      include: { questions: { include: { answers: true }, orderBy: { displayOrder: 'asc' } } },
+    });
+    if (!revision || revision.questions.length === 0) {
+      throw new AppError(ErrorCodes.QUIZ_NO_QUESTIONS, 422, 'Revision không có câu hỏi');
+    }
+    const questionMap = new Map(revision.questions.map((q) => [q.id, q]));
+    const answerMap = new Map<string, { questionId: string; isCorrect: boolean }>();
+    for (const q of revision.questions) {
+      for (const a of q.answers) answerMap.set(a.id, { questionId: q.id, isCorrect: a.isCorrect });
+    }
+    for (const submitted of answers) {
+      if (!questionMap.has(submitted.questionId)) {
+        throw new AppError(ErrorCodes.VALIDATION_ERROR, 400, 'Câu hỏi không thuộc revision');
+      }
+      for (const id of submitted.answerIds) {
+        if (answerMap.get(id)?.questionId !== submitted.questionId) {
+          throw new AppError(ErrorCodes.VALIDATION_ERROR, 400, 'Đáp án không thuộc revision question');
+        }
+      }
+    }
+    const submittedMap = new Map(answers.map((a) => [a.questionId, a.answerIds]));
+    const totalScore = revision.questions.reduce((sum, q) => sum + q.points, 0);
+    let score = 0;
+    let correctAnswers = 0;
+    const attemptAnswersToInsert: { questionId: string; answerId: string; isCorrect: boolean }[] = [];
+    for (const q of revision.questions) {
+      const selected = submittedMap.get(q.id) ?? [];
+      for (const id of selected) {
+        attemptAnswersToInsert.push({ questionId: q.id, answerId: id, isCorrect: answerMap.get(id)!.isCorrect });
+      }
+      const correctIds = q.answers.filter((a) => a.isCorrect).map((a) => a.id);
+      const correct = q.type === QuestionType.MULTIPLE_CHOICE
+        ? selected.length === correctIds.length && selected.every((id) => correctIds.includes(id))
+        : selected.length === 1 && correctIds.includes(selected[0]!);
+      if (correct && selected.length > 0) { score += q.points; correctAnswers++; }
+    }
+    return {
+      score, totalScore, correctAnswers, totalQuestions: revision.questions.length,
+      passed: totalScore > 0 && (score / totalScore) * 100 >= revision.passScore,
+      attemptAnswersToInsert,
+    };
+  }
+
   /**
    * Q10: Review attempt with answers and explanations only after submission.
    */
@@ -707,6 +863,7 @@ export class QuizzesService {
           },
         },
         answers: true,
+        revisionAnswers: true,
       },
     });
 
@@ -718,14 +875,25 @@ export class QuizzesService {
       throw new AppError(ErrorCodes.ATTEMPT_NOT_SUBMITTED, 400, 'Lượt làm bài chưa được nộp');
     }
 
+    const pinnedRevision = attempt.quizRevisionId
+      ? await this.prisma.quizRevision.findFirst({
+          where: { id: attempt.quizRevisionId, quizId: attempt.quizId },
+          include: { questions: { include: { answers: { orderBy: { displayOrder: 'asc' } } }, orderBy: { displayOrder: 'asc' } } },
+        })
+      : null;
+    if (attempt.quizRevisionId && !pinnedRevision) {
+      throw new AppError(ErrorCodes.ATTEMPT_NOT_FOUND, 404, 'Revision không tồn tại');
+    }
     const userAnswersByQuestion = new Map<string, string[]>();
-    for (const ans of attempt.answers) {
+    for (const ans of (pinnedRevision
+      ? attempt.revisionAnswers.map((a) => ({ questionId: a.revisionQuestionId, answerId: a.revisionAnswerId }))
+      : attempt.answers)) {
       const list = userAnswersByQuestion.get(ans.questionId) ?? [];
       list.push(ans.answerId);
       userAnswersByQuestion.set(ans.questionId, list);
     }
 
-    const reviewQuestions = attempt.quiz.questions.map((q) => {
+    const reviewQuestions = (pinnedRevision?.questions ?? attempt.quiz.questions).map((q) => {
       const selectedAnswerIds = userAnswersByQuestion.get(q.id) ?? [];
       const correctAnswers = q.answers.filter((a) => a.isCorrect).map((a) => a.id);
       let isUserCorrect = false;
@@ -770,9 +938,9 @@ export class QuizzesService {
       },
       quiz: {
         id: attempt.quiz.id,
-        title: attempt.quiz.title,
-        passScore: attempt.quiz.passScore,
-        timeLimit: attempt.quiz.timeLimit,
+        title: pinnedRevision?.title ?? attempt.quiz.title,
+        passScore: pinnedRevision?.passScore ?? attempt.quiz.passScore,
+        timeLimit: pinnedRevision ? pinnedRevision.timeLimit : attempt.quiz.timeLimit,
         lesson: attempt.quiz.lesson,
       },
       questions: reviewQuestions,

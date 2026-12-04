@@ -22,6 +22,7 @@ const PROTECTED_PREFIXES = [
   '/profile',
   '/admin',
   '/search',
+  '/videos',
 ];
 
 export function middleware(request: NextRequest) {

@@ -1,3 +1,4 @@
+import { scopeFilters } from '../common/admin-scope';
 import { Injectable, Optional, Inject, forwardRef } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { LessonIndexingService } from '../ai/lesson-indexing.service';
@@ -158,10 +159,24 @@ export class LessonsService {
     slug: string,
     user?: { id?: string; gradeId?: string | null; role?: string },
   ) {
-    const lesson = await this.prisma.lesson.findFirst({
-      where: { slug, status: PublishStatus.PUBLISHED },
-      include: LESSON_INCLUDE,
-    });
+    let lesson;
+
+    try {
+      console.log('[LESSON DEBUG] Finding lesson:', slug);
+
+      lesson = await this.prisma.lesson.findFirst({
+        where: {
+          slug,
+          status: PublishStatus.PUBLISHED,
+        },
+        include: LESSON_INCLUDE,
+      });
+
+      console.log('[LESSON DEBUG] Lesson found:', lesson?.id);
+    } catch (error) {
+      console.error('[LESSON DEBUG] Prisma query failed:', error);
+      throw error;
+    }
     if (!lesson) {
       throw new AppError(
         ErrorCodes.LESSON_NOT_FOUND,
@@ -258,10 +273,11 @@ export class LessonsService {
    * Supports pagination + search + status/grade/topic/difficulty filters.
    * Does NOT return content or contentJson.
    */
-  async adminFindAll(query: LessonListQueryDto) {
+  async adminFindAll(query: LessonListQueryDto, scope?: string) {
     const { skip, take, page, pageSize } = getPaginationArgs(query);
 
     const where = {
+      AND: [scopeFilters(scope).lesson],
       ...(query.status ? { status: query.status } : {}),
       ...(query.isFeatured !== undefined ? { isFeatured: query.isFeatured } : {}),
       ...(query.search

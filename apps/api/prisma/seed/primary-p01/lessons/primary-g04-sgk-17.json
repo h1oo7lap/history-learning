@@ -1,0 +1,32 @@
+{
+  "title": "Văn hóa Bắc Trung Bộ và Nam Trung Bộ",
+  "slug": "primary-g04-sgk-17",
+  "summary": "Miền Trung có nhiều di sản văn hóa của các cộng đồng dân cư.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 9,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-17-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nMiền Trung có nhiều di sản văn hóa của các cộng đồng dân cư."
+    },
+    {
+      "id": "primary-g04-sgk-17-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nNhã nhạc cung đình Huế và các đền tháp Chăm là những ví dụ tiêu biểu."
+    },
+    {
+      "id": "primary-g04-sgk-17-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nLễ hội, nghề thủ công và nghệ thuật dân gian cần được gìn giữ với sự tham gia của cộng đồng."
+    }
+  ]
+}

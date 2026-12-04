@@ -1,0 +1,1838 @@
+[
+  {
+    "grade": "GRADE_6",
+    "slug": "a212c-p07c-g06-tap-lam-nha-su-hoc",
+    "title": "Tập làm nhà sử học",
+    "description": "Đặt câu hỏi, nhận diện tư liệu và xếp sự kiện theo thời gian.",
+    "nodes": [
+      {
+        "lessonSlug": "a212c-g06-lich-su-va-cuoc-song",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Điều tra lịch sử trường em",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "decision",
+              "instructions": "Chọn cách tìm hiểu có căn cứ.",
+              "payload": {
+                "question": "Muốn biết sân trường thay đổi thế nào, em nên bắt đầu ra sao?",
+                "options": [
+                  {
+                    "id": "guess",
+                    "label": "Đoán từ màu sơn hiện tại"
+                  },
+                  {
+                    "id": "compare",
+                    "label": "Tìm ảnh cũ có niên đại rồi đối chiếu với sân trường hiện nay"
+                  },
+                  {
+                    "id": "copy",
+                    "label": "Dùng ảnh của một trường khác"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "compare",
+                "explanation": "Ảnh có niên đại và quan sát hiện tại cho phép so sánh hai thời điểm."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g06-tu-lieu-lich-su",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "IDENTIFICATION",
+            "title": "Nhận diện tư liệu hiện vật",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "identification",
+              "instructions": "Đọc tình huống và chọn đúng loại tư liệu.",
+              "payload": {
+                "question": "Một học sinh quan sát hình dáng và hoa văn trên chiếc trống đồng gốc. Em đang khai thác tư liệu gì?",
+                "options": [
+                  {
+                    "id": "oral",
+                    "label": "Truyền miệng"
+                  },
+                  {
+                    "id": "object",
+                    "label": "Hiện vật"
+                  },
+                  {
+                    "id": "text",
+                    "label": "Chữ viết"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "object",
+                "explanation": "Chiếc trống đồng gốc là hiện vật. Hình dáng và hoa văn có thể quan sát trực tiếp."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g06-thoi-gian-trong-lich-su",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "TIMELINE",
+            "title": "Xếp mốc qua Công nguyên",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "ordering",
+              "instructions": "Xếp các mốc từ sớm nhất đến muộn nhất.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "ce40",
+                    "label": "Năm 40"
+                  },
+                  {
+                    "id": "bce100",
+                    "label": "Năm 100 TCN"
+                  },
+                  {
+                    "id": "bce200",
+                    "label": "Năm 200 TCN"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOrder": [
+                  "bce200",
+                  "bce100",
+                  "ce40"
+                ],
+                "explanation": "Cả hai mốc TCN đều trước năm 40. Năm 200 TCN sớm hơn năm 100 TCN."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "GRADE_8",
+    "slug": "a212c-p07c-g08-cong-nghiep-va-bien-dong",
+    "title": "Công nghiệp và biến động thời cận đại",
+    "description": "Tìm hiểu sản xuất công nghiệp, Đông Nam Á thời thuộc địa và các biến động ở Việt Nam.",
+    "nodes": [
+      {
+        "lessonSlug": "a212c-g08-cach-mang-cong-nghiep",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "MATCHING",
+            "title": "Ghép máy móc với đặc điểm",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "matching",
+              "instructions": "Ghép từng khái niệm với mô tả phù hợp.",
+              "payload": {
+                "leftItems": [
+                  {
+                    "id": "steam",
+                    "label": "Máy hơi nước"
+                  },
+                  {
+                    "id": "textile",
+                    "label": "Máy dệt"
+                  },
+                  {
+                    "id": "factory",
+                    "label": "Nhà máy"
+                  }
+                ],
+                "rightItems": [
+                  {
+                    "id": "work",
+                    "label": "Nơi tập trung máy móc và công nhân"
+                  },
+                  {
+                    "id": "power",
+                    "label": "Dùng hơi nước để tạo động lực"
+                  },
+                  {
+                    "id": "cloth",
+                    "label": "Cơ giới hóa việc dệt vải"
+                  }
+                ]
+              },
+              "validation": {
+                "correctPairs": [
+                  {
+                    "leftId": "steam",
+                    "rightId": "power"
+                  },
+                  {
+                    "leftId": "textile",
+                    "rightId": "cloth"
+                  },
+                  {
+                    "leftId": "factory",
+                    "rightId": "work"
+                  }
+                ],
+                "explanation": "Ba cặp giúp phân biệt nguồn động lực, công cụ sản xuất và cách tổ chức lao động."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g08-dong-nam-a-duoi-ach-thuc-dan",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Phân loại biểu hiện thuộc địa và phản kháng",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "classification",
+              "instructions": "Xếp mỗi thẻ vào nhóm phù hợp.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "tax",
+                    "label": "Chính quyền thuộc địa thu thuế"
+                  },
+                  {
+                    "id": "resist",
+                    "label": "Cư dân đứng lên chống ách cai trị"
+                  },
+                  {
+                    "id": "ports",
+                    "label": "Mở cảng để phục vụ khai thác thuộc địa"
+                  }
+                ],
+                "groups": [
+                  {
+                    "id": "rule",
+                    "label": "Chính sách thuộc địa"
+                  },
+                  {
+                    "id": "response",
+                    "label": "Phản kháng của cư dân"
+                  }
+                ]
+              },
+              "validation": {
+                "correctAssignments": [
+                  {
+                    "itemId": "tax",
+                    "groupId": "rule"
+                  },
+                  {
+                    "itemId": "resist",
+                    "groupId": "response"
+                  },
+                  {
+                    "itemId": "ports",
+                    "groupId": "rule"
+                  }
+                ],
+                "explanation": "Thu thuế và khai thác cảng là chính sách. Việc cư dân đứng lên là phản kháng."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g08-xung-dot-nam-bac-trieu-trinh-nguyen",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "TIMELINE",
+            "title": "Xếp ba mốc biến động",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "ordering",
+              "instructions": "Xếp sự kiện theo thứ tự xảy ra.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "trinh-nguyen",
+                    "label": "Xung đột Trịnh – Nguyễn bùng nổ"
+                  },
+                  {
+                    "id": "mac",
+                    "label": "Mạc Đăng Dung lập triều Mạc"
+                  },
+                  {
+                    "id": "nam-trieu",
+                    "label": "Nguyễn Kim dựng lại triều Lê"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOrder": [
+                  "mac",
+                  "nam-trieu",
+                  "trinh-nguyen"
+                ],
+                "explanation": "Các mốc lần lượt là 1527, 1533 và 1627."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "GRADE_10",
+    "slug": "a212c-p07c-g10-tu-dau-tich-den-nhan-thuc",
+    "title": "Từ dấu tích đến nhận thức lịch sử",
+    "description": "Khám phá cách đặt câu hỏi, bảo tồn di sản và kiểm chứng kết luận lịch sử.",
+    "nodes": [
+      {
+        "lessonSlug": "a212c-g10-hien-thuc-va-nhan-thuc-lich-su",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "EXPLORATION",
+            "title": "Ba điểm đọc một hiện vật",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "exploration",
+              "instructions": "Mở đủ ba điểm trong phiếu quan sát.",
+              "payload": {
+                "points": [
+                  {
+                    "id": "observe",
+                    "label": "Quan sát",
+                    "description": "Ghi lại chất liệu, hình dáng và dấu vết nhìn thấy."
+                  },
+                  {
+                    "id": "record",
+                    "label": "Đối chiếu",
+                    "description": "Tra hồ sơ phát hiện để biết hiện vật đến từ đâu."
+                  },
+                  {
+                    "id": "conclude",
+                    "label": "Kết luận",
+                    "description": "Ghi điều có thể khẳng định và điều cần thêm chứng cứ."
+                  }
+                ]
+              },
+              "validation": {
+                "completionRule": "ALL_POINTS",
+                "explanation": "Quan sát và đối chiếu giúp phân biệt hiện thực với nhận thức của người nghiên cứu."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g10-su-hoc-va-bao-ton-di-san",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "MATCHING",
+            "title": "Ghép công việc bảo tồn với mục đích",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "matching",
+              "instructions": "Nối từng công việc với kết quả trực tiếp.",
+              "payload": {
+                "leftItems": [
+                  {
+                    "id": "photo",
+                    "label": "Chụp ảnh hiện trạng"
+                  },
+                  {
+                    "id": "label",
+                    "label": "Viết nhãn trưng bày"
+                  },
+                  {
+                    "id": "compare",
+                    "label": "Đối chiếu ảnh cũ"
+                  }
+                ],
+                "rightItems": [
+                  {
+                    "id": "changes",
+                    "label": "Nhận diện chi tiết từng thay đổi"
+                  },
+                  {
+                    "id": "now",
+                    "label": "Lưu bằng chứng về tình trạng hiện tại"
+                  },
+                  {
+                    "id": "visitor",
+                    "label": "Giúp khách hiểu hiện vật"
+                  }
+                ]
+              },
+              "validation": {
+                "correctPairs": [
+                  {
+                    "leftId": "photo",
+                    "rightId": "now"
+                  },
+                  {
+                    "leftId": "label",
+                    "rightId": "visitor"
+                  },
+                  {
+                    "leftId": "compare",
+                    "rightId": "changes"
+                  }
+                ],
+                "explanation": "Ghi hiện trạng, giải thích cho khách và đối chiếu biến đổi là ba công việc khác nhau."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g10-su-hoc-va-nghien-cuu-lien-nganh",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Kiểm chứng kết luận về ruộng đất",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "decision",
+              "instructions": "Chọn kết luận đúng với dữ liệu hiện có.",
+              "payload": {
+                "question": "Hai địa phương có cùng tỉ lệ ruộng công. Muốn biết nơi nào có diện tích ruộng công lớn hơn, em cần gì?",
+                "options": [
+                  {
+                    "id": "same",
+                    "label": "Kết luận ngay diện tích bằng nhau"
+                  },
+                  {
+                    "id": "names",
+                    "label": "So sánh độ dài tên địa phương"
+                  },
+                  {
+                    "id": "area",
+                    "label": "Tìm tổng diện tích ruộng đất của từng địa phương"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "area",
+                "explanation": "Tỉ lệ bằng nhau có thể tương ứng với diện tích khác nhau nếu tổng diện tích khác nhau."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "GRADE_4",
+    "slug": "a212c-p07d-g04-di-san-mien-trung",
+    "title": "Dấu ấn di sản miền Trung",
+    "description": "Nhận diện văn hóa miền Trung, đọc dấu tích Cố đô Huế và tìm hiểu phố cổ Hội An.",
+    "nodes": [
+      {
+        "lessonSlug": "primary-g04-sgk-17",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "MATCHING",
+            "title": "Nối di sản với đặc điểm",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "matching",
+              "instructions": "Ghép mỗi thẻ với mô tả trong bài.",
+              "payload": {
+                "leftItems": [
+                  {
+                    "id": "myson",
+                    "label": "Thánh địa Mỹ Sơn"
+                  },
+                  {
+                    "id": "kate",
+                    "label": "Lễ hội Ka-tê"
+                  },
+                  {
+                    "id": "ho",
+                    "label": "Thành nhà Hồ"
+                  }
+                ],
+                "rightItems": [
+                  {
+                    "id": "citadel",
+                    "label": "Tòa thành cổ"
+                  },
+                  {
+                    "id": "temples",
+                    "label": "Quần thể đền tháp Chăm"
+                  },
+                  {
+                    "id": "festival",
+                    "label": "Lễ hội của đồng bào Chăm"
+                  }
+                ]
+              },
+              "validation": {
+                "correctPairs": [
+                  {
+                    "leftId": "myson",
+                    "rightId": "temples"
+                  },
+                  {
+                    "leftId": "kate",
+                    "rightId": "festival"
+                  },
+                  {
+                    "leftId": "ho",
+                    "rightId": "citadel"
+                  }
+                ],
+                "explanation": "Mỹ Sơn và Thành nhà Hồ là công trình. Ka-tê là lễ hội."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "primary-g04-sgk-19",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "IDENTIFICATION",
+            "title": "Đọc dấu tích Cố đô Huế",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "identification",
+              "instructions": "Chọn công trình thuộc Cố đô Huế.",
+              "payload": {
+                "question": "Công trình nào được bài học nêu khi giới thiệu di sản Huế?",
+                "options": [
+                  {
+                    "id": "hoi-an",
+                    "label": "Chùa Cầu"
+                  },
+                  {
+                    "id": "hue",
+                    "label": "Chùa Thiên Mụ"
+                  },
+                  {
+                    "id": "hanoi",
+                    "label": "Đền Quán Thánh"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "hue",
+                "explanation": "Chùa Thiên Mụ là một công trình tiêu biểu của Cố đô Huế."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "primary-g04-sgk-20",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Thu thập tư liệu về Hội An",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "grid_navigation",
+              "instructions": "Trong phòng trưng bày minh họa, đi qua hai thẻ và đến cửa ra.",
+              "payload": {
+                "width": 4,
+                "height": 3,
+                "start": {
+                  "x": 0,
+                  "y": 0
+                },
+                "goal": {
+                  "x": 3,
+                  "y": 2
+                },
+                "obstacles": [
+                  {
+                    "x": 1,
+                    "y": 1
+                  },
+                  {
+                    "x": 2,
+                    "y": 1
+                  }
+                ],
+                "collectibles": [
+                  {
+                    "id": "cau",
+                    "label": "Thẻ Chùa Cầu",
+                    "x": 2,
+                    "y": 0
+                  },
+                  {
+                    "id": "hoi-quan",
+                    "label": "Thẻ hội quán",
+                    "x": 0,
+                    "y": 2
+                  }
+                ],
+                "maxMoves": 12
+              },
+              "validation": {
+                "completionRule": "GOAL_AND_ALL_COLLECTIBLES",
+                "explanation": "Chùa Cầu và hội quán đều là dấu tích giúp tìm hiểu quá trình giao lưu ở Hội An."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "GRADE_5",
+    "slug": "a212c-p07d-g05-doc-lap-thong-nhat-doi-moi",
+    "title": "Độc lập, thống nhất và Đổi mới",
+    "description": "Đọc tư liệu về năm 1945, chiến dịch mùa Xuân 1975 và thay đổi trong thời kì Đổi mới.",
+    "nodes": [
+      {
+        "lessonSlug": "primary-g05-sgk-14",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "MATCHING",
+            "title": "Hai mốc mùa thu năm 1945",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "matching",
+              "instructions": "Nối từng ngày với sự kiện.",
+              "payload": {
+                "leftItems": [
+                  {
+                    "id": "aug",
+                    "label": "19/8/1945"
+                  },
+                  {
+                    "id": "sep",
+                    "label": "2/9/1945"
+                  }
+                ],
+                "rightItems": [
+                  {
+                    "id": "independence",
+                    "label": "Đọc Tuyên ngôn Độc lập tại Ba Đình"
+                  },
+                  {
+                    "id": "power",
+                    "label": "Hà Nội giành chính quyền"
+                  }
+                ]
+              },
+              "validation": {
+                "correctPairs": [
+                  {
+                    "leftId": "aug",
+                    "rightId": "power"
+                  },
+                  {
+                    "leftId": "sep",
+                    "rightId": "independence"
+                  }
+                ],
+                "explanation": "Hai mốc diễn ra lần lượt vào tháng Tám và tháng Chín."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "primary-g05-sgk-16",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Chọn chú thích cho mốc 30/4",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "decision",
+              "instructions": "Đọc và chọn câu phù hợp với bài.",
+              "payload": {
+                "question": "Em sẽ chú thích thế nào cho mốc 30/4/1975?",
+                "options": [
+                  {
+                    "id": "wrong",
+                    "label": "Ngày bắt đầu thời kì Đổi mới"
+                  },
+                  {
+                    "id": "right",
+                    "label": "Chính quyền Sài Gòn tuyên bố đầu hàng"
+                  },
+                  {
+                    "id": "early",
+                    "label": "Ngày đọc Tuyên ngôn Độc lập"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "right",
+                "explanation": "Mốc 30/4/1975 gắn với thắng lợi của Chiến dịch Hồ Chí Minh."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "primary-g05-sgk-17",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Đặt mốc vào hai ngăn hồ sơ",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "placement",
+              "instructions": "Kéo mỗi tấm thẻ vào ngăn đúng.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "doi",
+                    "label": "Việt Nam bước vào thời kì Đổi mới"
+                  },
+                  {
+                    "id": "tem",
+                    "label": "Nhiều hàng hóa phân phối bằng tem phiếu thời bao cấp"
+                  }
+                ],
+                "slots": [
+                  {
+                    "id": "before",
+                    "label": "Trước Đổi mới",
+                    "x": 24,
+                    "y": 50
+                  },
+                  {
+                    "id": "start",
+                    "label": "Mốc 1986",
+                    "x": 76,
+                    "y": 50
+                  }
+                ]
+              },
+              "validation": {
+                "correctPlacements": [
+                  {
+                    "itemId": "doi",
+                    "slotId": "start"
+                  },
+                  {
+                    "itemId": "tem",
+                    "slotId": "before"
+                  }
+                ],
+                "explanation": "Năm 1986 là mốc mở đầu thời kì Đổi mới. Tem phiếu là ví dụ về phân phối thời bao cấp."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "GRADE_6",
+    "slug": "a212c-p07d-g06-ho-so-dau-tich-qua-khu",
+    "title": "Hồ sơ dấu tích quá khứ",
+    "description": "Phân loại nguồn, đọc các mốc và tìm hiểu những dấu tích về nguồn gốc loài người.",
+    "nodes": [
+      {
+        "lessonSlug": "a212c-g06-tu-lieu-lich-su",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Chia tư liệu theo loại",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "classification",
+              "instructions": "Đặt từng thẻ vào nhóm phù hợp.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "pot",
+                    "label": "Bình gốm gốc"
+                  },
+                  {
+                    "id": "inscription",
+                    "label": "Nội dung chữ khắc trên bia"
+                  },
+                  {
+                    "id": "story",
+                    "label": "Câu chuyện được kể qua nhiều thế hệ"
+                  }
+                ],
+                "groups": [
+                  {
+                    "id": "written",
+                    "label": "Chữ viết"
+                  },
+                  {
+                    "id": "material",
+                    "label": "Hiện vật"
+                  },
+                  {
+                    "id": "oral",
+                    "label": "Truyền miệng"
+                  }
+                ]
+              },
+              "validation": {
+                "correctAssignments": [
+                  {
+                    "itemId": "pot",
+                    "groupId": "material"
+                  },
+                  {
+                    "itemId": "inscription",
+                    "groupId": "written"
+                  },
+                  {
+                    "itemId": "story",
+                    "groupId": "oral"
+                  }
+                ],
+                "explanation": "Cùng một đồ vật có thể được khai thác theo nhiều cách. Thẻ bia ở đây hỏi về phần chữ khắc."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g06-thoi-gian-trong-lich-su",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "TIMELINE",
+            "title": "Đọc bốn mốc trước và sau Công nguyên",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "ordering",
+              "instructions": "Xếp các mốc từ sớm đến muộn.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "d",
+                    "label": "Năm 200"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Năm 50 TCN"
+                  },
+                  {
+                    "id": "a",
+                    "label": "Năm 150 TCN"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Năm 100"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOrder": [
+                  "a",
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "explanation": "Hai mốc TCN đứng trước, trong đó số lớn hơn là mốc sớm hơn."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g06-nguon-goc-loai-nguoi",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "EXPLORATION",
+            "title": "Ba manh mối về người xưa",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "exploration",
+              "instructions": "Mở cả ba thẻ để đọc loại thông tin mà mỗi nguồn cung cấp.",
+              "payload": {
+                "points": [
+                  {
+                    "id": "fossil",
+                    "label": "Hóa thạch",
+                    "description": "Có thể cung cấp dấu vết về cơ thể của sinh vật trong quá khứ."
+                  },
+                  {
+                    "id": "tool",
+                    "label": "Công cụ",
+                    "description": "Giúp đặt câu hỏi về hoạt động và cách sinh sống."
+                  },
+                  {
+                    "id": "map",
+                    "label": "Lược đồ",
+                    "description": "Cho thấy nơi phát hiện dấu tích để so sánh theo không gian."
+                  }
+                ]
+              },
+              "validation": {
+                "completionRule": "ALL_POINTS",
+                "explanation": "Các nguồn có thể bổ sung thông tin cho nhau."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "GRADE_7",
+    "slug": "a212c-p07d-g07-thanh-thi-va-giao-thuong",
+    "title": "Thành thị và giao thương qua hai khu vực",
+    "description": "So sánh thành thị Tây Âu, giao thương thời Đường và các tuyến đi biển thời cận đại.",
+    "nodes": [
+      {
+        "lessonSlug": "a212c-g07-lanh-dia-va-thanh-thi-tay-au",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Người thợ nên tìm khách ở đâu?",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "decision",
+              "instructions": "Chọn nơi phù hợp với mục tiêu bán hàng cho nhiều người.",
+              "payload": {
+                "question": "Một người thợ muốn bán đồ làm ra cho khách từ nhiều vùng. Nơi nào trong bài thuận lợi hơn?",
+                "options": [
+                  {
+                    "id": "farm",
+                    "label": "Nơi chủ yếu tự sản xuất để dùng"
+                  },
+                  {
+                    "id": "city",
+                    "label": "Thành thị có chợ và khách qua lại"
+                  },
+                  {
+                    "id": "empty",
+                    "label": "Một nơi không có người trao đổi"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "city",
+                "explanation": "Chợ và xưởng ở thành thị tạo điều kiện để hàng hóa lưu thông rộng hơn."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g07-trung-quoc-thoi-duong-minh-thanh",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "MATCHING",
+            "title": "Ghép thành thị và sản phẩm",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "matching",
+              "instructions": "Nối từng mục với mô tả phù hợp.",
+              "payload": {
+                "leftItems": [
+                  {
+                    "id": "chang",
+                    "label": "Trường An"
+                  },
+                  {
+                    "id": "silk-road",
+                    "label": "Con đường tơ lụa"
+                  },
+                  {
+                    "id": "porcelain",
+                    "label": "Đồ sứ"
+                  }
+                ],
+                "rightItems": [
+                  {
+                    "id": "craft",
+                    "label": "Sản phẩm thủ công tiêu biểu"
+                  },
+                  {
+                    "id": "city",
+                    "label": "Thành thị phát triển thời Đường"
+                  },
+                  {
+                    "id": "route",
+                    "label": "Các tuyến giao thương kết nối khu vực"
+                  }
+                ]
+              },
+              "validation": {
+                "correctPairs": [
+                  {
+                    "leftId": "chang",
+                    "rightId": "city"
+                  },
+                  {
+                    "leftId": "silk-road",
+                    "rightId": "route"
+                  },
+                  {
+                    "leftId": "porcelain",
+                    "rightId": "craft"
+                  }
+                ],
+                "explanation": "Một thành thị, một mạng lưới tuyến đường và một sản phẩm có vai trò khác nhau trong giao thương."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g07-phat-kien-dia-li",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Mỗi thẻ thuộc hành trình nào?",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "classification",
+              "instructions": "Xếp theo các chuyến đi bạn đã đọc.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "west",
+                    "label": "Vượt Đại Tây Dương theo hướng tây"
+                  },
+                  {
+                    "id": "america",
+                    "label": "Tới châu Mỹ năm 1492"
+                  },
+                  {
+                    "id": "india",
+                    "label": "Tới Ấn Độ năm 1498"
+                  }
+                ],
+                "groups": [
+                  {
+                    "id": "columbus",
+                    "label": "Đoàn Cô-lôm-bô"
+                  },
+                  {
+                    "id": "gama",
+                    "label": "Đoàn Va-xcô đơ Ga-ma"
+                  }
+                ]
+              },
+              "validation": {
+                "correctAssignments": [
+                  {
+                    "itemId": "west",
+                    "groupId": "columbus"
+                  },
+                  {
+                    "itemId": "america",
+                    "groupId": "columbus"
+                  },
+                  {
+                    "itemId": "india",
+                    "groupId": "gama"
+                  }
+                ],
+                "explanation": "Các đoàn đi theo những tuyến khác nhau và tới những khu vực khác nhau."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "GRADE_8",
+    "slug": "a212c-p07d-g08-doc-su-lieu-ve-bien-doi",
+    "title": "Đọc sử liệu về những biến đổi thời cận đại",
+    "description": "Đặt mốc theo thời gian và chọn nguồn chứng cứ cho các nhận định về Việt Nam và Đông Nam Á.",
+    "nodes": [
+      {
+        "lessonSlug": "a212c-g08-xung-dot-nam-bac-trieu-trinh-nguyen",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "MATCHING",
+            "title": "Nhân vật và mốc thay đổi",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "matching",
+              "instructions": "Nối mỗi nhân vật với sự kiện tương ứng.",
+              "payload": {
+                "leftItems": [
+                  {
+                    "id": "mac",
+                    "label": "Mạc Đăng Dung"
+                  },
+                  {
+                    "id": "kim",
+                    "label": "Nguyễn Kim"
+                  }
+                ],
+                "rightItems": [
+                  {
+                    "id": "le",
+                    "label": "Dựng lại triều Lê năm 1533"
+                  },
+                  {
+                    "id": "mac-dynasty",
+                    "label": "Lập triều Mạc năm 1527"
+                  }
+                ]
+              },
+              "validation": {
+                "correctPairs": [
+                  {
+                    "leftId": "mac",
+                    "rightId": "mac-dynasty"
+                  },
+                  {
+                    "leftId": "kim",
+                    "rightId": "le"
+                  }
+                ],
+                "explanation": "Hai mốc giúp xác định thứ tự các biến động chính trị."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g08-khai-pha-vung-dat-phia-nam",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Chọn nguồn cho nhận định về đội Bắc Hải",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "decision",
+              "instructions": "Tìm tư liệu có chi tiết trực tiếp.",
+              "payload": {
+                "question": "Muốn chứng minh chuyến đi của đội Bắc Hải được tổ chức, chi tiết nào có ích nhất?",
+                "options": [
+                  {
+                    "id": "color",
+                    "label": "Màu của ảnh minh họa"
+                  },
+                  {
+                    "id": "permit",
+                    "label": "Ghi chép về giấy sai đi"
+                  },
+                  {
+                    "id": "title",
+                    "label": "Tên chương của sách"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "permit",
+                "explanation": "Giấy sai đi là chi tiết về cách tổ chức và giao nhiệm vụ."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g08-dong-nam-a-duoi-ach-thuc-dan",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Đọc bằng chứng về thuộc địa",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "classification",
+              "instructions": "Phân loại các chi tiết theo chủ thể thực hiện.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "levy",
+                    "label": "Chính quyền cai trị đặt khoản thu"
+                  },
+                  {
+                    "id": "rally",
+                    "label": "Người dân tập hợp đấu tranh"
+                  },
+                  {
+                    "id": "trade",
+                    "label": "Chính quyền tổ chức khai thác và vận chuyển hàng"
+                  }
+                ],
+                "groups": [
+                  {
+                    "id": "admin",
+                    "label": "Hoạt động của chính quyền thuộc địa"
+                  },
+                  {
+                    "id": "local",
+                    "label": "Phản ứng của cư dân"
+                  }
+                ]
+              },
+              "validation": {
+                "correctAssignments": [
+                  {
+                    "itemId": "levy",
+                    "groupId": "admin"
+                  },
+                  {
+                    "itemId": "rally",
+                    "groupId": "local"
+                  },
+                  {
+                    "itemId": "trade",
+                    "groupId": "admin"
+                  }
+                ],
+                "explanation": "Xác định ai thực hiện giúp phân biệt chính sách với phản kháng."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "GRADE_9",
+    "slug": "a212c-p07d-g09-the-gioi-va-viet-nam-hoi-nhap",
+    "title": "Việt Nam và thế giới từ đối đầu đến hội nhập",
+    "description": "Đọc bối cảnh Chiến tranh lạnh, dấu mốc năm 1975 và những kênh hội nhập của Việt Nam.",
+    "nodes": [
+      {
+        "lessonSlug": "a212c-g09-chien-tranh-lanh-1947-1989",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Kinh tế hay quân sự?",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "classification",
+              "instructions": "Phân loại các thẻ theo lĩnh vực được giải thích trong bài.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "marshall",
+                    "label": "Kế hoạch Mác-san"
+                  },
+                  {
+                    "id": "nato",
+                    "label": "NATO"
+                  },
+                  {
+                    "id": "sev",
+                    "label": "Hội đồng Tương trợ kinh tế"
+                  }
+                ],
+                "groups": [
+                  {
+                    "id": "economic",
+                    "label": "Kinh tế"
+                  },
+                  {
+                    "id": "military",
+                    "label": "Quân sự"
+                  }
+                ]
+              },
+              "validation": {
+                "correctAssignments": [
+                  {
+                    "itemId": "marshall",
+                    "groupId": "economic"
+                  },
+                  {
+                    "itemId": "nato",
+                    "groupId": "military"
+                  },
+                  {
+                    "itemId": "sev",
+                    "groupId": "economic"
+                  }
+                ],
+                "explanation": "Các ví dụ cho thấy đối đầu thể hiện trên nhiều lĩnh vực."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g09-tong-tien-cong-xuan-1975",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "TIMELINE",
+            "title": "Ba chiến dịch trong mùa Xuân 1975",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "ordering",
+              "instructions": "Xếp theo thứ tự diễn ra.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "hcm",
+                    "label": "Chiến dịch Hồ Chí Minh"
+                  },
+                  {
+                    "id": "tay-nguyen",
+                    "label": "Chiến dịch Tây Nguyên"
+                  },
+                  {
+                    "id": "hue",
+                    "label": "Chiến dịch Huế – Đà Nẵng"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOrder": [
+                  "tay-nguyen",
+                  "hue",
+                  "hcm"
+                ],
+                "explanation": "Tây Nguyên mở đầu, tiếp theo là Huế – Đà Nẵng và cuối cùng là Chiến dịch Hồ Chí Minh."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g09-viet-nam-doi-moi-va-hoi-nhap",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "MATCHING",
+            "title": "Hai kênh hội nhập",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "matching",
+              "instructions": "Nối mốc với tổ chức Việt Nam gia nhập.",
+              "payload": {
+                "leftItems": [
+                  {
+                    "id": "early",
+                    "label": "1995"
+                  },
+                  {
+                    "id": "late",
+                    "label": "2007"
+                  }
+                ],
+                "rightItems": [
+                  {
+                    "id": "wto",
+                    "label": "WTO"
+                  },
+                  {
+                    "id": "asean",
+                    "label": "ASEAN"
+                  }
+                ]
+              },
+              "validation": {
+                "correctPairs": [
+                  {
+                    "leftId": "early",
+                    "rightId": "asean"
+                  },
+                  {
+                    "leftId": "late",
+                    "rightId": "wto"
+                  }
+                ],
+                "explanation": "ASEAN gắn với hợp tác khu vực. WTO gắn với thương mại ở phạm vi toàn cầu."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "GRADE_10",
+    "slug": "a212c-p07d-g10-phong-thuc-hanh-su-hoc",
+    "title": "Phòng thực hành sử học",
+    "description": "Thực hành kiểm chứng nhận định, ghi hồ sơ di sản và đọc số liệu lịch sử.",
+    "nodes": [
+      {
+        "lessonSlug": "a212c-g10-hien-thuc-va-nhan-thuc-lich-su",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Lập phiếu kiểm chứng một nhận định",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "sequence_action",
+              "instructions": "Thực hiện đúng thứ tự để tạo phiếu có căn cứ.",
+              "payload": {
+                "states": [
+                  {
+                    "id": "start",
+                    "label": "Có nhận định",
+                    "description": "Em có một nhận định về quá khứ cần kiểm tra."
+                  },
+                  {
+                    "id": "source",
+                    "label": "Đã tìm nguồn",
+                    "description": "Em có tư liệu để xem xét."
+                  },
+                  {
+                    "id": "compare",
+                    "label": "Đã đối chiếu",
+                    "description": "Em đã tìm chi tiết ủng hộ hoặc bác bỏ nhận định."
+                  },
+                  {
+                    "id": "done",
+                    "label": "Đã viết kết luận",
+                    "description": "Kết luận ghi căn cứ và giới hạn của nguồn."
+                  },
+                  {
+                    "id": "retry",
+                    "label": "Cần làm lại",
+                    "description": "Phiếu chưa đủ căn cứ."
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "finish",
+                    "label": "Viết kết luận kèm căn cứ"
+                  },
+                  {
+                    "id": "seek",
+                    "label": "Tìm tư liệu liên quan"
+                  },
+                  {
+                    "id": "compare",
+                    "label": "Đối chiếu chi tiết trong tư liệu"
+                  },
+                  {
+                    "id": "guess",
+                    "label": "Khẳng định theo cảm tính"
+                  }
+                ],
+                "transitions": [
+                  {
+                    "fromStateId": "start",
+                    "actionId": "seek",
+                    "toStateId": "source"
+                  },
+                  {
+                    "fromStateId": "start",
+                    "actionId": "guess",
+                    "toStateId": "retry"
+                  },
+                  {
+                    "fromStateId": "source",
+                    "actionId": "compare",
+                    "toStateId": "compare"
+                  },
+                  {
+                    "fromStateId": "compare",
+                    "actionId": "finish",
+                    "toStateId": "done"
+                  }
+                ],
+                "initialStateId": "start",
+                "maxActions": 4
+              },
+              "validation": {
+                "goalStateIds": [
+                  "done"
+                ],
+                "explanation": "Tìm nguồn, đối chiếu rồi mới kết luận."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g10-su-hoc-va-bao-ton-di-san",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Bổ sung nguồn cho hồ sơ di sản",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "decision",
+              "instructions": "Chọn việc cần làm trước khi khẳng định.",
+              "payload": {
+                "question": "Hai ảnh của một công trình trông khác nhau nhưng chưa biết ngày chụp. Bước nào hợp lí?",
+                "options": [
+                  {
+                    "id": "guess",
+                    "label": "Đoán ảnh sáng màu là ảnh mới"
+                  },
+                  {
+                    "id": "docs",
+                    "label": "Tra thông tin ngày chụp và bối cảnh của cả hai ảnh"
+                  },
+                  {
+                    "id": "drop",
+                    "label": "Bỏ một ảnh và kết luận từ ảnh còn lại"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "docs",
+                "explanation": "Ngày chụp và bối cảnh giúp đối chiếu hai ảnh có căn cứ."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g10-su-hoc-va-nghien-cuu-lien-nganh",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Đọc bảng số liệu có căn cứ",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "classification",
+              "instructions": "Phân biệt điều biết ngay với điều cần thêm dữ liệu.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "equal",
+                    "label": "Hai địa phương có cùng tỉ lệ ruộng công theo bảng"
+                  },
+                  {
+                    "id": "more",
+                    "label": "Diện tích ruộng công ở nơi A lớn hơn"
+                  },
+                  {
+                    "id": "total",
+                    "label": "Tổng diện tích ruộng đất của từng nơi"
+                  }
+                ],
+                "groups": [
+                  {
+                    "id": "known",
+                    "label": "Đọc được trực tiếp từ bảng tỉ lệ"
+                  },
+                  {
+                    "id": "need",
+                    "label": "Cần dữ liệu bổ sung"
+                  }
+                ]
+              },
+              "validation": {
+                "correctAssignments": [
+                  {
+                    "itemId": "equal",
+                    "groupId": "known"
+                  },
+                  {
+                    "itemId": "more",
+                    "groupId": "need"
+                  },
+                  {
+                    "itemId": "total",
+                    "groupId": "need"
+                  }
+                ],
+                "explanation": "Bảng tỉ lệ không tự cho biết diện tích tuyệt đối."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "GRADE_11",
+    "slug": "a212c-p07d-g11-cach-mang-va-cai-cach",
+    "title": "Cách mạng và cải cách qua ba trường hợp",
+    "description": "Đọc các mốc Hà Lan, Anh và Nhật Bản để phân biệt thay đổi chính trị và cải cách xã hội.",
+    "nodes": [
+      {
+        "lessonSlug": "a212c-g11-cach-mang-ha-lan",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "TIMELINE",
+            "title": "Ba bước ngoặt ở Nê-đéc-lan",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "ordering",
+              "instructions": "Xếp theo thứ tự thời gian.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "recognize",
+                    "label": "Tây Ban Nha công nhận độc lập"
+                  },
+                  {
+                    "id": "unite",
+                    "label": "Đại diện các tỉnh miền Bắc họp ở U-trếch"
+                  },
+                  {
+                    "id": "protest",
+                    "label": "Phong trào phản kháng bùng lên"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOrder": [
+                  "protest",
+                  "unite",
+                  "recognize"
+                ],
+                "explanation": "Ba mốc lần lượt là 1566, 1579 và 1648."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g11-cach-mang-tu-san-anh",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "IDENTIFICATION",
+            "title": "Nhận diện thể chế sau cách mạng ở Anh",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "identification",
+              "instructions": "Chọn thuật ngữ theo bài đã đọc.",
+              "payload": {
+                "question": "Thể chế được xác lập ở Anh sau biến động 1688–1689 được bài học gọi là gì?",
+                "options": [
+                  {
+                    "id": "republic",
+                    "label": "Cộng hòa"
+                  },
+                  {
+                    "id": "constitutional",
+                    "label": "Quân chủ lập hiến"
+                  },
+                  {
+                    "id": "absolute",
+                    "label": "Quân chủ chuyên chế"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "constitutional",
+                "explanation": "Đây là mốc gắn với việc xác lập chế độ quân chủ lập hiến ở Anh."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g11-duy-tan-minh-tri",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "MATCHING",
+            "title": "Ghép cải cách với lĩnh vực",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "matching",
+              "instructions": "Nối mỗi cải cách với lĩnh vực chính.",
+              "payload": {
+                "leftItems": [
+                  {
+                    "id": "money",
+                    "label": "Thống nhất tiền tệ"
+                  },
+                  {
+                    "id": "school",
+                    "label": "Thực hiện chế độ giáo dục bắt buộc"
+                  },
+                  {
+                    "id": "constitution",
+                    "label": "Ban hành Hiến pháp 1889"
+                  }
+                ],
+                "rightItems": [
+                  {
+                    "id": "politics",
+                    "label": "Chính trị"
+                  },
+                  {
+                    "id": "economy",
+                    "label": "Kinh tế"
+                  },
+                  {
+                    "id": "education",
+                    "label": "Giáo dục"
+                  }
+                ]
+              },
+              "validation": {
+                "correctPairs": [
+                  {
+                    "leftId": "money",
+                    "rightId": "economy"
+                  },
+                  {
+                    "leftId": "school",
+                    "rightId": "education"
+                  },
+                  {
+                    "leftId": "constitution",
+                    "rightId": "politics"
+                  }
+                ],
+                "explanation": "Phân loại chính sách giúp so sánh các mặt của công cuộc Duy tân Minh Trị."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "GRADE_12",
+    "slug": "a212c-p07d-g12-hop-tac-tai-thiet-va-khoa-hoc",
+    "title": "Hợp tác, tái thiết và khoa học sau 1945",
+    "description": "Tìm hiểu chức năng Liên hợp quốc, các mốc phục hồi của Nhật Bản và tiến bộ khoa học của Liên Xô.",
+    "nodes": [
+      {
+        "lessonSlug": "a212c-g12-lien-hop-quoc-va-viet-nam",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Chọn cơ quan khi nói về hòa bình",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "decision",
+              "instructions": "Chọn cơ quan có vai trò trọng yếu trong vấn đề này.",
+              "payload": {
+                "question": "Trong các cơ quan của Liên hợp quốc dưới đây, cơ quan nào có trách nhiệm chính trong duy trì hòa bình và an ninh quốc tế?",
+                "options": [
+                  {
+                    "id": "court",
+                    "label": "Tòa án Công lý Quốc tế"
+                  },
+                  {
+                    "id": "security",
+                    "label": "Hội đồng Bảo an"
+                  },
+                  {
+                    "id": "secretariat",
+                    "label": "Ban Thư ký"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "security",
+                "explanation": "Hội đồng Bảo an có trách nhiệm chính trong duy trì hòa bình và an ninh quốc tế."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g12-nhat-ban-phuc-hoi-va-tang-truong",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "MATCHING",
+            "title": "Phân biệt ký hòa ước và kết thúc chiếm đóng",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "matching",
+              "instructions": "Ghép hai mốc gần nhau với sự kiện tương ứng.",
+              "payload": {
+                "leftItems": [
+                  {
+                    "id": "1951",
+                    "label": "1951"
+                  },
+                  {
+                    "id": "1952",
+                    "label": "1952"
+                  }
+                ],
+                "rightItems": [
+                  {
+                    "id": "end",
+                    "label": "Kết thúc thời chiếm đóng"
+                  },
+                  {
+                    "id": "treaty",
+                    "label": "Ký Hòa ước Xan Phran-xi-xcô"
+                  }
+                ]
+              },
+              "validation": {
+                "correctPairs": [
+                  {
+                    "leftId": "1951",
+                    "rightId": "treaty"
+                  },
+                  {
+                    "leftId": "1952",
+                    "rightId": "end"
+                  }
+                ],
+                "explanation": "Ngày ký hòa ước và thời điểm kết thúc chiếm đóng là hai mốc khác nhau."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g12-lien-xo-khoi-phuc-va-khoa-hoc",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "MINIGAME",
+            "title": "Mốc chuyến bay quỹ đạo của Ga-ga-rin",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "timed_interaction",
+              "instructions": "Trong 45 giây, chọn năm Ga-ga-rin bay vòng quanh Trái Đất.",
+              "payload": {
+                "durationMs": 45000,
+                "targetCount": 1,
+                "minActionIntervalMs": 250,
+                "actions": [
+                  {
+                    "id": "before",
+                    "label": "1947"
+                  },
+                  {
+                    "id": "satellite",
+                    "label": "1957"
+                  },
+                  {
+                    "id": "orbit",
+                    "label": "1961"
+                  }
+                ]
+              },
+              "validation": {
+                "acceptedActionIds": [
+                  "orbit"
+                ],
+                "explanation": "Năm 1957 là mốc vệ tinh nhân tạo đầu tiên. Năm 1961 gắn với chuyến bay của Ga-ga-rin."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

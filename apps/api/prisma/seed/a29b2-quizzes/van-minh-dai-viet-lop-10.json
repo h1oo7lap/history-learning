@@ -1,0 +1,81 @@
+{
+  "status": "PUBLISHED",
+  "title": "Ôn tập: Văn minh Đại Việt",
+  "description": "Ôn tập nội dung bài học",
+  "timeLimit": 600,
+  "passScore": 67,
+  "questions": [
+    {
+      "content": "Thăng Long trở thành kinh đô năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 1010.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "1010",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "938",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "1789",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Quốc Tử Giám được lập năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: 1076.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "1070",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "1428",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "1076",
+          "isCorrect": true,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "content": "Tiếp biến văn hóa nghĩa là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Tiếp nhận và biến đổi yếu tố văn hóa.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Xóa bỏ mọi truyền thống",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tiếp nhận và biến đổi yếu tố văn hóa",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Không giao lưu",
+          "isCorrect": false,
+          "displayOrder": 3
+        }
+      ]
+    }
+  ]
+}

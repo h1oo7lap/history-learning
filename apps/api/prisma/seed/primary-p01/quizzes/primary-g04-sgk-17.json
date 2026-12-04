@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Văn hóa Bắc Trung Bộ và Nam Trung Bộ",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Di sản nào gắn với cung đình Huế?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Nhã nhạc. Miền Trung có nhiều di sản văn hóa của các cộng đồng dân cư. Nhã nhạc cung đình Huế và các đền tháp Chăm là những ví dụ tiêu biểu. Lễ hội, nghề thủ công và nghệ thuật dân gian cần được gìn giữ với sự tham gia của cộng đồng.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Nhã nhạc",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vạn Lý Trường Thành",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Kim tự tháp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đấu trường La Mã",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn hóa Bắc Trung Bộ và Nam Trung Bộ”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Miền Trung có nhiều di sản văn hóa của các cộng đồng dân cư.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Miền Trung có nhiều di sản văn hóa của các cộng đồng dân cư.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Địa đạo Củ Chi là hệ thống đường hầm dưới lòng đất gắn với lịch sử kháng chiến.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Miền Trung có nhiều địa danh gắn với truyền thống đấu tranh bảo vệ đất nước.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhà Trần được thành lập năm 1226 và tổ chức ba cuộc kháng chiến chống quân Mông – Nguyên.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn hóa Bắc Trung Bộ và Nam Trung Bộ”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhã nhạc cung đình Huế và các đền tháp Chăm là những ví dụ tiêu biểu.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nhã nhạc cung đình Huế và các đền tháp Chăm là những ví dụ tiêu biểu.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đường hầm từng phục vụ việc trú ẩn, sinh hoạt và liên lạc.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trần Quốc Tuấn là vị chỉ huy tiêu biểu trong các cuộc kháng chiến.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phan Bội Châu quê ở Nghệ An, là một nhà yêu nước đầu thế kỉ XX.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Văn hóa Bắc Trung Bộ và Nam Trung Bộ”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lễ hội, nghề thủ công và nghệ thuật dân gian cần được gìn giữ với sự tham gia của cộng đồng.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Di tích giúp người học hiểu sự bền bỉ và sáng tạo của cư dân trong chiến tranh.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lễ hội, nghề thủ công và nghệ thuật dân gian cần được gìn giữ với sự tham gia của cộng đồng.",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tìm hiểu di tích và câu chuyện về người đi trước giúp học sinh hiểu giá trị của độc lập.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chiến thắng Bạch Đằng năm 1288 góp phần bảo vệ nền độc lập của Đại Việt.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

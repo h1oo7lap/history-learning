@@ -1,0 +1,32 @@
+{
+  "title": "Lịch sử và văn hóa địa phương",
+  "slug": "primary-g04-sgk-03",
+  "summary": "Lịch sử địa phương là những câu chuyện về con người, sự kiện và di tích nơi em sinh sống.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 2,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-03-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nLịch sử địa phương là những câu chuyện về con người, sự kiện và di tích nơi em sinh sống."
+    },
+    {
+      "id": "primary-g04-sgk-03-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nCó thể tìm hiểu qua bảo tàng, bia đá, ảnh cũ và lời kể của người dân."
+    },
+    {
+      "id": "primary-g04-sgk-03-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nCần đối chiếu lời kể với tư liệu và giữ gìn di tích."
+    }
+  ]
+}

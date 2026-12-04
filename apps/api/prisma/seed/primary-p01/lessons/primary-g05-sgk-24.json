@@ -1,0 +1,32 @@
+{
+  "title": "Văn minh Ai Cập",
+  "slug": "primary-g05-sgk-24",
+  "summary": "Văn minh Ai Cập cổ đại phát triển bên sông Nin.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 29,
+  "status": "DRAFT",
+  "grade": "GRADE_5",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g05-sgk-24-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nVăn minh Ai Cập cổ đại phát triển bên sông Nin."
+    },
+    {
+      "id": "primary-g05-sgk-24-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nCư dân Ai Cập xây dựng kim tự tháp và sử dụng chữ tượng hình."
+    },
+    {
+      "id": "primary-g05-sgk-24-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nCác di tích và hiện vật giúp tìm hiểu kiến thức toán học, kiến trúc và tín ngưỡng cổ đại."
+    }
+  ]
+}

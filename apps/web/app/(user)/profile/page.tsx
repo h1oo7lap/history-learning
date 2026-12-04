@@ -1,15 +1,18 @@
 'use client';
 
+import { BannerParticles } from "../../../components/ui/BannerParticles";
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
-import { Camera, GraduationCap, Loader2, User } from 'lucide-react';
+import Link from 'next/link';
+import { GraduationCap, Loader2, User, Award, Compass, BookOpen, Layers, LockKeyhole, Star } from 'lucide-react';
 import { UpdateProfileSchema } from '@history-learning/shared';
 import type { UpdateProfileDto } from '@history-learning/shared';
 import { useMe, useUpdateProfile, useEducationLevels } from '@/features/auth/hooks';
+import './profile-heritage.css';
 import { LevelProgress } from '@/components/gamification/LevelProgress';
 
 export default function ProfilePage() {
-  const { data: user, isLoading } = useMe();
+  const { data: user, isLoading, isError, refetch } = useMe();
   const { data: levels } = useEducationLevels();
   const updateProfile = useUpdateProfile();
   const isAdmin = user?.role === 'ADMIN';
@@ -45,6 +48,8 @@ export default function ProfilePage() {
     );
   }
 
+  if (isError || !user) return <div className="container-page py-8"><p role="alert">Không tải được hồ sơ.</p><button className="btn btn-primary mt-4" onClick={() => void refetch()}>Thử lại</button></div>;
+
   const initials = user?.firstName
     ? `${user.lastName ? user.lastName[0] : ''}${user.firstName[0]}`.toUpperCase()
     : user?.fullName
@@ -61,15 +66,20 @@ export default function ProfilePage() {
       : 'Chưa chọn lớp';
 
   return (
-    <div className="container-page" style={{ padding: 'clamp(1.5rem,4vw,2.5rem) clamp(1rem,4vw,2rem)' }}>
-      <div style={{ maxWidth: 600 }}>
+    <div className="ui14-page container-page" style={{ padding: 'clamp(1.5rem,4vw,2.5rem) clamp(1rem,4vw,2rem)' }}>
+      <div style={{ maxWidth: 1200, minWidth: 0, overflowWrap: 'anywhere' }}>
+        <div className="ui14-hero ui14-profile heritage-profile-hero mb-6 rounded-3xl p-6 sm:p-9">
+        <BannerParticles />
+        <p className="mb-2 text-xs font-bold uppercase tracking-widest text-[#e6c383]">Sổ công trạng · Dấu ấn của bạn</p>
         <h1 style={{ fontSize: 'clamp(1.5rem,4vw,2rem)', fontWeight: 800, marginBottom: '2rem' }}>
-          Hồ sơ cá nhân
+          Hồ sơ nhà khám phá
         </h1>
 
+        <Link href="/dashboard" className="font-semibold text-[#e6c383] underline">Về bảng điều khiển</Link>
+        </div>
         {/* Avatar */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem', marginBottom: '2rem' }}>
-          <div style={{ position: 'relative' }}>
+        <div className="heritage-profile-identity" style={{ display: 'flex', alignItems: 'center', gap: '1.25rem', marginBottom: '2rem' }}>
+          <div style={{ position: 'relative', flexShrink: 0, border: '3px solid #c6a15b', borderRadius: '50%', padding: 4 }}>
             {user?.avatar ? (
               // eslint-disable-next-line @next/next/no-img-element
               <img
@@ -87,17 +97,8 @@ export default function ProfilePage() {
                 {initials}
               </div>
             )}
-            <div style={{
-              position: 'absolute', bottom: 0, right: 0,
-              width: 24, height: 24, borderRadius: '50%',
-              background: 'var(--surface)', border: '2px solid var(--border)',
-              display: 'flex', alignItems: 'center', justifyContent: 'center',
-              cursor: 'pointer',
-            }}>
-              <Camera size={12} color="var(--muted)" />
-            </div>
           </div>
-          <div>
+          <div style={{ minWidth: 0, overflowWrap: 'anywhere' }}>
             <div style={{ fontWeight: 700, fontSize: '1.125rem' }}>{user?.fullName}</div>
             <div style={{ color: 'var(--muted)', fontSize: '0.9rem' }}>{user?.email}</div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginTop: '0.35rem', flexWrap: 'wrap' }}>
@@ -131,6 +132,15 @@ export default function ProfilePage() {
           </div>
         )}
 
+        <section className="heritage-profile-links" aria-label="Dấu ấn học tập">
+          <h2><Award size={22} aria-hidden="true" /> Dấu ấn học tập</h2>
+          <div className="heritage-profile-grid">
+            <Link href="/campaigns"><Compass aria-hidden="true" /><strong>Hành trình</strong><span>Khám phá các chặng sử</span></Link>
+            <Link href="/lessons"><BookOpen aria-hidden="true" /><strong>Thư viện</strong><span>Tiếp tục học tập</span></Link>
+            <Link href="/collection"><Layers aria-hidden="true" /><strong>Bộ sưu tập</strong><span>Xem kho tàng của bạn</span></Link>
+          </div>
+        </section>
+        <h2 className="mb-4 mt-8 text-xl font-bold">Thông tin tài khoản</h2>
         {/* Form */}
         <form
           onSubmit={handleSubmit(dto => updateProfile.mutate(dto))}
@@ -138,7 +148,7 @@ export default function ProfilePage() {
           style={{ padding: '1.75rem', display: 'flex', flexDirection: 'column', gap: '1.25rem' }}
         >
           {isAdmin ? (
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '0.75rem' }}>
               <div>
                 <label className="label" htmlFor="profile-lastname">Họ & tên đệm</label>
                 <input
@@ -176,11 +186,12 @@ export default function ProfilePage() {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',
+                  flexWrap: 'wrap', gap: '0.5rem', overflowWrap: 'anywhere',
                   color: 'var(--foreground)',
                   fontSize: '0.9375rem',
                 }}
               >
-                <span>{user?.fullName || '—'}</span>
+                <span style={{ minWidth: 0, overflowWrap: 'anywhere' }}>{user?.fullName || '—'}</span>
                 <span
                   style={{
                     fontSize: '0.75rem',
@@ -190,7 +201,7 @@ export default function ProfilePage() {
                     gap: '0.25rem',
                   }}
                 >
-                  🔒 Cố định
+                  <LockKeyhole size={12} aria-hidden="true" /> Cố định
                 </span>
               </div>
               <p style={{ fontSize: '0.8rem', color: 'var(--muted)', marginTop: '0.35rem' }}>
@@ -211,6 +222,7 @@ export default function ProfilePage() {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',
+                  flexWrap: 'wrap', gap: '0.5rem', overflowWrap: 'anywhere',
                   marginBottom: '0.625rem',
                   color: user?.gradeId ? 'var(--foreground)' : 'var(--muted)',
                   fontSize: '0.9375rem',
@@ -260,11 +272,12 @@ export default function ProfilePage() {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',
+                  flexWrap: 'wrap', gap: '0.5rem', overflowWrap: 'anywhere',
                   color: user?.gradeId ? 'var(--foreground)' : 'var(--muted)',
                   fontSize: '0.9375rem',
                 }}
               >
-                <span>{gradeLabel}</span>
+                <span style={{ minWidth: 0, overflowWrap: 'anywhere' }}>{gradeLabel}</span>
                 {user?.gradeId ? (
                   <span
                     style={{
@@ -275,7 +288,7 @@ export default function ProfilePage() {
                       gap: '0.25rem',
                     }}
                   >
-                    🔒 Cố định
+                    <LockKeyhole size={12} aria-hidden="true" /> Cố định
                   </span>
                 ) : (
                   <span style={{ fontSize: '0.75rem', color: 'var(--muted)' }}>Chưa cập nhật</span>
@@ -289,7 +302,7 @@ export default function ProfilePage() {
 
           {/* Stats */}
           <div style={{
-            display: 'grid', gridTemplateColumns: '1fr 1fr',
+            display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
             gap: '0.75rem', padding: '1rem', borderRadius: 10,
             background: 'var(--surface-2)',
           }}>
@@ -298,7 +311,7 @@ export default function ProfilePage() {
                 Tổng EXP
               </div>
               <div style={{ fontWeight: 700, fontSize: '1.25rem', color: 'var(--brand-600)' }}>
-                ⭐ {user?.totalExp?.toLocaleString()}
+                <Star size={18} className="inline-block mr-1 text-[#a66d17]" aria-hidden="true" /> {user.totalExp?.toLocaleString('vi-VN') ?? '—'}
               </div>
             </div>
             <div>
@@ -311,7 +324,7 @@ export default function ProfilePage() {
             </div>
           </div>
 
-          <button
+          {isAdmin && <button
             id="profile-save-btn"
             type="submit"
             className="btn btn-primary"
@@ -323,7 +336,7 @@ export default function ProfilePage() {
             ) : (
               'Lưu thay đổi'
             )}
-          </button>
+          </button>}
         </form>
       </div>
       <style>{`@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }`}</style>

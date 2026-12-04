@@ -1,0 +1,32 @@
+{
+  "title": "Văn hóa Trung du và miền núi phía Bắc",
+  "slug": "primary-g04-sgk-06",
+  "summary": "Trung du và miền núi phía Bắc có nhiều cộng đồng dân tộc với phong tục đa dạng.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 3,
+  "status": "DRAFT",
+  "grade": "GRADE_4",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g04-sgk-06-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nTrung du và miền núi phía Bắc có nhiều cộng đồng dân tộc với phong tục đa dạng."
+    },
+    {
+      "id": "primary-g04-sgk-06-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nNhà sàn, trang phục truyền thống và chợ phiên thể hiện nét văn hóa của nhiều cộng đồng."
+    },
+    {
+      "id": "primary-g04-sgk-06-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nTôn trọng sự khác biệt và tìm hiểu ý nghĩa của phong tục là cách giữ gìn văn hóa."
+    }
+  ]
+}

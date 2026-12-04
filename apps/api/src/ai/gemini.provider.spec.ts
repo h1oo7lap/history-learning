@@ -99,4 +99,18 @@ describe('GeminiProvider (Unit)', () => {
       status: HttpStatus.SERVICE_UNAVAILABLE,
     });
   });
+  it('requests Google Search and returns supported source metadata', async () => {
+    mockGenerateContent.mockResolvedValue({ text: 'Lịch sử', candidates: [{ groundingMetadata: {
+      webSearchQueries: ['lịch sử'], groundingChunks: [{ web: { title: 'Nguồn', uri: 'https://example.org/history' } }],
+      groundingSupports: [{ groundingChunkIndices: [0] }],
+    } }] });
+    const result = await provider.searchHistory('Lịch sử Việt Nam');
+    expect(result.answer).toBe('Lịch sử');
+    expect(result.sources).toHaveLength(1);
+    expect(mockGenerateContent).toHaveBeenCalledWith(expect.objectContaining({ config: expect.objectContaining({ tools: [{ googleSearch: {} }] }) }));
+  });
+  it('does not return an ungrounded search answer', async () => {
+    mockGenerateContent.mockResolvedValue({ text: 'Unverified' });
+    expect((await provider.searchHistory('Lịch sử')).answer).toBe('');
+  });
 });

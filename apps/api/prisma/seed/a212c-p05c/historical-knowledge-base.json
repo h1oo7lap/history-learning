@@ -1,0 +1,185 @@
+[
+  {
+    "lessonSlug": "a212c-g06-lich-su-va-cuoc-song",
+    "gradeCode": "GRADE_6",
+    "title": "Lịch sử và cuộc sống",
+    "status": "DRAFT",
+    "source": {
+      "verification": "VERIFIED_SOURCE"
+    },
+    "facts": [
+      {
+        "id": "a212c-g06-lich-su-va-cuoc-song-fact-1",
+        "text": "Bài học giúp em phân biệt quá khứ với việc nghiên cứu quá khứ, nhận ra sự thay đổi theo thời gian và giải thích vì sao lịch sử có ích trong đời sống.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "9–10",
+          "note": "Tóm tắt"
+        }
+      },
+      {
+        "id": "a212c-g06-lich-su-va-cuoc-song-fact-2",
+        "text": "## Lịch sử là gì?\n\nKhi nhìn một chiếc máy tính xách tay, em đang nhìn thấy sản phẩm của nhiều thay đổi qua thời gian. Điều tương tự cũng xảy ra với cách con người đi lại, học tập và làm việc. Theo nghĩa thứ nhất, lịch sử là những gì đã diễn ra trong quá khứ. Theo nghĩa thứ hai, lịch sử là ngành khoa học nghiên cứu và phục dựng quá khứ. Chẳng hạn, chiếc máy từng được sử dụng trong một thời kì là một phần của quá khứ. Việc tìm hiểu nó ra đời lúc nào và được dùng ra sao là công việc nghiên cứu lịch sử.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "9",
+          "note": "Lịch sử là gì?"
+        }
+      },
+      {
+        "id": "a212c-g06-lich-su-va-cuoc-song-fact-3",
+        "text": "## Đọc sự thay đổi qua ví dụ máy tính\n\nHình 1 của SGK đặt cạnh nhau máy ENIAC năm 1946, một máy thuộc thế hệ thứ ba và máy tính xách tay ngày nay. Hãy đọc chú thích để xác định thứ tự, rồi quan sát hình dáng và kích thước của từng máy. Hình ảnh giúp em thấy thiết bị đã thay đổi. Muốn giải thích vì sao có sự thay đổi ấy, em cần tìm thêm thông tin về cách chế tạo và nhu cầu sử dụng ở từng thời kì. Một nhận xét tốt nêu rõ chi tiết quan sát được và giới hạn của điều em biết.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "9",
+          "note": "Đọc sự thay đổi qua ví dụ máy tính"
+        }
+      },
+      {
+        "id": "a212c-g06-lich-su-va-cuoc-song-fact-4",
+        "text": "## Từ lịch sử gia đình đến lịch sử xã hội\n\nMột ảnh chụp lớp học thời ông bà có thể gợi câu hỏi về quần áo, đồ dùng và cách học ngày trước. Từ những câu hỏi gần gũi như vậy, em có thể tìm hiểu lịch sử của gia đình, địa phương và mở rộng ra lịch sử dân tộc. SGK cũng nhấn mạnh việc rút kinh nghiệm từ thành công và thất bại trong quá khứ. Khi đọc một câu chuyện lịch sử, hãy tự hỏi người trong cuộc đã gặp hoàn cảnh nào, họ lựa chọn ra sao và kết quả ấy gợi cho em bài học gì.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "10",
+          "note": "Từ lịch sử gia đình đến lịch sử xã hội"
+        }
+      },
+      {
+        "id": "a212c-g06-lich-su-va-cuoc-song-fact-5",
+        "text": "## Vận dụng với một đồ vật quen thuộc\n\nChọn một đồ vật có phiên bản cũ và mới, chẳng hạn chiếc xe đạp hoặc chiếc điện thoại. Tìm hai hình ảnh có chú thích thời gian rõ ràng. Sắp xếp chúng theo thứ tự và viết ba câu: một câu mô tả, một câu so sánh và một câu nêu điều cần tìm hiểu thêm. Nếu ảnh không ghi năm, hãy ghi rõ em chưa biết niên đại. Bài tập này luyện cách quan sát sự thay đổi và đặt câu hỏi từ bằng chứng.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "9–10",
+          "note": "Vận dụng với một đồ vật quen thuộc"
+        }
+      }
+    ]
+  },
+  {
+    "lessonSlug": "a212c-g06-tu-lieu-lich-su",
+    "gradeCode": "GRADE_6",
+    "title": "Từ tư liệu đến câu chuyện lịch sử",
+    "status": "DRAFT",
+    "source": {
+      "verification": "VERIFIED_SOURCE"
+    },
+    "facts": [
+      {
+        "id": "a212c-g06-tu-lieu-lich-su-fact-1",
+        "text": "Nhà sử học dùng dấu tích và lời ghi chép còn lại để tìm hiểu quá khứ. Bài này hướng dẫn nhận biết tư liệu hiện vật, chữ viết, truyền miệng và cách xác định một nguồn có phải tư liệu gốc đối với câu hỏi đang xét hay không.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "11–13",
+          "note": "Tóm tắt"
+        }
+      },
+      {
+        "id": "a212c-g06-tu-lieu-lich-su-fact-2",
+        "text": "## Hiện vật kể được điều gì?\n\nHiện vật là đồ vật, di tích hoặc dấu vết của người xưa còn lưu lại. SGK lấy trống đồng Ngọc Lũ và ngói trang trí tìm thấy ở Hoàng thành Thăng Long làm ví dụ. Khi quan sát hoa văn trên trống, trước tiên hãy ghi lại hình em thấy. Sau đó mới đặt câu hỏi về sinh hoạt hoặc tín ngưỡng của cư dân xưa. Hai bước này giúp em tách điều nhìn thấy trên hiện vật khỏi điều em suy ra. Nơi tìm thấy, chất liệu và chú thích trưng bày cũng là thông tin cần đọc.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "11",
+          "note": "Hiện vật kể được điều gì?"
+        }
+      },
+      {
+        "id": "a212c-g06-tu-lieu-lich-su-fact-3",
+        "text": "## Đọc tư liệu chữ viết\n\nSách in, bản chép tay và chữ khắc trên bia đều có thể cung cấp bằng chứng bằng chữ viết. Bia tiến sĩ ở Văn Miếu vừa là hiện vật bằng đá vừa chứa chữ ghi thông tin về người đỗ đạt. Vì vậy, cách phân loại tùy thuộc vào phần em đang khai thác. Khi đọc một văn bản, hãy hỏi ai viết, viết khi nào và nhằm mục đích gì. Những câu hỏi ấy giúp em xem xét cách nhìn của người viết và mức độ phù hợp của tư liệu với vấn đề đang tìm hiểu.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "12",
+          "note": "Đọc tư liệu chữ viết"
+        }
+      },
+      {
+        "id": "a212c-g06-tu-lieu-lich-su-fact-4",
+        "text": "## Truyền miệng và tư liệu gốc\n\nTruyền thuyết và truyện dân gian có thể lưu giữ cách cộng đồng nhớ về quá khứ. Chi tiết trong câu chuyện truyền miệng thường khó dùng để xác định chính xác năm hoặc địa điểm xảy ra sự kiện. Tư liệu gốc cung cấp thông tin trực tiếp về sự kiện hoặc thời kì đang xét. Chẳng hạn, một văn bia được khắc để ghi danh những người đỗ đạt cung cấp thông tin trực tiếp về nội dung được ghi trên bia. Muốn hiểu đầy đủ hơn, em có thể đối chiếu với tư liệu cùng thời và ghi rõ kết luận dựa trên nguồn nào.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "13",
+          "note": "Truyền miệng và tư liệu gốc"
+        }
+      },
+      {
+        "id": "a212c-g06-tu-lieu-lich-su-fact-5",
+        "text": "## Vận dụng với hai nguồn\n\nGiả sử em nghiên cứu một ngôi đình. Trong một bảng, hãy ghi một điều có thể quan sát từ cấu kiện còn lại và một điều có thể đọc từ văn bản ghi ở đình. Sau đó khoanh phần mà cả hai nguồn đều giúp giải thích. Nếu người lớn kể một câu chuyện khác, hãy ghi ai kể và phần nào em cần kiểm tra thêm. Hoạt động này cho thấy mỗi loại tư liệu trả lời tốt một số câu hỏi nhất định.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "11–13",
+          "note": "Vận dụng với hai nguồn"
+        }
+      }
+    ]
+  },
+  {
+    "lessonSlug": "a212c-g06-thoi-gian-trong-lich-su",
+    "gradeCode": "GRADE_6",
+    "title": "Thời gian trong lịch sử",
+    "status": "DRAFT",
+    "source": {
+      "verification": "VERIFIED_SOURCE"
+    },
+    "facts": [
+      {
+        "id": "a212c-g06-thoi-gian-trong-lich-su-fact-1",
+        "text": "Ghi thời gian giúp em đặt sự kiện trước hay sau một sự kiện khác. Bài học hướng dẫn đọc trục thời gian, phân biệt trước Công nguyên và Công nguyên, xác định thế kỉ và nhận biết hai cách ghi ngày thường gặp trên lịch.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "14–15",
+          "note": "Tóm tắt"
+        }
+      },
+      {
+        "id": "a212c-g06-thoi-gian-trong-lich-su-fact-2",
+        "text": "## Vì sao cần sắp xếp sự kiện?\n\nKhi chỉ có tên sự kiện, em dễ nhầm việc nào xảy ra trước. Hãy thử lấy hai mốc giả định: một trường học được xây vào năm 1995 và thư viện của trường khai trương năm 2003. Đặt hai mốc theo đúng thứ tự giúp em đọc được mối liên hệ thời gian. Từ đó, em có thể đặt câu hỏi về nguyên nhân và kết quả rồi dùng tư liệu để kiểm tra. Hai sự kiện đứng cạnh nhau trên trục mới cho biết thứ tự, còn mối quan hệ giữa chúng cần được giải thích bằng bằng chứng.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "14",
+          "note": "Vì sao cần sắp xếp sự kiện?"
+        }
+      },
+      {
+        "id": "a212c-g06-thoi-gian-trong-lich-su-fact-3",
+        "text": "## Đọc mốc trước Công nguyên và Công nguyên\n\nTrên trục thời gian, các năm trước Công nguyên đứng trước các năm Công nguyên. Trong nhóm trước Công nguyên, số lớn hơn nằm xa mốc bắt đầu Công nguyên hơn. Vì vậy, năm 300 trước Công nguyên xảy ra trước năm 200 trước Công nguyên. Theo cách đánh số năm dùng trong bài, năm 1 trước Công nguyên liền trước năm 1 Công nguyên. Mỗi khi sắp xếp mốc, hãy kiểm tra phần ghi trước Công nguyên trước rồi mới so sánh con số.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "15",
+          "note": "Đọc mốc trước Công nguyên và Công nguyên"
+        }
+      },
+      {
+        "id": "a212c-g06-thoi-gian-trong-lich-su-fact-4",
+        "text": "## Thập kỉ, thế kỉ và thiên niên kỉ\n\nMột thập kỉ gồm 10 năm, một thế kỉ gồm 100 năm và một thiên niên kỉ gồm 1.000 năm. Với các năm Công nguyên, thế kỉ I tính từ năm 1 đến năm 100, thế kỉ II từ năm 101 đến năm 200. Áp dụng cùng quy tắc, thế kỉ XX tính từ năm 1901 đến năm 2000, nên năm 1954 thuộc thế kỉ XX. Năm 2000 vẫn thuộc thế kỉ XX. Năm 2001 là năm đầu của thế kỉ XXI.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "15",
+          "note": "Thập kỉ, thế kỉ và thiên niên kỉ"
+        }
+      },
+      {
+        "id": "a212c-g06-thoi-gian-trong-lich-su-fact-5",
+        "text": "## Âm lịch, dương lịch và vận dụng\n\nSGK giải thích âm lịch dựa vào chu kì của Mặt Trăng, còn dương lịch dựa vào chu kì Trái Đất chuyển động quanh Mặt Trời. Ở Việt Nam, cùng một tờ lịch thường có cả hai cách ghi ngày. Khi ghi ngày lễ hoặc ngày xảy ra sự kiện, hãy ghi rõ em đang dùng loại lịch nào. Bài tập: sắp xếp bốn mốc 300 trước Công nguyên, 200 trước Công nguyên, năm 1 Công nguyên và năm 1954 theo trật tự từ sớm đến muộn. Sau đó ghi thế kỉ của mốc 1954.",
+        "status": "VERIFIED_SOURCE",
+        "evidence": {
+          "file": "SGK Lịch sử và địa lí 6 KNTT.pdf",
+          "page": "15",
+          "note": "Âm lịch, dương lịch và vận dụng"
+        }
+      }
+    ]
+  }
+]

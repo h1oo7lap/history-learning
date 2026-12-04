@@ -71,7 +71,7 @@ describe('QuizzesService', () => {
   // =========================================================================
   describe('adminFindAll', () => {
     it('returns paginated quizzes with defaults', async () => {
-      const mockItems = [{ id: 'q-1', title: 'Quiz 1' }];
+      const mockItems = [{ id: 'q-1', title: 'Quiz 1', _count: { questions: 3 } }];
       prisma.$transaction.mockResolvedValue([mockItems, 1]);
 
       const result = await service.adminFindAll({});
@@ -86,7 +86,29 @@ describe('QuizzesService', () => {
       });
     });
 
-it('applies gradeId filter via linked lesson', async () => {
+    it('counts questions from the active revision and falls back for legacy quizzes', async () => {
+      const legacyCount = { questions: 3 };
+      const currentRevision = { _count: { questions: 10 } };
+      prisma.$transaction.mockResolvedValue([
+        [
+          { id: 'revisioned', _count: legacyCount, currentRevision },
+          { id: 'legacy', _count: legacyCount, currentRevision: null },
+        ],
+        2,
+      ]);
+
+      expect((await service.adminFindAll({})).items).toEqual([
+        { id: 'revisioned', _count: { questions: 10 } },
+        { id: 'legacy', _count: { questions: 3 } },
+      ]);
+      expect(prisma.quiz.findMany).toHaveBeenCalledWith(expect.objectContaining({
+        select: expect.objectContaining({
+          currentRevision: { select: { _count: { select: { questions: true } } } },
+        }),
+      }));
+    });
+
+    it('applies gradeId filter via linked lesson', async () => {
       prisma.$transaction.mockResolvedValue([[], 0]);
 
       await service.adminFindAll({ gradeId: 'grade-4' });
@@ -94,6 +116,7 @@ it('applies gradeId filter via linked lesson', async () => {
       expect(prisma.quiz.findMany).toHaveBeenCalledWith(
         expect.objectContaining({
           where: {
+            AND: [{}],
             lesson: { gradeId: 'grade-4' },
           },
         }),
@@ -108,6 +131,7 @@ it('applies gradeId filter via linked lesson', async () => {
       expect(prisma.quiz.findMany).toHaveBeenCalledWith(
         expect.objectContaining({
           where: {
+            AND: [{}],
             status: 'PUBLISHED',
             title: { contains: 'Bach Dang', mode: 'insensitive' },
           },

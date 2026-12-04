@@ -1,0 +1,3515 @@
+{
+  "mode": "DRY_RUN",
+  "counts": {
+    "nodes": 73,
+    "proposedLessons": 60,
+    "proposedQuizzes": 44,
+    "proposedQuestions": 113,
+    "held": 13
+  },
+  "mappings": [
+    {
+      "nodeId": "NODE_TH_01_01",
+      "campaignId": "CAMP_TH_01",
+      "grade": 4,
+      "gradeId": "cmuxxa2kz0003gwiy71970zj3",
+      "nodeDbId": "cmwthab1s00034wiyezbppydg",
+      "identityId": "cmwthab1n00024wiy8o46sho3",
+      "releaseId": "cmwthab1i00014wiyolrxo6jb",
+      "title": "Sự tích Con Rồng Cháu Tiên",
+      "slug": "legacy-node-node-th-01-01",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "38c2239f13591f92bb9afda835e4f5fa18c2c509e4df698ee5903a37f2abcd04",
+      "previewContentHash": "3d90599d5c12099b580839fd7695b61aa2a9b28b8e44c690c0fd147ff582048b",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "633a6e521c4b7e1965b47a346480345699d0877071d4151f34cc4b4e30b30716",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Lạc Long Quân và Âu Cơ đứng trước bọc trăm trứng rực sáng[cite: 9]."
+          }
+        },
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_drag_drop",
+            "data": {
+              "task": "Chia con đi khai phá đất đai[cite: 9].",
+              "instruction": "Kéo 50 người con lên núi theo mẹ Âu Cơ, và 50 người con xuống biển cùng cha Lạc Long Quân[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Lạc Long Quân mang sức mạnh loài rồng, kết duyên cùng tiên nữ Âu Cơ. Nàng sinh ra một bọc trăm trứng, nở thành trăm người con[cite: 9].",
+          "illustration": "Lạc Long Quân và Âu Cơ đứng trước bọc trăm trứng rực sáng[cite: 9]."
+        },
+        {
+          "type": "minigame_drag_drop",
+          "data": {
+            "task": "Chia con đi khai phá đất đai[cite: 9].",
+            "instruction": "Kéo 50 người con lên núi theo mẹ Âu Cơ, và 50 người con xuống biển cùng cha Lạc Long Quân[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_01_02",
+      "campaignId": "CAMP_TH_01",
+      "grade": 4,
+      "gradeId": "cmuxxa2kz0003gwiy71970zj3",
+      "nodeDbId": "cmwthab1z00054wiy99s417ai",
+      "identityId": "cmwthab1x00044wiyepibdp7e",
+      "releaseId": "cmwthab1i00014wiyolrxo6jb",
+      "title": "Đời sống người Lạc Việt",
+      "slug": "legacy-node-node-th-01-02",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "d9f08c96ccbc408cbc641ca0dc7c55053c4cb046db5da523fcf1b87346d4a4ea",
+      "previewContentHash": "da9801b6fc9c2bd40f564c1911f6ebf3838b18f22cd747ea9b9d83e30da26d31",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "30d6c0de63b2859e47bf7d8c1dd60dc32797631d6de778c02f183082f6bbe8b3",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Người Lạc Việt làm nông nghiệp và đúc trống đồng[cite: 9]."
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Các vua Hùng lấy tên nước là Văn Lang, đóng đô ở vùng Phong Châu. Người Lạc dân cấy cày trồng lúa tẻ, làm bánh chưng, bánh dày và đúc những chiếc trống đồng tuyệt đẹp[cite: 9].",
+          "illustration": "Người Lạc Việt làm nông nghiệp và đúc trống đồng[cite: 9]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_01_03",
+      "campaignId": "CAMP_TH_01",
+      "grade": 4,
+      "gradeId": "cmuxxa2kz0003gwiy71970zj3",
+      "nodeDbId": "cmwthab2400074wiy6dc158rc",
+      "identityId": "cmwthab2200064wiys1yhfmxq",
+      "releaseId": "cmwthab1i00014wiyolrxo6jb",
+      "title": "Sơn Tinh - Thủy Tinh",
+      "slug": "legacy-node-node-th-01-03",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "6108cd6dbd2994f06ef1c3d84509de625f3edb1b8e6580a417507b14e51ac2c7",
+      "previewContentHash": "bbd5a3459f9a08421bcb7a0d3bb2b753d7e0094e3e23e7dbdae526d9f267f441",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "705bec36c3dea4a9011ea8024553cd6df2d3d86bbc0e6be00f676b2d59045bf2",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Sơn Tinh đắp núi chặn dòng lũ của Thủy Tinh[cite: 9]."
+          }
+        },
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_build",
+            "data": {
+              "task": "Đắp đê chắn lũ",
+              "instruction": "Giúp Sơn Tinh kéo thả các tảng đá đắp núi cao chắn dòng nước lũ trước khi nước ngập bản làng[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Thủy Tinh không lấy được Mị Nương, tức giận dâng nước lụt lội để đánh. Nhưng nước dâng cao bao nhiêu, Sơn Tinh lại hóa phép làm núi mọc cao lên bấy nhiêu[cite: 9].",
+          "illustration": "Sơn Tinh đắp núi chặn dòng lũ của Thủy Tinh[cite: 9]."
+        },
+        {
+          "type": "fact_check_magnifier",
+          "data": "Góc Sự Thật: Thần thoại này thực chất là bức tranh kể lại cuộc chiến đấu dũng cảm chống lại thiên tai, bão lụt và công cuộc đắp đê giữ làng của ông cha ta[cite: 9]!"
+        },
+        {
+          "type": "minigame_build",
+          "data": {
+            "task": "Đắp đê chắn lũ",
+            "instruction": "Giúp Sơn Tinh kéo thả các tảng đá đắp núi cao chắn dòng nước lũ trước khi nước ngập bản làng[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_01_04",
+      "campaignId": "CAMP_TH_01",
+      "grade": 4,
+      "gradeId": "cmuxxa2kz0003gwiy71970zj3",
+      "nodeDbId": "cmwthab2800094wiy1y2wta3v",
+      "identityId": "cmwthab2600084wiypeo2jk1e",
+      "releaseId": "cmwthab1i00014wiyolrxo6jb",
+      "title": "Thánh Gióng",
+      "slug": "legacy-node-node-th-01-04",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "d5413463b615949997e7cad0df2446a422a7fcb93e7156804e1fe4247cfecbef",
+      "previewContentHash": "42ec465238630c2af88d9e6ea90933e35896c50fe91ee8f8633fa93d90b22721",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "64583096e0ea50f52769c63745b89fe7e0b54f07ca7ce7df892286e8f3b535e4",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Thánh Gióng nhổ tre đằng ngà đánh giặc[cite: 9]."
+          }
+        },
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_action",
+            "data": {
+              "task": "Nuôi Gióng mau lớn",
+              "instruction": "Cho Gióng ăn cơm thật nhanh để vươn vai thành người khổng lồ đánh giặc Ân[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Dân làng náo nức góp gạo thổi cơm nuôi Gióng. Ăn xong, Gióng vươn vai biến thành một tráng sĩ khổng lồ, mặc giáp sắt, cưỡi ngựa sắt phun lửa đỏ rực đánh tan giặc Ân[cite: 9].",
+          "illustration": "Thánh Gióng nhổ tre đằng ngà đánh giặc[cite: 9]."
+        },
+        {
+          "type": "fact_check_magnifier",
+          "data": "Góc Sự Thật: Những vũ khí như ngựa sắt, roi sắt là minh chứng cho việc người Việt xưa đã tiến bộ, biết dùng kim loại sắt để chế tạo vũ khí sắc bén[cite: 9]!"
+        },
+        {
+          "type": "minigame_action",
+          "data": {
+            "task": "Nuôi Gióng mau lớn",
+            "instruction": "Cho Gióng ăn cơm thật nhanh để vươn vai thành người khổng lồ đánh giặc Ân[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_01_05",
+      "campaignId": "CAMP_TH_01",
+      "grade": 4,
+      "gradeId": "cmuxxa2kz0003gwiy71970zj3",
+      "nodeDbId": "cmwthab2b000b4wiyk31xw7ya",
+      "identityId": "cmwthab2a000a4wiyabadfofh",
+      "releaseId": "cmwthab1i00014wiyolrxo6jb",
+      "title": "Bí mật Nỏ thần An Dương Vương",
+      "slug": "legacy-node-node-th-01-05",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "975715e21be45d093a9b5cd50176f524f4cdc4150515ad8b26fa46dacd319475",
+      "previewContentHash": "7fc4dc10a8b7d0fcf35ca1913f0bb60a7810c6f64832ce9fa7a38142afaf3c7d",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "9a32191444a06a3488174c5dfca56ffdc7fffe9e0ab2c8844c83b877d57a0562",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Thành Cổ Loa hình xoáy trôn ốc và nỏ thần[cite: 9]."
+          }
+        },
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_puzzle",
+            "data": {
+              "task": "Lắp ráp Nỏ thần",
+              "instruction": "Lắp ráp các lẫy nỏ để tạo thành chiếc nỏ thần Liên Châu bắn được nhiều mũi tên cùng lúc[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Năm 208 TCN, Thục Phán lập ra nước Âu Lạc, xây thành Cổ Loa. Vua có chiếc nỏ thần Liên Châu, bắn một phát bay ra hàng trăm mũi tên khiến quân giặc khiếp vía[cite: 9].",
+          "illustration": "Thành Cổ Loa hình xoáy trôn ốc và nỏ thần[cite: 9]."
+        },
+        {
+          "type": "minigame_puzzle",
+          "data": {
+            "task": "Lắp ráp Nỏ thần",
+            "instruction": "Lắp ráp các lẫy nỏ để tạo thành chiếc nỏ thần Liên Châu bắn được nhiều mũi tên cùng lúc[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_02_02",
+      "campaignId": "CAMP_TH_02",
+      "grade": 4,
+      "gradeId": "cmuxxa2kz0003gwiy71970zj3",
+      "nodeDbId": "cmwthab2u000h4wiyjsknzqvv",
+      "identityId": "cmwthab2s000g4wiyl350tm11",
+      "releaseId": "cmwthab2l000d4wiyispz16dx",
+      "title": "Bà Triệu đạp luồng sóng dữ",
+      "slug": "legacy-node-node-th-02-02",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "f5d8bc1dacc9bcf5293dfabe755633d3b5d67bee3442c0de11480fe58ce513de",
+      "previewContentHash": "5b0a4e087f83e9e54a554b8f09c271460ba8af20a7e4642e608c1fae1bbcf582",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "bbd4ec123e47388e2bec3019b2ffca6b48fba025fc809b394230e8e5dbd984b5",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Bà Triệu mặc giáp vàng vượt qua các chướng ngại vật giữa cơn bão táp[cite: 9]."
+          }
+        },
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_obstacle",
+            "data": {
+              "task": "Xông pha trận mạc",
+              "instruction": "Vượt qua các chướng ngại vật trên lưng voi trắng để tiến về phía quân thù[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Bà Triệu oai phong lẫm liệt cưỡi trên lưng chú voi trắng vĩ đại với câu nói vang vọng: 'Cưỡi cơn gió mạnh, đạp luồng sóng dữ'[cite: 9].",
+          "illustration": "Bà Triệu mặc giáp vàng vượt qua các chướng ngại vật giữa cơn bão táp[cite: 9]."
+        },
+        {
+          "type": "minigame_obstacle",
+          "data": {
+            "task": "Xông pha trận mạc",
+            "instruction": "Vượt qua các chướng ngại vật trên lưng voi trắng để tiến về phía quân thù[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_02_03",
+      "campaignId": "CAMP_TH_02",
+      "grade": 4,
+      "gradeId": "cmuxxa2kz0003gwiy71970zj3",
+      "nodeDbId": "cmwthab2y000j4wiyp9ygvlkt",
+      "identityId": "cmwthab2w000i4wiyqb6ihx2z",
+      "releaseId": "cmwthab2l000d4wiyispz16dx",
+      "title": "Lý Bí và nước Vạn Xuân",
+      "slug": "legacy-node-node-th-02-03",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "7d29e78e3ba1c4bee3edbd88ad71bfd563fd333558975078a4c502ab87c115a9",
+      "previewContentHash": "b35c21637b6ae3b183749cfc57923d7f09c9dbb03172ac9f51ec8e677920c2e5",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "8e2cee5c851fdd9de18d3425c74a885e8f90a29c67d59028c137f8be01ca680d",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Lý Bí cắm cờ Vạn Xuân trên thành trì[cite: 9]."
+          }
+        },
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_flag",
+            "data": {
+              "task": "Dựng cờ độc lập",
+              "instruction": "Nhấp để cắm cờ Vạn Xuân lên bức tường thành vững chãi[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Năm 542, Lý Bí xuất sắc chấm dứt thời kì Bắc thuộc lần thứ hai, lập nên nước Vạn Xuân với khát vọng đất nước yên bình mãi mãi[cite: 9].",
+          "illustration": "Lý Bí cắm cờ Vạn Xuân trên thành trì[cite: 9]."
+        },
+        {
+          "type": "minigame_flag",
+          "data": {
+            "task": "Dựng cờ độc lập",
+            "instruction": "Nhấp để cắm cờ Vạn Xuân lên bức tường thành vững chãi[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_03_01",
+      "campaignId": "CAMP_TH_03",
+      "grade": 4,
+      "gradeId": "cmuxxa2kz0003gwiy71970zj3",
+      "nodeDbId": "cmwthab3g000p4wiysllzbrhq",
+      "identityId": "cmwthab3e000o4wiyxvcaubwy",
+      "releaseId": "cmwthab3d000n4wiy1dwalx5y",
+      "title": "Đinh Bộ Lĩnh cờ lau tập trận",
+      "slug": "legacy-node-node-th-03-01",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "017538439dd5c07ea979b172ae2ff9e9e11ab7f244fc311287dd2a3d39a74f19",
+      "previewContentHash": "8e910a1a0be039bdef45fa7efc7d1a44b59a4350d650f96973a30b1eb3b4bb6a",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "0d24c9e85586423638b0d0ab0fa782eccfac14ee0e755c6723e692ef0f8cadf0",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Đinh Bộ Lĩnh cưỡi trâu, giương cao bông cỏ lau trắng muốt[cite: 9]."
+          }
+        },
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_catch",
+            "data": {
+              "task": "Tập hợp nghĩa quân",
+              "instruction": "Hứng cờ lau để thu phục lũ trẻ trong làng cùng tham gia tập trận[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Cậu bé chăn trâu Đinh Bộ Lĩnh thông minh, rủ trẻ con trong làng chơi trò đánh trận giả, lấy bông lau làm cờ. Năm 968, cậu dẹp yên loạn 12 sứ quân, lên ngôi vua[cite: 9].",
+          "illustration": "Đinh Bộ Lĩnh cưỡi trâu, giương cao bông cỏ lau trắng muốt[cite: 9]."
+        },
+        {
+          "type": "minigame_catch",
+          "data": {
+            "task": "Tập hợp nghĩa quân",
+            "instruction": "Hứng cờ lau để thu phục lũ trẻ trong làng cùng tham gia tập trận[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_03_02",
+      "campaignId": "CAMP_TH_03",
+      "grade": 4,
+      "gradeId": "cmuxxa2kz0003gwiy71970zj3",
+      "nodeDbId": "cmwthab3i000r4wiymrf9bxz6",
+      "identityId": "cmwthab3h000q4wiy1xsjn3zr",
+      "releaseId": "cmwthab3d000n4wiy1dwalx5y",
+      "title": "Lý Thường Kiệt & Bài thơ Thần",
+      "slug": "legacy-node-node-th-03-02",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "35235bdf6ce108a2dab656b723c4520a2bad7d7ae92f1ac7fba63b417a733f7f",
+      "previewContentHash": "1e4eb96a3fa1c0ff0d42df239494efd0dae51eeb722530633fed1b15aee81096",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "1168386087fa56ce7f7d8b636b2b31d985ecca959806256a910c4902d04fc0d4",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Những câu thơ chữ Hán bằng vàng bay lơ lửng trên không trung làm giặc khiếp vía[cite: 9]."
+          }
+        },
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_puzzle",
+            "data": {
+              "task": "Đọc thơ Thần",
+              "instruction": "Ghép các câu thơ 'Nam Quốc Sơn Hà' vang vọng trong đền thờ để làm giặc khiếp sợ[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Tướng Lý Thường Kiệt lập phòng tuyến sông Như Nguyệt. Bài thơ thần 'Nam quốc sơn hà' vang lên giữa đêm khuya khiến quân thù khiếp sợ chạy toán loạn[cite: 9].",
+          "illustration": "Những câu thơ chữ Hán bằng vàng bay lơ lửng trên không trung làm giặc khiếp vía[cite: 9]."
+        },
+        {
+          "type": "minigame_puzzle",
+          "data": {
+            "task": "Đọc thơ Thần",
+            "instruction": "Ghép các câu thơ 'Nam Quốc Sơn Hà' vang vọng trong đền thờ để làm giặc khiếp sợ[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_03_03",
+      "campaignId": "CAMP_TH_03",
+      "grade": 4,
+      "gradeId": "cmuxxa2kz0003gwiy71970zj3",
+      "nodeDbId": "cmwthab3m000t4wiy84xifdn7",
+      "identityId": "cmwthab3k000s4wiyxwgu3nxy",
+      "releaseId": "cmwthab3d000n4wiy1dwalx5y",
+      "title": "Trần Quốc Toản bóp nát quả cam",
+      "slug": "legacy-node-node-th-03-03",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "ffdb85330323b7e768d3e7063767f4da53dfc84e293940304432398b69008728",
+      "previewContentHash": "c5fde570e4340795424e02d4c35d9ee5da617e2cf6f98bf11259553ea19f6d1b",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "4a948005c8484ae5cf69c03b314fdef26294d484f9cac840f4f48eea2f844e06",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Trần Quốc Toản đứng ngoài bến Bình Than bóp nát quả cam[cite: 9]."
+          }
+        },
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_clicker",
+            "data": {
+              "task": "Thể hiện sự quyết tâm!",
+              "instruction": "Bấm chuột liên tục thật nhanh để đoạt quả cam và thêu lá cờ 6 chữ vàng[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Trần Quốc Toản tức giận vì còn nhỏ không được vua cho bàn việc đánh giặc, lỡ tay bóp nát quả cam lúc nào không hay. Về nhà, cậu thêu cờ sáu chữ vàng đi đánh giặc[cite: 9].",
+          "illustration": "Trần Quốc Toản đứng ngoài bến Bình Than bóp nát quả cam[cite: 9]."
+        },
+        {
+          "type": "fact_check_magnifier",
+          "data": "Góc Sự Thật: Hành động này thể hiện ý chí không bao giờ chịu khuất phục của dân tộc ta trước quân Mông Nguyên[cite: 9]!"
+        },
+        {
+          "type": "minigame_clicker",
+          "data": {
+            "task": "Thể hiện sự quyết tâm!",
+            "instruction": "Bấm chuột liên tục thật nhanh để đoạt quả cam và thêu lá cờ 6 chữ vàng[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_04_01",
+      "campaignId": "CAMP_TH_04",
+      "grade": 5,
+      "gradeId": "cmuxxa2l60004gwiycgs87w7q",
+      "nodeDbId": "cmwthab42000z4wiy857ear7c",
+      "identityId": "cmwthab40000y4wiyhkkr10dz",
+      "releaseId": "cmwthab3w000x4wiyoie30jca",
+      "title": "Sự tích Hồ Gươm",
+      "slug": "legacy-node-node-th-04-01",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "e18bb82c126d898d087920478566e8ec7e5a4a9e9dae61e7c37fb6c9f43a8420",
+      "previewContentHash": "c2f3c572262195c57854b641030f1ba7d7afc6a0c52015914e18957f95beeab4",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "a054033b8f16390290a5ee0c4e4c965c81ebeb5a81fabede5d7fe0297c76b929",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Người dân chài vớt được lưỡi gươm và người lính nhặt được chuôi gươm[cite: 9]."
+          }
+        },
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_search",
+            "data": {
+              "task": "Tìm gươm báu",
+              "instruction": "Lặn xuống hồ tìm chuôi gươm và lưỡi gươm để ghép lại tặng Vua Lê Lợi[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Long Quân cho Lê Lợi mượn gươm thần 'Thuận Thiên' để đánh tan quân Minh tàn ác[cite: 9].",
+          "illustration": "Người dân chài vớt được lưỡi gươm và người lính nhặt được chuôi gươm[cite: 9]."
+        },
+        {
+          "type": "minigame_search",
+          "data": {
+            "task": "Tìm gươm báu",
+            "instruction": "Lặn xuống hồ tìm chuôi gươm và lưỡi gươm để ghép lại tặng Vua Lê Lợi[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_04_02",
+      "campaignId": "CAMP_TH_04",
+      "grade": 5,
+      "gradeId": "cmuxxa2l60004gwiycgs87w7q",
+      "nodeDbId": "cmwthab4500114wiyz2pkgwd6",
+      "identityId": "cmwthab4400104wiyaleu59l5",
+      "releaseId": "cmwthab3w000x4wiyoie30jca",
+      "title": "Trả gươm cho Rùa Vàng",
+      "slug": "legacy-node-node-th-04-02",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "c8096acdcad6ac86cc8cbb4eac466cb9beb375640210f312cc808703339f7dfe",
+      "previewContentHash": "99cfa3aa2ff7ad50f7e72e1b59bae580efe59be5605a2cdfd22fa5991b86e6ec",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "c1227ab199b45b3471adf042e09da09d248c915a087148b5ac245bd241eee855",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Rùa Vàng khổng lồ ngậm lấy thanh gươm từ tay Vua Lê Lợi[cite: 9]."
+          }
+        },
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_action",
+            "data": {
+              "task": "Trả gươm",
+              "instruction": "Giao gươm lại cho Rùa Vàng khi đất nước đã hòa bình[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Khi đất nước hòa bình, Vua Lê Lợi dạo thuyền trên hồ Lục Thủy. Cụ Rùa Vàng nhô lên xin hoàn trả gươm báu cho Long Quân[cite: 9].",
+          "illustration": "Rùa Vàng khổng lồ ngậm lấy thanh gươm từ tay Vua Lê Lợi[cite: 9]."
+        },
+        {
+          "type": "fact_check_magnifier",
+          "data": "Góc Sự Thật: Việc trả lại gươm báu thể hiện mong ước yêu chuộng hòa bình, không muốn chiến tranh của dân tộc ta[cite: 9]!"
+        },
+        {
+          "type": "minigame_action",
+          "data": {
+            "task": "Trả gươm",
+            "instruction": "Giao gươm lại cho Rùa Vàng khi đất nước đã hòa bình[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_04_03",
+      "campaignId": "CAMP_TH_04",
+      "grade": 5,
+      "gradeId": "cmuxxa2l60004gwiycgs87w7q",
+      "nodeDbId": "cmwthab4800134wiy61ihjesf",
+      "identityId": "cmwthab4700124wiycgawe2es",
+      "releaseId": "cmwthab3w000x4wiyoie30jca",
+      "title": "Hành quân thần tốc",
+      "slug": "legacy-node-node-th-04-03",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "c2de4010075c234389bb5e8bbac9ed7b7e7b5981b25a954be8809e15e3433931",
+      "previewContentHash": "351c2b75263c9e598d5142b35271b2e416f279ee9714cb2ec9994835f14a8cf9",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "6457d2b50963f3678481bba7095460c356e7b5aa92d8c47c3915f27065d48b70",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Lính Tây Sơn khiêng võng cho đồng đội ngủ lấy lại sức[cite: 9]."
+          }
+        },
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_puzzle",
+            "data": {
+              "task": "Chuẩn bị hành quân",
+              "instruction": "Ghép võng cho 2 người khiêng, 1 người ngủ để quân Tây Sơn hành quân ngày đêm không nghỉ[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Năm 1789, Vua Quang Trung dẫn 50 ngàn quân thần tốc ra Bắc. Vua cho ghép 3 người một tổ, 2 người khiêng võng cho 1 người ngủ luân phiên để đánh úp quân Thanh vào dịp Tết[cite: 9].",
+          "illustration": "Lính Tây Sơn khiêng võng cho đồng đội ngủ lấy lại sức[cite: 9]."
+        },
+        {
+          "type": "minigame_puzzle",
+          "data": {
+            "task": "Chuẩn bị hành quân",
+            "instruction": "Ghép võng cho 2 người khiêng, 1 người ngủ để quân Tây Sơn hành quân ngày đêm không nghỉ[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_05_01",
+      "campaignId": "CAMP_TH_05",
+      "grade": 5,
+      "gradeId": "cmuxxa2l60004gwiycgs87w7q",
+      "nodeDbId": "cmwthab4l00174wiyrngfhw5k",
+      "identityId": "cmwthab4j00164wiye078u5hl",
+      "releaseId": "cmwthab4g00154wiyyh96il2p",
+      "title": "Kim Đồng - Liên lạc dũng cảm",
+      "slug": "legacy-node-node-th-05-01",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "755add4bd0472c9c53d43a86be82c442ebb69bf27b4807925bf2ac562e38f382",
+      "previewContentHash": "1640cadaf63b71ece72c39f6b051eadf5ccf14bcfabc8a812bd9942898469bd8",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "85b978686f710182772d787e34c664fee4b3544f106c0cdde616f14ccd0f8bb3",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Kim Đồng đứng trên tảng đá cao thu hút lính Pháp[cite: 9]."
+          }
+        },
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_stealth",
+            "data": {
+              "task": "Nhiệm vụ liên lạc",
+              "instruction": "Ghi nhớ mật khẩu, vượt qua trạm gác của địch để đưa thư cho cán bộ[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Cậu bé Kim Đồng phát hiện lính Pháp đang rình rập, nhanh trí chạy vọt lên cao đánh lạc hướng để cán bộ rút lui an toàn[cite: 9].",
+          "illustration": "Kim Đồng đứng trên tảng đá cao thu hút lính Pháp[cite: 9]."
+        },
+        {
+          "type": "fact_check_magnifier",
+          "data": "Góc Sự Thật: Anh Kim Đồng chính là người Đội trưởng đầu tiên của Đội Thiếu niên Tiền phong Hồ Chí Minh[cite: 9]!"
+        },
+        {
+          "type": "minigame_stealth",
+          "data": {
+            "task": "Nhiệm vụ liên lạc",
+            "instruction": "Ghi nhớ mật khẩu, vượt qua trạm gác của địch để đưa thư cho cán bộ[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_05_02",
+      "campaignId": "CAMP_TH_05",
+      "grade": 5,
+      "gradeId": "cmuxxa2l60004gwiycgs87w7q",
+      "nodeDbId": "cmwthab4o00194wiyab8p0w68",
+      "identityId": "cmwthab4n00184wiydc2y8u6w",
+      "releaseId": "cmwthab4g00154wiyyh96il2p",
+      "title": "Vừ A Dính kiên cường",
+      "slug": "legacy-node-node-th-05-02",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "fd0929f7ec9357cb545c729a8ed8009b165c7859b63577a979b72ae3b0d5a326",
+      "previewContentHash": "2c8f0aab6a25e119caf6cdc15f9ecc21abd5f75306993437e280186ae9779743",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "dff6ad05bc376a1a42ccab759fb13c17c1e944a929a0fc85b0fb4aaf0f578b45",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Vừ A Dính đi đầu dẫn toán lính Pháp đi lạc trong rừng rậm[cite: 9]."
+          }
+        },
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_maze",
+            "data": {
+              "task": "Đánh lừa giặc",
+              "instruction": "Đánh lừa giặc Pháp đi vào ngõ cụt trong mê cung rừng sâu để bảo vệ căn cứ[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Bị giặc Pháp bắt, cậu bé người Mông Vừ A Dính kiên cường không khai nửa lời, còn lừa dẫn bọn giặc đi lạc vòng quanh trong rừng sâu mịt mù[cite: 9].",
+          "illustration": "Vừ A Dính đi đầu dẫn toán lính Pháp đi lạc trong rừng rậm[cite: 9]."
+        },
+        {
+          "type": "minigame_maze",
+          "data": {
+            "task": "Đánh lừa giặc",
+            "instruction": "Đánh lừa giặc Pháp đi vào ngõ cụt trong mê cung rừng sâu để bảo vệ căn cứ[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TH_05_03",
+      "campaignId": "CAMP_TH_05",
+      "grade": 5,
+      "gradeId": "cmuxxa2l60004gwiycgs87w7q",
+      "nodeDbId": "cmwthab4s001b4wiyqak03vm5",
+      "identityId": "cmwthab4q001a4wiyy9pvryhr",
+      "releaseId": "cmwthab4g00154wiyyh96il2p",
+      "title": "Chị Võ Thị Sáu",
+      "slug": "legacy-node-node-th-05-03",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "6c17a2e71b89cc6b0e93c6371dcb0bb1ea53ffa439dfb887130db4bcb25cb65b",
+      "previewContentHash": "6467dd06d327089d8f7327ef9996dfe1dacca419dabc3aa23e5c11fea5a9e377",
+      "quiz": false,
+      "questions": 0,
+      "deferred": 2,
+      "warnings": [
+        "2 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "ac3395afcb67f7e4545e2c8eafa209b92aa16730e13b5d0e3eaf8231e35394ca",
+      "deferredBlocks": [
+        {
+          "index": 0,
+          "reason": "illustration_requires_asset_review",
+          "original": {
+            "illustration": "Chị Võ Thị Sáu hiên ngang cài bông hoa lê-ki-ma rực rỡ[cite: 9]."
+          }
+        },
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "minigame_collect",
+            "data": {
+              "task": "Hoa lê-ki-ma nở",
+              "instruction": "Hái hoa lê-ki-ma cài lên mái tóc chị Sáu, biểu tượng của sự lạc quan, yêu nước[cite: 9]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "storytelling",
+          "data": "Đối mặt với kẻ thù, chị Sáu vẫn nở nụ cười lạc quan, cài bông hoa lê-ki-ma lên mái tóc và cất cao tiếng hát ngợi ca quê hương đất nước[cite: 9].",
+          "illustration": "Chị Võ Thị Sáu hiên ngang cài bông hoa lê-ki-ma rực rỡ[cite: 9]."
+        },
+        {
+          "type": "minigame_collect",
+          "data": {
+            "task": "Hoa lê-ki-ma nở",
+            "instruction": "Hái hoa lê-ki-ma cài lên mái tóc chị Sáu, biểu tượng của sự lạc quan, yêu nước[cite: 9]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_BT_03",
+      "campaignId": "CAMP_THCS_01",
+      "grade": 6,
+      "gradeId": "cmuxxa2lf0005gwiy3gyzpvz2",
+      "nodeDbId": "cmwthab5e001j4wiyrq3c3zmg",
+      "identityId": "cmwthab5c001i4wiyv04u7pje",
+      "releaseId": "cmwthab51001d4wiy677aljyt",
+      "title": "Đêm trường Bắc thuộc và sự chuyển biến xã hội",
+      "slug": "legacy-node-node-bt-03",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "440219698d6b96c7ffc02c0949933303c1182686a6cdb016d6d316cf4d582b57",
+      "previewContentHash": "25daaf2319b43fcb6d7c84000f4793d6fc1e71914822041f85b02e7b777fe72f",
+      "quiz": true,
+      "questions": 1,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "0a6e8d089abc4165d87e8b93fd168d3738e65842525937a38a8661603d500d52",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "interactive_dossier",
+            "data": {
+              "concept": "Sổ tay tình báo",
+              "task": "Thu thập mảnh tư liệu",
+              "items": [
+                {
+                  "id": "item_1",
+                  "clue": "Lớp người lãnh đạo mới",
+                  "info": "Trong xã hội, tầng lớp hào trưởng bản địa được hình thành từ bộ phận quý tộc Âu Lạc cũ, có uy tín và vị thế quan trọng[cite: 2]."
+                },
+                {
+                  "id": "item_2",
+                  "clue": "Mâu thuẫn xã hội",
+                  "info": "Bao trùm trong xã hội bấy giờ là mâu thuẫn gay gắt giữa nhân dân Âu Lạc với chính quyền đô hộ phương Bắc[cite: 2]."
+                }
+              ]
+            },
+            "caption": "Mở các mật thư để tìm hiểu sự biến đổi của xã hội Âu Lạc dưới ách đô hộ."
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Năm 179 TCN, Triệu Đà chiếm được Âu Lạc[cite: 2]. Từ đó, các triều đại phong kiến phương Bắc liên tục sáp nhập nước ta vào lãnh thổ Trung Quốc, chia thành các đơn vị hành chính như châu, quận để cai trị[cite: 2]."
+        },
+        {
+          "type": "text",
+          "data": "Chúng áp đặt chính sách tô thuế nặng nề, nắm độc quyền về sắt và muối, đồng thời bắt nhân dân ta cống nạp nhiều loại sản vật quý[cite: 2]. Về văn hóa, chúng thực hiện chính sách đồng hóa, bắt nhân dân ta theo phong tục người Hán và tìm cách xóa bỏ tập quán lâu đời của người Việt[cite: 2]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Sổ tay tình báo",
+            "task": "Thu thập mảnh tư liệu",
+            "items": [
+              {
+                "id": "item_1",
+                "clue": "Lớp người lãnh đạo mới",
+                "info": "Trong xã hội, tầng lớp hào trưởng bản địa được hình thành từ bộ phận quý tộc Âu Lạc cũ, có uy tín và vị thế quan trọng[cite: 2]."
+              },
+              {
+                "id": "item_2",
+                "clue": "Mâu thuẫn xã hội",
+                "info": "Bao trùm trong xã hội bấy giờ là mâu thuẫn gay gắt giữa nhân dân Âu Lạc với chính quyền đô hộ phương Bắc[cite: 2]."
+              }
+            ]
+          },
+          "caption": "Mở các mật thư để tìm hiểu sự biến đổi của xã hội Âu Lạc dưới ách đô hộ."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_BT_05",
+      "campaignId": "CAMP_THCS_01",
+      "grade": 6,
+      "gradeId": "cmuxxa2lf0005gwiy3gyzpvz2",
+      "nodeDbId": "cmwthab5m001n4wiywso6l3jh",
+      "identityId": "cmwthab5k001m4wiy5ku9m8c6",
+      "releaseId": "cmwthab51001d4wiy677aljyt",
+      "title": "Chiến thắng Bạch Đằng 938",
+      "slug": "legacy-node-node-bt-05",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "f2604f2328df1f703f77eb40c4171ec2d39c3e5bfcac5937494d1d91e7b3f9a6",
+      "previewContentHash": "e55c7966edf11dfcc192a84ceb562e10be3b21592ed699f3af8620e0dc5b1edd",
+      "quiz": true,
+      "questions": 1,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "e4f1e3899acd8a7add959c979acbf3eb01c89e4e9a2f59228216c2ff2ee1a218",
+      "deferredBlocks": [
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "simulation_game",
+            "data": {
+              "task": "Sắp xếp cọc ngầm",
+              "instruction": "Kéo các thân gỗ nhọn vào vị trí cửa sông Bạch Đằng trước khi thủy triều dâng[cite: 2]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Năm 938, quân Nam Hán kéo sang xâm lược nước ta. Ngô Quyền đã tận dụng quy luật thủy triều, cắm cọc gỗ nhọn dưới lòng sông Bạch Đằng để tiêu diệt quân địch[cite: 2]."
+        },
+        {
+          "type": "simulation_game",
+          "data": {
+            "task": "Sắp xếp cọc ngầm",
+            "instruction": "Kéo các thân gỗ nhọn vào vị trí cửa sông Bạch Đằng trước khi thủy triều dâng[cite: 2]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TRAN_04",
+      "campaignId": "CAMP_THCS_02",
+      "grade": 7,
+      "gradeId": "cmuxxa2ln0006gwiypp70jfwv",
+      "nodeDbId": "cmwthab6m00214wiyc7wqz9u0",
+      "identityId": "cmwthab6k00204wiyohfg9273",
+      "releaseId": "cmwthab65001t4wiyfqyx5rz5",
+      "title": "Nhà Hồ và những cải cách mang tính bước ngoặt",
+      "slug": "legacy-node-node-tran-04",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "e4e82583bfc9e32d4dc2613743c2fadb465ddb99f10a1e5e953f9e3ff7d2662d",
+      "previewContentHash": "5359020c0580937c873c99bffcb9fa333559cf23d0c55deab81ddb8b0d00f6ec",
+      "quiz": true,
+      "questions": 1,
+      "deferred": 0,
+      "warnings": [],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "5332bdfdea46b9aa57996c3a9873f8b459e89ef0b7124c9829688305348e8346",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Cuối thế kỉ XIV, nhà Trần suy yếu, Hồ Quý Ly lên nắm quyền và thực hiện hàng loạt cải cách về chính trị, kinh tế, quân sự."
+        },
+        {
+          "type": "text",
+          "data": "Cải cách của Hồ Quý Ly nhằm giảm bớt thế lực của quý tộc Trần, tăng cường tiềm lực kinh tế và quốc phòng cho đất nước[cite: 4]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_TC_01",
+      "campaignId": "CAMP_THCS_03",
+      "grade": 8,
+      "gradeId": "cmuxxa2lw0007gwiy4qib5ue5",
+      "nodeDbId": "cmwthab7500274wiyhpbhsbxd",
+      "identityId": "cmwthab7300264wiyzx3jp939",
+      "releaseId": "cmwthab7000254wiyyp3askpj",
+      "title": "Xung đột Trịnh - Nguyễn",
+      "slug": "legacy-node-node-tc-01",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "cb70b09e99af6cb88293495bc49f253f59ab2fb5e5e6fe598cc786d9c04e5ea5",
+      "previewContentHash": "cac6ed0d41546a8c9d3e11e26ce24de82a646cc2ef19e26497b9d8a60224a987",
+      "quiz": true,
+      "questions": 1,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "f9891ff1ee03243742136dcc263bea6ad4c58c2c4539029227b0cb49923576df",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "interactive_map",
+            "data": {
+              "image_url": "/assets/maps/map_trinh_nguyen.png",
+              "instruction": "Kéo đường ranh giới vào đúng dòng sông lịch sử chia cắt Đàng Trong và Đàng Ngoài[cite: 3]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Từ năm 1627 đến năm 1672, hai thế lực Trịnh và Nguyễn đã giao chiến bảy lần, cuốn cả nước vào vòng binh đao khói lửa[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Kết quả, hai bên lấy sông Gianh (Quảng Bình) làm ranh giới, chia cắt đất nước thành Đàng Ngoài và Đàng Trong, Lũy Thầy trở thành bức tường thành vững chắc ngăn đôi đất nước[cite: 3]."
+        },
+        {
+          "type": "interactive_map",
+          "data": {
+            "image_url": "/assets/maps/map_trinh_nguyen.png",
+            "instruction": "Kéo đường ranh giới vào đúng dòng sông lịch sử chia cắt Đàng Trong và Đàng Ngoài[cite: 3]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_HCM_01",
+      "campaignId": "CAMP_THCS_04",
+      "grade": 9,
+      "gradeId": "cmuxxa2m50008gwiycjr6f0v3",
+      "nodeDbId": "cmwthab7r002h4wiyy40rp2jd",
+      "identityId": "cmwthab7p002g4wiyzkiffkkf",
+      "releaseId": "cmwthab7n002f4wiynycw23ex",
+      "title": "Hành trình cứu nước & Thành lập Đảng",
+      "slug": "legacy-node-node-hcm-01",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "390ae89207f9ec02587c02bb29f6e169452b0d7a67428971b3b4ed0f4648e205",
+      "previewContentHash": "911eb1edd6c59edd2d851dcd737cd5345fafc5a5c604527d0b04b3c840fa67af",
+      "quiz": true,
+      "questions": 1,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "4a84c5e1dbe1f60ddfc4256d0b767174eb9bcf0dfc1ff46da2a4e9c8ba1eef4f",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "interactive_dossier",
+            "data": {
+              "concept": "Tài liệu mật",
+              "task": "Giải mã văn kiện",
+              "items": [
+                {
+                  "id": "doc_1",
+                  "clue": "Đường lối chiến lược",
+                  "info": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản[cite: 4]."
+                },
+                {
+                  "id": "doc_2",
+                  "clue": "Báo chí cách mạng",
+                  "info": "Báo 'Thanh niên' và tác phẩm 'Đường Kách mệnh' góp phần truyền bá chủ nghĩa Mác - Lênin vào trong nước[cite: 4]."
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Ngày 5-6-1911, Nguyễn Tất Thành ra đi tìm đường cứu nước từ bến Nhà Rồng[cite: 4]. Tháng 7-1920, Người đọc Sơ thảo Luận cương của V.I. Lênin, tìm ra con đường cách mạng vô sản cho dân tộc Việt Nam[cite: 4]."
+        },
+        {
+          "type": "text",
+          "data": "Đầu năm 1930, tại Hương Cảng (Trung Quốc), Nguyễn Ái Quốc đã chủ trì Hội nghị hợp nhất các tổ chức cộng sản, thành lập Đảng Cộng sản Việt Nam[cite: 4]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Tài liệu mật",
+            "task": "Giải mã văn kiện",
+            "items": [
+              {
+                "id": "doc_1",
+                "clue": "Đường lối chiến lược",
+                "info": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản[cite: 4]."
+              },
+              {
+                "id": "doc_2",
+                "clue": "Báo chí cách mạng",
+                "info": "Báo 'Thanh niên' và tác phẩm 'Đường Kách mệnh' góp phần truyền bá chủ nghĩa Mác - Lênin vào trong nước[cite: 4]."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_CM_02",
+      "campaignId": "CAMP_THCS_04",
+      "grade": 9,
+      "gradeId": "cmuxxa2m50008gwiycjr6f0v3",
+      "nodeDbId": "cmwthab7v002j4wiy2pk3pzln",
+      "identityId": "cmwthab7s002i4wiyyx47g8en",
+      "releaseId": "cmwthab7n002f4wiynycw23ex",
+      "title": "Cách mạng tháng Tám 1945",
+      "slug": "legacy-node-node-cm-02",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "ef71fbb1e280d05b18ae1153a830b53ebf756732773738ed17b3d415be59167f",
+      "previewContentHash": "b1fd477a3a8b533a25d6b44f401aa64d385274e96c6f069d21c70cb0b80fa61d",
+      "quiz": true,
+      "questions": 1,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "bf8695bf468243bdf3dc992b64450bae64a4a2a6c90e9fb82ab38ba422d8aded",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "audio_story",
+            "data": {
+              "audio_url": "/assets/audio/tuyen_ngon_doc_lap.mp3",
+              "caption": "Trích đoạn Tuyên ngôn Độc lập: 'Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mệnh và của cải để giữ vững quyền tự do và độc lập ấy'[cite: 4]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Ngày 13-8-1945, khi thời cơ tổng khởi nghĩa đến, Ủy ban Khởi nghĩa toàn quốc ban bố Quân lệnh số 1[cite: 4]. Nhân dân cả nước đồng lòng nổi dậy giành chính quyền[cite: 4]."
+        },
+        {
+          "type": "text",
+          "data": "Ngày 2-9-1945, tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập khai sinh ra nước Việt Nam Dân chủ Cộng hòa[cite: 4]."
+        },
+        {
+          "type": "audio_story",
+          "data": {
+            "audio_url": "/assets/audio/tuyen_ngon_doc_lap.mp3",
+            "caption": "Trích đoạn Tuyên ngôn Độc lập: 'Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mệnh và của cải để giữ vững quyền tự do và độc lập ấy'[cite: 4]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_01",
+      "campaignId": "CAMP_THPT_10_01",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthab8i002u4wiyl7578uuu",
+      "identityId": "cmwthab8g002t4wiyn8agvj7b",
+      "releaseId": "cmwthab8f002s4wiyi4nq82d0",
+      "title": "Giải mã Hiện thực và Nhận thức lịch sử",
+      "slug": "legacy-node-node-10-01",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "f33733f2d3861b026e020e87492aa7d5a9766b33087a84c64c0b04a9f0851938",
+      "previewContentHash": "59320a27948cf94544f4ed6acb0951e86f8fe534fd553330456782e39de22e8d",
+      "quiz": true,
+      "questions": 4,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "dce9cbd05e2b79418fc2d0bf349038e0797b5d30b5fe914333b3b625fb830de8",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "historical_source_analysis",
+            "data": {
+              "source_id": "SRC_10_01",
+              "title": "Tư liệu: Câu chuyện Thôi Trữ giết vua",
+              "excerpt": "Năm 558 TCN ở nước Tề, Thôi Trữ giết vua Tề Trang Công. Viên Thái sử ghi lại sự thật trên thẻ tre: 'Mùa hạ, tháng 5, ngày Ất Hợi, Thôi Trữ giết vua của mình là Quang'. Thôi Trữ yêu cầu sửa, Thái sử không chịu nên bị giết. Ba người em thay nhau làm Thái sử vẫn ghi lại đúng sự thật và bị giết. Người em tiếp theo cũng ghi lại đúng như vậy, Thôi Trữ đành chịu[cite: 3].",
+              "instruction": "Hãy sử dụng công cụ Highlight để chỉ ra hành động phản ánh nguyên tắc quan trọng nhất của Sử học."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Lịch sử được hiểu theo hai nghĩa: hiện thực lịch sử và nhận thức lịch sử[cite: 3]. Hiện thực lịch sử là tất cả những gì đã diễn ra trong quá khứ, tồn tại hoàn toàn khách quan, không phụ thuộc vào ý muốn chủ quan của con người[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Nhận thức lịch sử là những hiểu biết của con người về hiện thực lịch sử, được trình bày, tái hiện theo những cách khác nhau: kể chuyện, ghi chép, nghiên cứu, trình diễn,...[cite: 3]. Giữa hiện thực và nhận thức luôn có khoảng cách do con người không thể tái hiện hoàn toàn đầy đủ hiện thực đúng như nó đã xảy ra[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_01",
+            "title": "Tư liệu: Câu chuyện Thôi Trữ giết vua",
+            "excerpt": "Năm 558 TCN ở nước Tề, Thôi Trữ giết vua Tề Trang Công. Viên Thái sử ghi lại sự thật trên thẻ tre: 'Mùa hạ, tháng 5, ngày Ất Hợi, Thôi Trữ giết vua của mình là Quang'. Thôi Trữ yêu cầu sửa, Thái sử không chịu nên bị giết. Ba người em thay nhau làm Thái sử vẫn ghi lại đúng sự thật và bị giết. Người em tiếp theo cũng ghi lại đúng như vậy, Thôi Trữ đành chịu[cite: 3].",
+            "instruction": "Hãy sử dụng công cụ Highlight để chỉ ra hành động phản ánh nguyên tắc quan trọng nhất của Sử học."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_02",
+      "campaignId": "CAMP_THPT_10_01",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthab8l002w4wiymg0jcweq",
+      "identityId": "cmwthab8j002v4wiy9e6vuscv",
+      "releaseId": "cmwthab8f002s4wiyi4nq82d0",
+      "title": "Tri thức lịch sử và Cuộc sống",
+      "slug": "legacy-node-node-10-02",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "d64352ef59f6629479a0a94b2beacfe9ce25d88b118a558804f263e6f8940bb0",
+      "previewContentHash": "f35d9fcfad610a6008c742e5c0aea98440e11ae53b2853b8b45401f0c7878b29",
+      "quiz": true,
+      "questions": 4,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "85c1bb37de2f77d1b4e538bdb3e58543e38196c71171179362a6f98484f5abe0",
+      "deferredBlocks": [
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "historical_source_analysis",
+            "data": {
+              "source_id": "SRC_10_02",
+              "title": "Tư liệu: Tầm quan trọng của lịch sử",
+              "excerpt": "Nhà sử học Ngô Sỹ Liên từng viết: 'Sử để ghi việc, mà việc hay hoặc dở đều dùng làm gương răn cho đời sau'[cite: 3]. Chủ tịch Hồ Chí Minh cũng căn dặn: 'Dân ta phải biết sử ta / Cho tường gốc tích nước nhà Việt Nam'[cite: 3].",
+              "instruction": "Hãy phân tích đoạn tư liệu để tìm ra điểm chung về vai trò của tri thức lịch sử đối với cá nhân và dân tộc."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Cuộc sống của mỗi con người, mỗi gia đình, mỗi dân tộc và toàn nhân loại đều có quá khứ, hiện tại và tương lai. Chúng không tách biệt nhau mà luôn luôn gắn bó, liên hệ chặt chẽ với nhau[cite: 3]. Để hiểu biết hiện tại, dự đoán và có niềm tin vào tương lai, người ta không thể không tìm hiểu về quá khứ[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_02",
+            "title": "Tư liệu: Tầm quan trọng của lịch sử",
+            "excerpt": "Nhà sử học Ngô Sỹ Liên từng viết: 'Sử để ghi việc, mà việc hay hoặc dở đều dùng làm gương răn cho đời sau'[cite: 3]. Chủ tịch Hồ Chí Minh cũng căn dặn: 'Dân ta phải biết sử ta / Cho tường gốc tích nước nhà Việt Nam'[cite: 3].",
+            "instruction": "Hãy phân tích đoạn tư liệu để tìm ra điểm chung về vai trò của tri thức lịch sử đối với cá nhân và dân tộc."
+          }
+        },
+        {
+          "type": "text",
+          "data": "Việc tồn tại những khoảng trống, những bí ẩn trong nghiên cứu lịch sử chính là cơ hội thôi thúc lớp người đi sau tham gia tìm tòi, khám phá để hoàn chỉnh thêm nhận thức chung, làm giàu tri thức lịch sử[cite: 3]. Do đó, học tập lịch sử là quá trình suốt đời."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_03",
+      "campaignId": "CAMP_THPT_10_02",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthab8v00304wiywnd2day1",
+      "identityId": "cmwthab8u002z4wiytggt5iky",
+      "releaseId": "cmwthab8t002y4wiyl61sxozk",
+      "title": "Sử học - Môn khoa học có tính liên ngành",
+      "slug": "legacy-node-node-10-03",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "855f5ed251ea5812fe6871069ad441f778e887c9b13530f2f9df794fa54d283d",
+      "previewContentHash": "0eb62f94523998d79e474b072c2d39b1b8d8404fd004b452d74a7cc3d6c3d7fe",
+      "quiz": true,
+      "questions": 4,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "8e896415fc9489159fcc00cb73a4da3f30045f66c6099a6c86eae0740b5055a4",
+      "deferredBlocks": [
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "historical_source_analysis",
+            "data": {
+              "source_id": "SRC_10_03",
+              "title": "Phân tích số liệu và Phương pháp khoa học",
+              "excerpt": "Để nghiên cứu nền văn hóa Đông Sơn, các nhà khảo cổ học đã xác định niên đại các mẫu di vật tại Đông Sơn (Thanh Hóa), Việt Khê (Hải Phòng) bằng phương pháp đồng vị phóng xạ 14C. Kết quả cho thấy văn hóa Đông Sơn có niên đại khoảng thế kỉ IX TCN đến thế kỉ I TCN[cite: 3].",
+              "instruction": "Chỉ ra sự kết hợp giữa Sử học và ngành Khoa học tự nhiên trong đoạn tư liệu trên."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Sử học là ngành khoa học nghiên cứu về toàn bộ đời sống của loài người trong quá khứ, trên tất cả các lĩnh vực: chính trị, quân sự, kinh tế, xã hội, văn hoá, khoa học, giáo dục,...[cite: 3]. Vì vậy, nhà sử học cần phải phối hợp sử dụng thông tin và phương pháp của các ngành khoa học khác nhau[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_03",
+            "title": "Phân tích số liệu và Phương pháp khoa học",
+            "excerpt": "Để nghiên cứu nền văn hóa Đông Sơn, các nhà khảo cổ học đã xác định niên đại các mẫu di vật tại Đông Sơn (Thanh Hóa), Việt Khê (Hải Phòng) bằng phương pháp đồng vị phóng xạ 14C. Kết quả cho thấy văn hóa Đông Sơn có niên đại khoảng thế kỉ IX TCN đến thế kỉ I TCN[cite: 3].",
+            "instruction": "Chỉ ra sự kết hợp giữa Sử học và ngành Khoa học tự nhiên trong đoạn tư liệu trên."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_04",
+      "campaignId": "CAMP_THPT_10_02",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthab8y00324wiys80plato",
+      "identityId": "cmwthab8x00314wiyvhswwegf",
+      "releaseId": "cmwthab8t002y4wiyl61sxozk",
+      "title": "Sử học với Công nghiệp Văn hóa và Du lịch",
+      "slug": "legacy-node-node-10-04",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "cee65a0c01a133a677dce2850a4c31116c311676de16e01f3f49b2a485cfcb0c",
+      "previewContentHash": "107a65b5937b10bbbcac8c023b31d91aa86967d4a3aa0ec537b3ab89b6577cc6",
+      "quiz": true,
+      "questions": 4,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "5e4805b762a14ed7db7424ffa7ceab8dc957d4b0d6ae4a68bc22432d10135a1c",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "policy_game",
+            "data": {
+              "question": "Giả sử một di sản văn hóa cổ tại địa phương bị xuống cấp nghiêm trọng. Là một chuyên gia tư vấn bảo tồn, bạn sẽ ưu tiên phương án nào?",
+              "options": [
+                "Xây mới lại toàn bộ công trình với quy mô lớn và hiện đại hơn để thu hút du khách.",
+                "Bảo vệ, giữ gìn sự tồn tại và những giá trị của di sản theo dạng thức vốn có của nó (bảo tồn nguyên trạng).",
+                "Phá dỡ công trình để xây dựng khu trung tâm thương mại nhằm phát triển kinh tế."
+              ],
+              "correct_option": 1,
+              "effect": "Chính xác! Điều cốt lõi trong hoạt động bảo tồn di sản là phải đảm bảo tính nguyên trạng, giữ được 'yếu tố gốc cấu thành di tích', tính xác thực và toàn vẹn của di sản[cite: 3]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Sử học cung cấp tri thức, ý tưởng và cảm hứng sáng tạo cho các ngành như xuất bản, điện ảnh, thời trang, kiến trúc,... thông qua các nguồn sử liệu (chữ viết, hình ảnh, hiện vật,...) và các thành tựu nghiên cứu về lịch sử – văn hoá của dân tộc và nhân loại[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Ngược lại, sự phát triển của công nghiệp văn hoá đã đóng góp một nguồn lực vật chất đáng kể để tái đầu tư cho công tác nghiên cứu, bảo tồn và phát huy các giá trị của các công trình lịch sử – văn hoá[cite: 3]."
+        },
+        {
+          "type": "policy_game",
+          "data": {
+            "question": "Giả sử một di sản văn hóa cổ tại địa phương bị xuống cấp nghiêm trọng. Là một chuyên gia tư vấn bảo tồn, bạn sẽ ưu tiên phương án nào?",
+            "options": [
+              "Xây mới lại toàn bộ công trình với quy mô lớn và hiện đại hơn để thu hút du khách.",
+              "Bảo vệ, giữ gìn sự tồn tại và những giá trị của di sản theo dạng thức vốn có của nó (bảo tồn nguyên trạng).",
+              "Phá dỡ công trình để xây dựng khu trung tâm thương mại nhằm phát triển kinh tế."
+            ],
+            "correct_option": 1,
+            "effect": "Chính xác! Điều cốt lõi trong hoạt động bảo tồn di sản là phải đảm bảo tính nguyên trạng, giữ được 'yếu tố gốc cấu thành di tích', tính xác thực và toàn vẹn của di sản[cite: 3]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_05",
+      "campaignId": "CAMP_THPT_10_03",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthab9900374wiyhggqnj4r",
+      "identityId": "cmwthab9800364wiylz4rbdxi",
+      "releaseId": "cmwthab9700354wiydb5asy17",
+      "title": "Ánh sáng từ các dòng sông phương Đông",
+      "slug": "legacy-node-node-10-05",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "42c42a88f17a95c94cccf3a10e8782762ed35bf8ddb3057278cdfafff72f9e56",
+      "previewContentHash": "322e2ba6dd03c43a43521f34795d3bb374ec7d2b1a89e79bd097b8002937236c",
+      "quiz": true,
+      "questions": 4,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "a4f11051879dae9adedfb94ffab95b0c088544c810be695e27875e6c1b59b994",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "historical_source_analysis",
+            "data": {
+              "source_id": "SRC_10_05",
+              "title": "Tư liệu: Tặng phẩm của dòng sông",
+              "excerpt": "Nhà sử học Hy Lạp cổ đại Hê-rô-đốt từng nhận định: 'Ai Cập là tặng phẩm của sông Nin'[cite: 3]. Sông Nin bồi đắp dải đất phù sa màu mỡ gọi là 'Vùng đất đen', cung cấp nước tưới, tạo điều kiện cho nền kinh tế nông nghiệp phát triển rực rỡ và hình thành Nhà nước tập quyền do pha-ra-ông đứng đầu[cite: 3].",
+              "instruction": "Hãy so sánh điểm chung về cơ sở hình thành kinh tế giữa Ai Cập và Trung Hoa cổ đại."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Văn minh là sự tiến bộ về vật chất và tinh thần, là trạng thái phát triển cao của nền văn hoá khi loài người vượt qua thời kì dã man, với các tiêu chuẩn như: nhà nước, đô thị, chữ viết[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Ở phương Đông, các nền văn minh đầu tiên hình thành từ cuối thiên niên kỉ IV TCN tại các lưu vực sông lớn như: Ai Cập (sông Nin), Ấn Độ (sông Ấn, sông Hằng), Trung Hoa (Hoàng Hà, Trường Giang)[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_05",
+            "title": "Tư liệu: Tặng phẩm của dòng sông",
+            "excerpt": "Nhà sử học Hy Lạp cổ đại Hê-rô-đốt từng nhận định: 'Ai Cập là tặng phẩm của sông Nin'[cite: 3]. Sông Nin bồi đắp dải đất phù sa màu mỡ gọi là 'Vùng đất đen', cung cấp nước tưới, tạo điều kiện cho nền kinh tế nông nghiệp phát triển rực rỡ và hình thành Nhà nước tập quyền do pha-ra-ông đứng đầu[cite: 3].",
+            "instruction": "Hãy so sánh điểm chung về cơ sở hình thành kinh tế giữa Ai Cập và Trung Hoa cổ đại."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_06",
+      "campaignId": "CAMP_THPT_10_03",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthab9d00394wiytat3n568",
+      "identityId": "cmwthab9c00384wiy099845k0",
+      "releaseId": "cmwthab9700354wiydb5asy17",
+      "title": "Dấu ấn Địa Trung Hải & Phong trào Phục hưng",
+      "slug": "legacy-node-node-10-06",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "a30d610a923d3adb91ecfd3733f8649c17007380ed426bf4756d326ac8fc9981",
+      "previewContentHash": "2a2ffdd175149247976b29e40322dd7e55556c1426fdf2dcff435fd5f9348589",
+      "quiz": true,
+      "questions": 4,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "dad26a42754b8d1297fe3a8993e78e0029a54b17fef25a706bf0f4fb492602f9",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "interactive_dossier",
+            "data": {
+              "concept": "Triển lãm nghệ thuật cổ điển",
+              "task": "Phân tích giá trị nhân văn qua nghệ thuật",
+              "items": [
+                {
+                  "id": "item_1",
+                  "clue": "Kiến trúc",
+                  "info": "Đền Pác-tê-nông (Hy Lạp) và Đấu trường Cô-li-dê (La Mã) phản ánh tính thực tế và nghệ thuật tính toán hình học xuất sắc[cite: 3]."
+                },
+                {
+                  "id": "item_2",
+                  "clue": "Hội họa Phục hưng",
+                  "info": "Các tác phẩm như Bữa tiệc cuối cùng, Nàng Mô-na Li-sa của Lê-ô-na đờ Vanh-xi đề cao vẻ đẹp tự nhiên và giá trị con người[cite: 3]."
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Văn minh Hy Lạp - La Mã cổ đại hình thành trên các bán đảo Nam Âu. Khác với phương Đông, địa hình nơi đây nhiều núi và cao nguyên, đất đai khô rắn, thuận lợi trồng nho, ô-liu và phát triển mạnh mẽ thủ công nghiệp, thương nghiệp đường biển[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Bước sang thế kỉ XV - XVII, Tây Âu chứng kiến phong trào Văn hóa Phục hưng bắt đầu từ I-ta-li-a. Đây là trào lưu văn hóa nhằm phục hưng những thành tựu của Hy Lạp - La Mã cổ đại, đồng thời là cuộc đấu tranh tư tưởng của giai cấp tư sản chống lại chế độ phong kiến và sự lũng đoạn của Giáo hội Cơ Đốc[cite: 3]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Triển lãm nghệ thuật cổ điển",
+            "task": "Phân tích giá trị nhân văn qua nghệ thuật",
+            "items": [
+              {
+                "id": "item_1",
+                "clue": "Kiến trúc",
+                "info": "Đền Pác-tê-nông (Hy Lạp) và Đấu trường Cô-li-dê (La Mã) phản ánh tính thực tế và nghệ thuật tính toán hình học xuất sắc[cite: 3]."
+              },
+              {
+                "id": "item_2",
+                "clue": "Hội họa Phục hưng",
+                "info": "Các tác phẩm như Bữa tiệc cuối cùng, Nàng Mô-na Li-sa của Lê-ô-na đờ Vanh-xi đề cao vẻ đẹp tự nhiên và giá trị con người[cite: 3]."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_07",
+      "campaignId": "CAMP_THPT_10_04",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthab9p003e4wiyu0ze0arl",
+      "identityId": "cmwthab9n003d4wiya9a1bxha",
+      "releaseId": "cmwthab9l003c4wiyyo0x6krg",
+      "title": "Kỷ nguyên Cơ giới hóa và Điện khí hóa",
+      "slug": "legacy-node-node-10-07",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "3f178fa4e3280f3191884ff930875f4c2bd896e174e1677226e417ac74b10463",
+      "previewContentHash": "f15f47c169f42f2099845e4a415ba3bd41955763f2e8ed467b443bccaf2fe782",
+      "quiz": true,
+      "questions": 4,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "6b2a924ca4f331940346c9411dfb74b8e4850342dcdab7682922aaff3ee8e3cc",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "interactive_dossier",
+            "data": {
+              "concept": "Tác động kép",
+              "task": "Khám phá hệ quả xã hội",
+              "items": [
+                {
+                  "id": "item_1",
+                  "clue": "Đô thị hóa",
+                  "info": "Sự ra đời của các trung tâm công nghiệp mới và thành thị đông dân như Luân Đôn, Pa-ri[cite: 3]."
+                },
+                {
+                  "id": "item_2",
+                  "clue": "Giai cấp đối kháng",
+                  "info": "Hình thành hai giai cấp đối kháng gay gắt: tư sản công nghiệp nắm tư liệu sản xuất và giai cấp vô sản làm thuê[cite: 3]."
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Cách mạng công nghiệp lần thứ nhất bắt đầu ở Anh vào giữa thế kỉ XVIII, khởi điểm từ ngành dệt và tạo ra bước nhảy vọt từ lao động thủ công sang lao động bằng máy móc[cite: 3]. Phát minh máy hơi nước của Giêm Oát (1784) đã tạo ra nguồn động lực mới, khởi đầu quá trình công nghiệp hoá[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Cách mạng công nghiệp lần thứ hai (từ giữa thế kỉ XIX đến 1914) gắn liền với việc ứng dụng điện năng và động cơ đốt trong để sản xuất hàng loạt[cite: 3]. Những phát minh của Tô-mát Ê-đi-xơn, Ni-cô-la Tét-la hay xe hơi của Hen-ri Pho đã làm thay đổi hoàn toàn diện mạo thế giới[cite: 3]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Tác động kép",
+            "task": "Khám phá hệ quả xã hội",
+            "items": [
+              {
+                "id": "item_1",
+                "clue": "Đô thị hóa",
+                "info": "Sự ra đời của các trung tâm công nghiệp mới và thành thị đông dân như Luân Đôn, Pa-ri[cite: 3]."
+              },
+              {
+                "id": "item_2",
+                "clue": "Giai cấp đối kháng",
+                "info": "Hình thành hai giai cấp đối kháng gay gắt: tư sản công nghiệp nắm tư liệu sản xuất và giai cấp vô sản làm thuê[cite: 3]."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_08",
+      "campaignId": "CAMP_THPT_10_04",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthab9s003g4wiyemmwm837",
+      "identityId": "cmwthab9q003f4wiyxkjzwvrw",
+      "releaseId": "cmwthab9l003c4wiyyo0x6krg",
+      "title": "Kỷ nguyên Số và Trí tuệ nhân tạo",
+      "slug": "legacy-node-node-10-08",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "e80d880fe0d8048900ea7ccba427ab5945f30ff892a71c42493a3161b1328507",
+      "previewContentHash": "a93d1a2153935f0e16e9864d2e4b9a8080c440d5eeb8ba6b46b1fa6149455541",
+      "quiz": true,
+      "questions": 4,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "8a0ec2940fc945fec3a0017f8234c844214c13382074b572bef83f1090cef7db",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "simulation_game",
+            "data": {
+              "task": "Đánh giá Tác động Kép 4.0",
+              "instruction": "Kéo thả các 'Tác động' vào hai cột 'Tích cực' hoặc 'Tiêu cực' đối với xã hội: Tiết kiệm thời gian; Nguy cơ mất việc làm; Tăng năng suất; Lộ thông tin cá nhân; Toàn cầu hóa[cite: 3]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Cách mạng công nghiệp lần thứ ba (Cách mạng kĩ thuật số) diễn ra vào nửa sau thế kỉ XX[cite: 3]. Nó sử dụng điện tử và công nghệ thông tin để tự động hoá sản xuất, với các thành tựu vĩ đại như máy tính, internet, người máy và công cuộc chinh phục vũ trụ[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Cách mạng công nghiệp lần thứ tư (Cách mạng 4.0) bắt đầu từ đầu thế kỉ XXI, gắn liền với những đột phá trong lĩnh vực Trí tuệ nhân tạo (AI), Internet vạn vật (IoT), Dữ liệu lớn (Big Data) và công nghệ in 3D[cite: 3]. Cuộc cách mạng này làm mờ ranh giới giữa Vật lí, kĩ thuật số và Sinh học[cite: 3]."
+        },
+        {
+          "type": "simulation_game",
+          "data": {
+            "task": "Đánh giá Tác động Kép 4.0",
+            "instruction": "Kéo thả các 'Tác động' vào hai cột 'Tích cực' hoặc 'Tiêu cực' đối với xã hội: Tiết kiệm thời gian; Nguy cơ mất việc làm; Tăng năng suất; Lộ thông tin cá nhân; Toàn cầu hóa[cite: 3]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_09",
+      "campaignId": "CAMP_THPT_10_05",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthaba4003l4wiyh506lq76",
+      "identityId": "cmwthaba3003k4wiymd7dn2yz",
+      "releaseId": "cmwthaba1003j4wiya5jnghyo",
+      "title": "Ngã tư đường và Cội nguồn Đông Nam Á",
+      "slug": "legacy-node-node-10-09",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "1921dd6c4449bdd9cc71b3dbe2624bf254b25a870691c335c44c133a92ad3790",
+      "previewContentHash": "c4b13346780f2270193a8ffe7f06b6904cf346075179763d8c462692f42387a6",
+      "quiz": true,
+      "questions": 3,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "b8a9af02508a5cb1d295b4b82dbe4ee84f74a5a67aaf090fbf1b298a6b2de7cf",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "historical_source_analysis",
+            "data": {
+              "source_id": "SRC_10_06",
+              "title": "Tư liệu: Tiếp biến văn hóa",
+              "excerpt": "Thông qua thương mại đường biển, cư dân Đông Nam Á đã tiếp nhận ảnh hưởng của văn minh Ấn Độ (tôn giáo, chữ viết, nghệ thuật) từ các thương nhân, nhà truyền giáo[cite: 3]. Đồng thời, văn minh Trung Hoa cũng ảnh hưởng mạnh mẽ, đặc biệt trên các lĩnh vực tư tưởng chính trị, văn hoá, giáo dục[cite: 3].",
+              "instruction": "Chỉ ra con đường chủ yếu giúp Đông Nam Á tiếp nhận văn minh Ấn Độ."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Với vị trí địa lí nằm trên con đường hàng hải nối liền Ấn Độ Dương và Thái Bình Dương, Đông Nam Á được xem như một 'ngã tư đường', cầu nối của những nền văn minh lớn trên thế giới[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Trước khi tiếp xúc với văn minh Trung Hoa và Ấn Độ, ở khu vực này đã hình thành nền văn minh bản địa dựa trên nền tảng nông nghiệp lúa nước, với tổ chức xã hội cơ bản là các 'làng'[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_06",
+            "title": "Tư liệu: Tiếp biến văn hóa",
+            "excerpt": "Thông qua thương mại đường biển, cư dân Đông Nam Á đã tiếp nhận ảnh hưởng của văn minh Ấn Độ (tôn giáo, chữ viết, nghệ thuật) từ các thương nhân, nhà truyền giáo[cite: 3]. Đồng thời, văn minh Trung Hoa cũng ảnh hưởng mạnh mẽ, đặc biệt trên các lĩnh vực tư tưởng chính trị, văn hoá, giáo dục[cite: 3].",
+            "instruction": "Chỉ ra con đường chủ yếu giúp Đông Nam Á tiếp nhận văn minh Ấn Độ."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_10",
+      "campaignId": "CAMP_THPT_10_05",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthaba7003n4wiycm2s3m1r",
+      "identityId": "cmwthaba6003m4wiylrepx11e",
+      "releaseId": "cmwthaba1003j4wiya5jnghyo",
+      "title": "Di sản và Kiến trúc phương Đông",
+      "slug": "legacy-node-node-10-10",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "47aeeba136ca65eaf74e007a43c38f751ab37d4dbb79458a16a8c1265e699e2d",
+      "previewContentHash": "f073936de0e4da451e30b303aa02fdd3d3da190a5f6408ce7e80e694c9b206d0",
+      "quiz": true,
+      "questions": 3,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "476db2f1d1b586539f8a40a94dbc6322f46168d490d74f92e9c01a8519662e58",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "interactive_dossier",
+            "data": {
+              "concept": "Kiến trúc Tôn giáo Đông Nam Á",
+              "task": "Ghép nối di sản",
+              "items": [
+                {
+                  "id": "item_1",
+                  "clue": "Kiến trúc Phật giáo & Hin-đu",
+                  "info": "Đền Bô-rô-bu-đua (In-đô-nê-xi-a), Ăng-co Vát và Ăng-co Thom (Cam-pu-chia), khu đền tháp Mỹ Sơn (Việt Nam) đạt đến đỉnh cao rực rỡ[cite: 3]."
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Cư dân Đông Nam Á có tín ngưỡng bản địa phong phú như sùng bái tự nhiên, phồn thực và thờ cúng tổ tiên[cite: 3]. Quá trình lịch sử đã đưa các tôn giáo lớn như Phật giáo, Hin-đu giáo, Hồi giáo, Công giáo du nhập và cùng tồn tại, phát triển một cách hòa hợp[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Trước khi sáng tạo chữ viết riêng (chữ Khơ-me cổ, chữ Chăm cổ, chữ Nôm...), cư dân Đông Nam Á sử dụng chữ viết cổ của Ấn Độ (Phạn, Pa-li) và chữ Hán của Trung Quốc[cite: 3]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Kiến trúc Tôn giáo Đông Nam Á",
+            "task": "Ghép nối di sản",
+            "items": [
+              {
+                "id": "item_1",
+                "clue": "Kiến trúc Phật giáo & Hin-đu",
+                "info": "Đền Bô-rô-bu-đua (In-đô-nê-xi-a), Ăng-co Vát và Ăng-co Thom (Cam-pu-chia), khu đền tháp Mỹ Sơn (Việt Nam) đạt đến đỉnh cao rực rỡ[cite: 3]."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_11",
+      "campaignId": "CAMP_THPT_10_05",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthaba9003p4wiy0uzy8xje",
+      "identityId": "cmwthaba8003o4wiya0jg43q7",
+      "releaseId": "cmwthaba1003j4wiya5jnghyo",
+      "title": "Ba nền văn minh cổ trên đất nước Việt Nam",
+      "slug": "legacy-node-node-10-11",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "fbafe27fce45330b1684447eb2999c3d905658a38e72980238af8e39f4d3b766",
+      "previewContentHash": "59c6457ce1cf0f53a3c3d5b591d4ee42b9d5ea4aa5a122698a6a82a4322a345e",
+      "quiz": true,
+      "questions": 4,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "b158f11b747940ee358c587360635b9941e401154dbd3054154b05685c2e7b6b",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "historical_source_analysis",
+            "data": {
+              "source_id": "SRC_10_07",
+              "title": "Tư liệu: Đế chế thương mại biển",
+              "excerpt": "Văn minh Phù Nam hình thành ở khu vực Nam Bộ. Với cảng thị Óc Eo sầm uất, Phù Nam trở thành quốc gia thương mại hướng biển phát triển hùng mạnh, có mối liên hệ buôn bán rộng rãi với nhiều quốc gia[cite: 3].",
+              "instruction": "Chỉ ra đặc trưng kinh tế khác biệt của Phù Nam so với Văn Lang - Âu Lạc."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Từ hơn 2000 năm trước, trên lãnh thổ Việt Nam đã hình thành ba trung tâm văn minh: Văn Lang - Âu Lạc (Bắc Bộ và Bắc Trung Bộ), Chăm-pa (miền Trung) và Phù Nam (Nam Bộ)[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Văn minh Văn Lang - Âu Lạc (văn minh Đông Sơn) có cội nguồn từ văn hoá Phùng Nguyên, rực rỡ với kỹ thuật đúc đồng (trống đồng Ngọc Lũ) và kinh tế trồng lúa nước[cite: 3]. Văn minh Chăm-pa kết hợp văn hóa bản địa với văn minh Ấn Độ, tạo ra các công trình đền tháp đồ sộ (Mỹ Sơn)[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_07",
+            "title": "Tư liệu: Đế chế thương mại biển",
+            "excerpt": "Văn minh Phù Nam hình thành ở khu vực Nam Bộ. Với cảng thị Óc Eo sầm uất, Phù Nam trở thành quốc gia thương mại hướng biển phát triển hùng mạnh, có mối liên hệ buôn bán rộng rãi với nhiều quốc gia[cite: 3].",
+            "instruction": "Chỉ ra đặc trưng kinh tế khác biệt của Phù Nam so với Văn Lang - Âu Lạc."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_12",
+      "campaignId": "CAMP_THPT_10_06",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthabam003v4wiyrk92ljdn",
+      "identityId": "cmwthabal003u4wiy58e77z3w",
+      "releaseId": "cmwthabaj003t4wiytm5uy4n6",
+      "title": "Kỷ nguyên Văn minh Đại Việt",
+      "slug": "legacy-node-node-10-12",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "b0f9e1bcefc92769910cc19dd9efc5e9b951034f347075cf5472d7dfe6c086f5",
+      "previewContentHash": "2f04fa5d3ebb96ab3522221049153e1b505a53fb86d67488f9532d92707de2d4",
+      "quiz": true,
+      "questions": 4,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "f91287345142fd194d233875f942ece0274da4d03e7937691ef7ee0654e77e58",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "historical_source_analysis",
+            "data": {
+              "source_id": "SRC_10_08",
+              "title": "Tư liệu: Chuyển biến tư tưởng và văn hóa",
+              "excerpt": "Nếu thời Lý - Trần đặc trưng bởi sự kết hợp hài hòa 'Tam giáo đồng nguyên' (Nho - Phật - Đạo), thì từ thế kỉ XV đến thế kỉ XIX (đặc biệt là thời Lê sơ), Nho giáo vươn lên giữ địa vị thống trị[cite: 3]. Trên lĩnh vực văn học, sự ra đời của văn học chữ Nôm là biểu hiện mạnh mẽ của tinh thần tự chủ[cite: 3].",
+              "instruction": "Chỉ ra sự thay đổi về hệ tư tưởng thống trị giữa thời Lý - Trần và thời Lê sơ."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Văn minh Đại Việt là những sáng tạo vật chất và tinh thần của cộng đồng dân tộc sinh sống trên lãnh thổ Việt Nam thời kì phong kiến độc lập (từ thế kỉ X đến giữa thế kỉ XIX)[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Nền văn minh này phát triển dựa trên nền nông nghiệp lúa nước và văn hoá làng xã, là kết tinh trí tuệ trong công cuộc xây dựng, bảo vệ Tổ quốc và tiếp thu có chọn lọc tinh hoa từ bên ngoài (Trung Hoa, Ấn Độ, phương Tây)[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_08",
+            "title": "Tư liệu: Chuyển biến tư tưởng và văn hóa",
+            "excerpt": "Nếu thời Lý - Trần đặc trưng bởi sự kết hợp hài hòa 'Tam giáo đồng nguyên' (Nho - Phật - Đạo), thì từ thế kỉ XV đến thế kỉ XIX (đặc biệt là thời Lê sơ), Nho giáo vươn lên giữ địa vị thống trị[cite: 3]. Trên lĩnh vực văn học, sự ra đời của văn học chữ Nôm là biểu hiện mạnh mẽ của tinh thần tự chủ[cite: 3].",
+            "instruction": "Chỉ ra sự thay đổi về hệ tư tưởng thống trị giữa thời Lý - Trần và thời Lê sơ."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_13",
+      "campaignId": "CAMP_THPT_10_06",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthabap003x4wiyih9t0zag",
+      "identityId": "cmwthabao003w4wiyvamddiby",
+      "releaseId": "cmwthabaj003t4wiytm5uy4n6",
+      "title": "Bức tranh Văn hóa 54 Dân tộc",
+      "slug": "legacy-node-node-10-13",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "a6aaacad420a5931ed2c4b596ece97282dc61bc02b33c5cd659ef5f38380636a",
+      "previewContentHash": "13e7c86b1e945c39bc6f230a61b22aca8ff583b65fb35812841fa5c1c89c8a11",
+      "quiz": true,
+      "questions": 3,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "3c1e19fe186ec962fca24b834dda86739bb37e6d3bd0045a34efb1810c82b95c",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "interactive_dossier",
+            "data": {
+              "concept": "Di sản kiến trúc dân gian",
+              "task": "Khám phá không gian sống",
+              "items": [
+                {
+                  "id": "item_1",
+                  "clue": "Nhà trệt",
+                  "info": "Nhà ở truyền thống của người Kinh thường là nhà trệt xây bằng gạch hoặc đắp bằng đất, phản ánh lối sống đồng bằng[cite: 3]."
+                },
+                {
+                  "id": "item_2",
+                  "clue": "Nhà sàn",
+                  "info": "Các dân tộc thiểu số vùng núi thường ở nhà sàn làm bằng gỗ, tre, nứa để phòng thú dữ và thích ứng với môi trường[cite: 3]."
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Cộng đồng 54 dân tộc ở Việt Nam được phân chia thành 5 ngữ hệ chính: Nam Á, Thái – Ka-đai, Nam Đảo, Mông – Dao và Hán – Tạng[cite: 3]. Trong đó, người Kinh (thuộc ngữ hệ Nam Á) chiếm đa số và phân bố chủ yếu ở đồng bằng[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Hoạt động kinh tế chính của người Kinh và nhiều dân tộc thiểu số là nông nghiệp lúa nước, kết hợp với các nghề thủ công truyền thống. Ở vùng núi cao, đồng bào sáng tạo ra ruộng bậc thang để thích ứng với địa hình dốc[cite: 3]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Di sản kiến trúc dân gian",
+            "task": "Khám phá không gian sống",
+            "items": [
+              {
+                "id": "item_1",
+                "clue": "Nhà trệt",
+                "info": "Nhà ở truyền thống của người Kinh thường là nhà trệt xây bằng gạch hoặc đắp bằng đất, phản ánh lối sống đồng bằng[cite: 3]."
+              },
+              {
+                "id": "item_2",
+                "clue": "Nhà sàn",
+                "info": "Các dân tộc thiểu số vùng núi thường ở nhà sàn làm bằng gỗ, tre, nứa để phòng thú dữ và thích ứng với môi trường[cite: 3]."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_14",
+      "campaignId": "CAMP_THPT_10_06",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthabar003z4wiysjfhz7w1",
+      "identityId": "cmwthabaq003y4wiyc4ozr0fk",
+      "releaseId": "cmwthabaj003t4wiytm5uy4n6",
+      "title": "Khối Đại đoàn kết dân tộc trong lịch sử",
+      "slug": "legacy-node-node-10-14",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "86ffa4610cc6de43cfb49787df07f71e1c42decfc2854b7b2de7528cb39d3aa1",
+      "previewContentHash": "554fe4ff0ecd0e408ec66e7aa825ce4e9cb4817ec59c72d68e7f5ead0a15aa23",
+      "quiz": true,
+      "questions": 3,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "f248371d3203cd94858addf18e444c42ccee68b80d03ed0656f69cd4dcc9fd55",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "policy_game",
+            "data": {
+              "question": "Tư liệu Lịch sử: 'Đoàn kết toàn dân không phân biệt giống nòi, gái, trai, giai cấp, tôn giáo' (Hiến pháp 1946). Hãy xác định nguyên tắc cốt lõi trong xây dựng khối đại đoàn kết hiện nay?",
+              "options": [
+                "Chỉ ưu tiên phát triển văn hóa cho người Kinh ở khu vực đồng bằng.",
+                "Đoàn kết, bình đẳng, tôn trọng và tương trợ nhau cùng phát triển.",
+                "Phân chia các dân tộc thiểu số về sống tập trung tại các khu tự trị độc lập."
+              ],
+              "correct_option": 1,
+              "effect": "Tuyệt vời! Chính sách dân tộc của Nhà nước Việt Nam hiện nay mang tính toàn diện, dựa trên nguyên tắc: bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển, nghiêm cấm mọi hành vi kì thị, chia rẽ[cite: 3]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Các dân tộc ở Việt Nam sống xen kẽ nhau, không có dân tộc thiểu số nào cư trú theo vùng lãnh thổ riêng biệt. Tính chất cư trú đan xen này tạo điều kiện thuận lợi để các dân tộc tăng cường hiểu biết, đoàn kết tương trợ nhau cùng phát triển[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Khối đại đoàn kết dân tộc được hình thành trong cuộc đấu tranh hàng nghìn năm chống phong kiến phương Bắc, trở thành nhân tố quan trọng nhất quyết định sự thành công của công cuộc dựng nước và giữ nước[cite: 3]."
+        },
+        {
+          "type": "policy_game",
+          "data": {
+            "question": "Tư liệu Lịch sử: 'Đoàn kết toàn dân không phân biệt giống nòi, gái, trai, giai cấp, tôn giáo' (Hiến pháp 1946). Hãy xác định nguyên tắc cốt lõi trong xây dựng khối đại đoàn kết hiện nay?",
+            "options": [
+              "Chỉ ưu tiên phát triển văn hóa cho người Kinh ở khu vực đồng bằng.",
+              "Đoàn kết, bình đẳng, tôn trọng và tương trợ nhau cùng phát triển.",
+              "Phân chia các dân tộc thiểu số về sống tập trung tại các khu tự trị độc lập."
+            ],
+            "correct_option": 1,
+            "effect": "Tuyệt vời! Chính sách dân tộc của Nhà nước Việt Nam hiện nay mang tính toàn diện, dựa trên nguyên tắc: bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển, nghiêm cấm mọi hành vi kì thị, chia rẽ[cite: 3]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_CD1",
+      "campaignId": "CAMP_THPT_10_CHUYENDE",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthabb300454wiy2nyeo9gj",
+      "identityId": "cmwthabb200444wiyfvkeqpbm",
+      "releaseId": "cmwthabb000434wiyh0bjvh7o",
+      "title": "Thông sử và Lịch sử theo lĩnh vực",
+      "slug": "legacy-node-node-10-cd1",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "a45ad2d8692cf73d7e67591d86253bf0f69b121ca82b634ab8146c881c314a0f",
+      "previewContentHash": "d4d49dbad6825f1248fe5e2d31e6f36e06e13fe119acfab53a3aa6c7cf401ac0",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 0,
+      "warnings": [
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "d80809ada61f5ad81e29f2474a2fd773d7d4115ba4c6bebc702e0d84c5b5bfba",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Thông sử là hình thức trình bày lịch sử một cách tổng hợp, đề cập đến tất cả các lĩnh vực đời sống trong quá khứ (chính trị, kinh tế, văn hóa, xã hội...) từ khởi nguyên đến ngày nay của một địa phương, quốc gia hay toàn thế giới[cite: 1]."
+        },
+        {
+          "type": "text",
+          "data": "Bên cạnh thông sử, để đáp ứng nhu cầu nghiên cứu chuyên sâu, lịch sử được chia thành các lĩnh vực như: lịch sử văn hoá, lịch sử tư tưởng, lịch sử xã hội, lịch sử kinh tế[cite: 1]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_CD2",
+      "campaignId": "CAMP_THPT_10_CHUYENDE",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthabb600474wiywiyir8rm",
+      "identityId": "cmwthabb500464wiy0jdcodo0",
+      "releaseId": "cmwthabb000434wiyh0bjvh7o",
+      "title": "Bảo tồn di sản - Hành trình giữ lửa",
+      "slug": "legacy-node-node-10-cd2",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "d9654856e9da06b4483bf78b2b9fc022b8f9e0871942e8182cedf23159b17f56",
+      "previewContentHash": "25df7c0f58f97cb3957ed2ccf9359bc6486d9308a755279c7832baa232032923",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "cb2581ff7dce57ff52f0052b1df8326e9c3b944ce229418c583f34470a822643",
+      "deferredBlocks": [
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "historical_source_analysis",
+            "data": {
+              "source_id": "SRC_10_CD2",
+              "title": "Tư liệu: Tác động của con người đến di sản",
+              "excerpt": "Trường hợp Thung lũng En-bơ (Đức) bị UNESCO tước danh hiệu Di sản thế giới vì chính quyền địa phương đã xây dựng một cây cầu bắc ngang qua sông, làm hỏng cảnh quan thiên nhiên và biến dạng giá trị cốt lõi của di sản này[cite: 1].",
+              "instruction": "Chỉ ra nguyên tắc cơ bản trong bảo tồn di sản đã bị vi phạm trong đoạn tư liệu trên."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Bảo tồn là bảo vệ và giữ gìn sự tồn tại của di sản theo dạng thức vốn có của nó[cite: 1]. Phát huy giá trị di sản là đưa di sản văn hoá vào thực tiễn xã hội, biến nó thành nội lực góp phần phát triển kinh tế - xã hội[cite: 1]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_CD2",
+            "title": "Tư liệu: Tác động của con người đến di sản",
+            "excerpt": "Trường hợp Thung lũng En-bơ (Đức) bị UNESCO tước danh hiệu Di sản thế giới vì chính quyền địa phương đã xây dựng một cây cầu bắc ngang qua sông, làm hỏng cảnh quan thiên nhiên và biến dạng giá trị cốt lõi của di sản này[cite: 1].",
+            "instruction": "Chỉ ra nguyên tắc cơ bản trong bảo tồn di sản đã bị vi phạm trong đoạn tư liệu trên."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_10_CD3",
+      "campaignId": "CAMP_THPT_10_CHUYENDE",
+      "grade": 10,
+      "gradeId": "cmuxxa2mf0009gwiy1cm7yo2x",
+      "nodeDbId": "cmwthabb900494wiycdd0z2a4",
+      "identityId": "cmwthabb700484wiy0re2rlg6",
+      "releaseId": "cmwthabb000434wiyh0bjvh7o",
+      "title": "Hành trình lập pháp và Lịch sử Hiến pháp",
+      "slug": "legacy-node-node-10-cd3",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "be51ccf10475745e5bfa9c5f6e602652f1fa6b3437d994b1a999c79352a0a24e",
+      "previewContentHash": "85a28d8e99f83b0abaa9bf6a5a295066e51a5829dcdb03748b70e0247bd1da43",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "15f05ed13317ba4451220c8a1af9f64e3e2b2068df762f72a0f7106725ec4c51",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "policy_game",
+            "data": {
+              "question": "Bộ luật thời quân chủ nào có những quy định tiến bộ vượt thời đại như bảo vệ quyền lợi của người già, trẻ em, phụ nữ và người tàn tật?",
+              "options": [
+                "Hình thư (Thời Lý)",
+                "Hoàng Việt luật lệ (Luật Gia Long)",
+                "Cả Quốc triều hình luật và Hoàng Việt luật lệ"
+              ],
+              "correct_option": 2,
+              "effect": "Chính xác! Cả hai bộ Quốc triều hình luật và Hoàng Việt luật lệ đều có nhiều quy định tiến bộ, nhân văn nhằm bảo vệ những người yếu thế trong xã hội, dù bản chất của chúng vẫn là bảo vệ chế độ quân chủ[cite: 1]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Lịch sử pháp luật Việt Nam thời phong kiến ghi dấu ấn với hai bộ luật lớn: Quốc triều hình luật (Luật Hồng Đức thời Lê sơ) và Hoàng Việt luật lệ (Luật Gia Long thời Nguyễn)[cite: 1]."
+        },
+        {
+          "type": "text",
+          "data": "Bước sang thời kỳ hiện đại, từ năm 1946 đến nay, Nhà nước Việt Nam đã ban hành 5 bản Hiến pháp (1946, 1959, 1980, 1992, 2013)[cite: 1]. Các bản Hiến pháp này đều là đạo luật gốc, phản ánh bối cảnh lịch sử và làm nền tảng pháp lý cho sự phát triển của đất nước[cite: 1]."
+        },
+        {
+          "type": "policy_game",
+          "data": {
+            "question": "Bộ luật thời quân chủ nào có những quy định tiến bộ vượt thời đại như bảo vệ quyền lợi của người già, trẻ em, phụ nữ và người tàn tật?",
+            "options": [
+              "Hình thư (Thời Lý)",
+              "Hoàng Việt luật lệ (Luật Gia Long)",
+              "Cả Quốc triều hình luật và Hoàng Việt luật lệ"
+            ],
+            "correct_option": 2,
+            "effect": "Chính xác! Cả hai bộ Quốc triều hình luật và Hoàng Việt luật lệ đều có nhiều quy định tiến bộ, nhân văn nhằm bảo vệ những người yếu thế trong xã hội, dù bản chất của chúng vẫn là bảo vệ chế độ quân chủ[cite: 1]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_11_01",
+      "campaignId": "CAMP_THPT_11_01",
+      "grade": 11,
+      "gradeId": "cmuxxa2mp000agwiyxf4uyfua",
+      "nodeDbId": "cmwthabbl004f4wiyzk2f6zkx",
+      "identityId": "cmwthabbk004e4wiyou0as46n",
+      "releaseId": "cmwthabbj004d4wiy2oflo489",
+      "title": "Giải mã Cách mạng Tư sản",
+      "slug": "legacy-node-node-11-01",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "d3668038a8f2160bb4cb0461866b6b1461223c935212d93feec0d8c7c0771e32",
+      "previewContentHash": "75ef7ec2c49a3cb6ffd32c6fe18a440bdd29dc0a52e567ada5aa33f95b274413",
+      "quiz": true,
+      "questions": 3,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "5bdfd376dbe41c2502a4173208dd083b6ffba792160da02020e432981ad2de93",
+      "deferredBlocks": [
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "historical_source_analysis",
+            "data": {
+              "source_id": "SRC_11_01",
+              "title": "Tư liệu: Tiền đề Tư tưởng",
+              "excerpt": "Để tập hợp quần chúng nhân dân, giai cấp tư sản cần có hệ tư tưởng để chống lại hệ tư tưởng phong kiến bảo thủ. Ở Nê-đéc-lan và Anh, họ mượn 'ngọn cờ' tôn giáo cải cách[cite: 5]. Tại Pháp, nền tảng của hệ tư tưởng dân chủ tư sản chính là Triết học Ánh sáng với các đại diện tiêu biểu là S. Mông-te-xki-ơ, Ph. Vôn-te, G. G. Rút-xô[cite: 5].",
+              "instruction": "Chỉ ra điểm chung về mục đích sử dụng các trào lưu tư tưởng hoặc tôn giáo của giai cấp tư sản."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Cách mạng tư sản là cuộc cách mạng do giai cấp tư sản lãnh đạo nhằm chống lại chế độ phong kiến, thiết lập nhà nước tư sản, mở đường cho chủ nghĩa tư bản phát triển[cite: 5]. Các cuộc cách mạng này bùng nổ từ giữa thế kỉ XVI đến đầu thế kỉ XX dựa trên các tiền đề về kinh tế, chính trị, xã hội và tư tưởng[cite: 5]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_11_01",
+            "title": "Tư liệu: Tiền đề Tư tưởng",
+            "excerpt": "Để tập hợp quần chúng nhân dân, giai cấp tư sản cần có hệ tư tưởng để chống lại hệ tư tưởng phong kiến bảo thủ. Ở Nê-đéc-lan và Anh, họ mượn 'ngọn cờ' tôn giáo cải cách[cite: 5]. Tại Pháp, nền tảng của hệ tư tưởng dân chủ tư sản chính là Triết học Ánh sáng với các đại diện tiêu biểu là S. Mông-te-xki-ơ, Ph. Vôn-te, G. G. Rút-xô[cite: 5].",
+            "instruction": "Chỉ ra điểm chung về mục đích sử dụng các trào lưu tư tưởng hoặc tôn giáo của giai cấp tư sản."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_11_02",
+      "campaignId": "CAMP_THPT_11_01",
+      "grade": 11,
+      "gradeId": "cmuxxa2mp000agwiyxf4uyfua",
+      "nodeDbId": "cmwthabbn004h4wiy877jjmca",
+      "identityId": "cmwthabbm004g4wiyumlba9ru",
+      "releaseId": "cmwthabbj004d4wiy2oflo489",
+      "title": "Sự phát triển của Chủ nghĩa Tư bản",
+      "slug": "legacy-node-node-11-02",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "34727c1a53b4c01e1312d7158103a3a812167823609d8304ccb4fc19cbae6037",
+      "previewContentHash": "b2490395259bbf7581e4fa3919220cf894e1a76f2ca9c16193be5152e9a3ec17",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "a5cff3cbacd2f26cbcd280280739fcc5e86c84a5f7b5ac0f994735d37c8b6b99",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "policy_game",
+            "data": {
+              "question": "Dù sở hữu tiềm năng to lớn nhờ áp dụng Cách mạng công nghiệp lần thứ tư, Chủ nghĩa Tư bản hiện đại vẫn đang phải đối mặt với thách thức nan giải nào mang tính bản chất?",
+              "options": [
+                "Thiếu hụt nguồn vốn đầu tư và tư bản tài chính.",
+                "Sự chênh lệch giàu nghèo làm sâu sắc thêm tình trạng bất bình đẳng trong xã hội.",
+                "Sự can thiệp quá mức của các tổ chức tôn giáo vào nền kinh tế."
+              ],
+              "correct_option": 1,
+              "effect": "Chính xác! Chủ nghĩa tư bản không có khả năng giải quyết triệt để mâu thuẫn xã hội ngày càng gia tăng. Phong trào 'Chiếm lấy phố Uôn' (99% chống lại 1%) là một ví dụ điển hình cho sự chênh lệch giàu nghèo này[cite: 5]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Thời kì xác lập chủ nghĩa tư bản là thời kỳ tự do cạnh tranh. Đến cuối thế kỉ XIX - đầu thế kỉ XX, chủ nghĩa tư bản chuyển sang giai đoạn độc quyền. Các tổ chức tư bản độc quyền đã chi phối sự phát triển của toàn bộ nền kinh tế[cite: 5]."
+        },
+        {
+          "type": "text",
+          "data": "Chủ nghĩa tư bản hiện đại là thuật ngữ chỉ giai đoạn phát triển từ sau Chiến tranh thế giới thứ hai đến nay. Tiêu biểu là sự kết hợp giữa sức mạnh kinh tế của các tổ chức độc quyền tư nhân với sức mạnh chính trị của nhà nước tư sản[cite: 5]."
+        },
+        {
+          "type": "policy_game",
+          "data": {
+            "question": "Dù sở hữu tiềm năng to lớn nhờ áp dụng Cách mạng công nghiệp lần thứ tư, Chủ nghĩa Tư bản hiện đại vẫn đang phải đối mặt với thách thức nan giải nào mang tính bản chất?",
+            "options": [
+              "Thiếu hụt nguồn vốn đầu tư và tư bản tài chính.",
+              "Sự chênh lệch giàu nghèo làm sâu sắc thêm tình trạng bất bình đẳng trong xã hội.",
+              "Sự can thiệp quá mức của các tổ chức tôn giáo vào nền kinh tế."
+            ],
+            "correct_option": 1,
+            "effect": "Chính xác! Chủ nghĩa tư bản không có khả năng giải quyết triệt để mâu thuẫn xã hội ngày càng gia tăng. Phong trào 'Chiếm lấy phố Uôn' (99% chống lại 1%) là một ví dụ điển hình cho sự chênh lệch giàu nghèo này[cite: 5]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_11_03",
+      "campaignId": "CAMP_THPT_11_01",
+      "grade": 11,
+      "gradeId": "cmuxxa2mp000agwiyxf4uyfua",
+      "nodeDbId": "cmwthabbq004j4wiyqwtbw838",
+      "identityId": "cmwthabbo004i4wiyw5y2d5gl",
+      "releaseId": "cmwthabbj004d4wiy2oflo489",
+      "title": "Chủ nghĩa Xã hội: Từ một nước đến Hệ thống thế giới",
+      "slug": "legacy-node-node-11-03",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "ca3f3e9f9abac6ea436098e8ca8d86b8feef92bba58a04a723ec96984fb233cc",
+      "previewContentHash": "fc1064eaf3a4c7ab9ba606671323a7a05612bbec7f612d567ddfe7236619d5a8",
+      "quiz": true,
+      "questions": 3,
+      "deferred": 0,
+      "warnings": [
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "214602feb82706467f45f8ba73dc15ff27173daead27180c419a6700a7ca10d0",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Ngày 30-12-1922, tại Mát-xcơ-va, dưới sự chỉ đạo trực tiếp của Lê-nin, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã thông qua bản Tuyên ngôn thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô)[cite: 5]."
+        },
+        {
+          "type": "text",
+          "data": "Sau Chiến tranh thế giới thứ hai, chủ nghĩa xã hội từ phạm vi một nước đã trở thành một hệ thống thế giới, trải dài từ châu Âu sang châu Á (Trung Quốc, Việt Nam, Lào...), lan tới vùng biển Ca-ri-bê thuộc khu vực Mỹ La-tinh (Cu-ba)[cite: 5]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_11_04",
+      "campaignId": "CAMP_THPT_11_02",
+      "grade": 11,
+      "gradeId": "cmuxxa2mp000agwiyxf4uyfua",
+      "nodeDbId": "cmwthabc1004p4wiyf4fe2rec",
+      "identityId": "cmwthabc0004o4wiy2j5jiath",
+      "releaseId": "cmwthabbz004n4wiyeionjrsx",
+      "title": "Đông Nam Á: Ách đô hộ và Sự trỗi dậy",
+      "slug": "legacy-node-node-11-04",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "e2f3f70211f17be70a24345b965019f4d9a0f8949390e5c7bae973055d60f73a",
+      "previewContentHash": "e66eb1fcb0f5413e3b61cb5bda921ac60eb7b8e6f6e92725d41410d796aa4bdc",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "b9673f045432c445cb910ca39fc4f7ba865de1222fda41ea503cb617bdccf7e7",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "simulation_game",
+            "data": {
+              "task": "Tái thiết nền kinh tế",
+              "instruction": "Sau độc lập, các nước Đông Nam Á đối mặt với nghèo nàn, lạc hậu. Để phát triển, hãy chọn chiến lược kinh tế phù hợp theo đúng tiến trình lịch sử: Bắt đầu từ 'Công nghiệp hoá thay thế nhập khẩu' sau đó chuyển sang 'Công nghiệp hoá hướng về xuất khẩu'[cite: 5]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Từ đầu thế kỉ XVI đến đầu thế kỉ XX, các nước thực dân phương Tây đã hoàn thành quá trình xâm lược Đông Nam Á bằng các chính sách tàn bạo: 'chia để trị', 'ngu dân', cướp đoạt ruộng đất lập đồn điền và bóc lột tài nguyên[cite: 5]."
+        },
+        {
+          "type": "text",
+          "data": "Hành trình đi đến độc lập của khu vực trải qua ba giai đoạn: Cuối thế kỉ XIX - 1920 (khởi đầu theo xu hướng tư sản); 1920 - 1945 (xuất hiện xu hướng vô sản); và 1945 - 1975 (hoàn thành giành độc lập)[cite: 5]."
+        },
+        {
+          "type": "simulation_game",
+          "data": {
+            "task": "Tái thiết nền kinh tế",
+            "instruction": "Sau độc lập, các nước Đông Nam Á đối mặt với nghèo nàn, lạc hậu. Để phát triển, hãy chọn chiến lược kinh tế phù hợp theo đúng tiến trình lịch sử: Bắt đầu từ 'Công nghiệp hoá thay thế nhập khẩu' sau đó chuyển sang 'Công nghiệp hoá hướng về xuất khẩu'[cite: 5]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_11_05",
+      "campaignId": "CAMP_THPT_11_02",
+      "grade": 11,
+      "gradeId": "cmuxxa2mp000agwiyxf4uyfua",
+      "nodeDbId": "cmwthabc3004r4wiybk5797bl",
+      "identityId": "cmwthabc2004q4wiyj4zrg173",
+      "releaseId": "cmwthabbz004n4wiyeionjrsx",
+      "title": "Ngoại lệ duy nhất: Cải cách ở Xiêm",
+      "slug": "legacy-node-node-11-05",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "d98221eef48f8fe913c7c321f43cec9c12ae1e7dcfc0a70b26af4832f670d4e9",
+      "previewContentHash": "9028f3cae47dbc2ff76d86da3729d5b84f25ba5dcb06ce926a60c48e92f4c114",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "2d9df34d98c650039189a4ede2f086b733ab1b50098b079025e1a77c38e2a5a2",
+      "deferredBlocks": [
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "policy_game",
+            "data": {
+              "question": "Bạn là Vua Ra-ma V. Nước Anh và Pháp đang đe dọa biên giới quốc gia. Bạn sẽ áp dụng chiến lược ngoại giao nào?",
+              "options": [
+                "Đóng cửa biên giới, cắt đứt mọi quan hệ thương mại với phương Tây.",
+                "Áp dụng chính sách 'ngoại giao cây tre', nhượng bộ một số vùng ảnh hưởng ở Lào, Cam-pu-chia để bảo vệ vùng lãnh thổ cốt lõi.",
+                "Phát động chiến tranh toàn diện chống lại cả Anh và Pháp."
+              ],
+              "correct_option": 1,
+              "effect": "Tuyệt vời! Bằng chính sách ngoại giao mềm dẻo, lợi dụng vị thế 'vùng đệm' và chấp nhận cắt nhượng một số vùng phụ thuộc, Xiêm là nước duy nhất ở Đông Nam Á không trở thành thuộc địa[cite: 5, 6]."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Vào giữa thế kỉ XIX, trong khi các nước láng giềng lần lượt rơi vào tay thực dân, Vương quốc Xiêm (Thái Lan) đã giữ được nền độc lập nhờ công cuộc cải cách toàn diện của vua Ra-ma IV và đặc biệt là Ra-ma V (Chu-la-long-kon)[cite: 5]."
+        },
+        {
+          "type": "policy_game",
+          "data": {
+            "question": "Bạn là Vua Ra-ma V. Nước Anh và Pháp đang đe dọa biên giới quốc gia. Bạn sẽ áp dụng chiến lược ngoại giao nào?",
+            "options": [
+              "Đóng cửa biên giới, cắt đứt mọi quan hệ thương mại với phương Tây.",
+              "Áp dụng chính sách 'ngoại giao cây tre', nhượng bộ một số vùng ảnh hưởng ở Lào, Cam-pu-chia để bảo vệ vùng lãnh thổ cốt lõi.",
+              "Phát động chiến tranh toàn diện chống lại cả Anh và Pháp."
+            ],
+            "correct_option": 1,
+            "effect": "Tuyệt vời! Bằng chính sách ngoại giao mềm dẻo, lợi dụng vị thế 'vùng đệm' và chấp nhận cắt nhượng một số vùng phụ thuộc, Xiêm là nước duy nhất ở Đông Nam Á không trở thành thuộc địa[cite: 5, 6]."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_11_06",
+      "campaignId": "CAMP_THPT_11_02",
+      "grade": 11,
+      "gradeId": "cmuxxa2mp000agwiyxf4uyfua",
+      "nodeDbId": "cmwthabc6004t4wiy591s0hx4",
+      "identityId": "cmwthabc4004s4wiy42ebw6dl",
+      "releaseId": "cmwthabbz004n4wiyeionjrsx",
+      "title": "Nghệ thuật Giữ nước của dân tộc Việt Nam",
+      "slug": "legacy-node-node-11-06",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "6f76adb81c30120dc6022f65b514b7093f309c7077d6b674ff207570ddff7b8a",
+      "previewContentHash": "a1f677c6e571f5185b54ad2681814f2cc169d1a7e5c67134efe710f5ac22ac68",
+      "quiz": true,
+      "questions": 3,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "eec3a396d4de512726788da0756237829e54c06492755266d164c08808a641b8",
+      "deferredBlocks": [
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "historical_source_analysis",
+            "data": {
+              "source_id": "SRC_11_03",
+              "title": "Tư liệu: Bài học từ sự thất bại",
+              "excerpt": "Cuộc kháng chiến chống Minh của nhà Hồ (1406-1407) đã thất bại nhanh chóng dù quân đội mạnh và thành lũy kiên cố (thành Tây Đô, Đa Bang). Hồ Nguyên Trừng từng nói: 'Thần không sợ đánh, chỉ sợ lòng dân không theo mà thôi'[cite: 5].",
+              "instruction": "Chỉ ra nguyên nhân chủ quan cốt lõi dẫn đến sự thất bại của các cuộc kháng chiến thời Hồ và Nguyễn."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Việt Nam có vị trí địa chiến lược quan trọng, nằm trên trục giao thông kết nối châu Á và châu Đại Dương, là cầu nối giữa Trung Quốc và Đông Nam Á. Điều này khiến Việt Nam luôn phải đối phó với nhiều thế lực ngoại xâm[cite: 5, 6]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_11_03",
+            "title": "Tư liệu: Bài học từ sự thất bại",
+            "excerpt": "Cuộc kháng chiến chống Minh của nhà Hồ (1406-1407) đã thất bại nhanh chóng dù quân đội mạnh và thành lũy kiên cố (thành Tây Đô, Đa Bang). Hồ Nguyên Trừng từng nói: 'Thần không sợ đánh, chỉ sợ lòng dân không theo mà thôi'[cite: 5].",
+            "instruction": "Chỉ ra nguyên nhân chủ quan cốt lõi dẫn đến sự thất bại của các cuộc kháng chiến thời Hồ và Nguyễn."
+          }
+        },
+        {
+          "type": "text",
+          "data": "Ngược lại, nghệ thuật quân sự độc đáo như 'tiên phát chế nhân' (Lý Thường Kiệt), 'lấy đoản binh chế trường trận' (Trần Quốc Tuấn) hay 'đánh nhanh, thắng nhanh' (Quang Trung) kết hợp với khối đại đoàn kết toàn dân đã làm nên những chiến thắng vĩ đại[cite: 5, 6]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_11_07",
+      "campaignId": "CAMP_THPT_11_03",
+      "grade": 11,
+      "gradeId": "cmuxxa2mp000agwiyxf4uyfua",
+      "nodeDbId": "cmwthabci004z4wiyqsh4fl8y",
+      "identityId": "cmwthabch004y4wiyg6j166ek",
+      "releaseId": "cmwthabcf004x4wiyrzjg1f7f",
+      "title": "Những cuộc cải cách vĩ đại",
+      "slug": "legacy-node-node-11-07",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "b0d17abf828835e277284ffb7b637eb8a54cd64ce974c1bf8469780b78aa94a1",
+      "previewContentHash": "8265c5348bfff77812c33248ca120b99326b8ed11c1be8d64d9202b6b4aa5cf8",
+      "quiz": true,
+      "questions": 3,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "9bb138b3d178d08c3b53a58661d8c53ab71b821b52f6e8a8b57c9fbd17bee601",
+      "deferredBlocks": [
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "historical_source_analysis",
+            "data": {
+              "source_id": "SRC_11_04",
+              "title": "Phân tích Chính sách Cải cách",
+              "excerpt": "Hồ Quý Ly ban hành chính sách 'hạn điền' và 'hạn nô' nhằm làm suy yếu thế lực quý tộc Trần[cite: 5]. Vua Lê Thánh Tông chia đất nước thành 13 đạo thừa tuyên và hoàn thiện Lục Bộ ở trung ương[cite: 5]. Vua Minh Mạng chia cả nước thành 30 tỉnh và phủ Thừa Thiên (1831-1832), xoá bỏ các tổng trấn[cite: 5].",
+              "instruction": "Hãy chỉ ra điểm chung lớn nhất trong mục đích cải cách của Lê Thánh Tông và Minh Mạng."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Lịch sử phong kiến Việt Nam ghi nhận ba cuộc cải cách hành chính, kinh tế tiêu biểu nhằm củng cố tập quyền: Cải cách của Hồ Quý Ly (cuối thế kỉ XIV), Cải cách của Lê Thánh Tông (thế kỉ XV) và Cải cách của Minh Mạng (nửa đầu thế kỉ XIX)[cite: 5]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_11_04",
+            "title": "Phân tích Chính sách Cải cách",
+            "excerpt": "Hồ Quý Ly ban hành chính sách 'hạn điền' và 'hạn nô' nhằm làm suy yếu thế lực quý tộc Trần[cite: 5]. Vua Lê Thánh Tông chia đất nước thành 13 đạo thừa tuyên và hoàn thiện Lục Bộ ở trung ương[cite: 5]. Vua Minh Mạng chia cả nước thành 30 tỉnh và phủ Thừa Thiên (1831-1832), xoá bỏ các tổng trấn[cite: 5].",
+            "instruction": "Hãy chỉ ra điểm chung lớn nhất trong mục đích cải cách của Lê Thánh Tông và Minh Mạng."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_11_08",
+      "campaignId": "CAMP_THPT_11_03",
+      "grade": 11,
+      "gradeId": "cmuxxa2mp000agwiyxf4uyfua",
+      "nodeDbId": "cmwthabck00514wiy8nfsecat",
+      "identityId": "cmwthabcj00504wiyv56wigio",
+      "releaseId": "cmwthabcf004x4wiyrzjg1f7f",
+      "title": "Biển Đông - Huyết mạch của khu vực",
+      "slug": "legacy-node-node-11-08",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "5d46d4982953221b5ca97365147e6b0434a33f7c65fbdcd950ba781c57b05312",
+      "previewContentHash": "1ac7ac93e7081c2cfff5965fe0dfe8c951e2eeec7b4946fb78a121b8837818a2",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 0,
+      "warnings": [
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "c02e70a0f6bc55a3262901f20745a369495ec57d38437d9b937135046178c4a9",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Biển Đông là một trong những biển lớn nhất thế giới, nối liền Thái Bình Dương và Ấn Độ Dương[cite: 5]. Đây là tuyến đường giao thông biển huyết mạch, với 5 trong số 10 tuyến đường vận tải biển trọng yếu của thế giới đi qua[cite: 5]."
+        },
+        {
+          "type": "text",
+          "data": "Biển Đông là khu vực có nguồn tài nguyên phong phú: hải sản (chiếm 10% khối lượng đánh bắt toàn thế giới), khoáng sản (ti-tan, thiếc, băng cháy) và đặc biệt là bồn trũng chứa dầu khí lớn[cite: 5]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_11_09",
+      "campaignId": "CAMP_THPT_11_03",
+      "grade": 11,
+      "gradeId": "cmuxxa2mp000agwiyxf4uyfua",
+      "nodeDbId": "cmwthabcn00534wiyh9ghata5",
+      "identityId": "cmwthabcm00524wiybwe22fy4",
+      "releaseId": "cmwthabcf004x4wiyrzjg1f7f",
+      "title": "Hành trình thực thi và bảo vệ Chủ quyền Biển Đảo",
+      "slug": "legacy-node-node-11-09",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "6b29645a84708cda9f2f3dfb1dfad01cf4a77efee3eedafcf5313858e7799046",
+      "previewContentHash": "03b89f5f525a35c23ae01375280f8c1ba672b16653ec6808ba57e1aa70f96329",
+      "quiz": true,
+      "questions": 3,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "f959809379177e08a749297d86c35dc0538711ad14c58d3bbee17c6b5b814bbc",
+      "deferredBlocks": [
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "interactive_dossier",
+            "data": {
+              "concept": "Hồ sơ pháp lý chủ quyền",
+              "task": "Nghiên cứu bằng chứng lịch sử",
+              "items": [
+                {
+                  "id": "item_1",
+                  "clue": "Bản đồ cổ",
+                  "info": "Đại Nam nhất thống toàn đồ (1838) và Toàn tập Thiên Nam tứ chí lộ đồ thư (1686) thể hiện rõ Hoàng Sa, Trường Sa thuộc lãnh thổ Việt Nam[cite: 5]."
+                },
+                {
+                  "id": "item_2",
+                  "clue": "Thực thi chủ quyền thời Nguyễn",
+                  "info": "Dưới thời vua Gia Long và Minh Mạng, triều đình dựng miếu, trồng cây, cắm mốc, tổ chức thủy quân đo đạc bản đồ hàng năm[cite: 5]."
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Việt Nam là nhà nước đầu tiên xác lập chủ quyền và thực hiện quản lí liên tục đối với quần đảo Hoàng Sa và quần đảo Trường Sa[cite: 5]. Các triều đại quân chủ Việt Nam đã vẽ bản đồ, tổ chức đội Hoàng Sa, Bắc Hải để khai thác và quản lý[cite: 5]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Hồ sơ pháp lý chủ quyền",
+            "task": "Nghiên cứu bằng chứng lịch sử",
+            "items": [
+              {
+                "id": "item_1",
+                "clue": "Bản đồ cổ",
+                "info": "Đại Nam nhất thống toàn đồ (1838) và Toàn tập Thiên Nam tứ chí lộ đồ thư (1686) thể hiện rõ Hoàng Sa, Trường Sa thuộc lãnh thổ Việt Nam[cite: 5]."
+              },
+              {
+                "id": "item_2",
+                "clue": "Thực thi chủ quyền thời Nguyễn",
+                "info": "Dưới thời vua Gia Long và Minh Mạng, triều đình dựng miếu, trồng cây, cắm mốc, tổ chức thủy quân đo đạc bản đồ hàng năm[cite: 5]."
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "data": "Nhà nước Cộng hòa Xã hội Chủ nghĩa Việt Nam luôn kiên trì đấu tranh ngoại giao và pháp lý, dựa trên Công ước Luật Biển của Liên hợp quốc (UNCLOS) năm 1982 để bảo vệ chủ quyền[cite: 5]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_12_01",
+      "campaignId": "CAMP_THPT_12_01",
+      "grade": 12,
+      "gradeId": "cmuxxa2my000bgwiybxnhp4kt",
+      "nodeDbId": "cmwthabcz00594wiyavkorp4v",
+      "identityId": "cmwthabcy00584wiyi4w1zxqu",
+      "releaseId": "cmwthabcw00574wiyqb0mwhkc",
+      "title": "Trật tự I-an-ta và Sứ mệnh của Liên hợp quốc",
+      "slug": "legacy-node-node-12-01",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "d95a746a1c0849a71e8e22ba8afd59b5c8857499df60d5d057f614aff85b36c0",
+      "previewContentHash": "c3c523cca923b8d20598a5eadf6465882621922ba89e785c7b0febeeab22a9a6",
+      "quiz": true,
+      "questions": 3,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "562c4e9efd406f25e6ba0e2b6dc14a1c7a13178b2b9f9b72e459fdb44c4e4798",
+      "deferredBlocks": [
+        {
+          "index": 2,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "historical_source_analysis",
+            "data": {
+              "source_id": "SRC_12_01",
+              "title": "Tư liệu: Mục tiêu của Liên hợp quốc",
+              "excerpt": "Liên hợp quốc được thành lập nhằm bốn mục tiêu: 1. Duy trì hoà bình và an ninh quốc tế; 2. Thúc đẩy quan hệ hữu nghị giữa các dân tộc...; 3. Thúc đẩy hợp tác quốc tế để giải quyết các vấn đề kinh tế, xã hội, văn hoá, nhân đạo...; 4. Liên hợp quốc đóng vai trò là trung tâm điều hoà các nỗ lực quốc tế[cite: 9].",
+              "instruction": "Trong các mục tiêu trên, hãy chỉ ra mục tiêu nào được xem là nền tảng và cơ sở để thực hiện các mục tiêu còn lại."
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Hội nghị I-an-ta (tháng 2-1945) với sự tham gia của ba nước Liên Xô, Mỹ, Anh đã đưa ra những quyết định quan trọng về việc phân chia phạm vi ảnh hưởng ở châu Âu và châu Á sau chiến tranh. Những quyết định này trở thành khuôn khổ cho sự thiết lập Trật tự thế giới hai cực I-an-ta[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Ngày 24-10-1945, Liên hợp quốc chính thức được thành lập. Nguyên tắc hoạt động cốt lõi bao gồm: Bình đẳng về chủ quyền quốc gia; Tôn trọng toàn vẹn lãnh thổ; Không can thiệp vào công việc nội bộ; Giải quyết tranh chấp bằng biện pháp hoà bình[cite: 9]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_12_01",
+            "title": "Tư liệu: Mục tiêu của Liên hợp quốc",
+            "excerpt": "Liên hợp quốc được thành lập nhằm bốn mục tiêu: 1. Duy trì hoà bình và an ninh quốc tế; 2. Thúc đẩy quan hệ hữu nghị giữa các dân tộc...; 3. Thúc đẩy hợp tác quốc tế để giải quyết các vấn đề kinh tế, xã hội, văn hoá, nhân đạo...; 4. Liên hợp quốc đóng vai trò là trung tâm điều hoà các nỗ lực quốc tế[cite: 9].",
+            "instruction": "Trong các mục tiêu trên, hãy chỉ ra mục tiêu nào được xem là nền tảng và cơ sở để thực hiện các mục tiêu còn lại."
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_12_02",
+      "campaignId": "CAMP_THPT_12_01",
+      "grade": 12,
+      "gradeId": "cmuxxa2my000bgwiybxnhp4kt",
+      "nodeDbId": "cmwthabd1005b4wiywx89oq35",
+      "identityId": "cmwthabd0005a4wiye7b9knkt",
+      "releaseId": "cmwthabcw00574wiyqb0mwhkc",
+      "title": "Hành trình ASEAN",
+      "slug": "legacy-node-node-12-02",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "989bfa4acaa3ba1c3a39c6346ba25f79a96f9b47cd0c4946fedba380da9bedcf",
+      "previewContentHash": "16cb582ca779a6d6be465d2bb4cd62f16ad182617ed2436f84bacf8fcea00844",
+      "quiz": true,
+      "questions": 3,
+      "deferred": 0,
+      "warnings": [
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "088bd92346cab7d341b6869e7935be608102278e7817547323be7c8d121678db",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Ngày 8-8-1967, tại Băng Cốc (Thái Lan), Ngoại trưởng năm nước: In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan đã thông qua Tuyên bố ASEAN, chính thức thành lập Hiệp hội các quốc gia Đông Nam Á[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Ngày 22-11-2015, các nhà lãnh đạo ASEAN đã ký Tuyên bố Cu-a-la Lăm-pơ chính thức thành lập Cộng đồng ASEAN kể từ ngày 31-12-2015, dựa trên ba trụ cột: Cộng đồng Chính trị - An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hoá - Xã hội (ASCC)[cite: 9]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_12_03",
+      "campaignId": "CAMP_THPT_12_02",
+      "grade": 12,
+      "gradeId": "cmuxxa2my000bgwiybxnhp4kt",
+      "nodeDbId": "cmwthabdc005g4wiywdij0ohu",
+      "identityId": "cmwthabdb005f4wiyp57cxlbu",
+      "releaseId": "cmwthabd9005e4wiyo9610uh3",
+      "title": "Cách mạng tháng Tám năm 1945",
+      "slug": "legacy-node-node-12-03",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "b8eb5ad9692f621ba93a1baf6979eaa69b9db4fd6b1e75db3e47e9f1f56dca77",
+      "previewContentHash": "1259137b300ecd5406604d24fb145c5c7b3e5ed33a3216c1c96fc2ba64939284",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 0,
+      "warnings": [
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "83186846a3557b0806f48bc0ff5e46165f4c2142c1a5336b840fae10b9c5ebd1",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Ngày 15-8-1945, Nhật Bản tuyên bố đầu hàng Đồng minh không điều kiện. Quân Nhật ở Đông Dương rệu rã, Chính phủ thân Nhật hoang mang. Điều kiện khách quan thuận lợi cho cuộc Tổng khởi nghĩa đã đến[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Cách mạng tháng Tám năm 1945 là sự kiện lịch sử vĩ đại, đã lật đổ ách cai trị của thực dân Pháp trong hơn 80 năm, của quân phiệt Nhật Bản gần 5 năm; chấm dứt thời kì quân chủ hơn 1000 năm; lập nên nước Việt Nam Dân chủ Cộng hòa[cite: 9]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_12_04",
+      "campaignId": "CAMP_THPT_12_02",
+      "grade": 12,
+      "gradeId": "cmuxxa2my000bgwiybxnhp4kt",
+      "nodeDbId": "cmwthabdf005i4wiylwnph7fw",
+      "identityId": "cmwthabde005h4wiyfwp4vq8k",
+      "releaseId": "cmwthabd9005e4wiyo9610uh3",
+      "title": "9 năm Kháng chiến chống Pháp",
+      "slug": "legacy-node-node-12-04",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "aabc1a37c55b21043d286a75d200ef5735eab6c828595caddcfdd9c77ea711ad",
+      "previewContentHash": "a15557170765c945a23b0c6bb90be0e4d859bb99018a44e52860e5a49374d147",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 0,
+      "warnings": [
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "29f5b6c48dbff90b650441ae6ed80d85c1c79e23203907a58ddbb97d21fc502b",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Sau khi thực dân Pháp gây hấn ở nhiều nơi, ngày 19-12-1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến. Cuộc chiến đấu ở các đô thị phía Bắc vĩ tuyến 16 đã giam chân quân Pháp, tạo điều kiện để cơ quan đầu não rút lên chiến khu an toàn[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Từ thế phòng ngự, bộ đội ta chuyển sang phản công với Chiến dịch Việt Bắc thu-đông 1947, và giành thế chủ động trên chiến trường chính Bắc Bộ qua Chiến dịch Biên giới thu-đông 1950[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Chiến dịch Điện Biên Phủ (13-3 đến 7-5-1954) đã đập tan Kế hoạch Na-va, tạo cơ sở cho việc đàm phán và ký kết Hiệp định Giơ-ne-vơ về chấm dứt chiến tranh, lập lại hoà bình ở Đông Dương (21-7-1954)[cite: 9]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_12_05",
+      "campaignId": "CAMP_THPT_12_02",
+      "grade": 12,
+      "gradeId": "cmuxxa2my000bgwiybxnhp4kt",
+      "nodeDbId": "cmwthabdj005k4wiyhiynom48",
+      "identityId": "cmwthabdh005j4wiym8etx55e",
+      "releaseId": "cmwthabd9005e4wiyo9610uh3",
+      "title": "21 năm Kháng chiến chống Mỹ",
+      "slug": "legacy-node-node-12-05",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "136df1f38520f571b39010fa33249319184d43bf07d6d2f24bf22449fa098765",
+      "previewContentHash": "86602e2e690af85c5ba7b211c964ae363d5b0dd600467ff94bd20c2199c68a29",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 0,
+      "warnings": [
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "7f7b9c795c362504804b5a8d12fd628caf274fe900cd51dd1eeed79a0a0dcd29",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Để đối phó với phong trào cách mạng miền Nam, Mỹ lần lượt áp dụng các chiến lược chiến tranh thực dân kiểu mới: Chiến tranh đặc biệt (1961-1965), Chiến tranh cục bộ (1965-1968), và Việt Nam hóa chiến tranh (1969-1973)[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Thắng lợi của trận 'Điện Biên Phủ trên không' (12-1972) đã buộc Mỹ trở lại bàn hội nghị và kí Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam (27-1-1973)[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Cuộc Tổng tiến công và nổi dậy Xuân 1975 trải qua ba chiến dịch lớn: Tây Nguyên, Huế - Đà Nẵng và Chiến dịch Hồ Chí Minh, đã kết thúc thắng lợi vào 11 giờ 30 phút ngày 30-4-1975 khi lá cờ cách mạng tung bay trên nóc Dinh Độc Lập[cite: 9]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_12_06",
+      "campaignId": "CAMP_THPT_12_02",
+      "grade": 12,
+      "gradeId": "cmuxxa2my000bgwiybxnhp4kt",
+      "nodeDbId": "cmwthabdl005m4wiy7dj5grff",
+      "identityId": "cmwthabdk005l4wiyjuetnt8f",
+      "releaseId": "cmwthabd9005e4wiyo9610uh3",
+      "title": "Bảo vệ toàn vẹn Lãnh thổ và Chủ quyền",
+      "slug": "legacy-node-node-12-06",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "89cf93120df77cd227e8caa54fb0b589b3169f129ef486584d98b71a59e2e4cb",
+      "previewContentHash": "f6253fc76af393b3dc3ba3674e072e2c8d02318c0531dae19a22481365d8d158",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 0,
+      "warnings": [
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "94ac4895f377c0c0c8d5bbd9b2ab6926a7bffec18794e6d8021c3a49fd029727",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Từ sau tháng 4-1975, Việt Nam phải tiếp tục tiến hành các cuộc chiến đấu để bảo vệ Tổ quốc ở vùng biên giới Tây Nam trước sự xâm lược của chính quyền Pôn Pốt (1977-1979) và ở vùng biên giới phía Bắc trước sự tấn công của Trung Quốc (1979)[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Trong công cuộc bảo vệ chủ quyền biển đảo, Nhà nước đã thiết lập các huyện đảo Hoàng Sa và Trường Sa (1982), phê chuẩn Công ước Liên hợp quốc về Luật Biển - UNCLOS 1982 (năm 1994), và thông qua Luật biển Việt Nam (2012)[cite: 9]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_12_07",
+      "campaignId": "CAMP_THPT_12_03",
+      "grade": 12,
+      "gradeId": "cmuxxa2my000bgwiybxnhp4kt",
+      "nodeDbId": "cmwthabdy005t4wiy3ns6endk",
+      "identityId": "cmwthabdw005s4wiyngjwlnek",
+      "releaseId": "cmwthabdv005r4wiykwm815px",
+      "title": "Công cuộc Đổi mới toàn diện",
+      "slug": "legacy-node-node-12-07",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "0a8e8049d5af9a6cd5dcde49453ae943352d6eb4758bbca90a3a3c451a56bd38",
+      "previewContentHash": "ed467d68bf6661531922ab9b16165ddceac28fddd6fe91a7b988546fe67f028b",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 0,
+      "warnings": [
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "f13e75ad888a043631580b18fd2faf98c72f1b47af1b2f098d24961992d971ce",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (12-1986) đã đề ra đường lối đổi mới toàn diện, đồng bộ, trong đó trọng tâm là đổi mới về kinh tế[cite: 9]. Quyết tâm xoá bỏ cơ chế quản lý kinh tế tập trung quan liêu, bao cấp, hình thành cơ chế thị trường có sự quản lý của Nhà nước[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Giai đoạn 1996 - 2006, Đảng chủ trương đẩy mạnh công nghiệp hoá, hiện đại hoá đất nước[cite: 9]. Từ năm 2006 đến nay, Việt Nam chuyển sang 'chủ động, tích cực hội nhập quốc tế toàn diện và sâu rộng', xây dựng nền kinh tế thị trường định hướng xã hội chủ nghĩa[cite: 9]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_12_08",
+      "campaignId": "CAMP_THPT_12_03",
+      "grade": 12,
+      "gradeId": "cmuxxa2my000bgwiybxnhp4kt",
+      "nodeDbId": "cmwthabe0005v4wiy2i39ic22",
+      "identityId": "cmwthabdz005u4wiytz5tni3f",
+      "releaseId": "cmwthabdv005r4wiykwm815px",
+      "title": "Nghệ thuật Ngoại giao Việt Nam",
+      "slug": "legacy-node-node-12-08",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "5a0434f1dc20e091184eb1cc3b98533c8f510ea7b47fac6939b53874db53d419",
+      "previewContentHash": "dd0e7f3b657e0d9e43be66ca4dc14af7e73da00c65a975fd39c0901de0879d7b",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 0,
+      "warnings": [
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "aa2d01889172aea78c12aed96d0125e1531b871c9b7dffb0ce7db6e11915df56",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Đầu thế kỷ XX, Phan Bội Châu chủ trương tìm kiếm sự giúp đỡ từ Nhật Bản, Trung Quốc (phong trào Đông Du), trong khi Phan Châu Trinh hướng tới Pháp để vận động cải cách[cite: 9]. Suốt hai cuộc kháng chiến chống Pháp và Mỹ, nghệ thuật ngoại giao của Đảng luôn kết hợp chặt chẽ giữa 'vừa đánh, vừa đàm', tiêu biểu là Hiệp định Giơ-ne-vơ (1954) và Hiệp định Pa-ri (1973)[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Thời kỳ Đổi mới, Việt Nam đã phá thế bao vây cấm vận, bình thường hóa quan hệ với Trung Quốc (1991), với Mỹ (1995), gia nhập ASEAN (1995) và trở thành Ủy viên không thường trực Hội đồng Bảo an Liên hợp quốc[cite: 9]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_12_09",
+      "campaignId": "CAMP_THPT_12_03",
+      "grade": 12,
+      "gradeId": "cmuxxa2my000bgwiybxnhp4kt",
+      "nodeDbId": "cmwthabe2005x4wiyyvsuen4i",
+      "identityId": "cmwthabe1005w4wiy988xo9wg",
+      "releaseId": "cmwthabdv005r4wiykwm815px",
+      "title": "Hồ Chí Minh - Anh hùng giải phóng dân tộc",
+      "slug": "legacy-node-node-12-09",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "00f34b22bb6f111bad20a50a1814d2a720fa999574a7f605ea198cdac86d7a66",
+      "previewContentHash": "1480c607e90ea1ac046761876a4e1bbb93470552c0db142ab0acc6ba01aa4bef",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 0,
+      "warnings": [
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "105ddebfb2ae3956c35d895d8fd1c9e492ff6c1b5f853a006ed7b4dc9ecb78aa",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Rời bến Nhà Rồng năm 1911, trải qua gần 10 năm nghiên cứu, Nguyễn Ái Quốc đã tìm ra con đường cứu nước khi đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lê-nin (tháng 7-1920)[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Người đã chuẩn bị về chính trị, tư tưởng và tổ chức, dẫn đến sự ra đời của Đảng Cộng sản Việt Nam (đầu năm 1930). Tiếp đó, Người trực tiếp lãnh đạo Cách mạng tháng Tám 1945 thành công và chèo lái con thuyền cách mạng qua hai cuộc kháng chiến chống Pháp và chống Mỹ[cite: 9]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_12_10",
+      "campaignId": "CAMP_THPT_12_04",
+      "grade": 12,
+      "gradeId": "cmuxxa2my000bgwiybxnhp4kt",
+      "nodeDbId": "cmwthabed00634wiyib9nynvu",
+      "identityId": "cmwthabec00624wiy00e6mwxk",
+      "releaseId": "cmwthabeb00614wiy65vd7l0l",
+      "title": "Tín ngưỡng & Tôn giáo ở Việt Nam",
+      "slug": "legacy-node-node-12-10",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "21f5b595fff253f7b69ab6998ec03a88ae8d553c92a6190ef16a76cbcf88a333",
+      "previewContentHash": "b9ab0fafbb8fd329d2dfd6abe665b02c627878fdab7293aebdcc91db07b26c86",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 0,
+      "warnings": [
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "016591e0336a136f0afd4e39c4684042ba79b3d6e1241aa5ee71c3b01843e9d2",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Tín ngưỡng thờ cúng tổ tiên và Quốc tổ Hùng Vương là đặc trưng bản sắc Việt, thể hiện đạo lý 'uống nước nhớ nguồn'. Lễ hội Đền Hùng được xem là lễ hội đặc biệt quan trọng của quốc gia[cite: 8]."
+        },
+        {
+          "type": "text",
+          "data": "Tín ngưỡng thờ Mẫu là tín ngưỡng bản địa đặc sắc, tôn vinh người phụ nữ, người mẹ. Năm 2016, 'Thực hành Tín ngưỡng Thờ Mẫu Tam phủ của người Việt' được UNESCO ghi danh là Di sản văn hoá phi vật thể đại diện của nhân loại[cite: 8]."
+        },
+        {
+          "type": "text",
+          "data": "Về tôn giáo, Việt Nam là quốc gia đa tôn giáo, có sự dung hợp độc đáo giữa Phật giáo, Nho giáo, Đạo giáo, Công giáo, Tin Lành, Hồi giáo và các tôn giáo bản địa như Đạo Cao Đài, Phật giáo Hòa Hảo[cite: 8]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_12_11",
+      "campaignId": "CAMP_THPT_12_04",
+      "grade": 12,
+      "gradeId": "cmuxxa2my000bgwiybxnhp4kt",
+      "nodeDbId": "cmwthabef00654wiychn7or9s",
+      "identityId": "cmwthabee00644wiy1831mjex",
+      "releaseId": "cmwthabeb00614wiy65vd7l0l",
+      "title": "Nhật Bản: Sự trỗi dậy từ tro tàn",
+      "slug": "legacy-node-node-12-11",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "103ecb5e7622882dd5117bf1a9e49d479c140188d72b9acc91929265106bdfff",
+      "previewContentHash": "f63263c9a551839f413bab459749d7207b823492dbcb8e01afeb7d8d7a2fda75",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 1,
+      "warnings": [
+        "1 deferred interaction/media elements; do not publish without review",
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "6ec2d3993fdf549a05b59336a41c4251a4c39d4501705d0911d61901e29b8704",
+      "deferredBlocks": [
+        {
+          "index": 1,
+          "reason": "requires_activity_or_media_mapping",
+          "original": {
+            "type": "historical_source_analysis",
+            "data": {
+              "source_id": "SRC_12_04",
+              "title": "Sự phát triển 'Thần kì'",
+              "excerpt": "Trong giai đoạn 1952-1973, kinh tế Nhật Bản đạt tốc độ tăng trưởng 'thần kì' (bình quân khoảng 10%/năm). Từ năm 1968, Nhật Bản đã vươn lên thành nền kinh tế lớn thứ hai thế giới tư bản, chỉ sau Mỹ[cite: 8].",
+              "instruction": "Hãy xác định nhân tố chủ quan nào được đánh giá là quan trọng nhất dẫn đến sự phát triển thần kỳ này?"
+            }
+          }
+        }
+      ],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Sau Thế chiến II, Nhật Bản bị tàn phá nặng nề. Dưới sự chiếm đóng của Mỹ (1945-1952), Nhật Bản đã thực hiện các cải cách dân chủ hóa: ban hành Hiến pháp 1946, giải thể các tập đoàn độc quyền (Zaibatsu), cải cách ruộng đất và giáo dục[cite: 8]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_12_04",
+            "title": "Sự phát triển 'Thần kì'",
+            "excerpt": "Trong giai đoạn 1952-1973, kinh tế Nhật Bản đạt tốc độ tăng trưởng 'thần kì' (bình quân khoảng 10%/năm). Từ năm 1968, Nhật Bản đã vươn lên thành nền kinh tế lớn thứ hai thế giới tư bản, chỉ sau Mỹ[cite: 8].",
+            "instruction": "Hãy xác định nhân tố chủ quan nào được đánh giá là quan trọng nhất dẫn đến sự phát triển thần kỳ này?"
+          }
+        },
+        {
+          "type": "text",
+          "data": "Từ 1973 đến 2000, do khủng hoảng dầu mỏ và các yếu tố tài chính (kinh tế bong bóng), kinh tế Nhật Bản phát triển không ổn định. Bước sang thế kỷ XXI, với chính sách 'Abenomics', Nhật Bản từng bước phục hồi đà tăng trưởng, tuy nhiên vẫn đối mặt với thách thức lớn về dân số già hóa[cite: 8]."
+        }
+      ]
+    },
+    {
+      "nodeId": "NODE_12_12",
+      "campaignId": "CAMP_THPT_12_04",
+      "grade": 12,
+      "gradeId": "cmuxxa2my000bgwiybxnhp4kt",
+      "nodeDbId": "cmwthabei00674wiy1tbbpf7q",
+      "identityId": "cmwthabeh00664wiyecmxzsp7",
+      "releaseId": "cmwthabeb00614wiy65vd7l0l",
+      "title": "Việt Nam vươn ra biển lớn",
+      "slug": "legacy-node-node-12-12",
+      "decision": "PROPOSE_CREATE_DRAFT",
+      "existingSlugId": null,
+      "exactTitleCandidates": [],
+      "sourceHash": "55dad05138aedc4e4279e44f5dea20a22857f69e97d8b07b1930e2d3c467618d",
+      "previewContentHash": "8d9bca1408a07c9de30d244b4eb885dfc125e8ddcdfa59704db6ca409a24bb34",
+      "quiz": true,
+      "questions": 2,
+      "deferred": 0,
+      "warnings": [
+        "Review original cluster scoring: preview uses 1 point per statement"
+      ],
+      "lessonId": null,
+      "lessonRevisionId": null,
+      "quizId": null,
+      "quizRevisionId": null,
+      "revisionContentHash": "fc675ec8f2f64d1457a25256b9440c356702a788e930831d3b027fad2740e965",
+      "deferredBlocks": [],
+      "originalContentBlocks": [
+        {
+          "type": "text",
+          "data": "Toàn cầu hóa mang lại cả cơ hội (thu hút vốn đầu tư, chuyển giao công nghệ, mở rộng thị trường) và thách thức (cạnh tranh kinh tế gay gắt, nguy cơ đánh mất bản sắc văn hóa, ô nhiễm môi trường)[cite: 8]."
+        },
+        {
+          "type": "text",
+          "data": "Việt Nam đã chủ động hội nhập quốc tế toàn diện: Gia nhập Liên hợp quốc (1977), trở thành thành viên ASEAN (1995), APEC (1998) và bước ngoặt lớn là chính thức gia nhập Tổ chức Thương mại Thế giới (WTO) vào năm 2007 sau hơn một thập kỷ đàm phán[cite: 8]."
+        }
+      ]
+    }
+  ]
+}

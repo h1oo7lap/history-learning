@@ -1,0 +1,32 @@
+{
+  "title": "Nhà Trần và kháng chiến chống Mông – Nguyên",
+  "slug": "primary-g05-sgk-10",
+  "summary": "Nhà Trần được thành lập năm 1226 và tổ chức ba cuộc kháng chiến chống quân Mông – Nguyên.",
+  "difficulty": "EASY",
+  "estimatedTime": 8,
+  "displayOrder": 22,
+  "status": "DRAFT",
+  "grade": "GRADE_5",
+  "topics": [],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "primary-g05-sgk-10-blk-1",
+      "type": "text",
+      "text": "## Khám phá\n\nNhà Trần được thành lập năm 1226 và tổ chức ba cuộc kháng chiến chống quân Mông – Nguyên."
+    },
+    {
+      "id": "primary-g05-sgk-10-blk-2",
+      "type": "text",
+      "text": "## Tìm hiểu\n\nTrần Quốc Tuấn là vị chỉ huy tiêu biểu trong các cuộc kháng chiến."
+    },
+    {
+      "id": "primary-g05-sgk-10-blk-3",
+      "type": "text",
+      "text": "## Ghi nhớ\n\nChiến thắng Bạch Đằng năm 1288 góp phần bảo vệ nền độc lập của Đại Việt."
+    }
+  ]
+}

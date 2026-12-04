@@ -1,0 +1,416 @@
+[
+    {
+        "mode":  "CREATE",
+        "lesson":  {
+                       "slug":  "a212c-g09-hiep-dinh-gio-ne-vo-1954",
+                       "title":  "Hội nghị và Hiệp định Giơ-ne-vơ năm 1954",
+                       "grade":  "GRADE_9",
+                       "difficulty":  "MEDIUM",
+                       "estimatedTime":  8,
+                       "displayOrder":  991
+                   },
+        "facts":  [
+                      {
+                          "id":  "a212c-g09-hiep-dinh-gio-ne-vo-1954-fact-1",
+                          "text":  "Hội nghị bàn về Đông Dương tại Giơ-ne-vơ diễn ra từ tháng 5 đến tháng 7 năm 1954.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+                                           "page":  "77",
+                                           "note":  "Mục 3 ghi thời gian và chủ đề của hội nghị."
+                                       }
+                      },
+                      {
+                          "id":  "a212c-g09-hiep-dinh-gio-ne-vo-1954-fact-2",
+                          "text":  "Các bên đạt thỏa thuận về đình chỉ chiến sự và lập lại hòa bình ở Đông Dương.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+                                           "page":  "77",
+                                           "note":  "Mục 3 nêu kết quả của hội nghị."
+                                       }
+                      },
+                      {
+                          "id":  "a212c-g09-hiep-dinh-gio-ne-vo-1954-fact-3",
+                          "text":  "Vĩ tuyến 17 được dùng làm giới tuyến quân sự tạm thời tại Việt Nam.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+                                           "page":  "77",
+                                           "note":  "Mục 3 nêu tính chất tạm thời của giới tuyến."
+                                       }
+                      }
+                  ],
+        "quiz":  {
+                     "title":  "Ôn tập: Hội nghị và Hiệp định Giơ-ne-vơ năm 1954",
+                     "description":  "Câu hỏi theo tư liệu của bài học",
+                     "timeLimit":  300,
+                     "passScore":  67,
+                     "questions":  [
+                                       {
+                                           "content":  "Hội nghị Giơ-ne-vơ năm 1954 bàn về khu vực nào?",
+                                           "type":  "SINGLE_CHOICE",
+                                           "points":  1,
+                                           "explanation":  "Hội nghị bàn về Đông Dương tại Giơ-ne-vơ diễn ra từ tháng 5 đến tháng 7 năm 1954.",
+                                           "displayOrder":  0,
+                                           "answers":  [
+                                                           {
+                                                               "content":  "Đông Dương",
+                                                               "isCorrect":  true,
+                                                               "displayOrder":  0
+                                                           },
+                                                           {
+                                                               "content":  "Bắc Âu",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  1
+                                                           },
+                                                           {
+                                                               "content":  "Nam Á",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  2
+                                                           },
+                                                           {
+                                                               "content":  "Nam Mỹ",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  3
+                                                           }
+                                                       ]
+                                       },
+                                       {
+                                           "content":  "Mục tiêu trực tiếp của thỏa thuận là gì?",
+                                           "type":  "SINGLE_CHOICE",
+                                           "points":  1,
+                                           "explanation":  "Các bên đạt thỏa thuận về đình chỉ chiến sự và lập lại hòa bình ở Đông Dương.",
+                                           "displayOrder":  1,
+                                           "answers":  [
+                                                           {
+                                                               "content":  "Thành lập ASEAN",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  0
+                                                           },
+                                                           {
+                                                               "content":  "Đình chỉ chiến sự và lập lại hòa bình ở Đông Dương",
+                                                               "isCorrect":  true,
+                                                               "displayOrder":  1
+                                                           },
+                                                           {
+                                                               "content":  "Mở rộng chiến sự sang các nước khác",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  2
+                                                           },
+                                                           {
+                                                               "content":  "Thành lập Liên hợp quốc",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  3
+                                                           }
+                                                       ]
+                                       },
+                                       {
+                                           "content":  "Vĩ tuyến 17 có vai trò gì theo thỏa thuận?",
+                                           "type":  "SINGLE_CHOICE",
+                                           "points":  1,
+                                           "explanation":  "Vĩ tuyến 17 được dùng làm giới tuyến quân sự tạm thời tại Việt Nam.",
+                                           "displayOrder":  2,
+                                           "answers":  [
+                                                           {
+                                                               "content":  "Biên giới quốc gia vĩnh viễn",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  0
+                                                           },
+                                                           {
+                                                               "content":  "Ranh giới hành chính cấp tỉnh",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  1
+                                                           },
+                                                           {
+                                                               "content":  "Giới tuyến quân sự tạm thời",
+                                                               "isCorrect":  true,
+                                                               "displayOrder":  2
+                                                           },
+                                                           {
+                                                               "content":  "Đường giới hạn vùng biển",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  3
+                                                           }
+                                                       ]
+                                       }
+                                   ]
+                 }
+    },
+    {
+        "mode":  "CREATE",
+        "lesson":  {
+                       "slug":  "a212c-g09-dong-khoi-ben-tre",
+                       "title":  "Phong trào Đồng khởi ở Bến Tre",
+                       "grade":  "GRADE_9",
+                       "difficulty":  "MEDIUM",
+                       "estimatedTime":  8,
+                       "displayOrder":  992
+                   },
+        "facts":  [
+                      {
+                          "id":  "a212c-g09-dong-khoi-ben-tre-fact-1",
+                          "text":  "Ngày 17 tháng 1 năm 1960, cuộc Đồng khởi ở Bến Tre bắt đầu từ ba xã thuộc huyện Mỏ Cày.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+                                           "page":  "82",
+                                           "note":  "Trang 82 ghi ngày và địa bàn mở đầu."
+                                       }
+                      },
+                      {
+                          "id":  "a212c-g09-dong-khoi-ben-tre-fact-2",
+                          "text":  "Từ Bến Tre, phong trào Đồng khởi lan ra Nam Bộ, Tây Nguyên và một số nơi ở miền Trung Trung Bộ.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+                                           "page":  "82",
+                                           "note":  "Đoạn về kết quả nêu các khu vực phong trào lan tới."
+                                       }
+                      },
+                      {
+                          "id":  "a212c-g09-dong-khoi-ben-tre-fact-3",
+                          "text":  "Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời ngày 20 tháng 12 năm 1960, trong bối cảnh phong trào Đồng khởi giành thắng lợi.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "SGK LỊCH SỬ VÀ ĐỊA LÍ 9.pdf",
+                                           "page":  "82",
+                                           "note":  "Cuối mục Phong trào Đồng khởi nêu mốc thành lập Mặt trận."
+                                       }
+                      }
+                  ],
+        "quiz":  {
+                     "title":  "Ôn tập: Phong trào Đồng khởi ở Bến Tre",
+                     "description":  "Câu hỏi theo tư liệu của bài học",
+                     "timeLimit":  300,
+                     "passScore":  67,
+                     "questions":  [
+                                       {
+                                           "content":  "Cuộc Đồng khởi ở Bến Tre bắt đầu ở huyện nào?",
+                                           "type":  "SINGLE_CHOICE",
+                                           "points":  1,
+                                           "explanation":  "Ngày 17 tháng 1 năm 1960, cuộc Đồng khởi ở Bến Tre bắt đầu từ ba xã thuộc huyện Mỏ Cày.",
+                                           "displayOrder":  0,
+                                           "answers":  [
+                                                           {
+                                                               "content":  "Củ Chi",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  0
+                                                           },
+                                                           {
+                                                               "content":  "Mỏ Cày",
+                                                               "isCorrect":  true,
+                                                               "displayOrder":  1
+                                                           },
+                                                           {
+                                                               "content":  "Cần Giờ",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  2
+                                                           },
+                                                           {
+                                                               "content":  "Hóc Môn",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  3
+                                                           }
+                                                       ]
+                                       },
+                                       {
+                                           "content":  "Khu vực nào ngoài Nam Bộ được nêu là nơi phong trào lan tới?",
+                                           "type":  "SINGLE_CHOICE",
+                                           "points":  1,
+                                           "explanation":  "Từ Bến Tre, phong trào Đồng khởi lan ra Nam Bộ, Tây Nguyên và một số nơi ở miền Trung Trung Bộ.",
+                                           "displayOrder":  1,
+                                           "answers":  [
+                                                           {
+                                                               "content":  "Đồng bằng sông Hồng",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  0
+                                                           },
+                                                           {
+                                                               "content":  "Đông Bắc",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  1
+                                                           },
+                                                           {
+                                                               "content":  "Tây Nguyên",
+                                                               "isCorrect":  true,
+                                                               "displayOrder":  2
+                                                           },
+                                                           {
+                                                               "content":  "Tây Bắc",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  3
+                                                           }
+                                                       ]
+                                       },
+                                       {
+                                           "content":  "Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời năm nào?",
+                                           "type":  "SINGLE_CHOICE",
+                                           "points":  1,
+                                           "explanation":  "Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời ngày 20 tháng 12 năm 1960, trong bối cảnh phong trào Đồng khởi giành thắng lợi.",
+                                           "displayOrder":  2,
+                                           "answers":  [
+                                                           {
+                                                               "content":  "1954",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  0
+                                                           },
+                                                           {
+                                                               "content":  "1968",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  1
+                                                           },
+                                                           {
+                                                               "content":  "1975",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  2
+                                                           },
+                                                           {
+                                                               "content":  "1960",
+                                                               "isCorrect":  true,
+                                                               "displayOrder":  3
+                                                           }
+                                                       ]
+                                       }
+                                   ]
+                 }
+    },
+    {
+        "mode":  "CREATE",
+        "lesson":  {
+                       "slug":  "a212c-g12-lien-hop-quoc-va-viet-nam",
+                       "title":  "Liên hợp quốc và Việt Nam gia nhập năm 1977",
+                       "grade":  "GRADE_12",
+                       "difficulty":  "MEDIUM",
+                       "estimatedTime":  8,
+                       "displayOrder":  991
+                   },
+        "facts":  [
+                      {
+                          "id":  "a212c-g12-lien-hop-quoc-va-viet-nam-fact-1",
+                          "text":  "Đại hội đồng Liên hợp quốc gồm đại diện các quốc gia thành viên và là nơi thảo luận những vấn đề thuộc phạm vi Hiến chương.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "Lịch sử 12 nâng cao.pdf",
+                                           "page":  "7",
+                                           "note":  "Trang 7 mô tả thành phần và chức năng của Đại hội đồng."
+                                       }
+                      },
+                      {
+                          "id":  "a212c-g12-lien-hop-quoc-va-viet-nam-fact-2",
+                          "text":  "Hội đồng Bảo an có vai trò trọng yếu trong việc duy trì hòa bình và an ninh quốc tế.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "Lịch sử 12 nâng cao.pdf",
+                                           "page":  "7",
+                                           "note":  "Trang 7 nêu chức năng của Hội đồng Bảo an."
+                                       }
+                      },
+                      {
+                          "id":  "a212c-g12-lien-hop-quoc-va-viet-nam-fact-3",
+                          "text":  "Việt Nam gia nhập Liên hợp quốc ngày 20 tháng 9 năm 1977 và trở thành thành viên thứ 149.",
+                          "status":  "VERIFIED_SOURCE",
+                          "evidence":  {
+                                           "file":  "Lịch sử 12 nâng cao.pdf",
+                                           "page":  "8–11",
+                                           "note":  "Trang 8 ghi thứ tự thành viên, phần đọc thêm trang 11 ghi ngày gia nhập."
+                                       }
+                      }
+                  ],
+        "quiz":  {
+                     "title":  "Ôn tập: Liên hợp quốc và Việt Nam gia nhập năm 1977",
+                     "description":  "Câu hỏi theo tư liệu của bài học",
+                     "timeLimit":  300,
+                     "passScore":  67,
+                     "questions":  [
+                                       {
+                                           "content":  "Cơ quan nào gồm đại diện các quốc gia thành viên?",
+                                           "type":  "SINGLE_CHOICE",
+                                           "points":  1,
+                                           "explanation":  "Đại hội đồng Liên hợp quốc gồm đại diện các quốc gia thành viên và là nơi thảo luận những vấn đề thuộc phạm vi Hiến chương.",
+                                           "displayOrder":  0,
+                                           "answers":  [
+                                                           {
+                                                               "content":  "Ban Thư ký",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  0
+                                                           },
+                                                           {
+                                                               "content":  "Tòa án Quốc tế",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  1
+                                                           },
+                                                           {
+                                                               "content":  "Đại hội đồng",
+                                                               "isCorrect":  true,
+                                                               "displayOrder":  2
+                                                           },
+                                                           {
+                                                               "content":  "Hội đồng Bảo an",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  3
+                                                           }
+                                                       ]
+                                       },
+                                       {
+                                           "content":  "Cơ quan nào có vai trò trọng yếu trong duy trì hòa bình và an ninh quốc tế?",
+                                           "type":  "SINGLE_CHOICE",
+                                           "points":  1,
+                                           "explanation":  "Hội đồng Bảo an có vai trò trọng yếu trong việc duy trì hòa bình và an ninh quốc tế.",
+                                           "displayOrder":  1,
+                                           "answers":  [
+                                                           {
+                                                               "content":  "Ban Thư ký",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  0
+                                                           },
+                                                           {
+                                                               "content":  "UNICEF",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  1
+                                                           },
+                                                           {
+                                                               "content":  "UNESCO",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  2
+                                                           },
+                                                           {
+                                                               "content":  "Hội đồng Bảo an",
+                                                               "isCorrect":  true,
+                                                               "displayOrder":  3
+                                                           }
+                                                       ]
+                                       },
+                                       {
+                                           "content":  "Việt Nam gia nhập Liên hợp quốc vào ngày nào?",
+                                           "type":  "SINGLE_CHOICE",
+                                           "points":  1,
+                                           "explanation":  "Việt Nam gia nhập Liên hợp quốc ngày 20 tháng 9 năm 1977 và trở thành thành viên thứ 149.",
+                                           "displayOrder":  2,
+                                           "answers":  [
+                                                           {
+                                                               "content":  "20 tháng 9 năm 1977",
+                                                               "isCorrect":  true,
+                                                               "displayOrder":  0
+                                                           },
+                                                           {
+                                                               "content":  "28 tháng 7 năm 1995",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  1
+                                                           },
+                                                           {
+                                                               "content":  "2 tháng 9 năm 1945",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  2
+                                                           },
+                                                           {
+                                                               "content":  "30 tháng 4 năm 1975",
+                                                               "isCorrect":  false,
+                                                               "displayOrder":  3
+                                                           }
+                                                       ]
+                                       }
+                                   ]
+                 }
+    }
+]

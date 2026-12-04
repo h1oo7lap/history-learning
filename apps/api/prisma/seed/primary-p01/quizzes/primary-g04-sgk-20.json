@@ -1,0 +1,125 @@
+{
+  "title": "Ôn tập: Phố cổ Hội An",
+  "description": "Kiểm tra kiến thức cơ bản của bài học.",
+  "timeLimit": 360,
+  "passScore": 75,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "Công trình nào tiêu biểu ở Hội An?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp án: Chùa Cầu. Hội An từng là thương cảng quốc tế sầm uất ở miền Trung. Nhà cổ, hội quán và Chùa Cầu phản ánh sự giao lưu giữa nhiều cộng đồng thương nhân. Bảo tồn phố cổ cần giữ gìn kiến trúc và tôn trọng đời sống cư dân.",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Chùa Một Cột",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chùa Cầu",
+          "isCorrect": true,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đền Hùng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Khuê Văn Các",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Phố cổ Hội An”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hội An từng là thương cảng quốc tế sầm uất ở miền Trung.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Hội An từng là thương cảng quốc tế sầm uất ở miền Trung.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chăm-pa là một vương quốc cổ phát triển ở miền Trung Việt Nam.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tháng Tám năm 1945, nhân dân Việt Nam giành chính quyền tại nhiều địa phương.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cồng chiêng có vai trò quan trọng trong đời sống tinh thần của nhiều dân tộc Tây Nguyên.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Phố cổ Hội An”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà cổ, hội quán và Chùa Cầu phản ánh sự giao lưu giữa nhiều cộng đồng thương nhân.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nhà cổ, hội quán và Chùa Cầu phản ánh sự giao lưu giữa nhiều cộng đồng thương nhân.",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Âm nhạc cồng chiêng gắn với sinh hoạt cộng đồng và các nghi lễ truyền thống.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Các đền tháp bằng gạch thể hiện nghệ thuật kiến trúc và tín ngưỡng của cư dân Chăm.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hà Nội giành chính quyền ngày 19 tháng 8; Huế và Sài Gòn tiếp nối thắng lợi.",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thông tin nào phù hợp với bài “Phố cổ Hội An”?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bảo tồn phố cổ cần giữ gìn kiến trúc và tôn trọng đời sống cư dân.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Ngày 2 tháng 9 năm 1945, Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Ba Đình.",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Học cách lắng nghe, tôn trọng nghệ nhân và phong tục giúp bảo tồn di sản.",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thánh địa Mỹ Sơn là một quần thể di tích tiêu biểu cần được bảo tồn.",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bảo tồn phố cổ cần giữ gìn kiến trúc và tôn trọng đời sống cư dân.",
+          "isCorrect": true,
+          "displayOrder": 4
+        }
+      ]
+    }
+  ]
+}

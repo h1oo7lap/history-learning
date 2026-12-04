@@ -1,0 +1,1384 @@
+[
+  {
+    "slug": "a212c-p07e-g10-xuong-thuc-hanh-su-hoc",
+    "grade": "GRADE_10",
+    "title": "Xưởng thực hành sử học",
+    "description": "Ba chặng về cách đọc tư liệu, bảo tồn di sản và kiểm chứng bằng chứng liên ngành.",
+    "nodes": [
+      {
+        "lessonSlug": "a212c-g10-hien-thuc-va-nhan-thuc-lich-su",
+        "title": "Từ dấu tích đến nhận định",
+        "nodeType": "LEARNING",
+        "events": [
+          {
+            "type": "EXPLORATION",
+            "title": "Đọc ba thẻ tư liệu",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "exploration",
+              "instructions": "Mở cả ba thẻ trước khi nộp.",
+              "payload": {
+                "points": [
+                  {
+                    "id": "photo",
+                    "label": "Ảnh cũ",
+                    "description": "Ảnh ghi lại hình ảnh ở một thời điểm. Chú thích giúp xác định thời gian và nơi chụp."
+                  },
+                  {
+                    "id": "memo",
+                    "label": "Ghi chép",
+                    "description": "Lời kể và ghi chép có thể bổ sung bối cảnh."
+                  },
+                  {
+                    "id": "limits",
+                    "label": "Giới hạn nguồn",
+                    "description": "Một tư liệu có thể chỉ cho thấy một phần của sự kiện."
+                  }
+                ]
+              },
+              "validation": {
+                "completionRule": "ALL_POINTS",
+                "explanation": "Quan sát dấu tích, đối chiếu nguồn rồi phân biệt điều biết được với điều còn cần kiểm chứng."
+              }
+            }
+          },
+          {
+            "type": "IDENTIFICATION",
+            "title": "Nhận diện hiện thực lịch sử",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "identification",
+              "instructions": "Phân biệt sự kiện với lời trình bày về sự kiện.",
+              "payload": {
+                "question": "Mục nào là điều đã xảy ra trong quá khứ?",
+                "options": [
+                  {
+                    "id": "book",
+                    "label": "Bài viết phân tích công trình"
+                  },
+                  {
+                    "id": "event",
+                    "label": "Việc xây công trình trong quá khứ"
+                  },
+                  {
+                    "id": "explain",
+                    "label": "Lời giải thích của người học"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "event",
+                "explanation": "Việc xây dựng đã xảy ra. Hai lựa chọn kia là cách con người trình bày hoặc giải thích về nó."
+              }
+            }
+          },
+          {
+            "type": "MATCHING",
+            "title": "Nối tư liệu với thông tin",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "matching",
+              "instructions": "Ghép từng loại tư liệu với thông tin phù hợp.",
+              "payload": {
+                "leftItems": [
+                  {
+                    "id": "photo",
+                    "label": "Ảnh cũ"
+                  },
+                  {
+                    "id": "letter",
+                    "label": "Bức thư viết cùng thời"
+                  },
+                  {
+                    "id": "study",
+                    "label": "Bài nghiên cứu về sau"
+                  }
+                ],
+                "rightItems": [
+                  {
+                    "id": "research",
+                    "label": "Cách tác giả sau này lý giải quá khứ"
+                  },
+                  {
+                    "id": "view",
+                    "label": "Hình ảnh ở thời điểm chụp"
+                  },
+                  {
+                    "id": "account",
+                    "label": "Ghi chép của người sống cùng thời"
+                  }
+                ]
+              },
+              "validation": {
+                "correctPairs": [
+                  {
+                    "leftId": "photo",
+                    "rightId": "view"
+                  },
+                  {
+                    "leftId": "letter",
+                    "rightId": "account"
+                  },
+                  {
+                    "leftId": "study",
+                    "rightId": "research"
+                  }
+                ],
+                "explanation": "Mỗi nguồn phản ánh quá khứ theo cách khác nhau."
+              }
+            }
+          },
+          {
+            "type": "TIMELINE",
+            "title": "Sắp xếp ba bước",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "ordering",
+              "instructions": "Xếp các bước theo trình tự xử lý tư liệu.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "write",
+                    "label": "Viết nhận định kèm căn cứ"
+                  },
+                  {
+                    "id": "observe",
+                    "label": "Đọc chi tiết và chú thích của từng nguồn"
+                  },
+                  {
+                    "id": "cross",
+                    "label": "Đối chiếu hai nguồn"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOrder": [
+                  "observe",
+                  "cross",
+                  "write"
+                ],
+                "explanation": "Quan sát dấu tích, đối chiếu nguồn rồi phân biệt điều biết được với điều còn cần kiểm chứng."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Phân loại thông tin",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "classification",
+              "instructions": "Xếp mỗi thẻ vào đúng nhóm.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "shape",
+                    "label": "Ảnh cho thấy công trình có hai tầng"
+                  },
+                  {
+                    "id": "untold",
+                    "label": "Chưa biết người thuê xây"
+                  },
+                  {
+                    "id": "stamp",
+                    "label": "Chú thích ghi năm chụp"
+                  }
+                ],
+                "groups": [
+                  {
+                    "id": "known",
+                    "label": "Có thể đọc từ nguồn"
+                  },
+                  {
+                    "id": "unknown",
+                    "label": "Cần thêm tư liệu"
+                  }
+                ]
+              },
+              "validation": {
+                "correctAssignments": [
+                  {
+                    "itemId": "shape",
+                    "groupId": "known"
+                  },
+                  {
+                    "itemId": "untold",
+                    "groupId": "unknown"
+                  },
+                  {
+                    "itemId": "stamp",
+                    "groupId": "known"
+                  }
+                ],
+                "explanation": "Ảnh và chú thích cung cấp một số chi tiết. Người thuê xây cần nguồn khác."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Xử lý hai nguồn cho thông tin khác nhau",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "decision",
+              "instructions": "Chọn cách làm có căn cứ.",
+              "payload": {
+                "question": "Khi hai nguồn ghi hai niên đại khác nhau, em nên làm gì?",
+                "options": [
+                  {
+                    "id": "fast",
+                    "label": "Chọn số nhỏ hơn"
+                  },
+                  {
+                    "id": "check",
+                    "label": "Kiểm tra xuất xứ và tìm thêm nguồn"
+                  },
+                  {
+                    "id": "merge",
+                    "label": "Lấy trung bình hai số"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "check",
+                "explanation": "Đối chiếu xuất xứ và thêm nguồn giúp giải thích sự khác biệt."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Đặt hai thẻ vào hồ sơ",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "placement",
+              "instructions": "Kéo từng thẻ vào ngăn đúng.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "account",
+                    "label": "Bản giải thích về việc xây công trình"
+                  },
+                  {
+                    "id": "construction",
+                    "label": "Việc công trình được xây"
+                  }
+                ],
+                "slots": [
+                  {
+                    "id": "left",
+                    "label": "Hiện thực lịch sử",
+                    "x": 24,
+                    "y": 50
+                  },
+                  {
+                    "id": "right",
+                    "label": "Nhận thức về lịch sử",
+                    "x": 76,
+                    "y": 50
+                  }
+                ]
+              },
+              "validation": {
+                "correctPlacements": [
+                  {
+                    "itemId": "account",
+                    "slotId": "right"
+                  },
+                  {
+                    "itemId": "construction",
+                    "slotId": "left"
+                  }
+                ],
+                "explanation": "Sự kiện đã xảy ra thuộc hiện thực. Bản giải thích thuộc nhận thức về sự kiện."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Thực hiện từng bước xử lý tư liệu",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "sequence_action",
+              "instructions": "Chọn đúng hành động ở mỗi bước. Có thể bắt đầu lại.",
+              "payload": {
+                "states": [
+                  {
+                    "id": "start",
+                    "label": "Bắt đầu",
+                    "description": "Em có một ảnh cũ và một ghi chép về cùng một công trình."
+                  },
+                  {
+                    "id": "mid1",
+                    "label": "Đã có dữ liệu",
+                    "description": "Bây giờ em cần đối chiếu thông tin."
+                  },
+                  {
+                    "id": "mid2",
+                    "label": "Đã đối chiếu",
+                    "description": "Em có thể ghi kết quả và căn cứ."
+                  },
+                  {
+                    "id": "done",
+                    "label": "Hoàn thành",
+                    "description": "Quan sát dấu tích, đối chiếu nguồn rồi phân biệt điều biết được với điều còn cần kiểm chứng."
+                  },
+                  {
+                    "id": "retry",
+                    "label": "Cần làm lại",
+                    "description": "Kết luận chưa có đủ căn cứ."
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "write",
+                    "label": "Viết nhận định kèm căn cứ"
+                  },
+                  {
+                    "id": "observe",
+                    "label": "Đọc chi tiết và chú thích của từng nguồn"
+                  },
+                  {
+                    "id": "cross",
+                    "label": "Đối chiếu hai nguồn"
+                  },
+                  {
+                    "id": "guess",
+                    "label": "Kết luận ngay khi chưa đọc nguồn"
+                  }
+                ],
+                "transitions": [
+                  {
+                    "fromStateId": "start",
+                    "actionId": "observe",
+                    "toStateId": "mid1"
+                  },
+                  {
+                    "fromStateId": "mid1",
+                    "actionId": "cross",
+                    "toStateId": "mid2"
+                  },
+                  {
+                    "fromStateId": "mid2",
+                    "actionId": "write",
+                    "toStateId": "done"
+                  },
+                  {
+                    "fromStateId": "start",
+                    "actionId": "guess",
+                    "toStateId": "retry"
+                  }
+                ],
+                "initialStateId": "start",
+                "maxActions": 4
+              },
+              "validation": {
+                "goalStateIds": [
+                  "done"
+                ],
+                "explanation": "Quan sát dấu tích, đối chiếu nguồn rồi phân biệt điều biết được với điều còn cần kiểm chứng."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Gom hai thẻ trong kho tư liệu",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "grid_navigation",
+              "instructions": "Di chuyển trong phòng minh họa. Thu đủ hai thẻ rồi đến cửa ra.",
+              "payload": {
+                "width": 4,
+                "height": 3,
+                "start": {
+                  "x": 0,
+                  "y": 0
+                },
+                "goal": {
+                  "x": 3,
+                  "y": 2
+                },
+                "obstacles": [
+                  {
+                    "x": 1,
+                    "y": 1
+                  },
+                  {
+                    "x": 2,
+                    "y": 1
+                  }
+                ],
+                "collectibles": [
+                  {
+                    "id": "first",
+                    "label": "Thẻ ảnh và chú thích",
+                    "x": 2,
+                    "y": 0
+                  },
+                  {
+                    "id": "second",
+                    "label": "Thẻ ghi chép",
+                    "x": 0,
+                    "y": 2
+                  }
+                ],
+                "maxMoves": 12
+              },
+              "validation": {
+                "completionRule": "GOAL_AND_ALL_COLLECTIBLES",
+                "explanation": "Đặt hai nguồn cạnh nhau để đối chiếu."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Phiếu kiểm tra trong 45 giây",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "timed_interaction",
+              "instructions": "Trong 45 giây, chọn loại thông tin cần tìm trước khi so sánh hai ảnh cũ.",
+              "payload": {
+                "durationMs": 45000,
+                "targetCount": 1,
+                "minActionIntervalMs": 250,
+                "actions": [
+                  {
+                    "id": "color",
+                    "label": "Màu khung ảnh"
+                  },
+                  {
+                    "id": "date",
+                    "label": "Thời gian và nơi chụp"
+                  },
+                  {
+                    "id": "font",
+                    "label": "Phông chữ của tiêu đề"
+                  }
+                ]
+              },
+              "validation": {
+                "acceptedActionIds": [
+                  "date"
+                ],
+                "explanation": "Mốc thời gian và địa điểm giúp đặt ảnh vào đúng bối cảnh."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g10-su-hoc-va-bao-ton-di-san",
+        "title": "Hồ sơ bảo tồn di sản",
+        "nodeType": "CHALLENGE",
+        "events": [
+          {
+            "type": "EXPLORATION",
+            "title": "Đọc ba thẻ tư liệu",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "exploration",
+              "instructions": "Mở cả ba thẻ trước khi nộp.",
+              "payload": {
+                "points": [
+                  {
+                    "id": "current",
+                    "label": "Hiện trạng",
+                    "description": "Ảnh và mô tả cho biết tình trạng công trình tại thời điểm khảo sát."
+                  },
+                  {
+                    "id": "archive",
+                    "label": "Hồ sơ cũ",
+                    "description": "Ảnh hoặc bản vẽ cũ hỗ trợ nhận diện những phần thay đổi."
+                  },
+                  {
+                    "id": "label",
+                    "label": "Giới thiệu",
+                    "description": "Nhãn trưng bày giúp khách hiểu tên, bối cảnh và giá trị của hiện vật."
+                  }
+                ]
+              },
+              "validation": {
+                "completionRule": "ALL_POINTS",
+                "explanation": "Ghi hiện trạng, đối chiếu hồ sơ rồi trình bày phương án có căn cứ."
+              }
+            }
+          },
+          {
+            "type": "IDENTIFICATION",
+            "title": "Nhận diện hồ sơ hiện trạng",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "identification",
+              "instructions": "Chọn tư liệu dùng để ghi lại tình trạng hiện tại.",
+              "payload": {
+                "question": "Tư liệu nào ghi nhận trực tiếp hiện trạng công trình hôm nay?",
+                "options": [
+                  {
+                    "id": "old",
+                    "label": "Ảnh chụp từ nhiều năm trước"
+                  },
+                  {
+                    "id": "now",
+                    "label": "Biên bản khảo sát và ảnh chụp hôm nay"
+                  },
+                  {
+                    "id": "ad",
+                    "label": "Tờ giới thiệu của một di tích khác"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "now",
+                "explanation": "Biên bản và ảnh chụp tại thời điểm khảo sát ghi được hiện trạng."
+              }
+            }
+          },
+          {
+            "type": "MATCHING",
+            "title": "Nối tư liệu với thông tin",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "matching",
+              "instructions": "Ghép từng loại tư liệu với thông tin phù hợp.",
+              "payload": {
+                "leftItems": [
+                  {
+                    "id": "photo",
+                    "label": "Ảnh hiện trạng"
+                  },
+                  {
+                    "id": "old",
+                    "label": "Ảnh cũ"
+                  },
+                  {
+                    "id": "label",
+                    "label": "Nhãn trưng bày"
+                  }
+                ],
+                "rightItems": [
+                  {
+                    "id": "guest",
+                    "label": "Giới thiệu hiện vật với khách"
+                  },
+                  {
+                    "id": "compare",
+                    "label": "So sánh thay đổi qua thời gian"
+                  },
+                  {
+                    "id": "record",
+                    "label": "Ghi lại tình trạng khi khảo sát"
+                  }
+                ]
+              },
+              "validation": {
+                "correctPairs": [
+                  {
+                    "leftId": "photo",
+                    "rightId": "record"
+                  },
+                  {
+                    "leftId": "old",
+                    "rightId": "compare"
+                  },
+                  {
+                    "leftId": "label",
+                    "rightId": "guest"
+                  }
+                ],
+                "explanation": "Ba loại tư liệu phục vụ ba mục đích khác nhau."
+              }
+            }
+          },
+          {
+            "type": "TIMELINE",
+            "title": "Sắp xếp ba bước",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "ordering",
+              "instructions": "Xếp các bước theo trình tự xử lý tư liệu.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "suggest",
+                    "label": "Viết đề xuất bảo tồn kèm căn cứ"
+                  },
+                  {
+                    "id": "measure",
+                    "label": "Khảo sát và ghi hiện trạng"
+                  },
+                  {
+                    "id": "cross",
+                    "label": "Đối chiếu ảnh và hồ sơ cũ"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOrder": [
+                  "measure",
+                  "cross",
+                  "suggest"
+                ],
+                "explanation": "Ghi hiện trạng, đối chiếu hồ sơ rồi trình bày phương án có căn cứ."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Phân loại thông tin",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "classification",
+              "instructions": "Xếp mỗi thẻ vào đúng nhóm.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "crack",
+                    "label": "Ghi vị trí vết nứt trong biên bản"
+                  },
+                  {
+                    "id": "note",
+                    "label": "Viết nhãn để khách đọc"
+                  },
+                  {
+                    "id": "condition",
+                    "label": "Chụp ảnh phần đang xuống cấp"
+                  }
+                ],
+                "groups": [
+                  {
+                    "id": "field",
+                    "label": "Khảo sát hiện trạng"
+                  },
+                  {
+                    "id": "show",
+                    "label": "Giới thiệu trưng bày"
+                  }
+                ]
+              },
+              "validation": {
+                "correctAssignments": [
+                  {
+                    "itemId": "crack",
+                    "groupId": "field"
+                  },
+                  {
+                    "itemId": "note",
+                    "groupId": "show"
+                  },
+                  {
+                    "itemId": "condition",
+                    "groupId": "field"
+                  }
+                ],
+                "explanation": "Biên bản và ảnh phục vụ khảo sát. Nhãn phục vụ khách tham quan."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Xử lý một chi tiết có dấu hiệu xuống cấp",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "decision",
+              "instructions": "Chọn bước khảo sát phù hợp.",
+              "payload": {
+                "question": "Việc nào phù hợp trước khi đề xuất can thiệp?",
+                "options": [
+                  {
+                    "id": "replace",
+                    "label": "Thay mới ngay toàn bộ chi tiết"
+                  },
+                  {
+                    "id": "record",
+                    "label": "Ghi vị trí, chụp ảnh và báo người phụ trách"
+                  },
+                  {
+                    "id": "ignore",
+                    "label": "Bỏ qua dấu vết"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "record",
+                "explanation": "Ghi hiện trạng tạo căn cứ cho người phụ trách đánh giá."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Đặt hai thẻ vào hồ sơ",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "placement",
+              "instructions": "Kéo từng thẻ vào ngăn đúng.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "archive",
+                    "label": "Bản vẽ lưu trữ"
+                  },
+                  {
+                    "id": "current",
+                    "label": "Ảnh khảo sát hôm nay"
+                  }
+                ],
+                "slots": [
+                  {
+                    "id": "left",
+                    "label": "Nguồn đối chiếu quá khứ",
+                    "x": 24,
+                    "y": 50
+                  },
+                  {
+                    "id": "right",
+                    "label": "Hồ sơ hiện trạng",
+                    "x": 76,
+                    "y": 50
+                  }
+                ]
+              },
+              "validation": {
+                "correctPlacements": [
+                  {
+                    "itemId": "archive",
+                    "slotId": "left"
+                  },
+                  {
+                    "itemId": "current",
+                    "slotId": "right"
+                  }
+                ],
+                "explanation": "Bản vẽ cũ mô tả thời điểm trong quá khứ. Ảnh khảo sát cho thấy tình trạng hiện tại."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Thực hiện từng bước xử lý tư liệu",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "sequence_action",
+              "instructions": "Chọn đúng hành động ở mỗi bước. Có thể bắt đầu lại.",
+              "payload": {
+                "states": [
+                  {
+                    "id": "start",
+                    "label": "Bắt đầu",
+                    "description": "Em chuẩn bị hồ sơ cho một công trình cần được bảo tồn."
+                  },
+                  {
+                    "id": "mid1",
+                    "label": "Đã có dữ liệu",
+                    "description": "Bây giờ em cần đối chiếu thông tin."
+                  },
+                  {
+                    "id": "mid2",
+                    "label": "Đã đối chiếu",
+                    "description": "Em có thể ghi kết quả và căn cứ."
+                  },
+                  {
+                    "id": "done",
+                    "label": "Hoàn thành",
+                    "description": "Ghi hiện trạng, đối chiếu hồ sơ rồi trình bày phương án có căn cứ."
+                  },
+                  {
+                    "id": "retry",
+                    "label": "Cần làm lại",
+                    "description": "Kết luận chưa có đủ căn cứ."
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "suggest",
+                    "label": "Viết đề xuất bảo tồn kèm căn cứ"
+                  },
+                  {
+                    "id": "measure",
+                    "label": "Khảo sát và ghi hiện trạng"
+                  },
+                  {
+                    "id": "cross",
+                    "label": "Đối chiếu ảnh và hồ sơ cũ"
+                  },
+                  {
+                    "id": "guess",
+                    "label": "Kết luận ngay khi chưa đọc nguồn"
+                  }
+                ],
+                "transitions": [
+                  {
+                    "fromStateId": "start",
+                    "actionId": "measure",
+                    "toStateId": "mid1"
+                  },
+                  {
+                    "fromStateId": "mid1",
+                    "actionId": "cross",
+                    "toStateId": "mid2"
+                  },
+                  {
+                    "fromStateId": "mid2",
+                    "actionId": "suggest",
+                    "toStateId": "done"
+                  },
+                  {
+                    "fromStateId": "start",
+                    "actionId": "guess",
+                    "toStateId": "retry"
+                  }
+                ],
+                "initialStateId": "start",
+                "maxActions": 4
+              },
+              "validation": {
+                "goalStateIds": [
+                  "done"
+                ],
+                "explanation": "Ghi hiện trạng, đối chiếu hồ sơ rồi trình bày phương án có căn cứ."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Gom hai thẻ trong kho tư liệu",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "grid_navigation",
+              "instructions": "Di chuyển trong phòng minh họa. Thu đủ hai thẻ rồi đến cửa ra.",
+              "payload": {
+                "width": 4,
+                "height": 3,
+                "start": {
+                  "x": 0,
+                  "y": 0
+                },
+                "goal": {
+                  "x": 3,
+                  "y": 2
+                },
+                "obstacles": [
+                  {
+                    "x": 1,
+                    "y": 1
+                  },
+                  {
+                    "x": 2,
+                    "y": 1
+                  }
+                ],
+                "collectibles": [
+                  {
+                    "id": "first",
+                    "label": "Sơ đồ khảo sát",
+                    "x": 2,
+                    "y": 0
+                  },
+                  {
+                    "id": "second",
+                    "label": "Ảnh lưu trữ",
+                    "x": 0,
+                    "y": 2
+                  }
+                ],
+                "maxMoves": 12
+              },
+              "validation": {
+                "completionRule": "GOAL_AND_ALL_COLLECTIBLES",
+                "explanation": "Hai thẻ giúp đối chiếu tình trạng công trình qua thời gian."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Phiếu kiểm tra trong 45 giây",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "timed_interaction",
+              "instructions": "Trong 45 giây, chọn công việc giúp khách hiểu hiện vật đang xem.",
+              "payload": {
+                "durationMs": 45000,
+                "targetCount": 1,
+                "minActionIntervalMs": 250,
+                "actions": [
+                  {
+                    "id": "measure",
+                    "label": "Đo kích thước kho"
+                  },
+                  {
+                    "id": "label",
+                    "label": "Viết nhãn trưng bày có thông tin"
+                  },
+                  {
+                    "id": "sort",
+                    "label": "Đổi vị trí bàn làm việc"
+                  }
+                ]
+              },
+              "validation": {
+                "acceptedActionIds": [
+                  "label"
+                ],
+                "explanation": "Nhãn trưng bày cung cấp bối cảnh để khách hiểu hiện vật."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "lessonSlug": "a212c-g10-su-hoc-va-nghien-cuu-lien-nganh",
+        "title": "Giải mã tư liệu liên ngành",
+        "nodeType": "BOSS",
+        "events": [
+          {
+            "type": "EXPLORATION",
+            "title": "Đọc ba thẻ tư liệu",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "exploration",
+              "instructions": "Mở cả ba thẻ trước khi nộp.",
+              "payload": {
+                "points": [
+                  {
+                    "id": "ratio",
+                    "label": "Tỉ lệ",
+                    "description": "Tỉ lệ là phần trên tổng. Hai tỉ lệ bằng nhau chưa cho biết hai diện tích tuyệt đối có bằng nhau."
+                  },
+                  {
+                    "id": "total",
+                    "label": "Tổng diện tích",
+                    "description": "Muốn tính diện tích ruộng công, cần biết tổng diện tích cùng đơn vị của từng nơi."
+                  },
+                  {
+                    "id": "literature",
+                    "label": "Văn học",
+                    "description": "Tác phẩm có thể gợi ra câu hỏi về đời sống xã hội. Nên đối chiếu nhận định với tư liệu khác."
+                  }
+                ]
+              },
+              "validation": {
+                "completionRule": "ALL_POINTS",
+                "explanation": "Đọc đơn vị của bảng, tìm đại lượng còn thiếu rồi đối chiếu trước khi kết luận."
+              }
+            }
+          },
+          {
+            "type": "IDENTIFICATION",
+            "title": "Nhận diện dữ liệu còn thiếu",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "identification",
+              "instructions": "Đọc câu hỏi và chọn đại lượng cần tìm.",
+              "payload": {
+                "question": "Đã biết tỉ lệ ruộng công. Muốn tính diện tích ruộng công của một nơi, em cần thêm gì?",
+                "options": [
+                  {
+                    "id": "people",
+                    "label": "Tên người lập bảng"
+                  },
+                  {
+                    "id": "total",
+                    "label": "Tổng diện tích ruộng đất của nơi đó"
+                  },
+                  {
+                    "id": "order",
+                    "label": "Thứ tự các hàng trong bảng"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "total",
+                "explanation": "Diện tích ruộng công bằng tỉ lệ ruộng công nhân với tổng diện tích."
+              }
+            }
+          },
+          {
+            "type": "MATCHING",
+            "title": "Nối tư liệu với thông tin",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "matching",
+              "instructions": "Ghép từng loại tư liệu với thông tin phù hợp.",
+              "payload": {
+                "leftItems": [
+                  {
+                    "id": "math",
+                    "label": "Toán học"
+                  },
+                  {
+                    "id": "arch",
+                    "label": "Khảo cổ học"
+                  },
+                  {
+                    "id": "lit",
+                    "label": "Văn học"
+                  }
+                ],
+                "rightItems": [
+                  {
+                    "id": "objects",
+                    "label": "Xem xét hiện vật và bối cảnh khai quật"
+                  },
+                  {
+                    "id": "ratios",
+                    "label": "Tính và so sánh số liệu"
+                  },
+                  {
+                    "id": "life",
+                    "label": "Gợi câu hỏi về đời sống và cách nhìn"
+                  }
+                ]
+              },
+              "validation": {
+                "correctPairs": [
+                  {
+                    "leftId": "math",
+                    "rightId": "ratios"
+                  },
+                  {
+                    "leftId": "arch",
+                    "rightId": "objects"
+                  },
+                  {
+                    "leftId": "lit",
+                    "rightId": "life"
+                  }
+                ],
+                "explanation": "Nghiên cứu liên ngành kết hợp các loại bằng chứng."
+              }
+            }
+          },
+          {
+            "type": "TIMELINE",
+            "title": "Sắp xếp ba bước",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "ordering",
+              "instructions": "Xếp các bước theo trình tự xử lý tư liệu.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "calc",
+                    "label": "Tính diện tích và ghi kết luận"
+                  },
+                  {
+                    "id": "units",
+                    "label": "Đọc tên cột và đơn vị"
+                  },
+                  {
+                    "id": "total",
+                    "label": "Tìm tổng diện tích cùng đơn vị"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOrder": [
+                  "units",
+                  "total",
+                  "calc"
+                ],
+                "explanation": "Đọc đơn vị của bảng, tìm đại lượng còn thiếu rồi đối chiếu trước khi kết luận."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Phân loại thông tin",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "classification",
+              "instructions": "Xếp mỗi thẻ vào đúng nhóm.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "same",
+                    "label": "Cùng tỉ lệ theo bảng"
+                  },
+                  {
+                    "id": "size",
+                    "label": "Diện tích ruộng công của từng nơi"
+                  },
+                  {
+                    "id": "year",
+                    "label": "Năm được ghi trên bảng"
+                  }
+                ],
+                "groups": [
+                  {
+                    "id": "direct",
+                    "label": "Đọc được từ bảng tỉ lệ"
+                  },
+                  {
+                    "id": "extra",
+                    "label": "Cần số liệu bổ sung"
+                  }
+                ]
+              },
+              "validation": {
+                "correctAssignments": [
+                  {
+                    "itemId": "same",
+                    "groupId": "direct"
+                  },
+                  {
+                    "itemId": "size",
+                    "groupId": "extra"
+                  },
+                  {
+                    "itemId": "year",
+                    "groupId": "direct"
+                  }
+                ],
+                "explanation": "Bảng tỉ lệ cho biết phần trên tổng. Tính diện tích cụ thể cần dữ liệu bổ sung."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "So sánh diện tích từ hai tỉ lệ bằng nhau",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "decision",
+              "instructions": "Chọn kết luận có căn cứ.",
+              "payload": {
+                "question": "Hai nơi đều có 20% ruộng công. Nơi A có 100 hecta, nơi B có 200 hecta. Nơi nào có diện tích ruộng công lớn hơn?",
+                "options": [
+                  {
+                    "id": "equal",
+                    "label": "Hai nơi bằng nhau"
+                  },
+                  {
+                    "id": "a",
+                    "label": "Nơi A"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Nơi B"
+                  }
+                ]
+              },
+              "validation": {
+                "correctOptionId": "b",
+                "explanation": "20% của 200 là 40 hecta, còn 20% của 100 là 20 hecta."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Đặt hai thẻ vào hồ sơ",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "placement",
+              "instructions": "Kéo từng thẻ vào ngăn đúng.",
+              "payload": {
+                "items": [
+                  {
+                    "id": "rate",
+                    "label": "25%"
+                  },
+                  {
+                    "id": "size",
+                    "label": "50 hecta"
+                  }
+                ],
+                "slots": [
+                  {
+                    "id": "left",
+                    "label": "Tỉ lệ",
+                    "x": 24,
+                    "y": 50
+                  },
+                  {
+                    "id": "right",
+                    "label": "Diện tích tuyệt đối",
+                    "x": 76,
+                    "y": 50
+                  }
+                ]
+              },
+              "validation": {
+                "correctPlacements": [
+                  {
+                    "itemId": "rate",
+                    "slotId": "left"
+                  },
+                  {
+                    "itemId": "size",
+                    "slotId": "right"
+                  }
+                ],
+                "explanation": "Phần trăm là tỉ lệ. Hecta là đơn vị diện tích."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Thực hiện từng bước xử lý tư liệu",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "sequence_action",
+              "instructions": "Chọn đúng hành động ở mỗi bước. Có thể bắt đầu lại.",
+              "payload": {
+                "states": [
+                  {
+                    "id": "start",
+                    "label": "Bắt đầu",
+                    "description": "Em cần kiểm chứng một nhận định dựa trên bảng tỉ lệ ruộng đất."
+                  },
+                  {
+                    "id": "mid1",
+                    "label": "Đã có dữ liệu",
+                    "description": "Bây giờ em cần đối chiếu thông tin."
+                  },
+                  {
+                    "id": "mid2",
+                    "label": "Đã đối chiếu",
+                    "description": "Em có thể ghi kết quả và căn cứ."
+                  },
+                  {
+                    "id": "done",
+                    "label": "Hoàn thành",
+                    "description": "Đọc đơn vị của bảng, tìm đại lượng còn thiếu rồi đối chiếu trước khi kết luận."
+                  },
+                  {
+                    "id": "retry",
+                    "label": "Cần làm lại",
+                    "description": "Kết luận chưa có đủ căn cứ."
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "calc",
+                    "label": "Tính diện tích và ghi kết luận"
+                  },
+                  {
+                    "id": "units",
+                    "label": "Đọc tên cột và đơn vị"
+                  },
+                  {
+                    "id": "total",
+                    "label": "Tìm tổng diện tích cùng đơn vị"
+                  },
+                  {
+                    "id": "guess",
+                    "label": "Kết luận ngay khi chưa đọc nguồn"
+                  }
+                ],
+                "transitions": [
+                  {
+                    "fromStateId": "start",
+                    "actionId": "units",
+                    "toStateId": "mid1"
+                  },
+                  {
+                    "fromStateId": "mid1",
+                    "actionId": "total",
+                    "toStateId": "mid2"
+                  },
+                  {
+                    "fromStateId": "mid2",
+                    "actionId": "calc",
+                    "toStateId": "done"
+                  },
+                  {
+                    "fromStateId": "start",
+                    "actionId": "guess",
+                    "toStateId": "retry"
+                  }
+                ],
+                "initialStateId": "start",
+                "maxActions": 4
+              },
+              "validation": {
+                "goalStateIds": [
+                  "done"
+                ],
+                "explanation": "Đọc đơn vị của bảng, tìm đại lượng còn thiếu rồi đối chiếu trước khi kết luận."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Gom hai thẻ trong kho tư liệu",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "grid_navigation",
+              "instructions": "Di chuyển trong phòng minh họa. Thu đủ hai thẻ rồi đến cửa ra.",
+              "payload": {
+                "width": 4,
+                "height": 3,
+                "start": {
+                  "x": 0,
+                  "y": 0
+                },
+                "goal": {
+                  "x": 3,
+                  "y": 2
+                },
+                "obstacles": [
+                  {
+                    "x": 1,
+                    "y": 1
+                  },
+                  {
+                    "x": 2,
+                    "y": 1
+                  }
+                ],
+                "collectibles": [
+                  {
+                    "id": "first",
+                    "label": "Thẻ bảng tỉ lệ",
+                    "x": 2,
+                    "y": 0
+                  },
+                  {
+                    "id": "second",
+                    "label": "Thẻ tổng diện tích",
+                    "x": 0,
+                    "y": 2
+                  }
+                ],
+                "maxMoves": 12
+              },
+              "validation": {
+                "completionRule": "GOAL_AND_ALL_COLLECTIBLES",
+                "explanation": "Cả tỉ lệ và tổng diện tích đều cần khi tính diện tích ruộng công."
+              }
+            }
+          },
+          {
+            "type": "MINIGAME",
+            "title": "Phiếu kiểm tra trong 45 giây",
+            "config": {
+              "schemaVersion": 1,
+              "kind": "timed_interaction",
+              "instructions": "Trong 45 giây, chọn kết quả của 25% nhân với 200 hecta.",
+              "payload": {
+                "durationMs": 45000,
+                "targetCount": 1,
+                "minActionIntervalMs": 250,
+                "actions": [
+                  {
+                    "id": "twenty",
+                    "label": "25 hecta"
+                  },
+                  {
+                    "id": "fifty",
+                    "label": "50 hecta"
+                  },
+                  {
+                    "id": "hundred",
+                    "label": "100 hecta"
+                  }
+                ]
+              },
+              "validation": {
+                "acceptedActionIds": [
+                  "fifty"
+                ],
+                "explanation": "Một phần tư của 200 hecta là 50 hecta."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -291,10 +291,10 @@ export function useEventOptions() {
 
 export const ADMIN_USERS_KEY = 'admin-users';
 
-export function useAdminUsers() {
+export function useAdminUsers(scope?: string) {
   return useQuery({
-    queryKey: [ADMIN_USERS_KEY],
-    queryFn: () => usersAdminApi.list(),
+    queryKey: [ADMIN_USERS_KEY,scope],
+    queryFn: () => usersAdminApi.list(scope),
   });
 }
 

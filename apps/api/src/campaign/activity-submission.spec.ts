@@ -1,0 +1,20 @@
+import { describe, it, expect } from 'vitest';
+import { BadRequestException } from '@nestjs/common';
+import { resolveActivityConfig } from './activity-config';
+import { activityPublicConfig, parseActivitySubmission, sameActivitySubmission, gradeActivitySubmission } from './activity-submission';
+const resolved = resolveActivityConfig({type:'MINIGAME',config:{schemaVersion:1,kind:'decision',instructions:'Choose',payload:{question:'Q',options:[{id:'a',label:'A'},{id:'b',label:'B'}]},validation:{correctOptionId:'a',explanation:'E'}}})!;
+const requestKey = '123e4567-e89b-42d3-a456-426614174000';
+const answer = {requestKey,optionId:'a'};
+describe('Activity submission contract dispatch', () => {
+  it('returns public config without validation', () => expect(activityPublicConfig(resolved)).not.toHaveProperty('validation'));
+  it('preserves legacy submission shape', () => expect(parseActivitySubmission(resolved,answer)).toEqual(answer));
+  it('rejects injected score', () => expect(() => parseActivitySubmission(resolved,{...answer,score:100})).toThrow(BadRequestException));
+  it('rejects invalid request key', () => expect(() => parseActivitySubmission(resolved,{...answer,requestKey:'bad'})).toThrow(BadRequestException));
+  it('accepts reordered object keys on retry', () => expect(sameActivitySubmission(resolved,answer,{optionId:'a',requestKey})).toBe(true));
+  it('rejects changed answer on retry', () => expect(sameActivitySubmission(resolved,answer,{...answer,optionId:'b'})).toBe(false));
+  it('rejects changed request key', () => expect(sameActivitySubmission(resolved,answer,{...answer,requestKey:'123e4567-e89b-42d3-a456-426614174001'})).toBe(false));
+  it('rejects malformed saved submission', () => expect(sameActivitySubmission(resolved,{...answer,extra:true},answer)).toBe(false));
+  it('grades passing answer', () => expect(gradeActivitySubmission(resolved,answer)).toEqual({score:100,passed:true}));
+  it('grades wrong answer', () => expect(gradeActivitySubmission(resolved,{...answer,optionId:'b'})).toEqual({score:0,passed:false}));
+  it('rejects unknown option as HTTP 400', () => expect(() => gradeActivitySubmission(resolved,{...answer,optionId:'unknown'})).toThrow(BadRequestException));
+});
