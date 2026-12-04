@@ -21,7 +21,7 @@ export class ProgressController {
     @CurrentUser() user: User,
     @Param(new ZodValidationPipe(IdParamSchema)) { id }: IdParamDto,
   ) {
-    return this.progressService.startLesson(user.id, id);
+    return this.progressService.startLesson(user.id, id, user);
   }
 
   @Post('lessons/:id/complete')
@@ -34,7 +34,7 @@ export class ProgressController {
     @CurrentUser() user: User,
     @Param(new ZodValidationPipe(IdParamSchema)) { id }: IdParamDto,
   ) {
-    return this.progressService.completeLesson(user.id, id);
+    return this.progressService.completeLesson(user.id, id, user);
   }
 
   @Get('progress/me')

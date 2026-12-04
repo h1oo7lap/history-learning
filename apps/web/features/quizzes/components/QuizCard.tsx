@@ -46,13 +46,19 @@ export function QuizCard({ quiz }: QuizCardProps) {
               </span>
             )}
 
-            {/* Thứ tự bài học liên kết */}
-            {primaryLesson?.displayOrder && primaryLesson.displayOrder > 0 && (
+            {/* Thứ tự bài học liên kết hoặc Đề luyện thi */}
+            {primaryLesson?.displayOrder && primaryLesson.displayOrder > 0 ? (
               <span className="text-xs font-semibold px-2 py-0.5 rounded bg-seal/10 text-seal">
                 {sortedLessons.length === 1
                   ? `Bài ${primaryLesson.displayOrder}`
                   : `Bài ${primaryLesson.displayOrder}+`}
               </span>
+            ) : (
+              sortedLessons.length === 0 && (
+                <span className="text-xs font-semibold px-2 py-0.5 rounded bg-seal/10 text-seal">
+                  Đề luyện thi
+                </span>
+              )
             )}
 
             {/* Trạng thái bài quiz (Q13) */}

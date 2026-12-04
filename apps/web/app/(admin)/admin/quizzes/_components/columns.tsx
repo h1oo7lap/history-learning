@@ -6,37 +6,84 @@ export const quizTitleColumn: ColumnDef<AdminQuiz> = {
   key: 'title',
   header: 'Bài Quiz',
   maxWidth: 300,
-  render: (item) => (
-    <div style={{ maxWidth: 300, minWidth: 0 }}>
-      <div
-        title={item.title}
-        style={{
-          fontWeight: 600,
-          color: 'var(--foreground)',
-          overflow: 'hidden',
-          textOverflow: 'ellipsis',
-          whiteSpace: 'nowrap',
-        }}
-      >
-        {item.title}
-      </div>
-      {item.description && (
+  render: (item) => {
+    const sortedLessons = [...(item.lessons ?? [])].sort(
+      (a, b) => (a.lesson.displayOrder ?? 0) - (b.lesson.displayOrder ?? 0),
+    );
+    const primaryOrder = sortedLessons[0]?.lesson.displayOrder;
+
+    return (
+      <div style={{ maxWidth: 300, minWidth: 0 }}>
         <div
-          title={item.description}
+          title={item.title}
           style={{
-            fontSize: '0.78rem',
-            color: 'var(--muted)',
-            marginTop: '0.15rem',
-            overflow: 'hidden',
-            textOverflow: 'ellipsis',
-            whiteSpace: 'nowrap',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '0.4rem',
+            fontWeight: 600,
+            color: 'var(--foreground)',
+            minWidth: 0,
           }}
         >
-          {item.description}
+          {primaryOrder && primaryOrder > 0 ? (
+            <span
+              style={{
+                fontSize: '0.72rem',
+                fontWeight: 600,
+                padding: '0.1rem 0.4rem',
+                borderRadius: 4,
+                background: 'var(--surface-2)',
+                color: 'var(--brand-600, var(--foreground))',
+                flexShrink: 0,
+              }}
+            >
+              {sortedLessons.length === 1 ? `Bài ${primaryOrder}` : `Bài ${primaryOrder}+`}
+            </span>
+          ) : (
+            sortedLessons.length === 0 && (
+              <span
+                style={{
+                  fontSize: '0.72rem',
+                  fontWeight: 600,
+                  padding: '0.1rem 0.4rem',
+                  borderRadius: 4,
+                  background: 'var(--surface-2)',
+                  color: 'var(--muted)',
+                  flexShrink: 0,
+                }}
+              >
+                Luyện đề
+              </span>
+            )
+          )}
+          <span
+            style={{
+              overflow: 'hidden',
+              textOverflow: 'ellipsis',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            {item.title}
+          </span>
         </div>
-      )}
-    </div>
-  ),
+        {item.description && (
+          <div
+            title={item.description}
+            style={{
+              fontSize: '0.78rem',
+              color: 'var(--muted)',
+              marginTop: '0.15rem',
+              overflow: 'hidden',
+              textOverflow: 'ellipsis',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            {item.description}
+          </div>
+        )}
+      </div>
+    );
+  },
 };
 
 export const quizLessonColumn: ColumnDef<AdminQuiz> = {
@@ -55,7 +102,7 @@ export const quizLessonColumn: ColumnDef<AdminQuiz> = {
 
     return (
       <div
-        title={lessonTitles || `${gradeName} (Toàn khối lớp)`}
+        title={lessonTitles || `${gradeName} (Đề luyện thi độc lập)`}
         style={{
           fontSize: '0.85rem',
           maxWidth: 260,
@@ -78,11 +125,20 @@ export const quizLessonColumn: ColumnDef<AdminQuiz> = {
           }}
         >
           {lessonCount === 0 ? (
-            <span>📖 Toàn khối lớp</span>
+            <span>📝 Đề luyện thi (Tự do)</span>
           ) : lessonCount === 1 ? (
             <span>📖 {formatWithOrder(sortedLessons[0].lesson)}</span>
           ) : (
-            <span>📖 {lessonCount} bài học liên kết</span>
+            <span>
+              📖{' '}
+              {sortedLessons
+                .map((l) =>
+                  l.lesson.displayOrder && l.lesson.displayOrder > 0
+                    ? `Bài ${l.lesson.displayOrder}`
+                    : l.lesson.title,
+                )
+                .join(', ')}
+            </span>
           )}
         </div>
       </div>

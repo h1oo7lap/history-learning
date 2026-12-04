@@ -484,6 +484,7 @@ export interface QuizListQuery {
   search?: string;
   status?: QuizStatus | '';
   gradeId?: string;
+  type?: 'ALL' | 'LESSON' | 'PRACTICE';
 }
 
 export interface AnswerPayload {
@@ -511,6 +512,7 @@ export const quizzesAdminApi = {
       ...(q.search && { search: q.search }),
       ...(q.status && { status: q.status }),
       ...(q.gradeId && { gradeId: q.gradeId }),
+      ...(q.type && q.type !== 'ALL' && { type: q.type }),
     }),
 
   getOne: (id: string) => api.get<AdminQuiz>(`admin/quizzes/${id}`),

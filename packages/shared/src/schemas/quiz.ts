@@ -135,8 +135,12 @@ export const AttemptIdParamSchema = z.object({
 });
 export type AttemptIdParamDto = z.infer<typeof AttemptIdParamSchema>;
 
+export const QuizCategoryFilterEnum = z.enum(['ALL', 'LESSON', 'PRACTICE']);
+export type QuizCategoryFilter = z.infer<typeof QuizCategoryFilterEnum>;
+
 export const StudentQuizListQuerySchema = z.object({
   gradeId: z.string().optional(),
+  type: QuizCategoryFilterEnum.optional(),
 });
 export type StudentQuizListQueryDto = z.infer<typeof StudentQuizListQuerySchema>;
 

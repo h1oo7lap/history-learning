@@ -45,7 +45,9 @@ export class QuizzesController {
     @CurrentUser() user: User,
     @Query(new ZodValidationPipe(StudentQuizListQuerySchema)) query: StudentQuizListQueryDto,
   ) {
-    return this.quizzesService.findStudentQuizzes(user.id, user.role, query.gradeId);
+    return query.type !== undefined
+      ? this.quizzesService.findStudentQuizzes(user.id, user.role, query.gradeId, query.type)
+      : this.quizzesService.findStudentQuizzes(user.id, user.role, query.gradeId);
   }
 
   @Post(':id/start')

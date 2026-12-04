@@ -99,6 +99,16 @@ function sortQuizzesByLinkedLessonOrder<T extends QuizWithLinkedLessons>(
   });
 }
 
+function buildQuizCategoryWhere(type?: string) {
+  if (type === 'LESSON') {
+    return { lessons: { some: {} } };
+  }
+  if (type === 'PRACTICE') {
+    return { lessons: { none: {} } };
+  }
+  return {};
+}
+
 @Injectable()
 export class QuizzesService {
   constructor(
@@ -112,7 +122,14 @@ export class QuizzesService {
   // Admin methods (unchanged)
   // =========================================================================
 
-  async adminFindAll(query: { page?: number; pageSize?: number; search?: string; status?: string; gradeId?: string }) {
+  async adminFindAll(query: {
+    page?: number;
+    pageSize?: number;
+    search?: string;
+    status?: string;
+    gradeId?: string;
+    type?: string;
+  }) {
     const pageSize = Math.min(query.pageSize ?? PAGINATION.DEFAULT_PAGE_SIZE, PAGINATION.MAX_PAGE_SIZE);
     const page = Math.max(query.page ?? 1, 1);
     const skip = (page - 1) * pageSize;
@@ -124,6 +141,7 @@ export class QuizzesService {
         ? { title: { contains: query.search, mode: 'insensitive' as const } }
         : {}),
       ...(query.gradeId ? { gradeId: query.gradeId } : {}),
+      ...buildQuizCategoryWhere(query.type),
     };
 
     const matched = await this.prisma.quiz.findMany({
@@ -424,17 +442,28 @@ export class QuizzesService {
    * returns all published if user has no grade and queryGradeId is omitted.
    * Avoids N+1 query via 3 batch queries.
    */
-  async findStudentQuizzes(userId: string, userRole: string, queryGradeId?: string) {
+  async findStudentQuizzes(
+    userId: string,
+    userRole: string,
+    queryGradeId?: string,
+    type?: 'ALL' | 'LESSON' | 'PRACTICE',
+  ) {
     const user = await this.prisma.user.findUnique({
       where: { id: userId },
       select: { gradeId: true },
     });
-    const effectiveGradeId = queryGradeId ? queryGradeId : (user?.gradeId ?? undefined);
+    const effectiveGradeId =
+      queryGradeId === 'ALL'
+        ? undefined
+        : queryGradeId
+          ? queryGradeId
+          : (user?.gradeId ?? undefined);
 
     const quizzes = await this.prisma.quiz.findMany({
       where: {
         status: PublishStatus.PUBLISHED,
         ...(effectiveGradeId ? { gradeId: effectiveGradeId } : {}),
+        ...buildQuizCategoryWhere(type),
       },
       select: {
         id: true,

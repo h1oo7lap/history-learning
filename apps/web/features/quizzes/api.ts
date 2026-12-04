@@ -29,10 +29,20 @@ export type {
   PracticeWrongResultDto,
 };
 
+export interface StudentQuizzesQuery {
+  gradeId?: string;
+  type?: 'ALL' | 'LESSON' | 'PRACTICE';
+}
+
 export const quizzesApi = {
   /** Lấy danh sách quiz cho học sinh kèm trạng thái LOCKED, AVAILABLE, DONE (Q13) */
-  getQuizzes: (gradeId?: string) =>
-    api.get<StudentQuizItemDto[]>('quizzes', { gradeId }),
+  getQuizzes: (params?: string | StudentQuizzesQuery) => {
+    const query = typeof params === 'string' ? { gradeId: params } : (params ?? {});
+    return api.get<StudentQuizItemDto[]>('quizzes', {
+      ...(query.gradeId ? { gradeId: query.gradeId } : {}),
+      ...(query.type && query.type !== 'ALL' ? { type: query.type } : {}),
+    });
+  },
 
   /** Bắt đầu hoặc tái sử dụng attempt đang mở chưa hết hạn (Q3) */
   startQuiz: (quizId: string) =>

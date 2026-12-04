@@ -1150,6 +1150,47 @@ describe('QuizzesService', () => {
       expect(result[0]?.status).toBe('AVAILABLE');
     });
 
+    it('findStudentQuizzes filters PRACTICE (lessons: { none: {} }) and returns AVAILABLE/DONE without LOCKED', async () => {
+      prisma.user.findUnique.mockResolvedValue({ gradeId: 'grade-1' });
+      const practiceQuiz = {
+        ...mockQuiz1,
+        id: 'quiz-practice',
+        title: 'Đề luyện thi',
+        lessons: [],
+      };
+      prisma.quiz.findMany.mockResolvedValue([practiceQuiz]);
+      prisma.quizAttempt.findMany.mockResolvedValue([]);
+
+      const result = await service.findStudentQuizzes('user-1', 'USER', 'ALL', 'PRACTICE');
+
+      expect(prisma.quiz.findMany).toHaveBeenCalledWith(
+        expect.objectContaining({
+          where: {
+            status: PublishStatus.PUBLISHED,
+            lessons: { none: {} },
+          },
+        }),
+      );
+      expect(result[0]?.status).toBe('AVAILABLE');
+    });
+
+    it('findStudentQuizzes filters LESSON (lessons: { some: {} })', async () => {
+      prisma.user.findUnique.mockResolvedValue({ gradeId: 'grade-1' });
+      prisma.quiz.findMany.mockResolvedValue([]);
+
+      await service.findStudentQuizzes('user-1', 'USER', undefined, 'LESSON');
+
+      expect(prisma.quiz.findMany).toHaveBeenCalledWith(
+        expect.objectContaining({
+          where: {
+            status: PublishStatus.PUBLISHED,
+            gradeId: 'grade-1',
+            lessons: { some: {} },
+          },
+        }),
+      );
+    });
+
     it('Q14: findStudentQuizzes reflects latest submission when multiple attempts exist', async () => {
       prisma.user.findUnique.mockResolvedValue({ gradeId: 'grade-1' });
       prisma.quiz.findMany.mockResolvedValue([mockQuiz1]);

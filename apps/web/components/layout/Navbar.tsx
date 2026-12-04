@@ -28,7 +28,7 @@ export interface NavItem {
 export const NAV_ITEMS: NavItem[] = [
   { href: '/', label: 'Trang chủ' },
   { href: '/lessons', label: 'Bài học' },
-  { href: '/quiz', label: 'Quiz', authRequired: true },
+  { href: '/quiz', label: 'Luyện đề', authRequired: true },
   { href: '/chat', label: 'Hỏi đáp', authRequired: true },
 ];
 

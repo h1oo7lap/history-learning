@@ -1,7 +1,7 @@
 'use client';
 
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
-import { quizzesApi } from './api';
+import { quizzesApi, type StudentQuizzesQuery } from './api';
 import type {
   SubmitQuizDto,
   QuizRewardResultDto,
@@ -14,19 +14,22 @@ import { useIsAuthenticated, authKeys } from '@/features/auth/hooks';
 export const quizzesKeys = {
   all: ['quizzes'] as const,
   lists: () => [...quizzesKeys.all, 'list'] as const,
-  list: (gradeId?: string) => [...quizzesKeys.lists(), { gradeId }] as const,
+  list: (params?: string | StudentQuizzesQuery) => {
+    const normalized = typeof params === 'string' ? { gradeId: params } : (params ?? {});
+    return [...quizzesKeys.lists(), normalized] as const;
+  },
   reviews: () => [...quizzesKeys.all, 'review'] as const,
   review: (attemptId: string) => [...quizzesKeys.reviews(), attemptId] as const,
   practiceWrong: (attemptId: string) => [...quizzesKeys.reviews(), attemptId, 'practice-wrong'] as const,
 };
 
 // ─── Danh sách quiz học sinh (Q13) ────────────────────────────
-export function useQuizzes(gradeId?: string) {
+export function useQuizzes(params?: string | StudentQuizzesQuery) {
   const { isAuthenticated } = useIsAuthenticated();
 
   return useQuery({
-    queryKey: quizzesKeys.list(gradeId),
-    queryFn: () => quizzesApi.getQuizzes(gradeId),
+    queryKey: quizzesKeys.list(params),
+    queryFn: () => quizzesApi.getQuizzes(params),
     enabled: isAuthenticated,
     staleTime: 30 * 1000,
   });

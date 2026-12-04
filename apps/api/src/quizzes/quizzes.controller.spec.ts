@@ -33,6 +33,16 @@ describe('QuizzesController', () => {
     expect(result).toBe(mockList);
   });
 
+  it('findAll passes type filter when provided', async () => {
+    const mockList = [{ id: 'q-practice', title: 'Đề luyện thi' }];
+    vi.mocked(service.findStudentQuizzes).mockResolvedValue(mockList as any);
+
+    const result = await controller.findAll(mockUser, { gradeId: 'grade-2', type: 'PRACTICE' });
+
+    expect(service.findStudentQuizzes).toHaveBeenCalledWith('user-1', 'USER', 'grade-2', 'PRACTICE');
+    expect(result).toBe(mockList);
+  });
+
   it('startQuiz delegates to service.startQuiz', async () => {
     const mockRes = { attemptId: 'att-1', questions: [] };
     vi.mocked(service.startQuiz).mockResolvedValue(mockRes as any);

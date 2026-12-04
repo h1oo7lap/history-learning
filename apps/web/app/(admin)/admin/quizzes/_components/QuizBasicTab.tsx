@@ -234,7 +234,7 @@ export function QuizBasicTab({
                         style={{ accentColor: 'var(--brand-500)', cursor: 'pointer' }}
                       />
                       <span style={{ fontWeight: isChecked ? 600 : 400, flex: 1 }}>
-                        {lesson.title}
+                        {lesson.displayOrder > 0 ? `Bài ${lesson.displayOrder}: ${lesson.title}` : lesson.title}
                       </span>
                       {gradeLabel && (
                         <span

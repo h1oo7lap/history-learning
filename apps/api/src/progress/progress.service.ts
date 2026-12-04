@@ -4,6 +4,7 @@ import { PrismaService } from '../common/prisma/prisma.service';
 import { AppError } from '../common/errors/app-error';
 import { ErrorCodes } from '../common/errors/error-codes';
 import { GamificationService } from '../gamification/gamification.service';
+import { assertLessonUnlockedForUser } from '../lessons/lesson-unlock.util';
 
 @Injectable()
 export class ProgressService {
@@ -18,15 +19,21 @@ export class ProgressService {
    * Only PUBLISHED lessons; throws 404 LESSON_NOT_FOUND otherwise.
    * Idempotent & race-condition safe via skipDuplicates + conditional updateMany.
    */
-  async startLesson(userId: string, lessonId: string) {
+  async startLesson(
+    userId: string,
+    lessonId: string,
+    user?: { id?: string; role?: string; gradeId?: string | null },
+  ) {
     const lesson = await this.prisma.lesson.findUnique({
       where: { id: lessonId },
-      select: { id: true, status: true },
+      select: { id: true, status: true, gradeId: true },
     });
 
     if (!lesson || lesson.status !== PublishStatus.PUBLISHED) {
       throw new AppError(ErrorCodes.LESSON_NOT_FOUND, 404, 'Bài học không tồn tại');
     }
+
+    await assertLessonUnlockedForUser(this.prisma, lesson, user);
 
     const now = new Date();
 
@@ -101,15 +108,21 @@ export class ProgressService {
    * Only PUBLISHED lessons; throws 404 LESSON_NOT_FOUND otherwise.
    * Idempotent & race-condition safe via skipDuplicates + conditional updateMany.
    */
-  async completeLesson(userId: string, lessonId: string) {
+  async completeLesson(
+    userId: string,
+    lessonId: string,
+    user?: { id?: string; role?: string; gradeId?: string | null },
+  ) {
     const lesson = await this.prisma.lesson.findUnique({
       where: { id: lessonId },
-      select: { id: true, status: true },
+      select: { id: true, status: true, gradeId: true },
     });
 
     if (!lesson || lesson.status !== PublishStatus.PUBLISHED) {
       throw new AppError(ErrorCodes.LESSON_NOT_FOUND, 404, 'Bài học không tồn tại');
     }
+
+    await assertLessonUnlockedForUser(this.prisma, lesson, user);
 
     const now = new Date();
 
