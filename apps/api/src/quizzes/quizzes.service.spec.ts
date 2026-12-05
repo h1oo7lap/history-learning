@@ -243,22 +243,14 @@ describe('QuizzesService', () => {
       expect(result).toBe(createdQuiz);
     });
 
-    it('creates quiz without lessons (pure grade-level quiz)', async () => {
+    it('throws 400 VALIDATION_ERROR when creating quiz without lessons', async () => {
       prisma.grade.findUnique.mockResolvedValue({ id: 'grade-1' });
-      prisma.quiz.create.mockResolvedValue({ id: 'q-def' });
 
-      await service.adminCreate({ gradeId: 'grade-1', title: 'Tối giản' });
-
-      expect(prisma.quiz.create).toHaveBeenCalledWith({
-        data: {
-          gradeId: 'grade-1',
-          title: 'Tối giản',
-          description: null,
-          timeLimit: null,
-          passScore: 60,
-          status: PublishStatus.DRAFT,
-        },
-        include: expect.any(Object),
+      await expect(
+        service.adminCreate({ gradeId: 'grade-1', title: 'Tối giản', lessonIds: [] }),
+      ).rejects.toMatchObject({
+        status: 400,
+        code: ErrorCodes.VALIDATION_ERROR,
       });
     });
 
@@ -266,6 +258,7 @@ describe('QuizzesService', () => {
       await expect(
         service.adminCreate({
           gradeId: 'grade-1',
+          lessonIds: ['lesson-1'],
           title: 'Quiz 1',
           status: PublishStatus.PUBLISHED,
         }),

@@ -27,7 +27,6 @@ export default function AdminQuizzesPage() {
   const [initialTab, setInitialTab] = useState<QuizTabKey>('basic');
   const { data: gradeOptions = [] } = useGradeOptions();
   const [selectedGradeId, setSelectedGradeId] = useState<string | null>(null);
-  const [quizTypeFilter, setQuizTypeFilter] = useState<'ALL' | 'LESSON' | 'PRACTICE'>('ALL');
 
   // Mặc định lọc theo lớp đầu tiên trong danh sách (vd: Lớp 4)
   useEffect(() => {
@@ -42,7 +41,7 @@ export default function AdminQuizzesPage() {
     ...resource.query,
     status: resource.query.status as QuizStatus | '' | undefined,
     gradeId: activeGradeId && activeGradeId !== 'ALL' ? activeGradeId : undefined,
-    type: quizTypeFilter,
+    type: 'LESSON',
   });
 
   const createQuiz = useCreateQuiz();
@@ -133,40 +132,6 @@ export default function AdminQuizzesPage() {
         }}
         entityName="bài quiz"
       />
-
-      <div
-        style={{
-          display: 'flex',
-          alignItems: 'center',
-          gap: '0.5rem',
-          flexWrap: 'wrap',
-          marginBottom: '0.75rem',
-        }}
-      >
-        {(
-          [
-            { value: 'ALL', label: 'Tất cả' },
-            { value: 'LESSON', label: 'Quiz theo bài học' },
-            { value: 'PRACTICE', label: 'Đề luyện thi (tự do)' },
-          ] as const
-        ).map((tab) => {
-          const active = quizTypeFilter === tab.value;
-          return (
-            <button
-              key={tab.value}
-              type="button"
-              onClick={() => {
-                setQuizTypeFilter(tab.value);
-                resource.setPage(1);
-              }}
-              className={active ? 'btn btn-primary btn-sm' : 'btn btn-ghost btn-sm'}
-              style={{ fontSize: '0.8rem' }}
-            >
-              {tab.label}
-            </button>
-          );
-        })}
-      </div>
 
       <DataTable<AdminQuiz>
         columns={quizColumns}

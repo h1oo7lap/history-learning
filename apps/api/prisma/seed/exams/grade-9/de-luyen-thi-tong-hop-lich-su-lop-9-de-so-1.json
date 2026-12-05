@@ -1,0 +1,654 @@
+{
+  "title": "Đề luyện thi tổng hợp Lịch sử Lớp 9 - Đề số 1",
+  "description": "Đề luyện tập tổng hợp 50 câu hỏi kiến thức Lịch sử Lớp 9: Thế giới từ 1918 đến nay và Lịch sử Việt Nam từ 1918 đến nay.",
+  "grade": "GRADE_9",
+  "timeLimit": 3000,
+  "passScore": 60,
+  "status": "PUBLISHED",
+  "questions": [
+    {
+      "content": "Sau Chiến tranh thế giới thứ nhất, các nước thắng trận đã họp hội nghị ở đâu để phân chia lại thế giới và xác lập trật tự mới?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hội nghị Véc-xai (1919–1920) ở Pháp và Hội nghị Oa-sinh-tơn (1921–1922) ở Mỹ đã thiết lập trật tự thế giới Véc-xai – Oa-sinh-tơn.",
+      "displayOrder": 1,
+      "answers": [
+        { "content": "Véc-xai (Pháp) và Oa-sinh-tơn (Mỹ)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "I-an-ta (Liên Xô) và Pốt-xđam (Đức)", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Giơ-ne-vơ (Thụy Sĩ) và Pa-ri (Pháp)", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Luân Đôn (Anh) và Tô-ky-ô (Nhật Bản)", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Tổ chức quốc tế nào được thành lập năm 1920 nhằm duy trì trật tự thế giới Véc-xai – Oa-sinh-tơn?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hội Quốc liên được thành lập năm 1920 theo sáng kiến trong Hòa ước Véc-xai nhưng hoạt động kém hiệu quả trước sự bành trướng của chủ nghĩa phát xít.",
+      "displayOrder": 2,
+      "answers": [
+        { "content": "Liên hợp quốc", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Hội Quốc liên", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Khối Hiệp ước Bắc Đại Tây Dương", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Quốc tế Cộng sản", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cách mạng tháng Mười Nga năm 1917 thắng lợi đã dẫn đến sự ra đời của nhà nước nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thắng lợi của Cách mạng tháng Mười Nga năm 1917 đã khai sinh nhà nước xã hội chủ nghĩa đầu tiên trên thế giới – nước Nga Xô viết.",
+      "displayOrder": 3,
+      "answers": [
+        { "content": "Nước Cộng hòa Pháp", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Đế quốc Nga", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Nhà nước Nga Xô viết", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Liên minh châu Âu", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) chính thức được thành lập vào năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 12/1922, Đại hội Xô viết toàn Nga lần thứ nhất đã tuyên bố thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô).",
+      "displayOrder": 4,
+      "answers": [
+        { "content": "Năm 1917", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Năm 1921", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Năm 1922", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Năm 1924", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cuộc khủng hoảng kinh tế thế giới 1929–1933 bắt đầu bùng nổ từ quốc gia nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 10/1929, cuộc khủng hoảng kinh tế bùng nổ đầu tiên ở Mỹ (bắt đầu từ thị trường chứng khoán Phố Uôn), sau đó lan nhanh ra toàn thế giới tư bản.",
+      "displayOrder": 5,
+      "answers": [
+        { "content": "Anh", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Pháp", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Đức", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Mỹ", "isCorrect": true, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Để thoát khỏi cuộc khủng hoảng kinh tế 1929–1933, các nước Đức, I-ta-li-a và Nhật Bản đã lựa chọn con đường nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đức, I-ta-li-a và Nhật Bản chọn con đường phát xít hóa bộ máy nhà nước và gây chiến tranh phân chia lại thế giới.",
+      "displayOrder": 6,
+      "answers": [
+        { "content": "Thực hiện Chính sách mới cải cách kinh tế – xã hội", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Phát xít hóa bộ máy nhà nước và chạy đua vũ trang", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Xây dựng kinh tế kế hoạch hóa tập trung", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Thực hiện chính sách trung lập hoàn toàn", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Sự kiện nào đánh dấu Chiến tranh thế giới thứ hai chính thức bùng nổ ở châu Âu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 1/9/1939, phát xít Đức tấn công Ba Lan. Hai ngày sau, Anh và Pháp tuyên chiến với Đức, đánh dấu Chiến tranh thế giới thứ hai bùng nổ.",
+      "displayOrder": 7,
+      "answers": [
+        { "content": "Đức tấn công Ba Lan (1/9/1939)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Đức tấn công Liên Xô (22/6/1941)", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Nhật Bản tấn công Trân Châu Cảng (7/12/1941)", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Đức sáp nhập Áo (3/1938)", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Quốc gia nào giữ vai trò trụ cột, quyết định trong việc tiêu diệt chủ nghĩa phát xít Đức ở châu Âu trong Chiến tranh thế giới thứ hai?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Liên Xô là lực lượng đi đầu, chịu tổn thất nặng nề nhất và giữ vai trò quyết định trong việc đánh bại phát xít Đức.",
+      "displayOrder": 8,
+      "answers": [
+        { "content": "Pháp", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Liên Xô", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Ba Lan", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Trung Quốc", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hội nghị I-an-ta (2/1945) có sự tham gia của nguyên thủ ba cường quốc nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hội nghị I-an-ta có sự tham gia của đại diện ba cường quốc trong phe Đồng minh là Liên Xô (Xta-lin), Mỹ (Ru-dơ-ven) và Anh (Sớc-sin).",
+      "displayOrder": 9,
+      "answers": [
+        { "content": "Liên Xô, Mỹ, Pháp", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Mỹ, Anh, Trung Quốc", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Liên Xô, Mỹ, Anh", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Anh, Pháp, Đức", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chiến tranh lạnh (1947–1989) là cuộc đối đầu căng thẳng giữa hai siêu cường nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến tranh lạnh là sự đối đầu toàn diện (trừ xung đột quân sự trực tiếp) giữa hai siêu cường Mỹ và Liên Xô, đứng đầu hai phe tư bản chủ nghĩa và xã hội chủ nghĩa.",
+      "displayOrder": 10,
+      "answers": [
+        { "content": "Anh và Pháp", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Mỹ và Nhật Bản", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Đức và Liên Xô", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Mỹ và Liên Xô", "isCorrect": true, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Năm 1960 được lịch sử ghi nhận là \"Năm châu Phi\" vì sự kiện nổi bật nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1960, có 17 nước ở châu Phi đã giành được độc lập, đánh dấu bước phát triển nhảy vọt của phong trào giải phóng dân tộc ở châu lục này.",
+      "displayOrder": 11,
+      "answers": [
+        { "content": "17 nước châu Phi đồng loạt giành được độc lập", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chế độ phân biệt chủng tộc A-pác-thai hoàn toàn sụp đổ", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Tất cả các nước châu Phi gia nhập Liên hợp quốc", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Ai Cập hoàn thành xây dựng kênh đào Xuy-ê", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Sau Chiến tranh thế giới thứ hai, nền kinh tế Nhật Bản đạt tốc độ tăng trưởng thần kỳ trong giai đoạn nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Từ năm 1960 đến năm 1973, kinh tế Nhật Bản phát triển thần kỳ, vươn lên trở thành nền kinh tế lớn thứ hai trong thế giới tư bản.",
+      "displayOrder": 12,
+      "answers": [
+        { "content": "1945–1950", "isCorrect": false, "displayOrder": 1 },
+        { "content": "1960–1973", "isCorrect": true, "displayOrder": 2 },
+        { "content": "1973–1991", "isCorrect": false, "displayOrder": 3 },
+        { "content": "1991–2000", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) chính thức tan rã vào năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 12/1991, Liên Xô chính thức tan rã, chấm dứt sự tồn tại của hệ thống xã hội chủ nghĩa ở Đông Âu và Liên Xô.",
+      "displayOrder": 13,
+      "answers": [
+        { "content": "Năm 1986", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Năm 1989", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Năm 1991", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Năm 1995", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong cuộc khai thác thuộc địa lần thứ hai (1919–1929) ở Đông Dương, thực dân Pháp tập trung đầu tư vốn nhiều nhất vào ngành nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Pháp đầu tư nhiều nhất vào nông nghiệp (chủ yếu là đồn điền cao su) và khai thác mỏ (chủ yếu là mỏ than).",
+      "displayOrder": 14,
+      "answers": [
+        { "content": "Công nghiệp nặng và chế tạo máy", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Nông nghiệp (đồn điền cao su) và khai mỏ", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Hàng không và đóng tàu", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Công nghiệp hóa chất và luyện kim", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Phong trào yêu nước theo khuynh hướng dân chủ tư sản ở Việt Nam trong thập niên 1920 gắn liền với sự ra đời của tổ chức nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Việt Nam Quốc dân Đảng (thành lập tháng 12/1927 do Nguyễn Thái Học đứng đầu) là tổ chức tiêu biểu cho khuynh hướng dân chủ tư sản giai đoạn này.",
+      "displayOrder": 15,
+      "answers": [
+        { "content": "Việt Nam Quốc dân Đảng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Hội Duy tân", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Đông Kinh Nghĩa Thục", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Mặt trận Việt Minh", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Sự kiện nào đánh dấu Nguyễn Ái Quốc tìm thấy con đường cứu nước đúng đắn cho dân tộc Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 7/1920, khi đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lê-nin, Nguyễn Ái Quốc đã tìm ra con đường cách mạng vô sản.",
+      "displayOrder": 16,
+      "answers": [
+        { "content": "Ra đi tìm đường cứu nước tại bến Nhà Rồng (1911)", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Gửi Bản yêu sách của nhân dân An Nam đến Hội nghị Véc-xai (1919)", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Đọc Sơ thảo luận cương về vấn đề dân tộc và thuộc địa của Lê-nin (7/1920)", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Thành lập Hội Việt Nam Cách mạng Thanh niên (1925)", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Tháng 6/1925, tại Quảng Châu (Trung Quốc), Nguyễn Ái Quốc đã thành lập tổ chức tiền thân nào của Đảng Cộng sản Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 6/1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên nhằm truyền bá chủ nghĩa Mác – Lê-nin và đào tạo cán bộ cho cách mạng Việt Nam.",
+      "displayOrder": 17,
+      "answers": [
+        { "content": "Tâm tâm xã", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Hội Việt Nam Cách mạng Thanh niên", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Tân Việt Cách mạng đảng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Đông Dương Cộng sản liên đoàn", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hội nghị hợp nhất các tổ chức cộng sản thành lập Đảng Cộng sản Việt Nam đầu năm 1930 do ai chủ trì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Từ ngày 6/1 đến 7/2/1930, tại Cửu Long (Hương Cảng, Trung Quốc), Nguyễn Ái Quốc chủ trì Hội nghị hợp nhất các tổ chức cộng sản, thành lập Đảng Cộng sản Việt Nam.",
+      "displayOrder": 18,
+      "answers": [
+        { "content": "Trần Phú", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Lê Hồng Phong", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Hà Huy Tập", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Nguyễn Ái Quốc", "isCorrect": true, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Đỉnh cao của phong trào cách mạng 1930–1931 là sự ra đời của chính quyền cách mạng nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phong trào cách mạng 1930–1931 phát triển mạnh mẽ nhất ở hai tỉnh Nghệ An và Hà Tĩnh với sự ra đời của các Xô viết Nghệ – Tĩnh.",
+      "displayOrder": 19,
+      "answers": [
+        { "content": "Xô viết Nghệ – Tĩnh", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chính phủ Việt Nam Dân chủ Cộng hòa", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Ủy ban Dân tộc Giải phóng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chính quyền tự quản Bắc Sơn", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Mục tiêu đấu tranh trực tiếp của phong trào dân chủ 1936–1939 ở Việt Nam là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phong trào 1936–1939 đấu tranh đòi tự do, dân sinh, dân chủ, cơm áo và hòa bình, chống bọn phản động thuộc địa và tay sai.",
+      "displayOrder": 20,
+      "answers": [
+        { "content": "Đánh đổ hoàn toàn đế quốc Pháp, giành độc lập ngay lập tức", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Đòi tự do, dân sinh, dân chủ, cơm áo và hòa bình", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Tổng khởi nghĩa giành chính quyền trên cả nước", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Thực hiện cải cách ruộng đất triệt để", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hội nghị Ban Chấp hành Trung ương Đảng tháng 5/1941 đã quyết định thành lập mặt trận dân tộc thống nhất nào ở Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 19/5/1941, theo sáng kiến của Nguyễn Ái Quốc, Hội nghị Trung ương 8 quyết định thành lập Việt Nam Độc lập Đồng minh (gọi tắt là Mặt trận Việt Minh).",
+      "displayOrder": 21,
+      "answers": [
+        { "content": "Mặt trận Dân chủ Đông Dương", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Mặt trận Liên Việt", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Mặt trận Việt Minh", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Mặt trận Tổ quốc Việt Nam", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Đội Việt Nam Tuyên truyền Giải phóng quân – tiền thân của Quân đội nhân dân Việt Nam – được thành lập vào ngày nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 22/12/1944, tại khu rừng Trần Hưng Đạo (Cao Bằng), Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập dưới sự chỉ huy của Võ Nguyên Giáp.",
+      "displayOrder": 22,
+      "answers": [
+        { "content": "Ngày 19/5/1941", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Ngày 22/12/1944", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Ngày 9/3/1945", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Ngày 19/8/1945", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong Cách mạng tháng Tám năm 1945, bốn tỉnh nào giành được chính quyền sớm nhất cả nước?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bắc Giang, Hải Dương, Hà Tĩnh và Quảng Nam là bốn tỉnh giành chính quyền ở tỉnh lị sớm nhất (ngày 18/8/1945).",
+      "displayOrder": 23,
+      "answers": [
+        { "content": "Hà Nội, Huế, Sài Gòn, Đà Nẵng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Cao Bằng, Bắc Kạn, Lạng Sơn, Thái Nguyên", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Nghệ An, Thanh Hóa, Ninh Bình, Nam Định", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam", "isCorrect": true, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Ngày 2/9/1945, tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đã đọc văn kiện lịch sử nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa.",
+      "displayOrder": 24,
+      "answers": [
+        { "content": "Tuyên ngôn Độc lập", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Lời kêu gọi toàn quốc kháng chiến", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Cương lĩnh chính trị đầu tiên", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chỉ thị Toàn dân kháng chiến", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Ngay sau Cách mạng tháng Tám 1945, nước Việt Nam Dân chủ Cộng hòa phải đối mặt với ba loại \"giặc\" lớn nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sau Cách mạng tháng Tám, nước ta đối diện với nạn đói (giặc đói), nạn mù chữ (giặc dốt) và thù trong giặc ngoài (giặc ngoại xâm).",
+      "displayOrder": 25,
+      "answers": [
+        { "content": "Giặc đói, giặc dốt và giặc ngoại xâm", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Giặc lũ, giặc hạn và giặc ngoại xâm", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Giặc đói, giặc bệnh và nội chiến", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Giặc dốt, lạm phát và chia cắt đất nước", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Để giải quyết nạn mù chữ sau năm 1945, Chủ tịch Hồ Chí Minh đã ký sắc lệnh thành lập cơ quan nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 8/9/1945, Chủ tịch Hồ Chí Minh ký sắc lệnh thành lập Nha Bình dân học vụ, phát động phong trào xóa nạn mù chữ trên cả nước.",
+      "displayOrder": 26,
+      "answers": [
+        { "content": "Hội Truyền bá Quốc ngữ", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Nha Bình dân học vụ", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Bộ Giáo dục Quốc gia", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Ủy ban Cứu đói Trung ương", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Ngày 19/12/1946, Chủ tịch Hồ Chí Minh ra \"Lời kêu gọi toàn quốc kháng chiến\" nhằm đối phó với hành động nào của thực dân Pháp?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Mặc dù ta nhân nhượng (Hiệp định Sơ bộ 6/3, Tạm ước 14/9), thực dân Pháp vẫn bội ước, đánh chiếm Hải Phòng, Lạng Sơn và gửi tối hậu thư đòi tước vũ khí tự vệ Hà Nội.",
+      "displayOrder": 27,
+      "answers": [
+        { "content": "Pháp gửi tối hậu thư đòi ta giải tán lực lượng tự vệ và giao quyền kiểm soát Hà Nội", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Pháp ký Hiệp ước Pa-tơ-nốt với triều đình Huế", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Pháp nhảy dù xuống Điện Biên Phủ", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Pháp rút quân khỏi miền Bắc Việt Nam", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chiến thắng nào năm 1947 đã làm phá sản hoàn toàn chiến lược \"đánh nhanh, thắng nhanh\" của thực dân Pháp?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến thắng Việt Bắc thu – đông năm 1947 bảo vệ an toàn cơ quan đầu não kháng chiến và buộc Pháp phải chuyển sang đánh lâu dài.",
+      "displayOrder": 28,
+      "answers": [
+        { "content": "Chiến thắng Biên giới thu – đông 1950", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Chiến thắng Việt Bắc thu – đông 1947", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Chiến thắng Hòa Bình 1951–1952", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chiến thắng Tây Bắc 1952", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chiến dịch nào năm 1950 đã giúp quân dân ta khai thông tuyến đường liên lạc quốc tế từ Việt Bắc sang Trung Quốc và các nước xã hội chủ nghĩa?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến dịch Biên giới thu – đông năm 1950 giải phóng tuyến biên giới Việt – Trung dài 750 km, phá thế bao vây căn cứ địa Việt Bắc.",
+      "displayOrder": 29,
+      "answers": [
+        { "content": "Chiến dịch Việt Bắc 1947", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Chiến dịch Thượng Lào 1953", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chiến dịch Biên giới thu – đông 1950", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Chiến dịch Điện Biên Phủ 1954", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chiến thắng Điện Biên Phủ năm 1954 diễn ra trong bao nhiêu ngày đêm và kết thúc vào ngày nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến dịch Điện Biên Phủ diễn ra từ ngày 13/3 đến ngày 7/5/1954, kéo dài 56 ngày đêm với thắng lợi hoàn toàn thuộc về quân dân Việt Nam.",
+      "displayOrder": 30,
+      "answers": [
+        { "content": "45 ngày đêm, kết thúc ngày 30/4/1954", "isCorrect": false, "displayOrder": 1 },
+        { "content": "56 ngày đêm, kết thúc ngày 7/5/1954", "isCorrect": true, "displayOrder": 2 },
+        { "content": "60 ngày đêm, kết thúc ngày 19/5/1954", "isCorrect": false, "displayOrder": 3 },
+        { "content": "75 ngày đêm, kết thúc ngày 20/7/1954", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Theo Hiệp định Giơ-ne-vơ năm 1954 về Đông Dương, vĩ tuyến nào được chọn làm giới tuyến quân sự tạm thời ở Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hiệp định Giơ-ne-vơ (21/7/1954) quy định lấy vĩ tuyến 17 (dọc theo sông Bến Hải, Quảng Trị) làm giới tuyến quân sự tạm thời chờ tổng tuyển cử thống nhất đất nước.",
+      "displayOrder": 31,
+      "answers": [
+        { "content": "Vĩ tuyến 16", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Vĩ tuyến 17", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Vĩ tuyến 18", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Vĩ tuyến 20", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong giai đoạn 1954–1975, miền Bắc Việt Nam giữ vai trò gì đối với cách mạng cả nước?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Theo đường lối của Đảng, miền Bắc tiến hành cách mạng xã hội chủ nghĩa, giữ vai trò hậu phương lớn, quyết định nhất đối với sự nghiệp cách mạng cả nước.",
+      "displayOrder": 32,
+      "answers": [
+        { "content": "Tiền tuyến lớn trực tiếp đánh bại đế quốc Mỹ", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Hậu phương lớn, giữ vai trò quyết định nhất đối với sự phát triển của toàn bộ cách mạng Việt Nam", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Khu vực trung lập không tham gia chiến tranh", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Địa bàn thí điểm cải cách kinh tế thị trường", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Phong trào \"Đồng khởi\" (1959–1960) bùng nổ tiêu biểu nhất ở tỉnh nào của miền Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 17/1/1960, phong trào \"Đồng khởi\" nổ ra mạnh mẽ ở huyện Mỏ Cày (tỉnh Bến Tre), sau đó lan rộng khắp Nam Bộ, Tây Nguyên và Trung Trung Bộ.",
+      "displayOrder": 33,
+      "answers": [
+        { "content": "Long An", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Tây Ninh", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Bến Tre", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Cần Thơ", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Thắng lợi của phong trào \"Đồng khởi\" đã dẫn đến sự ra đời của tổ chức chính trị nào vào ngày 20/12/1960?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Từ khí thế thắng lợi của phong trào Đồng khởi, ngày 20/12/1960, Mặt trận Dân tộc giải phóng miền Nam Việt Nam ra đời.",
+      "displayOrder": 34,
+      "answers": [
+        { "content": "Mặt trận Dân tộc giải phóng miền Nam Việt Nam", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Liên minh các lực lượng dân tộc, dân chủ và hòa bình", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Mặt trận Tổ quốc Việt Nam", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân năm 1968 đã buộc chính quyền Mỹ phải thực hiện bước ngoặt nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân 1968 làm lung lay ý chí xâm lược của Mỹ, buộc Mỹ phải tuyên bố \"phi Mỹ hóa\" chiến tranh, ngừng ném bom miền Bắc và ngồi vào bàn đàm phán ở Pa-ri.",
+      "displayOrder": 35,
+      "answers": [
+        { "content": "Đưa quân viễn chinh trực tiếp vào miền Nam", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Ký ngay Hiệp định Giơ-ne-vơ", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Tuyên bố \"phi Mỹ hóa\" chiến tranh và chấp nhận đàm phán ở Pa-ri", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Rút toàn bộ quân đội khỏi châu Á", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chiến thắng \"Điện Biên Phủ trên không\" cuối năm 1972 của quân dân miền Bắc đã đánh bại cuộc tập kích chiến lược bằng máy bay nào của Mỹ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trong 12 ngày đêm (18–29/12/1972), quân dân miền Bắc đã đánh bại cuộc tập kích bằng máy bay chiến lược B-52 của Mỹ vào Hà Nội, Hải Phòng và một số địa phương.",
+      "displayOrder": 36,
+      "answers": [
+        { "content": "Máy bay trinh sát U-2", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Pháo đài bay B-52", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Trực thăng vận UH-1", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Máy bay vận tải C-130", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam được ký kết vào ngày nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 27/1/1973, Hiệp định Pa-ri được ký kết, buộc Mỹ phải tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam, rút hết quân Mỹ và quân đồng minh.",
+      "displayOrder": 37,
+      "answers": [
+        { "content": "Ngày 27/1/1973", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Ngày 21/7/1954", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Ngày 30/4/1975", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Ngày 2/7/1976", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975 gồm ba chiến dịch lớn theo trình tự thời gian nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cuộc Tổng tiến công và nổi dậy mùa Xuân 1975 diễn ra lần lượt qua 3 chiến dịch lớn: Tây Nguyên (4/3–24/3), Huế – Đà Nẵng (21/3–29/3) và Hồ Chí Minh (26/4–30/4).",
+      "displayOrder": 38,
+      "answers": [
+        { "content": "Huế – Đà Nẵng, Tây Nguyên, Hồ Chí Minh", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Tây Nguyên, Huế – Đà Nẵng, Hồ Chí Minh", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Hồ Chí Minh, Tây Nguyên, Huế – Đà Nẵng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Đường 14 – Phước Long, Tây Nguyên, Huế – Đà Nẵng", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chiến dịch Hồ Chí Minh lịch sử kết thúc toàn thắng vào thời điểm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "11 giờ 30 phút ngày 30/4/1975, lá cờ cách mạng tung bay trên nóc Dinh Độc Lập, Chiến dịch Hồ Chí Minh toàn thắng, giải phóng hoàn toàn miền Nam.",
+      "displayOrder": 39,
+      "answers": [
+        { "content": "Ngày 26/4/1975", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Ngày 29/3/1975", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Ngày 30/4/1975", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Ngày 2/5/1975", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Kỳ họp thứ nhất Quốc hội khóa VI (6–7/1976) đã quyết định đổi tên nước ta thành gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 2/7/1976, Quốc hội khóa VI quyết định đổi tên nước là Cộng hòa xã hội chủ nghĩa Việt Nam, thủ đô là Hà Nội.",
+      "displayOrder": 40,
+      "answers": [
+        { "content": "Việt Nam Dân chủ Cộng hòa", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Cộng hòa miền Nam Việt Nam", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Cộng hòa xã hội chủ nghĩa Việt Nam", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Liên bang Đông Dương", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Sau năm 1975, nhân dân Việt Nam đã tiến hành hai cuộc chiến tranh bảo vệ Tổ quốc ở hai đầu biên giới nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trong những năm 1975–1979 và sau đó, Việt Nam phải chiến đấu bảo vệ Tổ quốc ở biên giới Tây Nam (chống tập đoàn Pôn Pốt) và biên giới phía Bắc.",
+      "displayOrder": 41,
+      "answers": [
+        { "content": "Biên giới Tây Nam và biên giới phía Bắc", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Biên giới phía Tây và vùng biển Đông Nam", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Biên giới Việt – Lào và biên giới phía Bắc", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chỉ ở khu vực biên giới Tây Nam", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Đường lối Đổi mới đất nước ở Việt Nam được đề ra lần đầu tiên tại Đại hội đại biểu toàn quốc lần thứ mấy của Đảng Cộng sản Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (12/1986) đã đề ra đường lối Đổi mới toàn diện đất nước.",
+      "displayOrder": 42,
+      "answers": [
+        { "content": "Đại hội lần thứ IV (1976)", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Đại hội lần thứ V (1982)", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Đại hội lần thứ VI (1986)", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Đại hội lần thứ VII (1991)", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Việt Nam chính thức trở thành thành viên thứ 7 của Hiệp hội các quốc gia Đông Nam Á (ASEAN) vào năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 28/7/1995, Việt Nam chính thức gia nhập ASEAN, trở thành thành viên thứ 7 của tổ chức này.",
+      "displayOrder": 43,
+      "answers": [
+        { "content": "Năm 1986", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Năm 1995", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Năm 2000", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Năm 2007", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Việt Nam chính thức gia nhập Tổ chức Thương mại Thế giới (WTO) vào năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 11/1/2007, Việt Nam chính thức trở thành thành viên thứ 150 của Tổ chức Thương mại Thế giới (WTO).",
+      "displayOrder": 44,
+      "answers": [
+        { "content": "Năm 1995", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Năm 2001", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Năm 2007", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Năm 2015", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chủ trương \"khép lại quá khứ, hướng tới tương lai\" giúp Việt Nam bình thường hóa quan hệ ngoại giao với Hoa Kỳ vào năm 1995.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Ngày 11/7/1995, Tổng thống Mỹ Bill Clinton và Thủ tướng Việt Nam Võ Văn Kiệt tuyên bố bình thường hóa quan hệ ngoại giao giữa hai nước.",
+      "displayOrder": 45,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Chiến tranh thế giới thứ hai kết thúc vào năm 1945 với thắng lợi thuộc về phe Trục (Đức, I-ta-li-a, Nhật Bản).",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Chiến tranh thế giới thứ hai kết thúc năm 1945 với sự thất bại hoàn toàn của phe phát xít (Đức, I-ta-li-a, Nhật Bản) và thắng lợi thuộc về phe Đồng minh.",
+      "displayOrder": 46,
+      "answers": [
+        { "content": "Đúng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": true, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Trong công cuộc Đổi mới từ năm 1986, Việt Nam chuyển từ nền kinh tế kế hoạch hóa tập trung bao cấp sang kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Đây là bước chuyển mang tính đột phá trong tư duy kinh tế của Đảng từ Đại hội VI (1986).",
+      "displayOrder": 47,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Những yếu tố nào sau đây là nguyên nhân thắng lợi của Cách mạng tháng Tám năm 1945?",
+      "type": "MULTIPLE_CHOICE",
+      "points": 1,
+      "explanation": "Thắng lợi của Cách mạng tháng Tám bắt nguồn từ truyền thống yêu nước của dân tộc, sự lãnh đạo sáng suốt của Đảng đứng đầu là Hồ Chí Minh, quá trình chuẩn bị chu đáo suốt 15 năm và thời cơ quốc tế thuận lợi (Nhật đầu hàng Đồng minh).",
+      "displayOrder": 48,
+      "answers": [
+        { "content": "Sự lãnh đạo đúng đắn của Đảng Cộng sản Đông Dương và Chủ tịch Hồ Chí Minh", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Truyền thống yêu nước, tinh thần đoàn kết đấu tranh của toàn dân tộc", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Thời cơ khách quan thuận lợi khi phát xít Nhật đầu hàng Đồng minh", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Sự viện trợ quân sự trực tiếp của thực dân Pháp", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Những tổ chức cộng sản nào đã ra đời ở Việt Nam trong năm 1929 trước khi hợp nhất thành Đảng Cộng sản Việt Nam?",
+      "type": "MULTIPLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1929 chứng kiến sự ra đời của ba tổ chức cộng sản ở Việt Nam: Đông Dương Cộng sản đảng (6/1929), An Nam Cộng sản đảng (8/1929) và Đông Dương Cộng sản liên đoàn (9/1929).",
+      "displayOrder": 49,
+      "answers": [
+        { "content": "Đông Dương Cộng sản đảng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "An Nam Cộng sản đảng", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Đông Dương Cộng sản liên đoàn", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Việt Nam Quốc dân Đảng", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Những thành tựu tiêu biểu nào Việt Nam đã đạt được trong công cuộc Đổi mới từ năm 1986 đến nay?",
+      "type": "MULTIPLE_CHOICE",
+      "points": 1,
+      "explanation": "Công cuộc Đổi mới giúp Việt Nam thoát khỏi khủng hoảng kinh tế – xã hội, đạt tăng trưởng kinh tế cao, giảm nghèo mạnh mẽ và mở rộng quan hệ đối ngoại, hội nhập quốc tế sâu rộng.",
+      "displayOrder": 50,
+      "answers": [
+        { "content": "Thoát khỏi tình trạng nước nghèo, kém phát triển và đạt tăng trưởng kinh tế ổn định", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Đời sống vật chất và tinh thần của nhân dân được cải thiện rõ rệt", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Mở rộng quan hệ đối ngoại, gia nhập ASEAN, WTO và nhiều hiệp định thương mại tự do", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Đóng cửa nền kinh tế để tự cung tự cấp hoàn toàn", "isCorrect": false, "displayOrder": 4 }
+      ]
+    }
+  ]
+}

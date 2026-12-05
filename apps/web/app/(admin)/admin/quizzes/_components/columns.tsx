@@ -25,7 +25,7 @@ export const quizTitleColumn: ColumnDef<AdminQuiz> = {
             minWidth: 0,
           }}
         >
-          {primaryOrder && primaryOrder > 0 ? (
+          {primaryOrder && primaryOrder > 0 && (
             <span
               style={{
                 fontSize: '0.72rem',
@@ -39,22 +39,6 @@ export const quizTitleColumn: ColumnDef<AdminQuiz> = {
             >
               {sortedLessons.length === 1 ? `Bài ${primaryOrder}` : `Bài ${primaryOrder}+`}
             </span>
-          ) : (
-            sortedLessons.length === 0 && (
-              <span
-                style={{
-                  fontSize: '0.72rem',
-                  fontWeight: 600,
-                  padding: '0.1rem 0.4rem',
-                  borderRadius: 4,
-                  background: 'var(--surface-2)',
-                  color: 'var(--muted)',
-                  flexShrink: 0,
-                }}
-              >
-                Luyện đề
-              </span>
-            )
           )}
           <span
             style={{
@@ -102,7 +86,7 @@ export const quizLessonColumn: ColumnDef<AdminQuiz> = {
 
     return (
       <div
-        title={lessonTitles || `${gradeName} (Đề luyện thi độc lập)`}
+        title={lessonTitles || gradeName}
         style={{
           fontSize: '0.85rem',
           maxWidth: 260,
@@ -125,7 +109,7 @@ export const quizLessonColumn: ColumnDef<AdminQuiz> = {
           }}
         >
           {lessonCount === 0 ? (
-            <span>📝 Đề luyện thi (Tự do)</span>
+            <span style={{ color: '#dc2626' }}>⚠️ Chưa liên kết bài học</span>
           ) : lessonCount === 1 ? (
             <span>📖 {formatWithOrder(sortedLessons[0].lesson)}</span>
           ) : (

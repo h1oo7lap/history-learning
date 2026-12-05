@@ -175,22 +175,27 @@ export class QuizzesService {
     if (!grade) throw new AppError(ErrorCodes.VALIDATION_ERROR, 404, 'Khối lớp không tồn tại');
 
     const lessonIds = dto.lessonIds ? Array.from(new Set(dto.lessonIds)) : [];
-    if (lessonIds.length > 0) {
-      const lessons = await this.prisma.lesson.findMany({
-        where: { id: { in: lessonIds } },
-        select: { id: true, gradeId: true },
-      });
-      if (lessons.length !== lessonIds.length) {
-        throw new AppError(ErrorCodes.LESSON_NOT_FOUND, 404, 'Một hoặc nhiều bài học liên kết không tồn tại');
-      }
-      const invalidGradeLessons = lessons.filter((l) => l.gradeId !== dto.gradeId);
-      if (invalidGradeLessons.length > 0) {
-        throw new AppError(
-          ErrorCodes.VALIDATION_ERROR,
-          400,
-          'Tất cả các bài học liên kết phải thuộc khối lớp của quiz',
-        );
-      }
+    if (lessonIds.length === 0) {
+      throw new AppError(
+        ErrorCodes.VALIDATION_ERROR,
+        400,
+        'Mỗi quiz phải liên kết với ít nhất 1 bài học',
+      );
+    }
+    const lessons = await this.prisma.lesson.findMany({
+      where: { id: { in: lessonIds } },
+      select: { id: true, gradeId: true },
+    });
+    if (lessons.length !== lessonIds.length) {
+      throw new AppError(ErrorCodes.LESSON_NOT_FOUND, 404, 'Một hoặc nhiều bài học liên kết không tồn tại');
+    }
+    const invalidGradeLessons = lessons.filter((l) => l.gradeId !== dto.gradeId);
+    if (invalidGradeLessons.length > 0) {
+      throw new AppError(
+        ErrorCodes.VALIDATION_ERROR,
+        400,
+        'Tất cả các bài học liên kết phải thuộc khối lớp của quiz',
+      );
     }
 
     return this.prisma.$transaction(async (tx) => {
@@ -233,6 +238,14 @@ export class QuizzesService {
       dto.lessonIds !== undefined
         ? Array.from(new Set(dto.lessonIds))
         : (existing.lessons?.map((l) => l.lessonId) ?? []);
+
+    if (dto.lessonIds !== undefined && lessonIds.length === 0) {
+      throw new AppError(
+        ErrorCodes.VALIDATION_ERROR,
+        400,
+        'Mỗi quiz phải liên kết với ít nhất 1 bài học',
+      );
+    }
 
     if (lessonIds.length > 0) {
       const lessons = await this.prisma.lesson.findMany({

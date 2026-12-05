@@ -1,0 +1,654 @@
+{
+  "title": "Đề luyện thi tổng hợp Lịch sử Lớp 10 - Đề số 1",
+  "description": "Đề luyện tập tổng hợp 50 câu hỏi kiến thức Lịch sử Lớp 10: Nhập môn Sử học, Văn minh thế giới cổ - trung đại, Văn minh Việt Nam, Đông Nam Á, Cách mạng công nghiệp và Cộng đồng các dân tộc Việt Nam.",
+  "grade": "GRADE_10",
+  "timeLimit": 3000,
+  "passScore": 60,
+  "status": "PUBLISHED",
+  "questions": [
+    {
+      "content": "Lịch sử được hiểu theo hai nghĩa cơ bản là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lịch sử vừa là hiện thực lịch sử (những gì đã diễn ra trong quá khứ một cách khách quan) vừa là nhận thức lịch sử (sự hiểu biết, ghi chép của con người về quá khứ).",
+      "displayOrder": 1,
+      "answers": [
+        { "content": "Hiện thực lịch sử và nhận thức lịch sử", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Lịch sử tự nhiên và lịch sử truyền thuyết", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Lịch sử cổ đại và lịch sử hiện đại", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Lịch sử chính trị và lịch sử quân sự", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Đối tượng nghiên cứu của Sử học là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sử học nghiên cứu toàn bộ quá trình phát sinh, phát triển của xã hội loài người trong quá khứ trên mọi lĩnh vực (kinh tế, chính trị, văn hóa, xã hội...).",
+      "displayOrder": 2,
+      "answers": [
+        { "content": "Chỉ nghiên cứu các cuộc chiến tranh giữa các quốc gia", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Toàn bộ quá trình phát triển của xã hội loài người trong quá khứ", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Chỉ nghiên cứu tiểu sử của các vị vua chúa", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Các hiện tượng tự nhiên và biến đổi khí hậu", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hai chức năng cơ bản của Sử học là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sử học có hai chức năng cơ bản: chức năng khoa học (khôi phục, giải thích hiện thực lịch sử) và chức năng xã hội (giáo dục tư tưởng, truyền thống, rút ra bài học).",
+      "displayOrder": 3,
+      "answers": [
+        { "content": "Chức năng giải trí và chức năng dự báo thời tiết", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Chức năng thống kê và chức năng hành chính", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chức năng khoa học và chức năng xã hội", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Chức năng kinh tế và chức năng ngoại giao", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Bia Tiến sĩ tại Văn Miếu – Quốc Tử Giám (Hà Nội) thuộc loại hình sử liệu nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bia Tiến sĩ là hiện vật khảo cổ có khắc chữ viết ghi lại tên tuổi, quê quán người đỗ đạt, vừa mang giá trị sử liệu chữ viết vừa là sử liệu hiện vật.",
+      "displayOrder": 4,
+      "answers": [
+        { "content": "Sử liệu truyền miệng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sử liệu hình ảnh kỹ thuật số", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Sử liệu chữ viết và hiện vật", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Sử liệu âm thanh", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Nguyên tắc cơ bản nào đòi hỏi người nghiên cứu lịch sử phải xem xét sự kiện đúng với bối cảnh thời gian, không gian mà nó diễn ra?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nguyên tắc lịch sử – cụ thể yêu cầu đặt sự kiện, hiện tượng vào đúng hoàn cảnh lịch sử (thời gian, không gian) đã sản sinh ra nó.",
+      "displayOrder": 5,
+      "answers": [
+        { "content": "Nguyên tắc suy đoán chủ quan", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Nguyên tắc lịch sử – cụ thể", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Nguyên tắc hư cấu nghệ thuật", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Nguyên tắc đồng nhất quá khứ với hiện tại", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Khái niệm \"văn minh\" dùng để chỉ điều gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Văn minh là trạng thái tiến bộ cả về vật chất và tinh thần của xã hội loài người, gắn liền với sự xuất hiện nhà nước và chữ viết.",
+      "displayOrder": 6,
+      "answers": [
+        { "content": "Trạng thái tiến bộ về vật chất và tinh thần của xã hội loài người", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Toàn bộ các di sản vật thể có từ thời kỳ đồ đá cũ", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chỉ những thành tựu về quân sự của một quốc gia", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Giai đoạn con người sống hoàn toàn phụ thuộc vào săn bắt, hái lượm", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Nền văn minh Ai Cập cổ đại hình thành gắn liền với lưu vực con sông nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sử gia Hy Lạp Hê-rô-đốt từng nói \"Ai Cập là tặng phẩm của sông Nin\". Sông Nin bồi đắp phù sa màu mỡ cho nông nghiệp Ai Cập cổ đại.",
+      "displayOrder": 7,
+      "answers": [
+        { "content": "Sông Ơ-phơ-rát", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sông Nin", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Sông Ấn", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Sông Hoàng Hà", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Người Ai Cập cổ đại đã phát minh ra loại chữ viết nào sau đây?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Ai Cập cổ đại sáng tạo ra chữ tượng hình, thường viết trên giấy Pa-pi-rút hoặc khắc trên đá.",
+      "displayOrder": 8,
+      "answers": [
+        { "content": "Chữ cái La-tinh", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Chữ Quốc ngữ", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chữ tượng hình", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Chữ Nôm", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Bốn phát minh kỹ thuật vĩ đại của văn minh Trung Hoa thời cổ – trung đại gồm những gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tứ đại phát minh của Trung Hoa gồm: kỹ thuật làm giấy, kỹ thuật in, thuốc súng và la bàn.",
+      "displayOrder": 9,
+      "answers": [
+        { "content": "Giấy, kỹ thuật in, thuốc súng, la bàn", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Động cơ hơi nước, điện tín, la bàn, đồng hồ cơ", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Giấy Pa-pi-rút, chữ số Ả Rập, thuốc súng, kính thiên văn", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Kỹ thuật luyện thép, máy dệt, máy in, la bàn", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Học thuyết tư tưởng nào của Trung Hoa cổ đại do Khổng Tử sáng lập, đề cao \"nhân, lễ, nghĩa, trí, tín\"?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nho gia (Nho giáo) do Khổng Tử sáng lập, giữ vai trò hệ tư tưởng chính thống lâu đời trong xã hội phong kiến Trung Hoa và ảnh hưởng đến nhiều nước Đông Á.",
+      "displayOrder": 10,
+      "answers": [
+        { "content": "Đạo gia", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Pháp gia", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Mặc gia", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Nho gia", "isCorrect": true, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hai tôn giáo lớn ra đời tại Ấn Độ cổ đại và có ảnh hưởng sâu rộng đến văn hóa khu vực Đông Nam Á là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ấn Độ là cái nôi của Hin-đu giáo (Ấn Độ giáo) và Phật giáo – hai tôn giáo truyền bá mạnh mẽ sang Đông Nam Á.",
+      "displayOrder": 11,
+      "answers": [
+        { "content": "Phật giáo và Hin-đu giáo", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Ki-tô giáo và Hồi giáo", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Nho giáo và Đạo giáo", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Thần đạo và Do Thái giáo", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Thành tựu toán học nổi bật nào của cư dân Ấn Độ cổ đại đã trở thành nền tảng cho toán học hiện đại?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cư dân Ấn Độ cổ đại đã sáng tạo ra hệ thống 10 chữ số, đặc biệt là chữ số 0, sau này được người Ả Rập truyền sang châu Âu.",
+      "displayOrder": 12,
+      "answers": [
+        { "content": "Phát minh ra hệ đếm 60", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sáng tạo hệ thống 10 chữ số, đặc biệt là số 0", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Đề xuất hình học giải tích", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Phát minh ra phép tính vi phân", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Đại hội thể thao Ô-lim-píc cổ đại bắt nguồn từ nền văn minh nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đại hội Ô-lim-píc ra đời tại Hy Lạp cổ đại (năm 776 TCN ở vùng Ô-lim-pi-a), là tiền thân của Thế vận hội Olympic ngày nay.",
+      "displayOrder": 13,
+      "answers": [
+        { "content": "Ai Cập cổ đại", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Lưỡng Hà cổ đại", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Hy Lạp cổ đại", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Trung Hoa cổ đại", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hệ thống chữ cái nào được người La Mã cổ đại hoàn thiện và trở thành chữ viết phổ biến nhất thế giới ngày nay?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trên cơ sở chữ cái Hy Lạp, người La Mã sáng tạo ra hệ thống chữ cái La-tinh (gồm 26 chữ cái cơ bản) và hệ chữ số La Mã.",
+      "displayOrder": 14,
+      "answers": [
+        { "content": "Chữ cái La-tinh", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chữ Phạn", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chữ hình nêm", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chữ Giáp cốt", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Phong trào Văn hóa Phục hưng (thế kỷ XIV–XVII) ở Tây Âu khởi nguồn từ quốc gia nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phong trào Văn hóa Phục hưng bắt đầu từ I-ta-li-a vào thế kỷ XIV, sau đó lan rộng sang các nước Tây Âu khác.",
+      "displayOrder": 15,
+      "answers": [
+        { "content": "Anh", "isCorrect": false, "displayOrder": 1 },
+        { "content": "I-ta-li-a", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Đức", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Tây Ban Nha", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Tư tưởng cốt lõi của phong trào Văn hóa Phục hưng là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Văn hóa Phục hưng đề cao chủ nghĩa nhân văn: tôn vinh giá trị con người, quyền tự do cá nhân, chống lại sự áp đặt của thần học trung cổ.",
+      "displayOrder": 16,
+      "answers": [
+        { "content": "Khôi phục hoàn toàn chế độ nô lệ cổ đại", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Đề cao chủ nghĩa nhân văn và giá trị con người", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Tuyệt đối hóa quyền lực của Giáo hội Thiên Chúa giáo", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Phủ nhận toàn bộ tri thức khoa học tự nhiên", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Nền văn minh Văn Lang – Âu Lạc hình thành chủ yếu trên lưu vực những con sông lớn nào ở Bắc Bộ và Bắc Trung Bộ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Văn minh Văn Lang – Âu Lạc gắn liền với nền văn hóa Đông Sơn ở lưu vực các sông Hồng, sông Mã, sông Cả.",
+      "displayOrder": 17,
+      "answers": [
+        { "content": "Sông Hồng, sông Mã, sông Cả", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sông Tiền, sông Hậu", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Sông Thu Bồn, sông Ba", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Sông Đồng Nai, sông Vàm Cỏ", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hiện vật nào được xem là biểu tượng tiêu biểu nhất cho trình độ luyện kim đồng thau và đời sống tinh thần của cư dân Văn Lang – Âu Lạc?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trống đồng Đông Sơn (như trống đồng Ngọc Lũ) là đỉnh cao của kỹ thuật đúc đồng và nghệ thuật tạo hình thời Văn Lang – Âu Lạc.",
+      "displayOrder": 18,
+      "answers": [
+        { "content": "Tháp Po Klong Garai", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Cột đá thề", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Trống đồng Đông Sơn", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Tượng Phật Đồng Dương", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Di sản văn hóa thế giới nào ở Quảng Nam là trung tâm đền tháp tiêu biểu nhất của văn minh Chăm-pa?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thánh địa Mỹ Sơn (Quảng Nam) là quần thể đền tháp Chăm-pa nổi tiếng, được UNESCO ghi danh là Di sản văn hóa thế giới.",
+      "displayOrder": 19,
+      "answers": [
+        { "content": "Thành nhà Hồ", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Thánh địa Mỹ Sơn", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Hoàng thành Thăng Long", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Kinh thành Huế", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Nền văn minh Phù Nam hình thành và phát triển ở khu vực nào của Việt Nam ngày nay?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Văn minh Phù Nam phát triển từ thế kỷ I đến thế kỷ VII tại khu vực Nam Bộ (gắn liền với văn hóa Óc Eo).",
+      "displayOrder": 20,
+      "answers": [
+        { "content": "Đồng bằng Bắc Bộ", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Duyên hải miền Trung", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Vùng châu thổ sông Cửu Long (Nam Bộ)", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Vùng núi Tây Bắc", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Thương cảng nào được xem là trung tâm giao thương đường biển sầm uất bậc nhất của vương quốc Phù Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Óc Eo (An Giang) là cảng thị quốc tế lớn của vương quốc Phù Nam, kết nối thương mại giữa Ấn Độ Dương và Thái Bình Dương.",
+      "displayOrder": 21,
+      "answers": [
+        { "content": "Vân Đồn", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Hội An", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Phố Hiến", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Óc Eo", "isCorrect": true, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Văn minh Đại Việt phát triển rực rỡ nhất qua các triều đại phong kiến độc lập từ thế kỷ X đến thế kỷ XIX, mở đầu với sự kiện nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến thắng Bạch Đằng năm 938 của Ngô Quyền chấm dứt hơn 1000 năm Bắc thuộc, mở ra thời kỳ độc lập tự chủ lâu dài cho dân tộc.",
+      "displayOrder": 22,
+      "answers": [
+        { "content": "Chiến thắng Bạch Đằng của Ngô Quyền năm 938", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Cuộc khởi nghĩa Hai Bà Trưng năm 40", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Nhà Nguyễn thành lập năm 1802", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chiến thắng Rạch Gầm – Xoài Mút năm 1785", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Bộ luật thành văn đầu tiên của nước Đại Việt, ban hành dưới triều Lý năm 1042, có tên là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1042, vua Lý Thái Tông cho ban hành bộ Hình thư – bộ luật thành văn đầu tiên trong lịch sử Việt Nam.",
+      "displayOrder": 23,
+      "answers": [
+        { "content": "Quốc triều hình luật", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Hình thư", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Hoàng Việt luật lệ", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Hình luật nhà Trần", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Loại chữ viết nào được sáng tạo trên cơ sở chữ Hán để ghi âm tiếng Việt, phát triển mạnh từ thời Trần đến thời Nguyễn?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chữ Nôm là chữ viết của người Việt sáng tạo dựa trên cấu trúc chữ Hán để ghi lại tiếng nói dân tộc, phản ánh ý thức tự chủ về văn hóa.",
+      "displayOrder": 24,
+      "answers": [
+        { "content": "Chữ Quốc ngữ", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Chữ Phạn", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chữ Nôm", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Chữ La-tinh", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Quần thể đền Ăng-co Vát và Ăng-co Thom là kỳ quan kiến trúc tiêu biểu của vương quốc cổ nào ở Đông Nam Á?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ăng-co Vát và Ăng-co Thom là kiệt tác kiến trúc – điêu khắc của vương quốc Cam-pu-chia (thời kỳ Ăng-co).",
+      "displayOrder": 25,
+      "answers": [
+        { "content": "Cam-pu-chia (thời kỳ Ăng-co)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Pa-gan (Mi-an-ma)", "isCorrect": false, "displayOrder": 2 },
+        { "content": "A-út-thay-a (Thái Lan)", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Ma-gia-pa-hít (In-đô-nê-xi-a)", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Quá trình tiếp thu văn hóa Ấn Độ và Trung Hoa của các cư dân Đông Nam Á thời cổ – trung đại mang đặc điểm nổi bật nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cư dân Đông Nam Á không tiếp thu thụ động mà luôn có sự chọn lọc, cải biến để phù hợp với bản sắc văn hóa bản địa.",
+      "displayOrder": 26,
+      "answers": [
+        { "content": "Sao chép nguyên bản, xóa bỏ hoàn toàn văn hóa bản địa", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Tiếp thu có chọn lọc và cải biến phù hợp với bản sắc dân tộc", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Từ chối hoàn toàn mọi ảnh hưởng từ bên ngoài", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chỉ tiếp thu kỹ thuật quân sự, không tiếp thu tôn giáo và chữ viết", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cuộc Cách mạng công nghiệp lần thứ nhất (nửa sau thế kỷ XVIII – đầu thế kỷ XIX) khởi phát từ quốc gia nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nước Anh có đủ các điều kiện về vốn, nhân công, thị trường và tiến bộ kỹ thuật nên trở thành quê hương của Cách mạng công nghiệp lần thứ nhất.",
+      "displayOrder": 27,
+      "answers": [
+        { "content": "Pháp", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Đức", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Mỹ", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Anh", "isCorrect": true, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Phát minh nào của Giêm Oát (James Watt) năm 1784 được coi là biểu tượng của Cách mạng công nghiệp lần thứ nhất?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Máy hơi nước do Giêm Oát cải tiến hoàn chỉnh giúp giải phóng sức lao động thủ công và đặt nền móng cho nền sản xuất cơ khí hóa.",
+      "displayOrder": 28,
+      "answers": [
+        { "content": "Máy hơi nước", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Động cơ đốt trong", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Máy tính điện tử", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Bóng đèn sợi đốt", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cuộc Cách mạng công nghiệp lần thứ hai (cuối thế kỷ XIX – đầu thế kỷ XX) gắn liền với việc sử dụng phổ biến nguồn năng lượng mới nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cách mạng công nghiệp lần thứ hai chuyển nền sản xuất từ cơ khí hóa sang điện khí hóa, gắn liền với điện năng, dầu mỏ và động cơ đốt trong.",
+      "displayOrder": 29,
+      "answers": [
+        { "content": "Than đá và sức nước", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Điện năng và dầu mỏ", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Năng lượng hạt nhân", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Năng lượng thủy triều", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Người phát minh ra bóng đèn điện dây tóc và xây dựng nhà máy điện đầu tiên trên thế giới là ai?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà phát minh người Mỹ Tho-mát Ê-đi-xơn (Thomas Edison) đã chế tạo thành công bóng đèn sợi đốt và phát triển hệ thống cung cấp điện năng.",
+      "displayOrder": 30,
+      "answers": [
+        { "content": "Tho-mát Ê-đi-xơn", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Giêm Oát", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Anh em nhà Rai", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Hen-ri Pho", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Đặc trưng cốt lõi của Cách mạng công nghiệp lần thứ ba (nửa sau thế kỷ XX) là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cách mạng công nghiệp lần thứ ba diễn ra trên nền tảng công nghệ thông tin, điện tử và tự động hóa sản xuất (gắn với máy tính, Internet).",
+      "displayOrder": 31,
+      "answers": [
+        { "content": "Cơ khí hóa bằng máy hơi nước", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Dây chuyền sản xuất hàng loạt chạy bằng điện", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Tự động hóa dựa trên công nghệ thông tin và máy tính", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Phát minh ra công cụ đá mài", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Công nghệ nào là trụ cột tiêu biểu của Cách mạng công nghiệp lần thứ tư (Công nghiệp 4.0) đầu thế kỷ XXI?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Công nghiệp 4.0 kết nối thế giới thực – số – sinh học với các trụ cột như Trí tuệ nhân tạo (AI), Internet vạn vật (IoT), Dữ liệu lớn (Big Data).",
+      "displayOrder": 32,
+      "answers": [
+        { "content": "Trí tuệ nhân tạo (AI), Internet vạn vật (IoT) và Dữ liệu lớn (Big Data)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Đầu máy xe lửa chạy hơi nước", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Máy dệt chạy bằng sức nước", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Điện tín sử dụng mã Moóc-xơ", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Tác động xã hội sâu sắc nhất của các cuộc cách mạng công nghiệp thời cận đại đối với cơ cấu giai cấp là sự hình thành hai giai cấp cơ bản nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cách mạng công nghiệp làm hình thành rõ nét hai giai cấp cơ bản đối kháng trong xã hội tư bản là giai cấp tư sản công nghiệp và giai cấp vô sản (công nhân).",
+      "displayOrder": 33,
+      "answers": [
+        { "content": "Chủ nô và nô lệ", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Địa chủ và nông dân", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Tư sản và vô sản (công nhân)", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Quý tộc và bình dân", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cộng đồng các dân tộc Việt Nam hiện nay có bao nhiêu dân tộc anh em cùng chung sống?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Việt Nam là quốc gia đa dân tộc gồm 54 dân tộc anh em, trong đó dân tộc Kinh chiếm đa số (khoảng 85,3%) và 53 dân tộc thiểu số.",
+      "displayOrder": 34,
+      "answers": [
+        { "content": "45 dân tộc", "isCorrect": false, "displayOrder": 1 },
+        { "content": "54 dân tộc", "isCorrect": true, "displayOrder": 2 },
+        { "content": "63 dân tộc", "isCorrect": false, "displayOrder": 3 },
+        { "content": "64 dân tộc", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Theo ngữ hệ, 54 dân tộc Việt Nam thuộc mấy ngữ hệ chính?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "54 dân tộc Việt Nam thuộc 5 ngữ hệ: Nam Á, Thái – Ka-đai, Hán – Tạng, Mông – Dao và Nam Đảo.",
+      "displayOrder": 35,
+      "answers": [
+        { "content": "3 ngữ hệ", "isCorrect": false, "displayOrder": 1 },
+        { "content": "4 ngữ hệ", "isCorrect": false, "displayOrder": 2 },
+        { "content": "5 ngữ hệ", "isCorrect": true, "displayOrder": 3 },
+        { "content": "7 ngữ hệ", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Đặc điểm phân bố nổi bật của các dân tộc ở Việt Nam hiện nay là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các dân tộc Việt Nam phân bố đan xen nhau trên khắp mọi miền đất nước, không có lãnh thổ riêng biệt cho từng dân tộc.",
+      "displayOrder": 36,
+      "answers": [
+        { "content": "Sống biệt lập hoàn toàn theo từng tỉnh", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Cư trú đan xen nhau trên nhiều địa bàn", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Chỉ tập trung ở đồng bằng sông Hồng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Các dân tộc thiểu số chỉ sống ở hải đảo", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Truyền thống đoàn kết dân tộc của người Việt Nam được hun đúc mạnh mẽ nhất từ hai nhu cầu lịch sử nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhu cầu trị thủy làm nông nghiệp lúa nước và nhu cầu đấu tranh chống giặc ngoại xâm đã kết nối các dân tộc Việt Nam thành một khối thống nhất.",
+      "displayOrder": 37,
+      "answers": [
+        { "content": "Trị thủy làm nông nghiệp và chống giặc ngoại xâm", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Khai thác dầu khí và buôn bán nô lệ", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chinh phục các châu lục khác", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Cạnh tranh thương mại giữa các bộ lạc", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chính sách dân tộc nhất quán của Đảng và Nhà nước Việt Nam hiện nay dựa trên nguyên tắc nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đảng và Nhà nước thực hiện nhất quán nguyên tắc: \"Các dân tộc bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển\".",
+      "displayOrder": 38,
+      "answers": [
+        { "content": "Đồng hóa văn hóa các dân tộc thiểu số", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Chia tách thành các quốc gia độc lập", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Ưu tiên phát triển kinh tế miền xuôi, bỏ qua miền núi", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Di sản văn hóa nào sau đây của Việt Nam thuộc loại hình Di sản văn hóa phi vật thể được UNESCO ghi danh?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhã nhạc cung đình Huế (2003), Không gian văn hóa Cồng chiêng Tây Nguyên, Dân ca Quan họ Bắc Ninh... là các Di sản văn hóa phi vật thể của nhân loại.",
+      "displayOrder": 39,
+      "answers": [
+        { "content": "Vịnh Hạ Long", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Kinh thành Huế", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Không gian văn hóa Cồng chiêng Tây Nguyên", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Vườn quốc gia Phong Nha – Kẻ Bàng", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Quần thể danh thắng Tràng An (Ninh Bình) được UNESCO ghi danh là Di sản thế giới thuộc loại hình nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 2014, Tràng An được UNESCO ghi danh là Di sản văn hóa và thiên nhiên thế giới (di sản hỗn hợp đầu tiên của Việt Nam và Đông Nam Á).",
+      "displayOrder": 40,
+      "answers": [
+        { "content": "Di sản văn hóa phi vật thể", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Di sản tư liệu thế giới", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Di sản văn hóa và thiên nhiên thế giới (di sản hỗn hợp)", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Khu dự trữ sinh quyển đô thị", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Việc bảo tồn và phát huy giá trị di sản văn hóa gắn với phát triển du lịch bền vững mang lại lợi ích nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Du lịch văn hóa giúp tạo nguồn thu tái đầu tư cho bảo tồn di sản, nâng cao đời sống cộng đồng địa phương và quảng bá hình ảnh đất nước.",
+      "displayOrder": 41,
+      "answers": [
+        { "content": "Tạo nguồn lực kinh tế cho bảo tồn và quảng bá bản sắc văn hóa dân tộc", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Thay thế toàn bộ di tích cổ bằng công trình hiện đại", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Hạn chế người dân địa phương tiếp cận di sản", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Làm mất đi giá trị gốc của di sản để thu lợi nhuận nhanh", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Bộ luật Hồng Đức (Quốc triều hình luật) được ban hành dưới triều đại phong kiến nào của Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Quốc triều hình luật (thường gọi là Luật Hồng Đức) được ban hành dưới triều Lê sơ (thời vua Lê Thánh Tông), là bộ luật tiến bộ và hoàn chỉnh bậc nhất thời phong kiến.",
+      "displayOrder": 42,
+      "answers": [
+        { "content": "Triều Lý", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Triều Trần", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Triều Lê sơ", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Triều Nguyễn", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Bản Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa được Quốc hội thông qua vào năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 9/11/1946, Quốc hội khóa I đã thông qua bản Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa.",
+      "displayOrder": 43,
+      "answers": [
+        { "content": "Năm 1945", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Năm 1946", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Năm 1959", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Năm 1980", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong văn minh Đại Việt, nhà nước quân chủ chuyên chế trung ương tập quyền đạt đến đỉnh cao vào thế kỷ XV dưới thời vua nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Dưới thời vua Lê Thánh Tông (1460–1497), bộ máy nhà nước quân chủ chuyên chế trung ương tập quyền Đại Việt được hoàn thiện chặt chẽ và đạt đỉnh cao.",
+      "displayOrder": 44,
+      "answers": [
+        { "content": "Lý Thái Tổ", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Trần Nhân Tông", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Lê Thánh Tông", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Gia Long", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hiện thực lịch sử là những gì đã diễn ra trong quá khứ một cách khách quan, tồn tại độc lập với ý muốn của con người.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Hiện thực lịch sử chỉ có một và không thể thay đổi, còn nhận thức lịch sử có thể đa dạng và thay đổi theo thời gian.",
+      "displayOrder": 45,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Nền dân chủ A-ten ở Hy Lạp cổ đại đã trao quyền bầu cử bình đẳng cho tất cả cư dân, bao gồm cả phụ nữ và nô lệ.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Nền dân chủ A-ten là dân chủ chủ nô; chỉ công dân nam tự do trưởng thành mới có quyền tham gia chính trị, phụ nữ và nô lệ không có quyền công dân.",
+      "displayOrder": 46,
+      "answers": [
+        { "content": "Đúng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": true, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Mỗi dân tộc Việt Nam đều có bản sắc văn hóa riêng, góp phần tạo nên nền văn hóa Việt Nam thống nhất trong đa dạng.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Sự đa dạng văn hóa của 54 dân tộc hòa quyện tạo thành nền văn hóa Việt Nam phong phú, thống nhất trong đa dạng.",
+      "displayOrder": 47,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Những yếu tố nào sau đây là cơ sở hình thành của văn minh Đông Nam Á thời kỳ cổ – trung đại?",
+      "type": "MULTIPLE_CHOICE",
+      "points": 1,
+      "explanation": "Văn minh Đông Nam Á hình thành trên nền tảng điều kiện tự nhiên gió mùa – nông nghiệp lúa nước, cơ cấu xã hội bản địa và sự giao lưu tiếp biến văn hóa Ấn Độ, Trung Hoa.",
+      "displayOrder": 48,
+      "answers": [
+        { "content": "Điều kiện tự nhiên nhiệt đới gió mùa thuận lợi cho nông nghiệp lúa nước", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Nền tảng văn hóa bản địa lâu đời của các tộc người trong khu vực", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Sự giao lưu, tiếp thu có chọn lọc văn hóa Ấn Độ và Trung Hoa", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Sự áp đặt chế độ công nghiệp hóa từ Tây Âu thế kỷ I", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Những tác động tích cực nào được tạo ra bởi các cuộc cách mạng công nghiệp đối với kinh tế – xã hội?",
+      "type": "MULTIPLE_CHOICE",
+      "points": 1,
+      "explanation": "Các cuộc cách mạng công nghiệp giúp tăng năng suất lao động vượt bậc, thúc đẩy đô thị hóa, chuyển dịch cơ cấu kinh tế và kết nối toàn cầu.",
+      "displayOrder": 49,
+      "answers": [
+        { "content": "Thúc đẩy năng suất lao động và sản xuất phát triển mạnh mẽ", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Thúc đẩy quá trình đô thị hóa và chuyển dịch cơ cấu kinh tế", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Mở rộng giao lưu kinh tế, văn hóa và tri thức trên phạm vi toàn cầu", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Xóa bỏ hoàn toàn mọi khoảng cách giàu nghèo trong xã hội", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Học sinh có thể làm gì để góp phần bảo tồn và phát huy giá trị di sản văn hóa Việt Nam?",
+      "type": "MULTIPLE_CHOICE",
+      "points": 1,
+      "explanation": "Học sinh có thể tìm hiểu, tôn trọng di sản, giữ gìn vệ sinh và cảnh quan khi tham quan di tích, quảng bá giá trị di sản và phản ánh các hành vi xâm hại di sản.",
+      "displayOrder": 50,
+      "answers": [
+        { "content": "Tìm hiểu lịch sử, giá trị của các di sản văn hóa địa phương và quốc gia", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Giữ gìn vệ sinh, không viết vẽ bậy hay làm hư hại hiện vật khi tham quan", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Giới thiệu, quảng bá nét đẹp di sản văn hóa Việt Nam đến bạn bè", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Tự ý lấy hiện vật cổ tại di tích về làm kỷ niệm cá nhân", "isCorrect": false, "displayOrder": 4 }
+      ]
+    }
+  ]
+}

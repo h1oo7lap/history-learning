@@ -1,0 +1,654 @@
+{
+  "title": "Đề luyện thi tổng hợp Lịch sử Lớp 11 - Đề số 1",
+  "description": "Đề luyện tập tổng hợp 50 câu hỏi kiến thức Lịch sử Lớp 11: Cách mạng tư sản, Chủ nghĩa xã hội, Đông Nam Á, Chiến tranh bảo vệ Tổ quốc, Cải cách ở Việt Nam và Chủ quyền Biển Đông.",
+  "grade": "GRADE_11",
+  "timeLimit": 3000,
+  "passScore": 60,
+  "status": "PUBLISHED",
+  "questions": [
+    {
+      "content": "Tiền đề kinh tế sâu xa dẫn đến sự bùng nổ các cuộc cách mạng tư sản thời cận đại là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sự phát triển của kinh tế tư bản chủ nghĩa bị kìm hãm bởi chế độ phong kiến lỗi thời là nguyên nhân sâu xa dẫn đến các cuộc cách mạng tư sản.",
+      "displayOrder": 1,
+      "answers": [
+        { "content": "Phương thức sản xuất tư bản chủ nghĩa phát triển nhưng bị chế độ phong kiến kìm hãm", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Kinh tế tự cung tự cấp thống trị hoàn toàn ở Tây Âu", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Sự sụp đổ của hệ thống thuộc địa ở châu Á", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Cuộc khủng hoảng thừa của nền kinh tế xã hội chủ nghĩa", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cuộc Cách mạng tư sản Anh thế kỷ XVII mang đặc điểm nổi bật nào về hình thức?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cách mạng tư sản Anh (1640–1688) diễn ra dưới hình thức cuộc nội chiến giữa Quốc hội (đại diện cho tư sản, quý tộc mới) và nhà vua, thiết lập chế độ quân chủ lập hiến.",
+      "displayOrder": 2,
+      "answers": [
+        { "content": "Chiến tranh giải phóng dân tộc khỏi ách thực dân", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Nội chiến cách mạng và thiết lập chế độ quân chủ lập hiến", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Cải cách hòa bình từ trên xuống do vua khởi xướng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Đấu tranh thống nhất đất nước bằng quân sự", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cuộc Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ (1775–1783) đã dẫn đến sự ra đời của quốc gia nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thắng lợi của cuộc chiến tranh đã khai sinh ra Hợp chúng quốc Hoa Kỳ (nước Mỹ) theo thể chế cộng hòa liên bang.",
+      "displayOrder": 3,
+      "answers": [
+        { "content": "Ca-na-đa", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Mê-hi-cô", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Hợp chúng quốc Hoa Kỳ", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Liên bang Bra-xin", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Sự kiện nào đánh dấu Cách mạng tư sản Pháp năm 1789 bùng nổ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 14/7/1789, quần chúng nhân dân Pa-ri tấn công và chiếm pháo đài – nhà tù Ba-xti, biểu tượng của chế độ phong kiến chuyên chế Pháp.",
+      "displayOrder": 4,
+      "answers": [
+        { "content": "Quần chúng nhân dân Pa-ri tấn công pháo đài Ba-xti (14/7/1789)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Vua Lu-i XVI triệu tập Hội nghị Ba đẳng cấp", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Na-pô-lê-ông lên ngôi Hoàng đế", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Pháp ký Hòa ước Véc-xai với Anh", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Văn kiện nổi tiếng nào của Cách mạng tư sản Pháp năm 1789 đã khẳng định quyền tự do, bình đẳng của con người và công dân?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 8/1789, Quốc hội lập hiến Pháp thông qua bản Tuyên ngôn Nhân quyền và Dân quyền với khẩu hiệu nổi tiếng \"Tự do – Bình đẳng – Bác ái\".",
+      "displayOrder": 5,
+      "answers": [
+        { "content": "Đạo luật về Quyền (Bill of Rights)", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Tuyên ngôn Nhân quyền và Dân quyền", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Sắc lệnh Hòa bình", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Hiến chương Liên hợp quốc", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Từ cuối thế kỷ XIX đến đầu thế kỷ XX, chủ nghĩa tư bản chuyển từ giai đoạn tự do cạnh tranh sang giai đoạn nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sự tập trung sản xuất và tư bản dẫn đến sự hình thành các tổ chức độc quyền (Các-ten, Xanh-đi-ca, Tờ-rớt), đưa chủ nghĩa tư bản chuyển sang giai đoạn độc quyền (chủ nghĩa đế quốc).",
+      "displayOrder": 6,
+      "answers": [
+        { "content": "Chủ nghĩa phong kiến phân quyền", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Chủ nghĩa trọng thương", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chủ nghĩa tư bản độc quyền (chủ nghĩa đế quốc)", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Kinh tế kế hoạch hóa tập trung", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Một trong những đặc điểm nổi bật của chủ nghĩa tư bản hiện đại (sau Chiến tranh thế giới thứ hai đến nay) là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chủ nghĩa tư bản hiện đại kết hợp sức mạnh của độc quyền tư nhân với sự điều tiết vĩ mô của nhà nước (chủ nghĩa tư bản độc quyền nhà nước) và ứng dụng mạnh mẽ khoa học – công nghệ.",
+      "displayOrder": 7,
+      "answers": [
+        { "content": "Nhà nước hoàn toàn không can thiệp vào nền kinh tế", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sản xuất dựa chủ yếu vào lao động thủ công", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Xóa bỏ hoàn toàn các công ty xuyên quốc gia", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Có sự điều tiết của nhà nước và lực lượng sản xuất phát triển cao dựa trên khoa học – công nghệ", "isCorrect": true, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Tháng 2/1917, cuộc cách mạng ở nước Nga đã lật đổ chế độ nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cách mạng tháng Hai năm 1917 đã lật đổ chế độ quân chủ chuyên chế Nga hoàng, mở đường cho Cách mạng tháng Mười năm 1917.",
+      "displayOrder": 8,
+      "answers": [
+        { "content": "Chế độ quân chủ chuyên chế Nga hoàng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chính quyền Xô viết", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Đế quốc Đức", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chế độ Cộng hòa liên bang", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cách mạng tháng Mười Nga năm 1917 do lực lượng chính trị nào trực tiếp lãnh đạo?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đảng Bôn-sê-vích Nga do V.I. Lê-nin đứng đầu đã lãnh đạo công nhân, nông dân và binh lính làm nên thắng lợi của Cách mạng tháng Mười năm 1917.",
+      "displayOrder": 9,
+      "answers": [
+        { "content": "Đảng Dân chủ Lập hiến", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Đảng Bôn-sê-vích Nga do V.I. Lê-nin đứng đầu", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Giai cấp tư sản đại địa chủ", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Hội đồng quý tộc Nga hoàng", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Nguyên tắc cơ bản trong việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) năm 1922 là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Liên Xô được thành lập dựa trên nguyên tắc bình đẳng, tự nguyện và quyền dân tộc tự quyết giữa các nước Cộng hòa Xô viết.",
+      "displayOrder": 10,
+      "answers": [
+        { "content": "Cưỡng bức sáp nhập bằng quân sự", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Bình đẳng và tự nguyện giữa các nước Cộng hòa Xô viết", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Phân biệt đối xử theo diện tích lãnh thổ", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Bảo lưu chế độ phong kiến ở các vùng biên giới", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Sau Chiến tranh thế giới thứ hai, chủ nghĩa xã hội đã mở rộng từ phạm vi một nước (Liên Xô) trở thành một hệ thống thế giới ở hai khu vực nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Từ cuối những năm 1940, nhiều nước ở Đông Âu và châu Á (Trung Quốc, Việt Nam, Triều Tiên...) đã đi theo con đường xã hội chủ nghĩa.",
+      "displayOrder": 11,
+      "answers": [
+        { "content": "Tây Âu và Bắc Mỹ", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Châu Phi và châu Đại Dương", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Đông Âu và châu Á", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Nam Mỹ và Trung Đông", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Một trong những nguyên nhân chủ yếu dẫn đến sự khủng hoảng và sụp đổ của mô hình chủ nghĩa xã hội ở Liên Xô và Đông Âu (1989–1991) là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Mô hình kinh tế kế hoạch hóa tập trung quan liêu bao cấp kéo dài, chậm cải cách thích ứng với cuộc cách mạng khoa học – kỹ thuật, cùng những sai lầm trong đường lối cải tổ.",
+      "displayOrder": 12,
+      "answers": [
+        { "content": "Duy trì quá lâu mô hình kinh tế kế hoạch hóa tập trung, quan liêu bao cấp và sai lầm trong cải tổ", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Thiếu tài nguyên thiên nhiên và đất đai canh tác", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Áp dụng quá sớm nền kinh tế thị trường tự do từ năm 1950", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Không có lực lượng vũ trang bảo vệ đất nước", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Từ năm 1991 đến nay, những quốc gia nào ở châu Á và Mỹ La-tinh vẫn kiên trì đi theo con đường xã hội chủ nghĩa và đạt nhiều thành tựu cải cách?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trung Quốc, Việt Nam, Lào và Cu-ba tiếp tục kiên định con đường xã hội chủ nghĩa, tiến hành cải cách, đổi mới phù hợp với điều kiện từng nước.",
+      "displayOrder": 13,
+      "answers": [
+        { "content": "Nhật Bản, Hàn Quốc, Xin-ga-po", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Trung Quốc, Việt Nam, Lào, Cu-ba", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Thái Lan, In-đô-nê-xi-a, Phi-líp-pin", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Ba Lan, Hung-ga-ri, Tiệp Khắc", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Đến cuối thế kỷ XIX, hầu hết các nước Đông Nam Á đều trở thành thuộc địa của thực dân phương Tây, ngoại trừ quốc gia nào giữ được độc lập tương đối?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Xiêm (Thái Lan ngày nay) nhờ chính sách cải cách toàn diện của vua Ra-ma IV, Ra-ma V và nghệ thuật ngoại giao khôn khéo đã giữ được nền độc lập tương đối.",
+      "displayOrder": 14,
+      "answers": [
+        { "content": "Mi-an-ma", "isCorrect": false, "displayOrder": 1 },
+        { "content": "In-đô-nê-xi-a", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Phi-líp-pin", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Xiêm (Thái Lan)", "isCorrect": true, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Quốc gia Đông Nam Á nào tuyên bố độc lập vào ngày 17/8/1945 ngay sau khi phát xít Nhật đầu hàng Đồng minh?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 17/8/1945, In-đô-nê-xi-a tuyên bố độc lập, thành lập nước Cộng hòa In-đô-nê-xi-a.",
+      "displayOrder": 15,
+      "answers": [
+        { "content": "In-đô-nê-xi-a", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Ma-lai-xi-a", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Bru-nây", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Đông Ti-mo", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Phi-líp-pin là thuộc địa của Tây Ban Nha từ thế kỷ XVI và sau đó rơi vào ách cai trị của đế quốc nào từ cuối thế kỷ XIX?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sau Chiến tranh Mỹ – Tây Ban Nha (1898), Mỹ hất cẳng Tây Ban Nha và biến Phi-líp-pin thành thuộc địa của Mỹ cho đến năm 1946.",
+      "displayOrder": 16,
+      "answers": [
+        { "content": "Anh", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Mỹ", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Hà Lan", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Pháp", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Mi-an-ma trong thời kỳ thuộc địa là thuộc địa của đế quốc phương Tây nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thực dân Anh tiến hành ba cuộc chiến tranh xâm lược và sáp nhập Mi-an-ma vào Ấn Độ thuộc Anh trước khi tách thành thuộc địa riêng, đến năm 1948 Mi-an-ma giành độc lập.",
+      "displayOrder": 17,
+      "answers": [
+        { "content": "Hà Lan", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Pháp", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Anh", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Bồ Đào Nha", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Quốc gia nào là nước thứ 11 ở khu vực Đông Nam Á chính thức giành độc lập vào năm 2002?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 20/5/2002, Đông Ti-mo (Timor-Leste) chính thức trở thành quốc gia độc lập, là nước trẻ nhất ở Đông Nam Á.",
+      "displayOrder": 18,
+      "answers": [
+        { "content": "Xin-ga-po", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Bru-nây", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Lào", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Đông Ti-mo", "isCorrect": true, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Vị trí địa chiến lược của Việt Nam khiến lịch sử dân tộc ta thường xuyên phải đối mặt với điều gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nằm trên trục giao thông quan trọng nối Đông Bắc Á với Đông Nam Á và Thái Bình Dương – Ấn Độ Dương, Việt Nam nhiều lần bị các thế lực ngoại xâm nhòm ngó.",
+      "displayOrder": 19,
+      "answers": [
+        { "content": "Các cuộc chiến tranh xâm lược từ các thế lực bên ngoài", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sự cô lập hoàn toàn với các nền văn minh châu Á", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Không bao giờ có giao thương đường biển", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chỉ có biên giới trên đất liền, không có bờ biển", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong cuộc kháng chiến chống Tống (1075–1077), Lý Thường Kiệt đã thực hiện kế sách nổi tiếng nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lý Thường Kiệt chủ động thực hiện kế sách \"Tiên phát chế nhân\" (tấn công trước vào căn cứ xuất phát của giặc ở Ung Châu, Khâm Châu, Liêm Châu) rồi rút về xây dựng phòng tuyến sông Như Nguyệt.",
+      "displayOrder": 20,
+      "answers": [
+        { "content": "\"Vườn không nhà trống\"", "isCorrect": false, "displayOrder": 1 },
+        { "content": "\"Tiên phát chế nhân\" kết hợp phòng tuyến sông Như Nguyệt", "isCorrect": true, "displayOrder": 2 },
+        { "content": "\"Vây thành diệt viện\" suốt 10 năm", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Cầu hòa và cống nạp ngay từ đầu", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Quân dân nhà Trần đã ba lần đánh thắng quân xâm lược Mông – Nguyên vào thế kỷ XIII (các năm 1258, 1285, 1287–1288) nhờ kế sách tiêu biểu nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà Trần thực hiện chiến lược \"vườn không nhà trống\", tránh thế giặc mạnh lúc đầu, chờ địch suy yếu mệt mỏi mới phản công quyết định (như Đông Bộ Đầu, Chương Dương, Hàm Tử, Bạch Đằng).",
+      "displayOrder": 21,
+      "answers": [
+        { "content": "Đưa toàn bộ chủ lực ra biên giới đánh chặn ngay lập tức", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Chiến lược \"vườn không nhà trống\", lấy đoản binh chế trường trận", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Cố thủ hoàn toàn trong kinh thành Thăng Long", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Nhờ viện trợ quân sự từ phương Tây", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hội nghị nào đầu năm 1285 dưới triều Trần thể hiện sâu sắc tinh thần đoàn kết toàn dân quyết tâm đánh giặc Mông – Nguyên?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hội nghị Diên Hồng do Thượng hoàng Trần Thánh Tông triệu tập các bô lão cả nước tại Thăng Long, tất cả đồng thanh hô vang \"Đánh!\".",
+      "displayOrder": 22,
+      "answers": [
+        { "content": "Hội nghị Bình Than", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Hội nghị Diên Hồng", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Hội nghị Lũng Nhai", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Hội nghị Tân Trào", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cuộc khởi nghĩa Lam Sơn (1418–1427) do Lê Lợi và Nguyễn Trãi lãnh đạo nhằm lật đổ ách đô hộ của triều đại phong kiến nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khởi nghĩa Lam Sơn đánh đuổi quân Minh xâm lược, khôi phục nền độc lập cho Đại Việt và mở ra triều đại Lê sơ.",
+      "displayOrder": 23,
+      "answers": [
+        { "content": "Nhà Tống", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Nhà Nguyên", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Nhà Minh", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Nhà Thanh", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chiến thắng nào năm 1427 của nghĩa quân Lam Sơn đã đè bẹp hoàn toàn ý chí xâm lược của quân Minh, dẫn đến Hội thề Đông Quan?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến thắng Chi Lăng – Xương Giang (10/1427) tiêu diệt và bắt sống đạo viện binh lớn của Liễu Thăng, buộc Vương Thông phải xin giảng hòa.",
+      "displayOrder": 24,
+      "answers": [
+        { "content": "Chiến thắng Chi Lăng – Xương Giang", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chiến thắng Tốt Động – Chúc Động", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chiến thắng Rạch Gầm – Xoài Mút", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chiến thắng Bạch Đằng 1288", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Phong trào Tây Sơn cuối thế kỷ XVIII đã đánh bại hai cuộc chiến tranh xâm lược ngoại bang lớn nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phong trào Tây Sơn do Nguyễn Huệ chỉ huy đã đánh tan 5 vạn quân Xiêm ở Rạch Gầm – Xoài Mút (1785) và 29 vạn quân Thanh ở Ngọc Hồi – Đống Đa (1789).",
+      "displayOrder": 25,
+      "answers": [
+        { "content": "Quân Tống và quân Mông – Nguyên", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Quân Xiêm (1785) và quân Thanh (1789)", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Quân Minh và quân Pháp", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Quân Nam Hán và quân Xiêm", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Thực dân Pháp nổ súng mở đầu cuộc chiến tranh xâm lược Việt Nam vào ngày 1/9/1858 tại địa điểm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 1/9/1858, liên quân Pháp – Tây Ban Nha nổ súng tấn công bán đảo Sơn Trà (Đà Nẵng), mở đầu quá trình xâm lược Việt Nam.",
+      "displayOrder": 26,
+      "answers": [
+        { "content": "Gia Định", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Hà Nội", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Bán đảo Sơn Trà (Đà Nẵng)", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Cửa biển Thuận An (Huế)", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chiếu Cần vương (1885) kêu gọi văn thân, sĩ phu và nhân dân cả nước đứng lên giúp vua cứu nước được ban hành dưới danh nghĩa vị vua nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sau cuộc phản công tại kinh thành Huế (7/1885), Tôn Thất Thuyết đưa vua Hàm Nghi ra Sơn Phòng (Quảng Trị) và ban Chiếu Cần vương.",
+      "displayOrder": 27,
+      "answers": [
+        { "content": "Vua Tự Đức", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Vua Hàm Nghi", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Vua Duy Tân", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Vua Thành Thái", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Một trong những bài học kinh nghiệm xuyên suốt từ nghệ thuật quân sự trong các cuộc chiến tranh bảo vệ Tổ quốc của dân tộc Việt Nam là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nghệ thuật quân sự Việt Nam lấy ít địch nhiều, lấy nhỏ thắng lớn, kết hợp sức mạnh toàn dân tộc và biết kết thúc chiến tranh bằng giải pháp ngoại giao mềm dẻo khi thắng thế.",
+      "displayOrder": 28,
+      "answers": [
+        { "content": "Phát huy sức mạnh đại đoàn kết toàn dân tộc, lấy nhỏ thắng lớn, lấy ít địch nhiều", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chỉ dựa vào quân đội thường trực, không huy động nhân dân", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Luôn dùng chiến thuật tấn công ồ ạt bất chấp tương quan lực lượng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Phụ thuộc hoàn toàn vào vũ khí nhập khẩu từ nước ngoài", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cuối thế kỷ XIV – đầu thế kỷ XV, Hồ Quý Ly đã tiến hành cuộc cải cách toàn diện nhằm mục đích chủ yếu gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cuộc cải cách của Hồ Quý Ly nhằm khắc phục tình trạng khủng hoảng suy yếu của nhà Trần cuối thế kỷ XIV, củng cố quyền lực trung ương và chuẩn bị chống ngoại xâm.",
+      "displayOrder": 29,
+      "answers": [
+        { "content": "Mở rộng lãnh thổ sang châu Âu", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Giải quyết khủng hoảng kinh tế – xã hội cuối thời Trần, củng cố chính quyền trung ương", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Xóa bỏ hoàn toàn chữ viết dân tộc", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Thực hiện chế độ phân phong quyền lực cho quý tộc Trần", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chính sách tiền tệ đột phá nào đã được Hồ Quý Ly ban hành trong cuộc cải cách cuối thế kỷ XIV?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1396, Hồ Quý Ly cho phát hành tiền giấy \"Thông bảo hội sao\" thay thế tiền đồng, là tiền giấy đầu tiên trong lịch sử Việt Nam.",
+      "displayOrder": 30,
+      "answers": [
+        { "content": "Phát hành tiền giấy \"Thông bảo hội sao\"", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Đúc tiền vàng theo mẫu phương Tây", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Bãi bỏ hoàn toàn tiền tệ, chỉ trao đổi hiện vật", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Sử dụng tiền bạc của nhà Minh làm đồng tiền chính thức", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong cuộc cải cách hành chính của vua Lê Thánh Tông (thế kỷ XV), cả nước Đại Việt được chia thành bao nhiêu đạo thừa tuyên?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Vua Lê Thánh Tông chia cả nước thành 12 đạo thừa tuyên (năm 1466), đến năm 1471 lập thêm đạo Quảng Nam thành 13 đạo thừa tuyên.",
+      "displayOrder": 31,
+      "answers": [
+        { "content": "5 đạo thừa tuyên", "isCorrect": false, "displayOrder": 1 },
+        { "content": "13 đạo thừa tuyên (sau năm 1471)", "isCorrect": true, "displayOrder": 2 },
+        { "content": "24 lộ", "isCorrect": false, "displayOrder": 3 },
+        { "content": "30 tỉnh", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chính sách ruộng đất tiêu biểu được ban hành dưới thời vua Lê Thánh Tông để điều tiết ruộng công làng xã là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chính sách quân điền (chia ruộng đất công ở làng xã định kỳ cho các tầng lớp nhân dân) giúp ổn định nông nghiệp và đời sống nông dân.",
+      "displayOrder": 32,
+      "answers": [
+        { "content": "Chính sách hạn điền", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Chính sách hạn nô", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chính sách quân điền", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Chính sách thái ấp", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong cuộc cải cách hành chính nửa đầu thế kỷ XIX, vua Minh Mạng đã chia cả nước thành bao nhiêu tỉnh và một phủ Thừa Thiên?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1831–1832, vua Minh Mạng xóa bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên trực thuộc triều đình.",
+      "displayOrder": 33,
+      "answers": [
+        { "content": "13 tỉnh", "isCorrect": false, "displayOrder": 1 },
+        { "content": "20 tỉnh", "isCorrect": false, "displayOrder": 2 },
+        { "content": "30 tỉnh và 1 phủ Thừa Thiên", "isCorrect": true, "displayOrder": 3 },
+        { "content": "63 tỉnh thành", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cơ quan nào được vua Minh Mạng thành lập năm 1829 để làm cơ quan tham mưu tối cao bên cạnh nhà vua về quân sự, chính trị?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Viện Cơ mật (thành lập năm 1834) cùng với Nội các (thành lập năm 1829) là hai cơ quan trọng yếu giúp vua Minh Mạng điều hành triều chính tập trung.",
+      "displayOrder": 34,
+      "answers": [
+        { "content": "Nội các", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Hàn lâm viện", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Quốc tử giám", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Đô sát viện", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Bài học kinh nghiệm quan trọng nhất rút ra từ các cuộc cải cách của Hồ Quý Ly, Lê Thánh Tông và Minh Mạng đối với sự nghiệp xây dựng đất nước hiện nay là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cải cách muốn thành công phải xuất phát từ thực tiễn đất nước, hợp lòng dân, đồng bộ giữa kinh tế – hành chính – văn hóa và giữ vững ổn định chính trị.",
+      "displayOrder": 35,
+      "answers": [
+        { "content": "Cải cách phải xuất phát từ thực tiễn, hợp lòng dân và tiến hành đồng bộ", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sao chép máy móc mô hình nước ngoài bất chấp điều kiện trong nước", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chỉ tập trung cải cách hành chính, bỏ qua đời sống nhân dân", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Thực hiện cải cách bí mật không cần sự ủng hộ của xã hội", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Biển Đông có vị trí địa chiến lược quan trọng như thế nào đối với khu vực châu Á – Thái Bình Dương?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Biển Đông nằm trên tuyến đường hàng hải quốc tế huyết mạch nối liền Thái Bình Dương và Ấn Độ Dương, kết nối Đông Á, Đông Nam Á với châu Âu, Trung Đông.",
+      "displayOrder": 36,
+      "answers": [
+        { "content": "Là vùng biển khép kín không có tàu thuyền quốc tế qua lại", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Nằm trên tuyến giao thông hàng hải huyết mạch nối Thái Bình Dương với Ấn Độ Dương", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Chỉ có giá trị về khai thác muối, không có tài nguyên khoáng sản", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Nằm hoàn toàn ở bán cầu Tây", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hai quần đảo xa bờ thuộc chủ quyền thiêng liêng của Việt Nam trên Biển Đông là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Quần đảo Hoàng Sa (Đà Nẵng) và quần đảo Trường Sa (Khánh Hòa) là hai quần đảo xa bờ thuộc chủ quyền không thể tách rời của Việt Nam.",
+      "displayOrder": 37,
+      "answers": [
+        { "content": "Hoàng Sa và Trường Sa", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Phú Quốc và Côn Đảo", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Cát Bà và Bạch Long Vĩ", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Lý Sơn và Thổ Chu", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Từ thế kỷ XVII, chúa Nguyễn ở Đàng Trong đã thành lập đội quân nào để thực thi chủ quyền, khai thác sản vật tại quần đảo Hoàng Sa?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chúa Nguyễn lập ra Đội Hoàng Sa (và sau đó là Đội Bắc Hải) thực hiện nhiệm vụ hàng năm ra Hoàng Sa, Trường Sa thu lượm hải vật, đo đạc thủy trình và bảo vệ chủ quyền.",
+      "displayOrder": 38,
+      "answers": [
+        { "content": "Đội Hoàng Sa", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Đội Thanh Long", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Thủy quân Bạch Đằng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Đoàn thuyền Vân Đồn", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Tài liệu cổ nào của nhà nước phong kiến Việt Nam (thế kỷ XVII) đã vẽ và chú thích rõ \"Bãi Cát Vàng\" (Hoàng Sa, Trường Sa) thuộc phủ Quảng Ngãi?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tập bản đồ \"Toản tập Thiên Nam tứ chí lộ đồ thư\" của Đỗ Bá (thế kỷ XVII) ghi chép rõ về Bãi Cát Vàng thuộc chủ quyền Đại Việt.",
+      "displayOrder": 39,
+      "answers": [
+        { "content": "Toản tập Thiên Nam tứ chí lộ đồ thư", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Bình Ngô đại cáo", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Hịch tướng sĩ", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Nam quốc sơn hà", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Dưới triều Nguyễn (đầu thế kỷ XIX), vị vua nào đã cho dựng miếu, trồng cây, dựng bia chủ quyền và vẽ bản đồ \"Đại Nam nhất thống toàn đồ\" thể hiện rõ Hoàng Sa, Vạn Lý Trường Sa?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Vua Gia Long (1816) cho cắm cờ xác lập chủ quyền và vua Minh Mạng tiếp tục đẩy mạnh đo đạc, dựng miếu, lập bia chủ quyền tại Hoàng Sa và thể hiện trên \"Đại Nam nhất thống toàn đồ\".",
+      "displayOrder": 40,
+      "answers": [
+        { "content": "Vua Gia Long và vua Minh Mạng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Vua Khải Định và vua Bảo Đại", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Vua Quang Trung", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Vua Lê Chiêu Thống", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Văn kiện pháp lý quốc tế quan trọng nào năm 1982 làm cơ sở để Việt Nam xác định các vùng biển và giải quyết tranh chấp trên Biển Đông?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Công ước của Liên hợp quốc về Luật Biển năm 1982 (UNCLOS 1982) là cơ sở pháp lý quốc tế quan trọng nhất để xác lập vùng biển và giải quyết tranh chấp biển đảo.",
+      "displayOrder": 41,
+      "answers": [
+        { "content": "Hiệp ước Véc-xai năm 1919", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Công ước của Liên hợp quốc về Luật Biển năm 1982 (UNCLOS 1982)", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Hiệp định Giơ-ne-vơ năm 1954", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Hiệp ước Pa-tơ-nốt năm 1884", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chủ trương nhất quán của Nhà nước Việt Nam trong việc giải quyết các tranh chấp trên Biển Đông hiện nay là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Việt Nam kiên trì giải quyết mọi tranh chấp bằng biện pháp hòa bình, trên cơ sở luật pháp quốc tế (đặc biệt là UNCLOS 1982), đồng thời kiên quyết bảo vệ chủ quyền hợp pháp.",
+      "displayOrder": 42,
+      "answers": [
+        { "content": "Sử dụng vũ lực để áp đặt chủ quyền", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Giải quyết bằng biện pháp hòa bình trên cơ sở luật pháp quốc tế", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Từ bỏ các vùng biển xa bờ để tránh xung đột", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Không tham gia các diễn đàn đa phương khu vực", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Loại hình nghệ thuật sân khấu truyền thống nào của Việt Nam có nguồn gốc dân gian lâu đời ở vùng đồng bằng Bắc Bộ, thường diễn trên sân đình?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chèo là loại hình nghệ thuật sân khấu dân gian truyền thống phát triển mạnh ở đồng bằng Bắc Bộ, gắn liền với sinh hoạt văn hóa làng xã.",
+      "displayOrder": 43,
+      "answers": [
+        { "content": "Nghệ thuật Chèo", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Nhạc giao hưởng", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Kịch nói phương Tây", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Múa Ba-lê", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Danh nhân lịch sử Việt Nam nào được UNESCO vinh danh là \"Anh hùng giải phóng dân tộc, Nhà văn hóa kiệt xuất của Việt Nam\" vào năm 1987?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1987, Đại hội đồng UNESCO lần thứ 24 đã thông qua nghị quyết kỷ niệm 100 năm ngày sinh Chủ tịch Hồ Chí Minh, tôn vinh Người là Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất.",
+      "displayOrder": 44,
+      "answers": [
+        { "content": "Nguyễn Trãi", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Hồ Chí Minh", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Lê Quý Đôn", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chu Văn An", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cuộc Cách mạng tư sản Pháp cuối thế kỷ XVIII được đánh giá là cuộc cách mạng tư sản triệt để nhất thời cận đại.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Cách mạng Pháp đã lật đổ chế độ phong kiến chuyên chế, giải quyết vấn đề ruộng đất cho nông dân, xóa bỏ tàn tích phong kiến và mở đường cho chủ nghĩa tư bản phát triển.",
+      "displayOrder": 45,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Trong công cuộc cải cách, vua Minh Mạng đã chia tách quyền lực cho các tổng trấn ở Bắc Thành và Gia Định Thành để giảm quyền lực của triều đình trung ương.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Vua Minh Mạng đã bãi bỏ Bắc Thành và Gia Định Thành nhằm tăng cường tính thống nhất và tập trung quyền lực vào triều đình trung ương.",
+      "displayOrder": 46,
+      "answers": [
+        { "content": "Đúng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": true, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Việt Nam là quốc gia đầu tiên ở châu Á xác lập và thực thi chủ quyền liên tục, hòa bình đối với hai quần đảo Hoàng Sa và Trường Sa từ thời phong kiến.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Nhiều tư liệu lịch sử, bản đồ cổ và châu bản triều Nguyễn chứng minh Nhà nước Việt Nam đã xác lập và thực thi chủ quyền liên tục đối với Hoàng Sa và Trường Sa ít nhất từ thế kỷ XVII.",
+      "displayOrder": 47,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Những yếu tố nào sau đây là nguyên nhân thắng lợi chung của các cuộc chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam thời phong kiến?",
+      "type": "MULTIPLE_CHOICE",
+      "points": 1,
+      "explanation": "Sức mạnh lòng yêu nước, khối đại đoàn kết toàn dân tộc, sự lãnh đạo tài tình của các danh tướng và đường lối chiến tranh nhân dân sáng tạo là những nhân tố quyết định.",
+      "displayOrder": 48,
+      "answers": [
+        { "content": "Tinh thần yêu nước, ý chí bất khuất và khối đại đoàn kết toàn dân", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Đường lối kháng chiến đúng đắn, nghệ thuật quân sự sáng tạo của bộ chỉ huy", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Sự gắn bó giữa triều đình và nhân dân trong công cuộc giữ nước", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Quy mô dân số và quân đội luôn đông gấp nhiều lần đối phương", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Những nội dung cải cách nào dưới đây thuộc cuộc cải cách của vua Lê Thánh Tông ở thế kỷ XV?",
+      "type": "MULTIPLE_CHOICE",
+      "points": 1,
+      "explanation": "Lê Thánh Tông cải tổ bộ máy hành chính (6 Bộ, 13 đạo thừa tuyên), ban hành Luật Hồng Đức, thực hiện chính sách quân điền và phát triển khoa cử.",
+      "displayOrder": 49,
+      "answers": [
+        { "content": "Hoàn thiện bộ máy trung ương với 6 Bộ và chia cả nước thành 13 đạo thừa tuyên", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Ban hành bộ Quốc triều hình luật (Luật Hồng Đức)", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Thực hiện phép quân điền chia ruộng đất công cho nhân dân", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Phát hành tiền giấy Thông bảo hội sao", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Công dân và học sinh Việt Nam cần làm gì để góp phần bảo vệ chủ quyền, các quyền và lợi ích hợp pháp trên Biển Đông?",
+      "type": "MULTIPLE_CHOICE",
+      "points": 1,
+      "explanation": "Học tập nâng cao nhận thức về lịch sử – pháp lý chủ quyền biển đảo, tuyên truyền thông tin chính xác và ủng hộ lập trường giải quyết hòa bình theo luật pháp quốc tế.",
+      "displayOrder": 50,
+      "answers": [
+        { "content": "Tìm hiểu chứng cứ lịch sử và cơ sở pháp lý về chủ quyền Hoàng Sa, Trường Sa", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Tuyên truyền, lan tỏa thông tin chính xác về chủ quyền biển đảo của Tổ quốc", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Ủng hộ chủ trương giải quyết tranh chấp bằng biện pháp hòa bình dựa trên UNCLOS 1982", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Chia sẻ các tin giả, thông tin chưa kiểm chứng gây kích động trên mạng xã hội", "isCorrect": false, "displayOrder": 4 }
+      ]
+    }
+  ]
+}

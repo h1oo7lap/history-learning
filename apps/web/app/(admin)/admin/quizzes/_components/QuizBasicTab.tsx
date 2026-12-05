@@ -59,6 +59,7 @@ export function QuizBasicTab({
       setLessonIds(lessonIds.filter((lid) => lid !== id));
     } else {
       setLessonIds([...lessonIds, id]);
+      clearError('lessonIds');
     }
   };
 
@@ -66,6 +67,7 @@ export function QuizBasicTab({
     const allIds = lessons.map((l) => l.id);
     const combined = Array.from(new Set([...lessonIds, ...allIds]));
     setLessonIds(combined);
+    if (combined.length > 0) clearError('lessonIds');
   };
 
   const handleDeselectAllLessons = () => {
@@ -131,9 +133,9 @@ export function QuizBasicTab({
       <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
           <label className="label" style={{ fontWeight: 600, fontSize: '0.88rem', margin: 0 }}>
-            Bài học liên kết của lớp{' '}
+            Bài học liên kết của lớp <span style={{ color: '#dc2626' }}>*</span>{' '}
             <span style={{ fontSize: '0.78rem', fontWeight: 400, color: 'var(--muted)' }}>
-              ({lessonIds.length} bài đã chọn — có thể chọn nhiều hoặc để trống)
+              ({lessonIds.length} bài đã chọn — bắt buộc ít nhất 1 bài)
             </span>
           </label>
           {gradeId && lessons.length > 0 && (
@@ -254,8 +256,9 @@ export function QuizBasicTab({
                 })
               )}
             </div>
+            {errors.lessonIds && <p className="field-error" style={{ marginTop: '0.35rem' }}>{errors.lessonIds}</p>}
             <p style={{ fontSize: '0.72rem', color: 'var(--muted)', marginTop: '0.35rem' }}>
-              💡 Để trống nếu quiz dành cho toàn bộ khối lớp (học sinh chỉ cần đạt quyền xem lớp để làm). Nếu chọn bài học, học sinh cần hoàn thành các bài học này để mở khóa quiz.
+              💡 Mỗi bài quiz cần liên kết với ít nhất 1 bài học. Học sinh cần hoàn thành các bài học này để mở khóa quiz.
             </p>
           </div>
         )}

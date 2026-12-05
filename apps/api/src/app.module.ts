@@ -14,6 +14,7 @@ import { EventsModule } from './events/events.module';
 import { LessonsModule } from './lessons/lessons.module';
 import { ProgressModule } from './progress/progress.module';
 import { QuizzesModule } from './quizzes/quizzes.module';
+import { ExamsModule } from './exams/exams.module';
 import { GamificationModule } from './gamification/gamification.module';
 import { SearchModule } from './search/search.module';
 import { DashboardModule } from './dashboard/dashboard.module';
@@ -59,6 +60,7 @@ import { RolesGuard } from './common/guards/roles.guard';
     LessonsModule,
     ProgressModule,
     QuizzesModule,
+    ExamsModule,
     GamificationModule,
     SearchModule,
     DashboardModule,

@@ -81,7 +81,9 @@ export function validateQuizQuestions(questions: unknown):
 
 export const CreateQuizSchema = z.object({
   gradeId: z.string().min(1, 'Khối lớp là bắt buộc'),
-  lessonIds: z.array(z.string().min(1)).optional().default([]),
+  lessonIds: z
+    .array(z.string().min(1))
+    .min(1, 'Mỗi quiz phải liên kết với ít nhất 1 bài học'),
   title: z.string().min(1).max(200),
   description: z.string().max(1000).optional().nullable(),
   timeLimit: z.number().int().positive().optional().nullable(),
