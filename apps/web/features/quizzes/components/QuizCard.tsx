@@ -185,13 +185,20 @@ export function QuizCard({ quiz }: QuizCardProps) {
           </Button>
         )}
 
-        {status === 'DONE' && (
-          <Button asChild variant="secondary" size="sm" className="w-full gap-1.5">
-            <Link href={`/quiz/${quiz.id}`}>
-              <RotateCcw size={14} aria-hidden="true" />
-              <span>Làm lại bài</span>
-            </Link>
-          </Button>
+        {status === 'DONE' && lastAttempt && (
+          <div className="w-full flex items-center gap-2">
+            <Button asChild variant="secondary" size="sm" className="flex-1">
+              <Link href={`/quiz/attempts/${lastAttempt.id}`}>
+                <span>Xem lại</span>
+              </Link>
+            </Button>
+            <Button asChild variant="primary" size="sm" className="flex-1 gap-1.5">
+              <Link href={`/quiz/${quiz.id}`}>
+                <RotateCcw size={14} aria-hidden="true" />
+                <span>Làm lại</span>
+              </Link>
+            </Button>
+          </div>
         )}
       </CardFooter>
     </Card>

@@ -375,7 +375,7 @@ export class ExamsService {
     const attempts = await this.prisma.examAttempt.findMany({
       where: { userId, examId: { in: examIds }, submittedAt: { not: null } },
       orderBy: { submittedAt: 'desc' },
-      select: { examId: true, score: true, totalScore: true, passed: true, submittedAt: true },
+      select: { id: true, examId: true, score: true, totalScore: true, passed: true, submittedAt: true },
     });
     const latestAttemptMap = new Map<string, (typeof attempts)[0]>();
     for (const att of attempts) {
@@ -386,6 +386,8 @@ export class ExamsService {
 
     return exams.map((e) => {
       const latest = latestAttemptMap.get(e.id);
+      const score = latest?.score ?? 0;
+      const totalScore = latest?.totalScore ?? 0;
       return {
         id: e.id,
         title: e.title,
@@ -398,9 +400,12 @@ export class ExamsService {
         status: latest ? ('DONE' as const) : ('AVAILABLE' as const),
         lastAttempt: latest
           ? {
-              score: latest.score ?? 0,
-              totalScore: latest.totalScore ?? 0,
+              id: latest.id,
+              score,
+              totalScore,
+              percentage: totalScore > 0 ? Math.round((score / totalScore) * 100) : 0,
               passed: latest.passed ?? false,
+              submittedAt: latest.submittedAt?.toISOString() ?? '',
             }
           : null,
       };
@@ -434,8 +439,11 @@ export class ExamsService {
     const latest = await this.prisma.examAttempt.findFirst({
       where: { userId, examId, submittedAt: { not: null } },
       orderBy: { submittedAt: 'desc' },
-      select: { score: true, totalScore: true, passed: true },
+      select: { id: true, score: true, totalScore: true, passed: true, submittedAt: true },
     });
+
+    const score = latest?.score ?? 0;
+    const totalScore = latest?.totalScore ?? 0;
 
     return {
       id: exam.id,
@@ -449,9 +457,12 @@ export class ExamsService {
       status: latest ? ('DONE' as const) : ('AVAILABLE' as const),
       lastAttempt: latest
         ? {
-            score: latest.score ?? 0,
-            totalScore: latest.totalScore ?? 0,
+            id: latest.id,
+            score,
+            totalScore,
+            percentage: totalScore > 0 ? Math.round((score / totalScore) * 100) : 0,
             passed: latest.passed ?? false,
+            submittedAt: latest.submittedAt?.toISOString() ?? '',
           }
         : null,
     };

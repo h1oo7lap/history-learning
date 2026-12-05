@@ -169,9 +169,12 @@ export const StudentQuizItemSchema = z.object({
   status: z.enum(['LOCKED', 'AVAILABLE', 'DONE']),
   lastAttempt: z
     .object({
+      id: z.string(),
       score: z.number(),
       totalScore: z.number(),
+      percentage: z.number(),
       passed: z.boolean(),
+      submittedAt: z.string(),
     })
     .nullable(),
 });

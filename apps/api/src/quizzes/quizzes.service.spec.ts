@@ -1075,14 +1075,16 @@ describe('QuizzesService', () => {
       prisma.lessonProgress.findMany.mockResolvedValue([
         { lessonId: 'lesson-2', status: ProgressStatus.COMPLETED },
       ]);
+      const submittedAt = new Date('2026-12-05T05:59:47.448Z');
       // user has submitted attempt for quiz-2
       prisma.quizAttempt.findMany.mockResolvedValue([
         {
+          id: 'att-2',
           quizId: 'quiz-2',
           score: 8,
           totalScore: 10,
           passed: true,
-          submittedAt: new Date(),
+          submittedAt,
         },
       ]);
 
@@ -1113,7 +1115,14 @@ describe('QuizzesService', () => {
         grade: { id: 'grade-1', name: 'Lớp 1', code: 'GRADE_1' },
         lessons: [{ id: 'lesson-2', title: 'Lesson 2', slug: 'lesson-2', displayOrder: 2 }],
         status: 'DONE',
-        lastAttempt: { score: 8, totalScore: 10, passed: true },
+        lastAttempt: {
+          id: 'att-2',
+          score: 8,
+          totalScore: 10,
+          percentage: 80,
+          passed: true,
+          submittedAt: submittedAt.toISOString(),
+        },
       });
     });
 
@@ -1194,13 +1203,20 @@ describe('QuizzesService', () => {
       const newerDate = new Date('2026-01-02');
       // Ordered by submittedAt desc
       prisma.quizAttempt.findMany.mockResolvedValue([
-        { quizId: 'quiz-1', score: 10, totalScore: 10, passed: true, submittedAt: newerDate },
-        { quizId: 'quiz-1', score: 4, totalScore: 10, passed: false, submittedAt: olderDate },
+        { id: 'att-new', quizId: 'quiz-1', score: 10, totalScore: 10, passed: true, submittedAt: newerDate },
+        { id: 'att-old', quizId: 'quiz-1', score: 4, totalScore: 10, passed: false, submittedAt: olderDate },
       ]);
 
       const result = await service.findStudentQuizzes('user-1', 'USER');
       expect(result[0]?.status).toBe('DONE');
-      expect(result[0]?.lastAttempt).toEqual({ score: 10, totalScore: 10, passed: true });
+      expect(result[0]?.lastAttempt).toEqual({
+        id: 'att-new',
+        score: 10,
+        totalScore: 10,
+        percentage: 100,
+        passed: true,
+        submittedAt: newerDate.toISOString(),
+      });
     });
   });
 

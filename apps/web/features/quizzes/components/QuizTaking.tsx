@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useRef, useEffect, useCallback } from 'react';
+import { useQueryClient } from '@tanstack/react-query';
 import { toast } from 'sonner';
 import type {
   StartQuizResponseDto,
@@ -11,6 +12,7 @@ import type {
 } from '../api';
 import { quizzesApi } from '../api';
 import { saveQuizReward } from '../hooks';
+import { authKeys } from '@/features/auth/hooks';
 import { ApiClientError } from '@/lib/api-client';
 import { QuestionCard } from './QuestionCard';
 import { QuestionPalette } from './QuestionPalette';
@@ -42,6 +44,7 @@ export function QuizTaking({
   submitFn = quizzesApi.submitQuiz,
   onSaveReward = saveQuizReward,
 }: QuizTakingProps) {
+  const queryClient = useQueryClient();
   const { questions, attemptId, serverTime, expiresAt } = attemptData;
   const total = questions.length;
 
@@ -114,6 +117,11 @@ export function QuizTaking({
         if (res.reward) {
           onSaveReward(res.attemptId, res.reward);
         }
+        await Promise.all([
+          queryClient.invalidateQueries({ queryKey: ['quizzes'] }),
+          queryClient.invalidateQueries({ queryKey: ['exams'] }),
+          queryClient.invalidateQueries({ queryKey: authKeys.me }),
+        ]);
         if (!isAuto) toast.success('Nộp bài thành công!');
         onSubmitted(res.attemptId);
         return true;
@@ -130,7 +138,7 @@ export function QuizTaking({
         throw err;
       }
     },
-    [buildSubmitPayload, quizId, attemptId, onSubmitted, onExpired, submitFn, onSaveReward]
+    [buildSubmitPayload, quizId, attemptId, onSubmitted, onExpired, submitFn, onSaveReward, queryClient]
   );
 
   // Nộp tự động khi hết giờ (Adjustment 3 & 7)

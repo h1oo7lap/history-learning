@@ -529,7 +529,7 @@ export class QuizzesService {
     const attempts = await this.prisma.quizAttempt.findMany({
       where: { userId, quizId: { in: quizIds }, submittedAt: { not: null } },
       orderBy: { submittedAt: 'desc' },
-      select: { quizId: true, score: true, totalScore: true, passed: true, submittedAt: true },
+      select: { id: true, quizId: true, score: true, totalScore: true, passed: true, submittedAt: true },
     });
     const latestAttemptMap = new Map<string, (typeof attempts)[0]>();
     for (const att of attempts) {
@@ -541,7 +541,14 @@ export class QuizzesService {
     return sortedQuizzes.map((q) => {
       const latest = latestAttemptMap.get(q.id);
       let status: 'LOCKED' | 'AVAILABLE' | 'DONE';
-      let lastAttempt: { score: number; totalScore: number; passed: boolean } | null = null;
+      let lastAttempt: {
+        id: string;
+        score: number;
+        totalScore: number;
+        percentage: number;
+        passed: boolean;
+        submittedAt: string;
+      } | null = null;
 
       const sortedLessons = [...q.lessons].sort(
         (a, b) => (a.lesson.displayOrder ?? 0) - (b.lesson.displayOrder ?? 0),
@@ -553,10 +560,15 @@ export class QuizzesService {
 
       if (latest) {
         status = 'DONE';
+        const score = latest.score ?? 0;
+        const totalScore = latest.totalScore ?? 0;
         lastAttempt = {
-          score: latest.score ?? 0,
-          totalScore: latest.totalScore ?? 0,
+          id: latest.id,
+          score,
+          totalScore,
+          percentage: totalScore > 0 ? Math.round((score / totalScore) * 100) : 0,
           passed: latest.passed ?? false,
+          submittedAt: latest.submittedAt?.toISOString() ?? '',
         };
       } else if (userRole === 'ADMIN' || allLessonsCompleted) {
         status = 'AVAILABLE';
