@@ -15,7 +15,7 @@ export function ReviewQuestionItem({ question, index }: ReviewQuestionItemProps)
   const isSkipped = selectedAnswerIds.length === 0;
 
   return (
-    <Card className="border-line shadow-card overflow-hidden">
+    <Card className="border-line shadow-card rounded-2xl overflow-hidden">
       <CardHeader className="pb-3 space-y-2">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2">

@@ -1,0 +1,852 @@
+{
+  "campaigns": [
+    {
+      "_id": "CAMP_TH_01",
+      "grade": 4,
+      "title": "Chặng 1: Bình minh Đất Việt",
+      "description": "Cùng cỗ máy thời gian quay ngược về quá khứ cách đây hàng ngàn năm. Khám phá cội nguồn dân tộc từ những phép thuật và truyền thuyết kì diệu[cite: 9].",
+      "map_background": "/assets/maps/map_th_chang1.jpg",
+      "education_level": "primary"
+    },
+    {
+      "_id": "CAMP_TH_02",
+      "grade": 4,
+      "title": "Chặng 2: Ngàn năm Ánh sáng",
+      "description": "Thời kỳ 'Nghìn năm Bắc thuộc'. Dù bị đô hộ, tinh thần yêu nước của dân tộc ta vẫn luôn tỏa sáng. Gặp gỡ những vị anh hùng kiên cường, đặc biệt là các nữ chiến binh vĩ đại[cite: 9].",
+      "map_background": "/assets/maps/map_th_chang2.jpg",
+      "education_level": "primary"
+    },
+    {
+      "_id": "CAMP_TH_03",
+      "grade": 4,
+      "title": "Chặng 3: Hào khí Đại Việt",
+      "description": "Bước vào kỷ nguyên Độc Lập rực rỡ từ thế kỷ 10. Gặp gỡ những vị vua anh minh, danh tướng tài ba và cả những anh hùng nhỏ tuổi dũng cảm[cite: 9].",
+      "map_background": "/assets/maps/map_th_chang3.jpg",
+      "education_level": "primary"
+    },
+    {
+      "_id": "CAMP_TH_04",
+      "grade": 5,
+      "title": "Chặng 4: Gươm Thần và Áo Vải",
+      "description": "Kỷ nguyên của những thanh gươm mang phép thuật bảo vệ non sông và những chiến thuật hành quân nhanh như chớp từ thế kỷ 15 đến cuối thế kỷ 18[cite: 9].",
+      "map_background": "/assets/maps/map_th_chang4.jpg",
+      "education_level": "primary"
+    },
+    {
+      "_id": "CAMP_TH_05",
+      "grade": 5,
+      "title": "Chặng 5: Những Ngọn Đuốc Nhỏ",
+      "description": "Làm quen với những người bạn trạc tuổi các em trong thế kỷ 20. Dù còn nhỏ, các bạn ấy đã mang trong tim tình yêu nước khổng lồ[cite: 9].",
+      "map_background": "/assets/maps/map_th_chang5.jpg",
+      "education_level": "primary"
+    }
+  ],
+  "nodes": [
+    {
+      "_id": "NODE_TH_01_01",
+      "campaign_id": "CAMP_TH_01",
+      "title": "Sự tích Con Rồng Cháu Tiên",
+      "map_coordinates": { "x": 100, "y": 200 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Lạc Long Quân mang sức mạnh loài rồng, kết duyên cùng tiên nữ Âu Cơ. Nàng sinh ra một bọc trăm trứng, nở thành trăm người con[cite: 9].",
+          "illustration": "Lạc Long Quân và Âu Cơ đứng trước bọc trăm trứng rực sáng[cite: 9]."
+        },
+        {
+          "type": "minigame_drag_drop",
+          "data": {
+            "task": "Chia con đi khai phá đất đai[cite: 9].",
+            "instruction": "Kéo 50 người con lên núi theo mẹ Âu Cơ, và 50 người con xuống biển cùng cha Lạc Long Quân[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 100,
+        "card_id": "CARD_RONG_TIEN"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_01_02",
+      "campaign_id": "CAMP_TH_01",
+      "title": "Đời sống người Lạc Việt",
+      "map_coordinates": { "x": 200, "y": 250 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Các vua Hùng lấy tên nước là Văn Lang, đóng đô ở vùng Phong Châu. Người Lạc dân cấy cày trồng lúa tẻ, làm bánh chưng, bánh dày và đúc những chiếc trống đồng tuyệt đẹp[cite: 9].",
+          "illustration": "Người Lạc Việt làm nông nghiệp và đúc trống đồng[cite: 9]."
+        }
+      ],
+      "rewards": {
+        "exp": 100,
+        "card_id": "CARD_VUA_HUNG"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_01_03",
+      "campaign_id": "CAMP_TH_01",
+      "title": "Sơn Tinh - Thủy Tinh",
+      "map_coordinates": { "x": 300, "y": 200 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Thủy Tinh không lấy được Mị Nương, tức giận dâng nước lụt lội để đánh. Nhưng nước dâng cao bao nhiêu, Sơn Tinh lại hóa phép làm núi mọc cao lên bấy nhiêu[cite: 9].",
+          "illustration": "Sơn Tinh đắp núi chặn dòng lũ của Thủy Tinh[cite: 9]."
+        },
+        {
+          "type": "fact_check_magnifier",
+          "data": "Góc Sự Thật: Thần thoại này thực chất là bức tranh kể lại cuộc chiến đấu dũng cảm chống lại thiên tai, bão lụt và công cuộc đắp đê giữ làng của ông cha ta[cite: 9]!"
+        },
+        {
+          "type": "minigame_build",
+          "data": {
+            "task": "Đắp đê chắn lũ",
+            "instruction": "Giúp Sơn Tinh kéo thả các tảng đá đắp núi cao chắn dòng nước lũ trước khi nước ngập bản làng[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 150,
+        "card_id": "CARD_SON_TINH"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_01_04",
+      "campaign_id": "CAMP_TH_01",
+      "title": "Thánh Gióng",
+      "map_coordinates": { "x": 400, "y": 300 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Dân làng náo nức góp gạo thổi cơm nuôi Gióng. Ăn xong, Gióng vươn vai biến thành một tráng sĩ khổng lồ, mặc giáp sắt, cưỡi ngựa sắt phun lửa đỏ rực đánh tan giặc Ân[cite: 9].",
+          "illustration": "Thánh Gióng nhổ tre đằng ngà đánh giặc[cite: 9]."
+        },
+        {
+          "type": "fact_check_magnifier",
+          "data": "Góc Sự Thật: Những vũ khí như ngựa sắt, roi sắt là minh chứng cho việc người Việt xưa đã tiến bộ, biết dùng kim loại sắt để chế tạo vũ khí sắc bén[cite: 9]!"
+        },
+        {
+          "type": "minigame_action",
+          "data": {
+            "task": "Nuôi Gióng mau lớn",
+            "instruction": "Cho Gióng ăn cơm thật nhanh để vươn vai thành người khổng lồ đánh giặc Ân[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 150,
+        "card_id": "CARD_THANH_GIONG"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_01_05",
+      "campaign_id": "CAMP_TH_01",
+      "title": "Bí mật Nỏ thần An Dương Vương",
+      "map_coordinates": { "x": 500, "y": 350 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Năm 208 TCN, Thục Phán lập ra nước Âu Lạc, xây thành Cổ Loa. Vua có chiếc nỏ thần Liên Châu, bắn một phát bay ra hàng trăm mũi tên khiến quân giặc khiếp vía[cite: 9].",
+          "illustration": "Thành Cổ Loa hình xoáy trôn ốc và nỏ thần[cite: 9]."
+        },
+        {
+          "type": "minigame_puzzle",
+          "data": {
+            "task": "Lắp ráp Nỏ thần",
+            "instruction": "Lắp ráp các lẫy nỏ để tạo thành chiếc nỏ thần Liên Châu bắn được nhiều mũi tên cùng lúc[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 200,
+        "card_id": "CARD_AN_DUONG_VUONG"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_02_01",
+      "campaign_id": "CAMP_TH_02",
+      "title": "Hai Bà Trưng cưỡi voi phất cờ",
+      "map_coordinates": { "x": 150, "y": 250 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Vào năm 40, cuộc khởi nghĩa thắng lợi đầu tiên đã nổ ra tại vùng Mê Linh do Trưng Trắc và Trưng Nhị lãnh đạo, giúp dân ta giành quyền tự chủ trong 3 năm[cite: 9].",
+          "illustration": "Hai Bà Trưng mặc áo choàng lộng lẫy, dũng mãnh cưỡi trên lưng voi chiến khổng lồ giương cao lá cờ[cite: 9]."
+        },
+        {
+          "type": "fact_check_magnifier",
+          "data": "Góc Sự Thật: Hai Bà Trưng đã dũng cảm đứng lên chứng minh rằng phụ nữ nước Nam cũng có thể làm nên những chiến công lẫy lừng[cite: 9]!"
+        },
+        {
+          "type": "minigame_action",
+          "data": {
+            "task": "Đuổi giặc ngoại xâm",
+            "instruction": "Điều khiển voi chiến của Hai Bà Trưng vượt qua rào chắn để đuổi thái thú Tô Định chạy về nước[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 150,
+        "card_id": "CARD_HAI_BA_TRUNG"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_02_02",
+      "campaign_id": "CAMP_TH_02",
+      "title": "Bà Triệu đạp luồng sóng dữ",
+      "map_coordinates": { "x": 250, "y": 350 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Bà Triệu oai phong lẫm liệt cưỡi trên lưng chú voi trắng vĩ đại với câu nói vang vọng: 'Cưỡi cơn gió mạnh, đạp luồng sóng dữ'[cite: 9].",
+          "illustration": "Bà Triệu mặc giáp vàng vượt qua các chướng ngại vật giữa cơn bão táp[cite: 9]."
+        },
+        {
+          "type": "minigame_obstacle",
+          "data": {
+            "task": "Xông pha trận mạc",
+            "instruction": "Vượt qua các chướng ngại vật trên lưng voi trắng để tiến về phía quân thù[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 150,
+        "card_id": "CARD_BA_TRIEU"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_02_03",
+      "campaign_id": "CAMP_TH_02",
+      "title": "Lý Bí và nước Vạn Xuân",
+      "map_coordinates": { "x": 350, "y": 400 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Năm 542, Lý Bí xuất sắc chấm dứt thời kì Bắc thuộc lần thứ hai, lập nên nước Vạn Xuân với khát vọng đất nước yên bình mãi mãi[cite: 9].",
+          "illustration": "Lý Bí cắm cờ Vạn Xuân trên thành trì[cite: 9]."
+        },
+        {
+          "type": "minigame_flag",
+          "data": {
+            "task": "Dựng cờ độc lập",
+            "instruction": "Nhấp để cắm cờ Vạn Xuân lên bức tường thành vững chãi[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 150,
+        "card_id": "CARD_LY_BI"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_02_04",
+      "campaign_id": "CAMP_TH_02",
+      "title": "Ngô Quyền và đại thắng Bạch Đằng",
+      "map_coordinates": { "x": 450, "y": 500 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Cuối năm 938, Ngô Quyền đã tận dụng quy luật nước thủy triều lên xuống, cho quân cắm những chiếc cọc nhọn xuống lòng sông Bạch Đằng để đâm thủng chiến thuyền quân Nam Hán[cite: 9].",
+          "illustration": "Tướng Ngô Quyền chỉ huy vót nhọn thân gỗ, cắm sâu xuống lòng sông khi nước rút cạn[cite: 9]."
+        },
+        {
+          "type": "fact_check_magnifier",
+          "data": "Góc Sự Thật: Trận thủy chiến Bạch Đằng là cột mốc sáng ngời, mở ra kỷ nguyên độc lập thực sự cho đất nước chúng ta[cite: 9]!"
+        },
+        {
+          "type": "minigame_timing",
+          "data": {
+            "task": "Trồng bãi cọc nhọn",
+            "instruction": "Trồng cọc nhọn dưới lòng sông thật nhanh trước khi thủy triều dâng lên[cite: 9]!"
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 250,
+        "card_id": "CARD_NGO_QUYEN"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_03_01",
+      "campaign_id": "CAMP_TH_03",
+      "title": "Đinh Bộ Lĩnh cờ lau tập trận",
+      "map_coordinates": { "x": 100, "y": 200 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Cậu bé chăn trâu Đinh Bộ Lĩnh thông minh, rủ trẻ con trong làng chơi trò đánh trận giả, lấy bông lau làm cờ. Năm 968, cậu dẹp yên loạn 12 sứ quân, lên ngôi vua[cite: 9].",
+          "illustration": "Đinh Bộ Lĩnh cưỡi trâu, giương cao bông cỏ lau trắng muốt[cite: 9]."
+        },
+        {
+          "type": "minigame_catch",
+          "data": {
+            "task": "Tập hợp nghĩa quân",
+            "instruction": "Hứng cờ lau để thu phục lũ trẻ trong làng cùng tham gia tập trận[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 150,
+        "card_id": "CARD_DINH_BO_LINH"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_03_02",
+      "campaign_id": "CAMP_TH_03",
+      "title": "Lý Thường Kiệt & Bài thơ Thần",
+      "map_coordinates": { "x": 200, "y": 300 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Tướng Lý Thường Kiệt lập phòng tuyến sông Như Nguyệt. Bài thơ thần 'Nam quốc sơn hà' vang lên giữa đêm khuya khiến quân thù khiếp sợ chạy toán loạn[cite: 9].",
+          "illustration": "Những câu thơ chữ Hán bằng vàng bay lơ lửng trên không trung làm giặc khiếp vía[cite: 9]."
+        },
+        {
+          "type": "minigame_puzzle",
+          "data": {
+            "task": "Đọc thơ Thần",
+            "instruction": "Ghép các câu thơ 'Nam Quốc Sơn Hà' vang vọng trong đền thờ để làm giặc khiếp sợ[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 200,
+        "card_id": "CARD_LY_THUONG_KIET"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_03_03",
+      "campaign_id": "CAMP_TH_03",
+      "title": "Trần Quốc Toản bóp nát quả cam",
+      "map_coordinates": { "x": 300, "y": 400 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Trần Quốc Toản tức giận vì còn nhỏ không được vua cho bàn việc đánh giặc, lỡ tay bóp nát quả cam lúc nào không hay. Về nhà, cậu thêu cờ sáu chữ vàng đi đánh giặc[cite: 9].",
+          "illustration": "Trần Quốc Toản đứng ngoài bến Bình Than bóp nát quả cam[cite: 9]."
+        },
+        {
+          "type": "fact_check_magnifier",
+          "data": "Góc Sự Thật: Hành động này thể hiện ý chí không bao giờ chịu khuất phục của dân tộc ta trước quân Mông Nguyên[cite: 9]!"
+        },
+        {
+          "type": "minigame_clicker",
+          "data": {
+            "task": "Thể hiện sự quyết tâm!",
+            "instruction": "Bấm chuột liên tục thật nhanh để đoạt quả cam và thêu lá cờ 6 chữ vàng[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 150,
+        "card_id": "CARD_TRAN_QUOC_TOAN"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_03_04",
+      "campaign_id": "CAMP_TH_03",
+      "title": "Yết Kiêu đục thuyền giặc",
+      "map_coordinates": { "x": 400, "y": 500 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Tướng Yết Kiêu có biệt tài bơi lặn. Ông lặn sâu xuống đáy sông, dùng dùi đục thủng chiến thuyền của quân Mông Nguyên, góp phần làm nên đại thắng Bạch Đằng năm 1288[cite: 9].",
+          "illustration": "Yết Kiêu lặn dưới đáy sông dùng dùi đục thủng chiến thuyền[cite: 9]."
+        },
+        {
+          "type": "minigame_stealth",
+          "data": {
+            "task": "Nhiệm vụ dưới nước",
+            "instruction": "Điều khiển Yết Kiêu né lính canh, lặn xuống đáy sông đục thủng chiến thuyền địch[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 150,
+        "card_id": "CARD_YET_KIEU"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_04_01",
+      "campaign_id": "CAMP_TH_04",
+      "title": "Sự tích Hồ Gươm",
+      "map_coordinates": { "x": 150, "y": 250 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Long Quân cho Lê Lợi mượn gươm thần 'Thuận Thiên' để đánh tan quân Minh tàn ác[cite: 9].",
+          "illustration": "Người dân chài vớt được lưỡi gươm và người lính nhặt được chuôi gươm[cite: 9]."
+        },
+        {
+          "type": "minigame_search",
+          "data": {
+            "task": "Tìm gươm báu",
+            "instruction": "Lặn xuống hồ tìm chuôi gươm và lưỡi gươm để ghép lại tặng Vua Lê Lợi[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 150,
+        "card_id": "CARD_LE_LOI"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_04_02",
+      "campaign_id": "CAMP_TH_04",
+      "title": "Trả gươm cho Rùa Vàng",
+      "map_coordinates": { "x": 250, "y": 350 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Khi đất nước hòa bình, Vua Lê Lợi dạo thuyền trên hồ Lục Thủy. Cụ Rùa Vàng nhô lên xin hoàn trả gươm báu cho Long Quân[cite: 9].",
+          "illustration": "Rùa Vàng khổng lồ ngậm lấy thanh gươm từ tay Vua Lê Lợi[cite: 9]."
+        },
+        {
+          "type": "fact_check_magnifier",
+          "data": "Góc Sự Thật: Việc trả lại gươm báu thể hiện mong ước yêu chuộng hòa bình, không muốn chiến tranh của dân tộc ta[cite: 9]!"
+        },
+        {
+          "type": "minigame_action",
+          "data": {
+            "task": "Trả gươm",
+            "instruction": "Giao gươm lại cho Rùa Vàng khi đất nước đã hòa bình[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 100,
+        "card_id": "ARTIFACT_GUOM_THAN"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_04_03",
+      "campaign_id": "CAMP_TH_04",
+      "title": "Hành quân thần tốc",
+      "map_coordinates": { "x": 350, "y": 450 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Năm 1789, Vua Quang Trung dẫn 50 ngàn quân thần tốc ra Bắc. Vua cho ghép 3 người một tổ, 2 người khiêng võng cho 1 người ngủ luân phiên để đánh úp quân Thanh vào dịp Tết[cite: 9].",
+          "illustration": "Lính Tây Sơn khiêng võng cho đồng đội ngủ lấy lại sức[cite: 9]."
+        },
+        {
+          "type": "minigame_puzzle",
+          "data": {
+            "task": "Chuẩn bị hành quân",
+            "instruction": "Ghép võng cho 2 người khiêng, 1 người ngủ để quân Tây Sơn hành quân ngày đêm không nghỉ[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 250,
+        "card_id": "CARD_QUANG_TRUNG"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_05_01",
+      "campaign_id": "CAMP_TH_05",
+      "title": "Kim Đồng - Liên lạc dũng cảm",
+      "map_coordinates": { "x": 200, "y": 500 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Cậu bé Kim Đồng phát hiện lính Pháp đang rình rập, nhanh trí chạy vọt lên cao đánh lạc hướng để cán bộ rút lui an toàn[cite: 9].",
+          "illustration": "Kim Đồng đứng trên tảng đá cao thu hút lính Pháp[cite: 9]."
+        },
+        {
+          "type": "fact_check_magnifier",
+          "data": "Góc Sự Thật: Anh Kim Đồng chính là người Đội trưởng đầu tiên của Đội Thiếu niên Tiền phong Hồ Chí Minh[cite: 9]!"
+        },
+        {
+          "type": "minigame_stealth",
+          "data": {
+            "task": "Nhiệm vụ liên lạc",
+            "instruction": "Ghi nhớ mật khẩu, vượt qua trạm gác của địch để đưa thư cho cán bộ[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 200,
+        "card_id": "CARD_KIM_DONG"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_05_02",
+      "campaign_id": "CAMP_TH_05",
+      "title": "Vừ A Dính kiên cường",
+      "map_coordinates": { "x": 300, "y": 600 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Bị giặc Pháp bắt, cậu bé người Mông Vừ A Dính kiên cường không khai nửa lời, còn lừa dẫn bọn giặc đi lạc vòng quanh trong rừng sâu mịt mù[cite: 9].",
+          "illustration": "Vừ A Dính đi đầu dẫn toán lính Pháp đi lạc trong rừng rậm[cite: 9]."
+        },
+        {
+          "type": "minigame_maze",
+          "data": {
+            "task": "Đánh lừa giặc",
+            "instruction": "Đánh lừa giặc Pháp đi vào ngõ cụt trong mê cung rừng sâu để bảo vệ căn cứ[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 200,
+        "card_id": "CARD_VU_A_DINH"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_TH_05_03",
+      "campaign_id": "CAMP_TH_05",
+      "title": "Chị Võ Thị Sáu",
+      "map_coordinates": { "x": 400, "y": 700 },
+      "content_blocks": [
+        {
+          "type": "storytelling",
+          "data": "Đối mặt với kẻ thù, chị Sáu vẫn nở nụ cười lạc quan, cài bông hoa lê-ki-ma lên mái tóc và cất cao tiếng hát ngợi ca quê hương đất nước[cite: 9].",
+          "illustration": "Chị Võ Thị Sáu hiên ngang cài bông hoa lê-ki-ma rực rỡ[cite: 9]."
+        },
+        {
+          "type": "minigame_collect",
+          "data": {
+            "task": "Hoa lê-ki-ma nở",
+            "instruction": "Hái hoa lê-ki-ma cài lên mái tóc chị Sáu, biểu tượng của sự lạc quan, yêu nước[cite: 9]."
+          }
+        }
+      ],
+      "rewards": {
+        "exp": 200,
+        "card_id": "CARD_VO_THI_SAU"
+      },
+      "prerequisite_node_ids": []
+    }
+  ],
+  "cards": [
+    {
+      "_id": "CARD_RONG_TIEN",
+      "name": "Lạc Long Quân & Âu Cơ",
+      "rarity": "Legendary",
+      "era": "Huyền sử",
+      "historical_fact": "Tổ tiên của người Việt, đã sinh ra bọc trăm trứng nở thành trăm người con[cite: 9].",
+      "image_url": "/assets/cards/card_rong_tien.jpg"
+    },
+    {
+      "_id": "CARD_VUA_HUNG",
+      "name": "Các Vua Hùng",
+      "rarity": "Epic",
+      "era": "Văn Lang",
+      "historical_fact": "Đứng đầu nhà nước Văn Lang, lập ra đất nước đầu tiên của người Việt[cite: 9].",
+      "image_url": "/assets/cards/card_vua_hung.jpg"
+    },
+    {
+      "_id": "CARD_SON_TINH",
+      "name": "Sơn Tinh",
+      "rarity": "Epic",
+      "era": "Huyền sử",
+      "historical_fact": "Thần núi Ba Vì, biểu tượng cho sức mạnh chinh phục thiên tai bão lụt của người Việt[cite: 9].",
+      "image_url": "/assets/cards/card_son_tinh.jpg"
+    },
+    {
+      "_id": "CARD_THANH_GIONG",
+      "name": "Thánh Gióng",
+      "rarity": "Legendary",
+      "era": "Văn Lang",
+      "historical_fact": "Người anh hùng làng Phù Đổng vươn vai thành người khổng lồ đánh đuổi giặc Ân[cite: 9].",
+      "image_url": "/assets/cards/card_thanh_giong.jpg"
+    },
+    {
+      "_id": "CARD_AN_DUONG_VUONG",
+      "name": "An Dương Vương",
+      "rarity": "Legendary",
+      "era": "Âu Lạc",
+      "historical_fact": "Vua lập ra nước Âu Lạc, xây thành Cổ Loa kiên cố xoáy hình trôn ốc[cite: 9].",
+      "image_url": "/assets/cards/card_an_duong_vuong.jpg"
+    },
+    {
+      "_id": "CARD_HAI_BA_TRUNG",
+      "name": "Hai Bà Trưng",
+      "rarity": "Legendary",
+      "era": "Bắc thuộc",
+      "historical_fact": "Hai nữ anh hùng cưỡi voi phất cờ khởi nghĩa đánh đuổi thái thú Tô Định[cite: 9].",
+      "image_url": "/assets/cards/card_hai_ba_trung.jpg"
+    },
+    {
+      "_id": "CARD_BA_TRIEU",
+      "name": "Bà Triệu",
+      "rarity": "Legendary",
+      "era": "Bắc thuộc",
+      "historical_fact": "Nữ chiến binh lẫm liệt với câu nói 'Cưỡi cơn gió mạnh, đạp luồng sóng dữ'[cite: 9].",
+      "image_url": "/assets/cards/card_ba_trieu.jpg"
+    },
+    {
+      "_id": "CARD_LY_BI",
+      "name": "Lý Bí",
+      "rarity": "Epic",
+      "era": "Bắc thuộc",
+      "historical_fact": "Lập nên nước Vạn Xuân năm 542 với khát vọng độc lập lâu dài[cite: 9].",
+      "image_url": "/assets/cards/card_ly_bi.jpg"
+    },
+    {
+      "_id": "CARD_NGO_QUYEN",
+      "name": "Ngô Quyền",
+      "rarity": "Legendary",
+      "era": "Bắc thuộc",
+      "historical_fact": "Vị tướng tài ba dùng cọc nhọn đâm thủng thuyền giặc trên sông Bạch Đằng năm 938[cite: 9].",
+      "image_url": "/assets/cards/card_ngo_quyen.jpg"
+    },
+    {
+      "_id": "CARD_DINH_BO_LINH",
+      "name": "Đinh Bộ Lĩnh",
+      "rarity": "Epic",
+      "era": "Đại Cồ Việt",
+      "historical_fact": "Cậu bé cờ lau tập trận lớn lên dẹp loạn 12 sứ quân, lập ra nhà nước tự chủ[cite: 9].",
+      "image_url": "/assets/cards/card_dinh_bo_linh.jpg"
+    },
+    {
+      "_id": "CARD_LY_THUONG_KIET",
+      "name": "Lý Thường Kiệt",
+      "rarity": "Legendary",
+      "era": "Thời Lý",
+      "historical_fact": "Đọc bài thơ thần Nam Quốc Sơn Hà đánh đuổi giặc Tống[cite: 9].",
+      "image_url": "/assets/cards/card_ly_thuong_kiet.jpg"
+    },
+    {
+      "_id": "CARD_TRAN_QUOC_TOAN",
+      "name": "Trần Quốc Toản",
+      "rarity": "Epic",
+      "era": "Thời Trần",
+      "historical_fact": "Anh hùng nhỏ tuổi thêu cờ sáu chữ vàng 'Phá cường địch, báo hoàng ân'[cite: 9].",
+      "image_url": "/assets/cards/card_tran_quoc_toan.jpg"
+    },
+    {
+      "_id": "CARD_YET_KIEU",
+      "name": "Yết Kiêu",
+      "rarity": "Epic",
+      "era": "Thời Trần",
+      "historical_fact": "Tướng quân có biệt tài bơi lặn đục thủng thuyền giặc dưới đáy sông[cite: 9].",
+      "image_url": "/assets/cards/card_yet_kieu.jpg"
+    },
+    {
+      "_id": "CARD_LE_LOI",
+      "name": "Vua Lê Lợi",
+      "rarity": "Legendary",
+      "era": "Hậu Lê",
+      "historical_fact": "Dùng gươm thần Thuận Thiên lãnh đạo khởi nghĩa Lam Sơn giải phóng đất nước[cite: 9].",
+      "image_url": "/assets/cards/card_le_loi.jpg"
+    },
+    {
+      "_id": "CARD_QUANG_TRUNG",
+      "name": "Vua Quang Trung",
+      "rarity": "Legendary",
+      "era": "Tây Sơn",
+      "historical_fact": "Tướng tài hành quân thần tốc đánh tan 29 vạn quân Thanh vào đúng dịp Tết[cite: 9].",
+      "image_url": "/assets/cards/card_quang_trung.jpg"
+    },
+    {
+      "_id": "CARD_KIM_DONG",
+      "name": "Kim Đồng",
+      "rarity": "Epic",
+      "era": "Kháng chiến chống Pháp",
+      "historical_fact": "Đội trưởng đầu tiên của Đội Thiếu niên Tiền phong, thông minh dũng cảm[cite: 9].",
+      "image_url": "/assets/cards/card_kim_dong.jpg"
+    },
+    {
+      "_id": "CARD_VU_A_DINH",
+      "name": "Vừ A Dính",
+      "rarity": "Epic",
+      "era": "Kháng chiến chống Pháp",
+      "historical_fact": "Cậu bé người Mông lừa giặc đi lạc vào rừng sâu bảo vệ bộ đội[cite: 9].",
+      "image_url": "/assets/cards/card_vu_a_dinh.jpg"
+    },
+    {
+      "_id": "CARD_VO_THI_SAU",
+      "name": "Võ Thị Sáu",
+      "rarity": "Epic",
+      "era": "Kháng chiến chống Pháp",
+      "historical_fact": "Nữ anh hùng Đất Đỏ hiên ngang hát vang bài ca yêu nước trước quân thù[cite: 9].",
+      "image_url": "/assets/cards/card_vo_thi_sau.jpg"
+    },
+    {
+      "_id": "ARTIFACT_TRONG_DONG",
+      "name": "Trống Đồng",
+      "type": "Artifact",
+      "rarity": "Legendary",
+      "era": "Văn Lang",
+      "description": "Biểu tượng đỉnh cao của văn hóa Lạc Việt[cite: 9].",
+      "image_url": "/assets/cards/card_trong_dong.jpg"
+    },
+    {
+      "_id": "ARTIFACT_NO_THAN",
+      "name": "Nỏ thần Liên Châu",
+      "type": "Weapon",
+      "rarity": "Legendary",
+      "era": "Âu Lạc",
+      "description": "Bắn hàng trăm mũi tên một lúc, bảo vệ thành Cổ Loa[cite: 9].",
+      "image_url": "/assets/cards/card_no_than.jpg"
+    },
+    {
+      "_id": "ARTIFACT_GUOM_THAN",
+      "name": "Gươm Thần Thuận Thiên",
+      "type": "Weapon",
+      "rarity": "Legendary",
+      "era": "Hậu Lê",
+      "description": "Gươm do Rùa Vàng cho mượn giúp đánh tan giặc Minh[cite: 9].",
+      "image_url": "/assets/cards/card_guom_than.jpg"
+    },
+    {
+      "_id": "ARTIFACT_HOA_LEKIMA",
+      "name": "Bông hoa Lê-ki-ma",
+      "type": "Artifact",
+      "rarity": "Rare",
+      "era": "Kháng chiến",
+      "description": "Biểu tượng lạc quan của chị Võ Thị Sáu[cite: 9].",
+      "image_url": "/assets/cards/card_hoa_lekima.jpg"
+    }
+  ],
+  "historical_sources": [
+    {
+      "_id": "SRC_TH_01",
+      "title": "Lá cờ thêu 6 chữ vàng",
+      "author": "Trần Quốc Toản",
+      "context": "Khẩu hiệu khởi nghĩa của thiếu niên anh hùng Trần Quốc Toản[cite: 9].",
+      "excerpt": "Phá cường địch, báo hoàng ân[cite: 9].",
+      "keywords": ["Phá cường địch", "báo hoàng ân"]
+    },
+    {
+      "_id": "SRC_TH_02",
+      "title": "Bài thơ Nam Quốc Sơn Hà",
+      "author": "Lý Thường Kiệt",
+      "context": "Vang lên giữa đêm khuya tại đền thờ trên sông Như Nguyệt[cite: 9].",
+      "excerpt": "Bài thơ Thần làm quân thù khiếp vía[cite: 9].",
+      "keywords": ["Nam quốc sơn hà"]
+    },
+    {
+      "_id": "SRC_TH_03",
+      "title": "Câu nói của Bà Triệu",
+      "author": "Bà Triệu",
+      "context": "Khí phách đánh giặc của nữ anh hùng[cite: 9].",
+      "excerpt": "Cưỡi cơn gió mạnh, đạp luồng sóng dữ[cite: 9].",
+      "keywords": ["Cưỡi cơn gió mạnh", "đạp luồng sóng dữ"]
+    }
+  ],
+  "exam_questions": [
+    {
+      "_id": "Q_TH_001",
+      "type": "multiple_choice",
+      "topic_id": "CAMP_TH_01",
+      "difficulty": "Dễ",
+      "question": "Theo truyền thuyết, Mẹ Âu Cơ đã sinh ra điều kỳ diệu gì?",
+      "options": ["Một quả bầu tiên", "Một bọc trăm trứng", "Một chú ngựa sắt", "Một cây tre ngà"],
+      "correct_answer": "Một bọc trăm trứng",
+      "explanation": "Nàng Âu Cơ sinh ra một bọc trăm trứng, nở thành trăm người con là tổ tiên chúng ta[cite: 9]."
+    },
+    {
+      "_id": "Q_TH_002",
+      "type": "multiple_choice",
+      "topic_id": "CAMP_TH_01",
+      "difficulty": "Vừa",
+      "question": "Thánh Gióng nhổ cụm tre ngà đánh giặc Ân, điều này chứng minh người Việt xưa đã biết làm gì?",
+      "options": ["Thích trồng tre", "Đoàn kết và dùng kim loại sắt chế vũ khí", "Biết dùng phép thuật", "Chỉ biết cưỡi ngựa"],
+      "correct_answer": "Đoàn kết và dùng kim loại sắt chế vũ khí",
+      "explanation": "Cả làng góp gạo nuôi Gióng thể hiện đoàn kết, còn vũ khí ngựa sắt, roi sắt chứng tỏ đã biết chế tạo đồ sắt[cite: 9]."
+    },
+    {
+      "_id": "Q_TH_003",
+      "type": "multiple_choice",
+      "topic_id": "CAMP_TH_02",
+      "difficulty": "Dễ",
+      "question": "Hai Bà Trưng cưỡi con vật gì để ra trận đánh giặc?",
+      "options": ["Ngựa chiến", "Voi chiến", "Trâu", "Hổ"],
+      "correct_answer": "Voi chiến",
+      "explanation": "Hai Bà Trưng dũng mãnh cưỡi voi chiến khổng lồ đuổi thái thú Tô Định[cite: 9]."
+    },
+    {
+      "_id": "Q_TH_004",
+      "type": "multiple_choice",
+      "topic_id": "CAMP_TH_02",
+      "difficulty": "Vừa",
+      "question": "Ngô Quyền dùng cách nào để đánh chìm thuyền quân Nam Hán trên sông Bạch Đằng?",
+      "options": ["Đốt lửa", "Bắn nỏ thần", "Lặn đục thuyền", "Cắm cọc gỗ nhọn dưới sông lợi dụng thủy triều"],
+      "correct_answer": "Cắm cọc gỗ nhọn dưới sông lợi dụng thủy triều",
+      "explanation": "Trận địa cọc ngầm đâm thủng chiến thuyền địch khi nước rút[cite: 9]."
+    },
+    {
+      "_id": "Q_TH_005",
+      "type": "multiple_choice",
+      "topic_id": "CAMP_TH_03",
+      "difficulty": "Dễ",
+      "question": "Vị anh hùng nhỏ tuổi nào đã bóp nát quả cam vì không được vua cho dự bàn việc nước?",
+      "options": ["Đinh Bộ Lĩnh", "Trần Quốc Toản", "Kim Đồng", "Vừ A Dính"],
+      "correct_answer": "Trần Quốc Toản",
+      "explanation": "Trần Quốc Toản lỡ bóp nát cam vì tức giận không được đánh giặc[cite: 9]."
+    },
+    {
+      "_id": "Q_TH_006",
+      "type": "multiple_choice",
+      "topic_id": "CAMP_TH_03",
+      "difficulty": "Vừa",
+      "question": "Tướng Yết Kiêu đã lập công gì trong trận chiến chống quân Mông Nguyên?",
+      "options": ["Thêu cờ 6 chữ vàng", "Đọc thơ Thần", "Bơi lặn dưới đáy sông đục thủng thuyền giặc", "Cưỡi voi ra trận"],
+      "correct_answer": "Bơi lặn dưới đáy sông đục thủng thuyền giặc",
+      "explanation": "Yết Kiêu lặn sâu dùng dùi đục thủng thuyền địch[cite: 9]."
+    },
+    {
+      "_id": "Q_TH_007",
+      "type": "multiple_choice",
+      "topic_id": "CAMP_TH_04",
+      "difficulty": "Dễ",
+      "question": "Vua Lê Lợi đã hoàn trả gươm báu cho ai ở hồ Lục Thủy?",
+      "options": ["Tiên nữ", "Rùa Vàng", "Rồng", "Ông Bụt"],
+      "correct_answer": "Rùa Vàng",
+      "explanation": "Cụ Rùa Vàng nhô lên xin hoàn trả gươm thần cho Long Quân[cite: 9]."
+    },
+    {
+      "_id": "Q_TH_008",
+      "type": "multiple_choice",
+      "topic_id": "CAMP_TH_04",
+      "difficulty": "Vừa",
+      "question": "Vua Quang Trung hành quân ra Bắc đánh giặc bằng cách nào để đi thật nhanh?",
+      "options": ["Đi thuyền", "Cưỡi ngựa", "Ghép võng cho 2 người khiêng 1 người ngủ luân phiên", "Bay trên trời"],
+      "correct_answer": "Ghép võng cho 2 người khiêng 1 người ngủ luân phiên",
+      "explanation": "Cách khiêng võng giúp nghĩa quân hành quân thần tốc ngày đêm không nghỉ[cite: 9]."
+    },
+    {
+      "_id": "Q_TH_009",
+      "type": "multiple_choice",
+      "topic_id": "CAMP_TH_05",
+      "difficulty": "Dễ",
+      "question": "Cậu bé Kim Đồng đã làm gì để bảo vệ cán bộ khỏi giặc Pháp?",
+      "options": ["Đánh nhau với giặc", "Chạy lên cao hét lớn đánh lạc hướng", "Dẫn giặc vào rừng sâu", "Ném lựu đạn"],
+      "correct_answer": "Chạy lên cao hét lớn đánh lạc hướng",
+      "explanation": "Kim Đồng nhanh trí làm mồi nhử thu hút lính Pháp để cán bộ trốn thoát[cite: 9]."
+    },
+    {
+      "_id": "Q_TH_010",
+      "type": "multiple_choice",
+      "topic_id": "CAMP_TH_05",
+      "difficulty": "Vừa",
+      "question": "Hoa lê-ki-ma là loài hoa tượng trưng cho tinh thần của nữ anh hùng nào?",
+      "options": ["Bà Triệu", "Hai Bà Trưng", "Võ Thị Sáu", "Bà Huyện Thanh Quan"],
+      "correct_answer": "Võ Thị Sáu",
+      "explanation": "Chị Võ Thị Sáu cài hoa lê-ki-ma lên tóc, mỉm cười hiên ngang hát vang bài ca yêu nước[cite: 9]."
+    }
+  ]
+}

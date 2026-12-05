@@ -1,5 +1,5 @@
 import { INestApplication } from '@nestjs/common';
-import request from 'supertest';
+import request from './web-request';
 import { createTestApp, clearAuthTables } from './setup';
 import { PrismaService } from '../src/common/prisma/prisma.service';
 import {
@@ -717,7 +717,8 @@ describe('Quizzes (e2e)', () => {
         .expect(200);
 
       expect(res.body.success).toBe(true);
-      expect(res.body.data).toEqual({
+
+      expect(res.body.data).toMatchObject({
         attemptId: studentAttemptId,
         score: 3,
         totalScore: 3,
@@ -725,6 +726,16 @@ describe('Quizzes (e2e)', () => {
         totalQuestions: 2,
         passed: true,
         submittedAt: expect.any(String),
+        reward: {
+          expGained: 40,
+          totalExp: 40,
+          leveledUp: false,
+          currentLevel: {
+            id: expect.any(String),
+            displayOrder: 1,
+            requiredExp: 0,
+          },
+        },
       });
 
       // Verify answers stored in DB

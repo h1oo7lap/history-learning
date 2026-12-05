@@ -1,0 +1,23 @@
+import { describe,it,expect } from 'vitest';
+import { TimedInteractionConfigSchema } from '@history-learning/shared';
+import { replayTimedEvents,timedOutcome } from './timed-activity-evidence';
+const config=TimedInteractionConfigSchema.parse({schemaVersion:1,kind:'timed_interaction',instructions:'Plant',payload:{durationMs:1000,targetCount:2,minActionIntervalMs:200,actions:[{id:'plant',label:'Plant'}]},validation:{acceptedActionIds:['plant'],explanation:'Done'}});
+const session={id:'s',startedAt:new Date(1000),expiresAt:new Date(2000)};
+const event=(ms:number,i=0)=>({id:String(i),sessionId:'s',requestKey:`123e4567-e89b-42d3-a456-42661417400${i}`,actionId:'plant',receivedAt:new Date(ms)});
+describe('Timed persisted evidence',()=>{
+ it('replays valid events after deadline',()=>expect(replayTimedEvents(config,session,[event(1000),event(1200,1)],new Date(3000))).toBe(2));
+ it('rejects deadline equality',()=>expect(replayTimedEvents(config,session,[event(2000)],new Date(3000))).toBeNull());
+ it('rejects rapid events',()=>expect(replayTimedEvents(config,session,[event(1000),event(1199,1)],new Date(3000))).toBeNull());
+ it('rejects duplicate keys',()=>expect(replayTimedEvents(config,session,[event(1000),event(1200)],new Date(3000))).toBeNull());
+ it('rejects wrong session',()=>expect(replayTimedEvents(config,session,[{...event(1000),sessionId:'other'}],new Date(3000))).toBeNull());
+ it('rejects unknown action',()=>expect(replayTimedEvents(config,session,[{...event(1000),actionId:'other'}],new Date(3000))).toBeNull());
+ it('rejects future event',()=>expect(replayTimedEvents(config,session,[event(1500)],new Date(1400))).toBeNull());
+ it('rejects wrong duration',()=>expect(replayTimedEvents(config,{...session,expiresAt:new Date(2100)},[],new Date(3000))).toBeNull());
+ it('rejects excess events',()=>expect(replayTimedEvents(config,session,[event(1000),event(1200,1),event(1400,2)],new Date(3000))).toBeNull());
+ it('allows empty replay',()=>expect(replayTimedEvents(config,session,[],new Date(1000))).toBe(0));
+ it('completes late finalize',()=>expect(timedOutcome(2,2,new Date(3000),session.expiresAt,false)).toBe('COMPLETED'));
+ it('expires at deadline',()=>expect(timedOutcome(1,2,new Date(2000),session.expiresAt,false)).toBe('EXPIRED'));
+ it('keeps early incomplete active',()=>expect(timedOutcome(1,2,new Date(1999),session.expiresAt,false)).toBe('ACTIVE'));
+ it('cancels early incomplete',()=>expect(timedOutcome(1,2,new Date(1999),session.expiresAt,true)).toBe('CANCELLED'));
+ it('does not cancel achieved target',()=>expect(timedOutcome(2,2,new Date(1999),session.expiresAt,true)).toBe('COMPLETED'));
+});

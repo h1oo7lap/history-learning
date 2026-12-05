@@ -19,21 +19,25 @@ import type {
   LessonStatus,
 } from '@/features/admin/api';
 import { lessonColumns, LessonForm } from './_components';
+import {useAdminScope} from '@/components/admin/AdminScopeProvider';
+import {isOfficialGrade,inScope} from '@/lib/admin-data-scope';
 import { AdminGradeSwitcher } from '@/components/admin/AdminGradeSwitcher';
 
 export default function AdminLessonsPage() {
   const resource = useAdminResource<Lesson>();
-  const { data: gradeOptions = [] } = useGradeOptions();
+  const {scope}=useAdminScope();
+  const { data: allGrades = [] } = useGradeOptions();
+  const gradeOptions=allGrades.filter(g=>inScope(isOfficialGrade(g.code),scope));
   const [selectedGradeId, setSelectedGradeId] = useState<string | null>(null);
 
   // Mặc định lọc theo lớp đầu tiên trong danh sách (vd: Lớp 4)
   useEffect(() => {
     if (selectedGradeId === null && gradeOptions.length > 0) {
-      setSelectedGradeId(gradeOptions[0].id);
+      setSelectedGradeId((gradeOptions.find(g => g.code === 'GRADE_4')?.id ?? 'ALL'));
     }
   }, [selectedGradeId, gradeOptions]);
 
-  const activeGradeId = selectedGradeId ?? (gradeOptions[0]?.id || '');
+  const activeGradeId = selectedGradeId ?? (gradeOptions.find(g => g.code === 'GRADE_4')?.id ?? 'ALL');
 
   // Extend query to support lesson-specific status filter values and default grade filter
   const lessonsQuery = {

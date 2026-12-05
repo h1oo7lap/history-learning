@@ -60,8 +60,8 @@ export function EventCard({
       }}
       aria-label={`Xem tư liệu sự kiện ${event.name}`}
       className={cn(
-        'group text-left flex flex-col justify-between rounded-md border border-line bg-card p-4 sm:p-5 transition-all duration-200',
-        'hover:border-bronze hover:shadow-card cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal',
+        'group text-left flex flex-col justify-between rounded-2xl border border-line bg-card p-4 sm:p-5 transition-all duration-200',
+        'motion-safe:hover:-translate-y-1 hover:border-bronze hover:shadow-card cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal',
         className
       )}
     >

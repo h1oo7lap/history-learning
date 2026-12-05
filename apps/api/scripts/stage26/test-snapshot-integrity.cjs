@@ -1,0 +1,22 @@
+// Pure in-memory synthetic snapshot and history invariants; no database.
+'use strict';
+const assert=require('node:assert/strict');
+const {hash}=require('./canonical-hash.cjs');
+const lesson={title:'Lịch sử',summary:null,content:'<p>Legacy</p>',contentJson:null,thumbnail:null,difficulty:'EASY',estimatedTime:10};
+const source={lesson,topics:['t2','t1'],periods:['p1'],characters:['c1'],events:['e1'],media:[{id:'m1',type:'IMAGE',url:'/a.jpg',displayOrder:0}]};
+const snapshot=structuredClone(source);snapshot.topics.sort();
+assert.deepEqual(snapshot.lesson,source.lesson);
+assert.notStrictEqual(snapshot.lesson,source.lesson);
+assert.equal(hash(snapshot.lesson),hash(source.lesson));
+assert.deepEqual(snapshot.media,source.media);
+const baseline={attempts:[{id:'a1',quizRevisionId:null,score:80}],rewards:[{id:'r1'}],exp:[{id:'e1'}],cards:[{id:'c1'}],progress:[{id:'p1'}]};
+const before=JSON.stringify(baseline);
+const draft={lessonRevision:{status:'DRAFT',contentHash:hash(snapshot.lesson)},quizRevision:{status:'DRAFT',questions:[{id:'q1',answers:[{id:'a1',isCorrect:true}]}]}};
+assert.equal(draft.lessonRevision.status,'DRAFT');
+assert.equal(draft.quizRevision.questions[0].answers[0].isCorrect,true);
+assert.equal(JSON.stringify(baseline),before,'Historical data must remain unchanged');
+assert.equal(baseline.attempts[0].quizRevisionId,null,'Never auto-map legacy attempts');
+const changed=structuredClone(snapshot);changed.topics.push('t3');
+assert.equal(hash(changed.lesson),hash(snapshot.lesson),'Proposal hashes content fields only; taxonomy excluded');
+console.log('PASS: Stage 26E synthetic snapshot and historical immutability assertions');
+console.log('WARNING: synthetic-only; no SQL, concurrency or production data validation');

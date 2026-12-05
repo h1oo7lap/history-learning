@@ -45,8 +45,8 @@ export const quizzesApi = {
   },
 
   /** Bắt đầu hoặc tái sử dụng attempt đang mở chưa hết hạn (Q3) */
-  startQuiz: (quizId: string) =>
-    api.post<StartQuizResponseDto>(`quizzes/${quizId}/start`),
+  startQuiz: (quizId: string, nodeId?: string) =>
+    api.post<StartQuizResponseDto>(nodeId ? `campaigns/nodes/${encodeURIComponent(nodeId)}/quiz/start` : `quizzes/${quizId}/start`),
 
   /** Nộp bài làm chấm điểm trên server (Q4, Q5, Q6) */
   submitQuiz: (quizId: string, dto: SubmitQuizDto) =>

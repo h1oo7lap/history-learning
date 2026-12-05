@@ -1,0 +1,3244 @@
+{
+  "campaigns": [
+    {
+      "_id": "CAMP_THPT_10_01",
+      "grade": 10,
+      "title": "Chuyên đề 1: Lịch sử và Sử học",
+      "description": "Khám phá bản chất của lịch sử, phân biệt hiện thực và nhận thức lịch sử, rèn luyện kỹ năng phân tích sử liệu - kỹ năng cốt lõi của khoa học lịch sử[cite: 3].",
+      "map_background": "/assets/maps/map_thpt_suhoc.jpg",
+      "education_level": "highschool"
+    },
+    {
+      "_id": "CAMP_THPT_10_02",
+      "grade": 10,
+      "title": "Chuyên đề 2: Vai trò của Sử học",
+      "description": "Nghiên cứu mối quan hệ tương tác hai chiều giữa Sử học với các ngành khoa học tự nhiên, xã hội và nhân văn; phân tích vai trò của Sử học trong công nghiệp văn hóa và du lịch[cite: 3].",
+      "map_background": "/assets/maps/map_thpt_vaitrosuhoc.jpg",
+      "education_level": "highschool"
+    },
+    {
+      "_id": "CAMP_THPT_10_03",
+      "grade": 10,
+      "title": "Chuyên đề 3: Các nền văn minh thế giới cổ - trung đại",
+      "description": "Khám phá khái niệm văn minh, phân tích cơ sở hình thành và giải mã những thành tựu vĩ đại của phương Đông (Ai Cập, Ấn Độ, Trung Hoa) và phương Tây (Hy Lạp, La Mã, Phục hưng)[cite: 3].",
+      "map_background": "/assets/maps/map_thpt_world_civilizations.jpg",
+      "education_level": "highschool"
+    },
+    {
+      "_id": "CAMP_THPT_10_04",
+      "grade": 10,
+      "title": "Chuyên đề 4: Các cuộc cách mạng công nghiệp",
+      "description": "Hành trình thay đổi vĩ đại của nhân loại qua 4 cuộc cách mạng công nghiệp: từ động cơ hơi nước, điện năng, máy tính đến kỷ nguyên của Trí tuệ nhân tạo (AI) và Internet vạn vật (IoT)[cite: 3].",
+      "map_background": "/assets/maps/map_thpt_industrial_revolutions.jpg",
+      "education_level": "highschool"
+    },
+    {
+      "_id": "CAMP_THPT_10_05",
+      "grade": 10,
+      "title": "Chuyên đề 5 & 6: Giao thoa văn minh Đông Nam Á và Việt Nam cổ đại",
+      "description": "Khám phá sự hình thành, phát triển rực rỡ của văn minh Đông Nam Á và giải mã ba trung tâm văn minh cổ đại trên đất nước Việt Nam: Văn Lang - Âu Lạc, Chăm-pa, Phù Nam[cite: 3].",
+      "map_background": "/assets/maps/map_thpt_sea_civilizations.jpg",
+      "education_level": "highschool"
+    },
+    {
+      "_id": "CAMP_THPT_10_06",
+      "grade": 10,
+      "title": "Chuyên đề 6 & 7: Hào khí Đại Việt và Sức mạnh Đại đoàn kết",
+      "description": "Tìm hiểu kỷ nguyên phát triển rực rỡ của văn minh Đại Việt từ thế kỉ X đến giữa thế kỉ XIX và khám phá bức tranh văn hóa đa sắc màu của 54 dân tộc anh em, cùng cội nguồn sức mạnh đại đoàn kết[cite: 3].",
+      "map_background": "/assets/maps/map_thpt_daiviet_dantoc.jpg",
+      "education_level": "highschool"
+    },
+    {
+      "_id": "CAMP_THPT_10_CHUYENDE",
+      "grade": 10,
+      "title": "Chuyên đề chuyên sâu Lớp 10: Sử học, Di sản và Pháp luật",
+      "description": "Nghiên cứu chuyên sâu về các lĩnh vực của Sử học, giải pháp bảo tồn di sản văn hóa và hành trình phát triển của bộ máy nhà nước, pháp luật Việt Nam qua các thời kỳ lịch sử[cite: 1].",
+      "map_background": "/assets/maps/map_thpt_chuyende_10.jpg",
+      "education_level": "highschool"
+    },
+    {
+      "_id": "CAMP_THPT_11_01",
+      "grade": 11,
+      "title": "Chủ đề 1 & 2: Hình thái Kinh tế - Xã hội và Các mô hình Nhà nước",
+      "description": "Phân tích bản chất, tiền đề của các cuộc Cách mạng Tư sản; sự phát triển của Chủ nghĩa Tư bản từ sơ khai đến hiện đại. Đồng thời khám phá quá trình hình thành, mở rộng và những thăng trầm của Chủ nghĩa Xã hội từ 1917 đến nay[cite: 5].",
+      "map_background": "/assets/maps/map_thpt_11_ideologies.jpg",
+      "education_level": "highschool"
+    },
+    {
+      "_id": "CAMP_THPT_11_02",
+      "grade": 11,
+      "title": "Chủ đề 3 & 4: Hành trình Giải phóng và Bảo vệ Tổ quốc",
+      "description": "Khám phá bức tranh Đông Nam Á dưới ách thực dân, hành trình giành độc lập và tái thiết đất nước. Đồng thời, phân tích vị trí địa chiến lược và những bài học xương máu từ các cuộc chiến tranh giữ nước vĩ đại của dân tộc Việt Nam[cite: 5].",
+      "map_background": "/assets/maps/map_thpt_11_sea_vietnam.jpg",
+      "education_level": "highschool"
+    },
+    {
+      "_id": "CAMP_THPT_11_03",
+      "grade": 11,
+      "title": "Chủ đề 5 & 6: Khát vọng Đổi mới và Chủ quyền Biển Đông",
+      "description": "Nghiên cứu các cuộc cải cách mang tính bước ngoặt của Hồ Quý Ly, Lê Thánh Tông, Minh Mạng và khẳng định bằng chứng lịch sử, pháp lý không thể chối cãi về chủ quyền của Việt Nam đối với Biển Đông, Hoàng Sa và Trường Sa[cite: 5].",
+      "map_background": "/assets/maps/map_thpt_11_reforms_seapower.jpg",
+      "education_level": "highschool"
+    },
+    {
+      "_id": "CAMP_THPT_12_01",
+      "grade": 12,
+      "title": "Chủ đề 1 & 2: Trật tự Thế giới mới và Hành trình ASEAN",
+      "description": "Phân tích sự hình thành và sụp đổ của Trật tự thế giới hai cực I-an-ta, vai trò của Liên hợp quốc, Chiến tranh lạnh và xu thế đa cực. Đồng thời khám phá quá trình ra đời, mở rộng và xây dựng Cộng đồng ASEAN[cite: 9].",
+      "map_background": "/assets/maps/map_thpt_12_world_asean.jpg",
+      "education_level": "highschool"
+    },
+    {
+      "_id": "CAMP_THPT_12_02",
+      "grade": 12,
+      "title": "Chủ đề 3: Kỷ nguyên Độc lập và Hành trình Bảo vệ Tổ quốc",
+      "description": "Nghiên cứu Cách mạng tháng Tám năm 1945, tiến trình hai cuộc kháng chiến chống thực dân Pháp (1945-1954) và đế quốc Mỹ (1954-1975). Phân tích các cuộc đấu tranh bảo vệ biên giới Tây Nam, biên giới phía Bắc và chủ quyền biển đảo sau năm 1975[cite: 9].",
+      "map_background": "/assets/maps/map_thpt_12_vietnam_wars.jpg",
+      "education_level": "highschool"
+    },
+    {
+      "_id": "CAMP_THPT_12_03",
+      "grade": 12,
+      "title": "Chủ đề 4, 5 & 6: Vươn mình Hội nhập và Dấu ấn Hồ Chí Minh",
+      "description": "Phân tích đường lối và thành tựu của công cuộc Đổi mới (1986 - nay), nghệ thuật đối ngoại khéo léo của Việt Nam qua các thời kỳ lịch sử, và hành trình cứu nước, giải phóng dân tộc của Chủ tịch Hồ Chí Minh[cite: 9].",
+      "map_background": "/assets/maps/map_thpt_12_doi_moi_hcm.jpg",
+      "education_level": "highschool"
+    },
+    {
+      "_id": "CAMP_THPT_12_04",
+      "grade": 12,
+      "title": "Chuyên đề: Lịch sử Ứng dụng & Mở rộng",
+      "description": "Khám phá chiều sâu văn hóa qua tín ngưỡng, tôn giáo Việt Nam; đúc kết bài học từ sự phát triển 'thần kì' của Nhật Bản và phân tích vị thế của Việt Nam trong bối cảnh Toàn cầu hóa[cite: 8].",
+      "map_background": "/assets/maps/map_thpt_12_chuyende.jpg",
+      "education_level": "highschool"
+    }
+  ],
+  "nodes": [
+    {
+      "_id": "NODE_10_01",
+      "campaign_id": "CAMP_THPT_10_01",
+      "title": "Giải mã Hiện thực và Nhận thức lịch sử",
+      "map_coordinates": {"x": 150, "y": 200},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Lịch sử được hiểu theo hai nghĩa: hiện thực lịch sử và nhận thức lịch sử[cite: 3]. Hiện thực lịch sử là tất cả những gì đã diễn ra trong quá khứ, tồn tại hoàn toàn khách quan, không phụ thuộc vào ý muốn chủ quan của con người[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Nhận thức lịch sử là những hiểu biết của con người về hiện thực lịch sử, được trình bày, tái hiện theo những cách khác nhau: kể chuyện, ghi chép, nghiên cứu, trình diễn,...[cite: 3]. Giữa hiện thực và nhận thức luôn có khoảng cách do con người không thể tái hiện hoàn toàn đầy đủ hiện thực đúng như nó đã xảy ra[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_01",
+            "title": "Tư liệu: Câu chuyện Thôi Trữ giết vua",
+            "excerpt": "Năm 558 TCN ở nước Tề, Thôi Trữ giết vua Tề Trang Công. Viên Thái sử ghi lại sự thật trên thẻ tre: 'Mùa hạ, tháng 5, ngày Ất Hợi, Thôi Trữ giết vua của mình là Quang'. Thôi Trữ yêu cầu sửa, Thái sử không chịu nên bị giết. Ba người em thay nhau làm Thái sử vẫn ghi lại đúng sự thật và bị giết. Người em tiếp theo cũng ghi lại đúng như vậy, Thôi Trữ đành chịu[cite: 3].",
+            "instruction": "Hãy sử dụng công cụ Highlight để chỉ ra hành động phản ánh nguyên tắc quan trọng nhất của Sử học."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Dựa vào kiến thức về Hiện thực và Nhận thức lịch sử kết hợp với đoạn Tư liệu trên, hãy xác định tính Đúng/Sai của các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Hiện thực lịch sử có thể thay đổi dựa trên những phát hiện hoặc góc nhìn mới của các nhà nghiên cứu.",
+            "is_true": false,
+            "explanation": "Hiện thực lịch sử tồn tại khách quan và không thể thay đổi, chỉ có 'nhận thức lịch sử' mới có thể thay đổi và cập nhật khi có phát hiện mới[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Sự khác biệt trong nhận thức lịch sử thường phụ thuộc vào mục đích, thái độ và thế giới quan của người nghiên cứu.",
+            "is_true": true,
+            "explanation": "Nhận thức lịch sử chịu sự chi phối của năng lực, phương pháp, mục đích và đặc biệt là thế giới quan của người tìm hiểu, nghiên cứu[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Câu chuyện Thôi Trữ giết vua là minh chứng cho nguyên tắc bảo vệ sự trung thực, khách quan tuyệt đối của nhà sử học.",
+            "is_true": true,
+            "explanation": "Câu chuyện lưu truyền để tôn vinh bản lĩnh của người chép sử: sẵn sàng đón nhận cái chết để bảo vệ nguyên tắc trung thực và khách quan[cite: 3]."
+          },
+          {
+            "id": "d",
+            "statement": "Các tác phẩm văn học như 'Chuyện nỏ thần' (Tô Hoài) hay phim tài liệu 'Hà Nội 12 ngày đêm' chính là hiện thực lịch sử.",
+            "is_true": false,
+            "explanation": "Các tác phẩm văn học, điện ảnh hay sân khấu là những hình thức tái hiện lịch sử thông qua lăng kính của tác giả, do đó chúng thuộc về 'nhận thức lịch sử'[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 200,
+        "card_id": "CARD_THAI_SU_TE"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_10_02",
+      "campaign_id": "CAMP_THPT_10_01",
+      "title": "Tri thức lịch sử và Cuộc sống",
+      "map_coordinates": {"x": 200, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Cuộc sống của mỗi con người, mỗi gia đình, mỗi dân tộc và toàn nhân loại đều có quá khứ, hiện tại và tương lai. Chúng không tách biệt nhau mà luôn luôn gắn bó, liên hệ chặt chẽ với nhau[cite: 3]. Để hiểu biết hiện tại, dự đoán và có niềm tin vào tương lai, người ta không thể không tìm hiểu về quá khứ[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_02",
+            "title": "Tư liệu: Tầm quan trọng của lịch sử",
+            "excerpt": "Nhà sử học Ngô Sỹ Liên từng viết: 'Sử để ghi việc, mà việc hay hoặc dở đều dùng làm gương răn cho đời sau'[cite: 3]. Chủ tịch Hồ Chí Minh cũng căn dặn: 'Dân ta phải biết sử ta / Cho tường gốc tích nước nhà Việt Nam'[cite: 3].",
+            "instruction": "Hãy phân tích đoạn tư liệu để tìm ra điểm chung về vai trò của tri thức lịch sử đối với cá nhân và dân tộc."
+          }
+        },
+        {
+          "type": "text",
+          "data": "Việc tồn tại những khoảng trống, những bí ẩn trong nghiên cứu lịch sử chính là cơ hội thôi thúc lớp người đi sau tham gia tìm tòi, khám phá để hoàn chỉnh thêm nhận thức chung, làm giàu tri thức lịch sử[cite: 3]. Do đó, học tập lịch sử là quá trình suốt đời."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Dựa vào kiến thức về Tri thức lịch sử và Cuộc sống, hãy xác định tính Đúng/Sai của các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Học tập lịch sử chỉ diễn ra ở trong các lớp học và khi chúng ta còn là học sinh, sinh viên.",
+            "is_true": false,
+            "explanation": "Trong cuộc sống hằng ngày, chúng ta luôn cần hiểu biết và vận dụng những tri thức từ quá khứ vào hiện tại; ngoài ra, những khoảng trống trong lịch sử luôn đòi hỏi quá trình tìm tòi, học tập suốt đời[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Tri thức lịch sử giúp con người hiểu về cội nguồn, từ đó tạo nên yếu tố cốt lõi của ý thức dân tộc và bản sắc văn hóa.",
+            "is_true": true,
+            "explanation": "Với mỗi cộng đồng, dân tộc, hiểu biết về lịch sử chính là một trong những yếu tố cốt lõi tạo nên ý thức dân tộc và bản sắc văn hoá của cộng đồng, dân tộc đó[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Tri thức lịch sử và văn hoá chính là nguồn cảm hứng và ý tưởng cho nhiều sáng tạo trong các ngành công nghiệp văn hoá, phát triển du lịch.",
+            "is_true": true,
+            "explanation": "Ngày nay, tri thức lịch sử là nguồn cảm hứng đưa lại cơ hội phát triển cho công nghiệp văn hóa, du lịch và mang lại những cơ hội nghề nghiệp mới[cite: 3]."
+          },
+          {
+            "id": "d",
+            "statement": "Mục đích duy nhất của việc học lịch sử là để ghi nhớ các sự kiện đã diễn ra trong quá khứ một cách chính xác.",
+            "is_true": false,
+            "explanation": "Học lịch sử không chỉ để ghi nhớ mà còn để 'hiểu biết hiện tại, dự đoán và có niềm tin vào tương lai', rút ra bài học kinh nghiệm và hội nhập thành công[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 200,
+        "card_id": "CARD_NGO_SY_LIEN"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_10_03",
+      "campaign_id": "CAMP_THPT_10_02",
+      "title": "Sử học - Môn khoa học có tính liên ngành",
+      "map_coordinates": {"x": 300, "y": 150},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Sử học là ngành khoa học nghiên cứu về toàn bộ đời sống của loài người trong quá khứ, trên tất cả các lĩnh vực: chính trị, quân sự, kinh tế, xã hội, văn hoá, khoa học, giáo dục,...[cite: 3]. Vì vậy, nhà sử học cần phải phối hợp sử dụng thông tin và phương pháp của các ngành khoa học khác nhau[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_03",
+            "title": "Phân tích số liệu và Phương pháp khoa học",
+            "excerpt": "Để nghiên cứu nền văn hóa Đông Sơn, các nhà khảo cổ học đã xác định niên đại các mẫu di vật tại Đông Sơn (Thanh Hóa), Việt Khê (Hải Phòng) bằng phương pháp đồng vị phóng xạ 14C. Kết quả cho thấy văn hóa Đông Sơn có niên đại khoảng thế kỉ IX TCN đến thế kỉ I TCN[cite: 3].",
+            "instruction": "Chỉ ra sự kết hợp giữa Sử học và ngành Khoa học tự nhiên trong đoạn tư liệu trên."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Về mối quan hệ giữa Sử học và các ngành khoa học khác, hãy xác định tính Đúng/Sai của các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Sử học và các ngành khoa học xã hội - nhân văn có mối quan hệ tương tác hai chiều.",
+            "is_true": true,
+            "explanation": "Lịch sử là chất liệu cho các ngành khoa học xã hội nhân văn ra đời; ngược lại, Sử học cũng sử dụng tri thức, phương pháp của Văn học, Địa lý, Luật học... để phục dựng quá khứ[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Khoa học tự nhiên và công nghệ không phải là đối tượng nghiên cứu của khoa học lịch sử.",
+            "is_true": false,
+            "explanation": "Các ngành khoa học tự nhiên và công nghệ cũng do con người sáng tạo ra trong xã hội, do vậy chúng cũng là đối tượng nghiên cứu của Sử học (ví dụ: Lịch sử Toán học, Lịch sử Hóa học)[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Việc sử dụng phương pháp đo đồng vị phóng xạ 14C để xác định niên đại di vật là ứng dụng thành tựu của khoa học tự nhiên vào Sử học.",
+            "is_true": true,
+            "explanation": "Nhà sử học sử dụng các phương pháp của Vật lý, Hóa học (như đồng vị phóng xạ 14C) để xác định tính chính xác và đoán định niên đại của các di vật lịch sử[cite: 3]."
+          },
+          {
+            "id": "d",
+            "statement": "Việc tái hiện lịch sử của một ngành khoa học tự nhiên chỉ có tác dụng lưu trữ hồ sơ, không mang lại lợi ích thực tiễn cho các nhà khoa học hiện tại.",
+            "is_true": false,
+            "explanation": "Tái hiện lịch sử khoa học giúp các nhà khoa học đi sau hiểu rõ bối cảnh, kế thừa tri thức và không lặp lại sai lầm của người đi trước[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 250,
+        "card_id": "ARTIFACT_C14_DATING"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_10_04",
+      "campaign_id": "CAMP_THPT_10_02",
+      "title": "Sử học với Công nghiệp Văn hóa và Du lịch",
+      "map_coordinates": {"x": 400, "y": 250},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Sử học cung cấp tri thức, ý tưởng và cảm hứng sáng tạo cho các ngành như xuất bản, điện ảnh, thời trang, kiến trúc,... thông qua các nguồn sử liệu (chữ viết, hình ảnh, hiện vật,...) và các thành tựu nghiên cứu về lịch sử – văn hoá của dân tộc và nhân loại[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Ngược lại, sự phát triển của công nghiệp văn hoá đã đóng góp một nguồn lực vật chất đáng kể để tái đầu tư cho công tác nghiên cứu, bảo tồn và phát huy các giá trị của các công trình lịch sử – văn hoá[cite: 3]."
+        },
+        {
+          "type": "policy_game",
+          "data": {
+            "question": "Giả sử một di sản văn hóa cổ tại địa phương bị xuống cấp nghiêm trọng. Là một chuyên gia tư vấn bảo tồn, bạn sẽ ưu tiên phương án nào?",
+            "options": [
+              "Xây mới lại toàn bộ công trình với quy mô lớn và hiện đại hơn để thu hút du khách.",
+              "Bảo vệ, giữ gìn sự tồn tại và những giá trị của di sản theo dạng thức vốn có của nó (bảo tồn nguyên trạng).",
+              "Phá dỡ công trình để xây dựng khu trung tâm thương mại nhằm phát triển kinh tế."
+            ],
+            "correct_option": 1,
+            "effect": "Chính xác! Điều cốt lõi trong hoạt động bảo tồn di sản là phải đảm bảo tính nguyên trạng, giữ được 'yếu tố gốc cấu thành di tích', tính xác thực và toàn vẹn của di sản[cite: 3]."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Đánh giá các nhận định sau về vai trò của công tác bảo tồn di sản và du lịch văn hóa:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Công nghiệp văn hoá giúp cho những thành tựu nghiên cứu của Sử học gắn liền với cuộc sống, phục vụ cuộc sống.",
+            "is_true": true,
+            "explanation": "Khi công nghiệp văn hoá phát triển, các tri thức lịch sử được quảng bá, lan tỏa rộng rãi dưới nhiều hình thức sinh động, giúp đưa lịch sử vào đời sống thực tiễn[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Sự phát triển của du lịch chỉ mang lại lợi ích kinh tế mà không có tác động gì đến việc bảo vệ di sản văn hóa.",
+            "is_true": false,
+            "explanation": "Du lịch góp phần thúc đẩy việc bảo vệ di sản; nhu cầu tham quan thôi thúc chính quyền và nhân dân giữ gìn, bảo tồn, phục dựng di tích, đồng thời mang lại nguồn thu để tái đầu tư cho bảo tồn[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Di sản thiên nhiên không cần đến công tác bảo tồn vì tự nhiên có khả năng tự phục hồi hoàn toàn.",
+            "is_true": false,
+            "explanation": "Công tác bảo tồn và phát huy giá trị của di sản thiên nhiên góp phần phát triển đa dạng sinh học, làm tăng giá trị khoa học của di sản và hạn chế tác động tiêu cực từ con người[cite: 3]."
+          },
+          {
+            "id": "d",
+            "statement": "Bảo tồn di sản văn hóa phi vật thể đòi hỏi các biện pháp như sưu tầm, lưu giữ, truyền nghề và trình diễn để truyền lại cho thế hệ sau.",
+            "is_true": true,
+            "explanation": "Nhờ công tác bảo tồn thông qua sưu tầm, truyền nghề, trình diễn,... mà các di sản văn hóa phi vật thể được tái tạo, giữ gìn và lưu truyền từ thế hệ này sang thế hệ khác[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 300,
+        "artifact_id": "ARTIFACT_HOANG_THANH_THANG_LONG"
+      },
+      "prerequisite_node_ids": [
+        "NODE_10_03"
+      ]
+    },
+    {
+      "_id": "NODE_10_05",
+      "campaign_id": "CAMP_THPT_10_03",
+      "title": "Ánh sáng từ các dòng sông phương Đông",
+      "map_coordinates": {"x": 300, "y": 400},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Văn minh là sự tiến bộ về vật chất và tinh thần, là trạng thái phát triển cao của nền văn hoá khi loài người vượt qua thời kì dã man, với các tiêu chuẩn như: nhà nước, đô thị, chữ viết[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Ở phương Đông, các nền văn minh đầu tiên hình thành từ cuối thiên niên kỉ IV TCN tại các lưu vực sông lớn như: Ai Cập (sông Nin), Ấn Độ (sông Ấn, sông Hằng), Trung Hoa (Hoàng Hà, Trường Giang)[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_05",
+            "title": "Tư liệu: Tặng phẩm của dòng sông",
+            "excerpt": "Nhà sử học Hy Lạp cổ đại Hê-rô-đốt từng nhận định: 'Ai Cập là tặng phẩm của sông Nin'[cite: 3]. Sông Nin bồi đắp dải đất phù sa màu mỡ gọi là 'Vùng đất đen', cung cấp nước tưới, tạo điều kiện cho nền kinh tế nông nghiệp phát triển rực rỡ và hình thành Nhà nước tập quyền do pha-ra-ông đứng đầu[cite: 3].",
+            "instruction": "Hãy so sánh điểm chung về cơ sở hình thành kinh tế giữa Ai Cập và Trung Hoa cổ đại."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Dựa vào kiến thức về các nền văn minh phương Đông, hãy xác định tính Đúng/Sai của các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Khái niệm 'văn hoá' và 'văn minh' là hoàn toàn đồng nhất và xuất hiện cùng lúc với sự ra đời của loài người.",
+            "is_true": false,
+            "explanation": "Văn hoá xuất hiện đồng thời với loài người, còn văn minh chỉ được sáng tạo trong thời kì phát triển cao của xã hội (khi có nhà nước, chữ viết)[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Tôn giáo có ảnh hưởng sâu rộng nhất của Ấn Độ cổ đại là Hin-đu giáo và Phật giáo.",
+            "is_true": true,
+            "explanation": "Ấn Độ là quê hương của nhiều tôn giáo lớn, trong đó Hin-đu giáo và Phật giáo có ảnh hưởng sâu sắc và lan tỏa ra nhiều quốc gia trên thế giới[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Hệ thống 10 chữ số mà nhân loại đang sử dụng ngày nay là một phát minh vĩ đại của nền văn minh Trung Hoa.",
+            "is_true": false,
+            "explanation": "Đóng góp quan trọng nhất của Toán học Ấn Độ (không phải Trung Hoa) là việc sáng tạo ra 10 chữ số mà ngày nay chúng ta đang sử dụng[cite: 3]."
+          },
+          {
+            "id": "d",
+            "statement": "Bốn phát minh lớn về kĩ thuật của người Trung Hoa bao gồm: kĩ thuật làm giấy, kĩ thuật in, thuốc súng và la bàn.",
+            "is_true": true,
+            "explanation": "Người Trung Hoa có 'Tứ đại phát minh' gồm giấy, in, thuốc súng và la bàn, có ý nghĩa to lớn đối với sự phát triển của nhân loại[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 300,
+        "card_id": "ARTIFACT_ROSETTA_STONE"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_10_06",
+      "campaign_id": "CAMP_THPT_10_03",
+      "title": "Dấu ấn Địa Trung Hải & Phong trào Phục hưng",
+      "map_coordinates": {"x": 600, "y": 250},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Văn minh Hy Lạp - La Mã cổ đại hình thành trên các bán đảo Nam Âu. Khác với phương Đông, địa hình nơi đây nhiều núi và cao nguyên, đất đai khô rắn, thuận lợi trồng nho, ô-liu và phát triển mạnh mẽ thủ công nghiệp, thương nghiệp đường biển[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Bước sang thế kỉ XV - XVII, Tây Âu chứng kiến phong trào Văn hóa Phục hưng bắt đầu từ I-ta-li-a. Đây là trào lưu văn hóa nhằm phục hưng những thành tựu của Hy Lạp - La Mã cổ đại, đồng thời là cuộc đấu tranh tư tưởng của giai cấp tư sản chống lại chế độ phong kiến và sự lũng đoạn của Giáo hội Cơ Đốc[cite: 3]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Triển lãm nghệ thuật cổ điển",
+            "task": "Phân tích giá trị nhân văn qua nghệ thuật",
+            "items": [
+              {"id": "item_1", "clue": "Kiến trúc", "info": "Đền Pác-tê-nông (Hy Lạp) và Đấu trường Cô-li-dê (La Mã) phản ánh tính thực tế và nghệ thuật tính toán hình học xuất sắc[cite: 3]."},
+              {"id": "item_2", "clue": "Hội họa Phục hưng", "info": "Các tác phẩm như Bữa tiệc cuối cùng, Nàng Mô-na Li-sa của Lê-ô-na đờ Vanh-xi đề cao vẻ đẹp tự nhiên và giá trị con người[cite: 3]."}
+            ]
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Phân tích đặc điểm của văn minh phương Tây qua các nhận định sau, chọn Đúng/Sai:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Nền tảng kinh tế chủ đạo của văn minh Hy Lạp - La Mã cổ đại là nông nghiệp trồng lúa nước giống như phương Đông.",
+            "is_true": false,
+            "explanation": "Ngành kinh tế chủ đạo của người Hy Lạp - La Mã cổ đại là thủ công nghiệp và thương nghiệp, đặc biệt là thương mại đường biển quanh Địa Trung Hải[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Hệ thống chữ La-tinh do người La Mã sáng tạo ra ngày nay là loại văn tự chữ cái được sử dụng phổ biến nhất trên thế giới.",
+            "is_true": true,
+            "explanation": "Người La Mã dựa trên chữ viết Hy Lạp để xây dựng chữ La-tinh, và đến nay nó là loại văn tự được sử dụng phổ biến nhất trên thế giới[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Trong thời kì cổ đại, các quốc gia Hy Lạp đã thiết lập bộ máy cai trị theo mô hình quân chủ chuyên chế trung ương tập quyền cao độ.",
+            "is_true": false,
+            "explanation": "Từ thế kỉ VIII - IV TCN, các thành bang ở Hy Lạp đã hình thành và phát triển theo thể chế cộng hòa dân chủ chủ nô[cite: 3]."
+          },
+          {
+            "id": "d",
+            "statement": "Một trong những thành tựu nổi bật của khoa học thời Phục hưng là Thuyết Nhật tâm của Ni-cô-lai Cô-péc-ních.",
+            "is_true": true,
+            "explanation": "Lĩnh vực khoa học nổi bật thời Phục hưng là Thiên văn học với Thuyết Nhật tâm của Cô-péc-ních, góp phần đẩy lùi sự chi phối của thần học[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 350,
+        "card_id": "CARD_LEONARDO_DA_VINCI"
+      },
+      "prerequisite_node_ids": [
+        "NODE_10_05"
+      ]
+    },
+    {
+      "_id": "NODE_10_07",
+      "campaign_id": "CAMP_THPT_10_04",
+      "title": "Kỷ nguyên Cơ giới hóa và Điện khí hóa",
+      "map_coordinates": {"x": 200, "y": 450},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Cách mạng công nghiệp lần thứ nhất bắt đầu ở Anh vào giữa thế kỉ XVIII, khởi điểm từ ngành dệt và tạo ra bước nhảy vọt từ lao động thủ công sang lao động bằng máy móc[cite: 3]. Phát minh máy hơi nước của Giêm Oát (1784) đã tạo ra nguồn động lực mới, khởi đầu quá trình công nghiệp hoá[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Cách mạng công nghiệp lần thứ hai (từ giữa thế kỉ XIX đến 1914) gắn liền với việc ứng dụng điện năng và động cơ đốt trong để sản xuất hàng loạt[cite: 3]. Những phát minh của Tô-mát Ê-đi-xơn, Ni-cô-la Tét-la hay xe hơi của Hen-ri Pho đã làm thay đổi hoàn toàn diện mạo thế giới[cite: 3]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Tác động kép",
+            "task": "Khám phá hệ quả xã hội",
+            "items": [
+              {"id": "item_1", "clue": "Đô thị hóa", "info": "Sự ra đời của các trung tâm công nghiệp mới và thành thị đông dân như Luân Đôn, Pa-ri[cite: 3]."},
+              {"id": "item_2", "clue": "Giai cấp đối kháng", "info": "Hình thành hai giai cấp đối kháng gay gắt: tư sản công nghiệp nắm tư liệu sản xuất và giai cấp vô sản làm thuê[cite: 3]."}
+            ]
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Phân tích các nhận định sau về Cách mạng công nghiệp lần thứ nhất và thứ hai (Đúng/Sai):",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Động cơ hơi nước là phát minh nền tảng đưa đến thành công của Cách mạng công nghiệp lần thứ hai.",
+            "is_true": false,
+            "explanation": "Động cơ hơi nước là biểu tượng của Cách mạng công nghiệp lần thứ nhất. Cách mạng lần thứ hai gắn với điện năng và động cơ đốt trong[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Cách mạng công nghiệp lần thứ nhất khởi đầu ở nước Anh nhờ có nhiều thuận lợi về chính trị, nguồn tư bản và hiện tượng 'rào đất cướp ruộng'.",
+            "is_true": true,
+            "explanation": "Nước Anh có nguồn vốn tích lũy lớn, tài nguyên phong phú, chính trị ổn định và lực lượng lao động dồi dào từ hiện tượng 'rào đất cướp ruộng'[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Bên cạnh việc thúc đẩy kinh tế, các cuộc cách mạng này cũng gây ra tác động tiêu cực như ô nhiễm môi trường và xâm chiếm thuộc địa.",
+            "is_true": true,
+            "explanation": "Bên cạnh thành tựu kinh tế, cách mạng công nghiệp tạo ra mặt trái như ô nhiễm môi trường, bóc lột sức lao động và đẩy mạnh tranh giành thuộc địa[cite: 3]."
+          },
+          {
+            "id": "d",
+            "statement": "Máy bay là một trong những phát minh quan trọng của cuộc Cách mạng công nghiệp lần thứ nhất.",
+            "is_true": false,
+            "explanation": "Máy bay do anh em nhà Rai thử nghiệm thành công (1903) là thành tựu tiêu biểu của Cách mạng công nghiệp lần thứ hai[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 250,
+        "card_id": "CARD_JAMES_WATT"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_10_08",
+      "campaign_id": "CAMP_THPT_10_04",
+      "title": "Kỷ nguyên Số và Trí tuệ nhân tạo",
+      "map_coordinates": {"x": 500, "y": 600},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Cách mạng công nghiệp lần thứ ba (Cách mạng kĩ thuật số) diễn ra vào nửa sau thế kỉ XX[cite: 3]. Nó sử dụng điện tử và công nghệ thông tin để tự động hoá sản xuất, với các thành tựu vĩ đại như máy tính, internet, người máy và công cuộc chinh phục vũ trụ[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Cách mạng công nghiệp lần thứ tư (Cách mạng 4.0) bắt đầu từ đầu thế kỉ XXI, gắn liền với những đột phá trong lĩnh vực Trí tuệ nhân tạo (AI), Internet vạn vật (IoT), Dữ liệu lớn (Big Data) và công nghệ in 3D[cite: 3]. Cuộc cách mạng này làm mờ ranh giới giữa Vật lí, kĩ thuật số và Sinh học[cite: 3]."
+        },
+        {
+          "type": "simulation_game",
+          "data": {
+            "task": "Đánh giá Tác động Kép 4.0",
+            "instruction": "Kéo thả các 'Tác động' vào hai cột 'Tích cực' hoặc 'Tiêu cực' đối với xã hội: Tiết kiệm thời gian; Nguy cơ mất việc làm; Tăng năng suất; Lộ thông tin cá nhân; Toàn cầu hóa[cite: 3]."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Dựa vào kiến thức về Cách mạng công nghiệp thời kì hiện đại, hãy xác định tính Đúng/Sai:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Sự xuất hiện của máy tính điện tử và mạng internet là thành tựu tiêu biểu của Cách mạng công nghiệp lần thứ ba.",
+            "is_true": true,
+            "explanation": "Máy tính (như ENIAC) và mạng lưới internet toàn cầu là những bước tiến cốt lõi của Cách mạng kĩ thuật số (lần thứ ba)[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Cách mạng công nghiệp lần thứ tư diễn ra trong bối cảnh các nguồn tài nguyên hóa thạch vẫn còn dồi dào và vô tận.",
+            "is_true": false,
+            "explanation": "Một trong những bối cảnh dẫn tới các mạng hiện đại là sự vơi cạn các nguồn tài nguyên hóa thạch (dầu mỏ, than đá), đòi hỏi tìm ra năng lượng và vật liệu mới[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Cuộc Cách mạng công nghiệp lần thứ tư giải phóng hoàn toàn con người khỏi mọi rủi ro về bảo mật thông tin và an ninh mạng.",
+            "is_true": false,
+            "explanation": "Bên cạnh sự thuận tiện, kỉ nguyên số phát sinh các vấn đề nghiêm trọng liên quan đến bảo mật thông tin cá nhân và tính chính xác của thông tin trên mạng xã hội[cite: 3]."
+          },
+          {
+            "id": "d",
+            "statement": "Việc sử dụng robot có trí tuệ nhân tạo (như Sophia) là minh chứng cho sự làm mờ ranh giới giữa thế giới vật lí và kĩ thuật số trong CMCN 4.0.",
+            "is_true": true,
+            "explanation": "Công nghệ AI và robot trong CMCN 4.0 mô phỏng hành vi, cảm xúc của con người, tích hợp các công nghệ làm mờ ranh giới Vật lí, kĩ thuật số và Sinh học[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 300,
+        "card_id": "ARTIFACT_ENIAC_COMPUTER"
+      },
+      "prerequisite_node_ids": [
+        "NODE_10_07"
+      ]
+    },
+    {
+      "_id": "NODE_10_09",
+      "campaign_id": "CAMP_THPT_10_05",
+      "title": "Ngã tư đường và Cội nguồn Đông Nam Á",
+      "map_coordinates": {"x": 200, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Với vị trí địa lí nằm trên con đường hàng hải nối liền Ấn Độ Dương và Thái Bình Dương, Đông Nam Á được xem như một 'ngã tư đường', cầu nối của những nền văn minh lớn trên thế giới[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Trước khi tiếp xúc với văn minh Trung Hoa và Ấn Độ, ở khu vực này đã hình thành nền văn minh bản địa dựa trên nền tảng nông nghiệp lúa nước, với tổ chức xã hội cơ bản là các 'làng'[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_06",
+            "title": "Tư liệu: Tiếp biến văn hóa",
+            "excerpt": "Thông qua thương mại đường biển, cư dân Đông Nam Á đã tiếp nhận ảnh hưởng của văn minh Ấn Độ (tôn giáo, chữ viết, nghệ thuật) từ các thương nhân, nhà truyền giáo[cite: 3]. Đồng thời, văn minh Trung Hoa cũng ảnh hưởng mạnh mẽ, đặc biệt trên các lĩnh vực tư tưởng chính trị, văn hoá, giáo dục[cite: 3].",
+            "instruction": "Chỉ ra con đường chủ yếu giúp Đông Nam Á tiếp nhận văn minh Ấn Độ."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Dựa vào kiến thức về cơ sở hình thành văn minh Đông Nam Á, hãy xác định tính Đúng/Sai của các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Văn minh Đông Nam Á chỉ được hình thành sau khi có sự du nhập và khai hóa từ các nền văn minh Ấn Độ, Trung Hoa.",
+            "is_true": false,
+            "explanation": "Sự hình thành văn minh Đông Nam Á trước hết có nguồn gốc bản địa do cư dân tại chỗ sáng tạo ra (nông nghiệp lúa nước, làng xã), sau đó mới tiếp thu ảnh hưởng từ bên ngoài[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Đông Nam Á chịu ảnh hưởng sâu sắc của văn minh phương Tây ngay từ thời kỳ cổ đại.",
+            "is_true": false,
+            "explanation": "Trong thời kì cổ - trung đại, nền văn minh từ bên ngoài có ảnh hưởng sớm và sâu sắc nhất tới Đông Nam Á là văn minh Ấn Độ và Trung Hoa[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Gió mùa và khí hậu biển đã giúp khu vực Đông Nam Á trở nên xanh tốt, trù phú, tạo điều kiện phát triển nông nghiệp lúa nước.",
+            "is_true": true,
+            "explanation": "Khí hậu nhiệt đới ẩm gió mùa và hệ thống sông ngòi dày đặc tạo điều kiện thuận lợi cho thực vật sinh sôi, đặc biệt là nghề trồng lúa nước[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 250,
+        "card_id": "ARTIFACT_DONG_SON_DRUM"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_10_10",
+      "campaign_id": "CAMP_THPT_10_05",
+      "title": "Di sản và Kiến trúc phương Đông",
+      "map_coordinates": {"x": 350, "y": 450},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Cư dân Đông Nam Á có tín ngưỡng bản địa phong phú như sùng bái tự nhiên, phồn thực và thờ cúng tổ tiên[cite: 3]. Quá trình lịch sử đã đưa các tôn giáo lớn như Phật giáo, Hin-đu giáo, Hồi giáo, Công giáo du nhập và cùng tồn tại, phát triển một cách hòa hợp[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Trước khi sáng tạo chữ viết riêng (chữ Khơ-me cổ, chữ Chăm cổ, chữ Nôm...), cư dân Đông Nam Á sử dụng chữ viết cổ của Ấn Độ (Phạn, Pa-li) và chữ Hán của Trung Quốc[cite: 3]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Kiến trúc Tôn giáo Đông Nam Á",
+            "task": "Ghép nối di sản",
+            "items": [
+              {"id": "item_1", "clue": "Kiến trúc Phật giáo & Hin-đu", "info": "Đền Bô-rô-bu-đua (In-đô-nê-xi-a), Ăng-co Vát và Ăng-co Thom (Cam-pu-chia), khu đền tháp Mỹ Sơn (Việt Nam) đạt đến đỉnh cao rực rỡ[cite: 3]."}
+            ]
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Phân tích đặc điểm thành tựu văn minh Đông Nam Á qua các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Sự sáng tạo ra các loại chữ viết như Chăm cổ, Khơ-me cổ, chữ Nôm thể hiện ý thức tự chủ, tự cường của cư dân Đông Nam Á.",
+            "is_true": true,
+            "explanation": "Trên cơ sở học tập chữ viết từ bên ngoài, việc sáng tạo chữ viết riêng thể hiện sức sáng tạo, ý thức tự chủ và tạo điều kiện phát triển văn học dân tộc[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Mọi công trình kiến trúc cổ ở Đông Nam Á đều là sản phẩm do các cộng đồng cư dân di cư từ Ấn Độ và Trung Quốc trực tiếp xây dựng.",
+            "is_true": false,
+            "explanation": "Các công trình kiến trúc dù mang phong cách Phật giáo và Hin-đu giáo nhưng vẫn có nét độc đáo riêng, thể hiện bản sắc văn hóa của từng dân tộc Đông Nam Á[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Tín ngưỡng sùng bái tự nhiên (thờ thần Lúa) là một nét văn hóa truyền thống độc đáo xuất phát từ nền văn minh nông nghiệp của khu vực.",
+            "is_true": true,
+            "explanation": "Tín ngưỡng bản địa như thờ thần Lúa xuất phát từ nhu cầu sản xuất nông nghiệp lúa nước và tiếp tục tồn tại đến ngày nay[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 300,
+        "card_id": "ARTIFACT_ANGKOR_WAT"
+      },
+      "prerequisite_node_ids": [
+        "NODE_10_09"
+      ]
+    },
+    {
+      "_id": "NODE_10_11",
+      "campaign_id": "CAMP_THPT_10_05",
+      "title": "Ba nền văn minh cổ trên đất nước Việt Nam",
+      "map_coordinates": {"x": 500, "y": 200},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Từ hơn 2000 năm trước, trên lãnh thổ Việt Nam đã hình thành ba trung tâm văn minh: Văn Lang - Âu Lạc (Bắc Bộ và Bắc Trung Bộ), Chăm-pa (miền Trung) và Phù Nam (Nam Bộ)[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Văn minh Văn Lang - Âu Lạc (văn minh Đông Sơn) có cội nguồn từ văn hoá Phùng Nguyên, rực rỡ với kỹ thuật đúc đồng (trống đồng Ngọc Lũ) và kinh tế trồng lúa nước[cite: 3]. Văn minh Chăm-pa kết hợp văn hóa bản địa với văn minh Ấn Độ, tạo ra các công trình đền tháp đồ sộ (Mỹ Sơn)[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_07",
+            "title": "Tư liệu: Đế chế thương mại biển",
+            "excerpt": "Văn minh Phù Nam hình thành ở khu vực Nam Bộ. Với cảng thị Óc Eo sầm uất, Phù Nam trở thành quốc gia thương mại hướng biển phát triển hùng mạnh, có mối liên hệ buôn bán rộng rãi với nhiều quốc gia[cite: 3].",
+            "instruction": "Chỉ ra đặc trưng kinh tế khác biệt của Phù Nam so với Văn Lang - Âu Lạc."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Đánh giá các nhận định sau về ba nền văn minh cổ trên đất nước Việt Nam:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Cả ba nền văn minh cổ trên đất nước Việt Nam đều có nguồn gốc hoàn toàn bản địa và không chịu ảnh hưởng từ bên ngoài.",
+            "is_true": false,
+            "explanation": "Dù có cội nguồn bản địa, văn minh Chăm-pa và Phù Nam chịu ảnh hưởng rất mạnh mẽ và sâu sắc từ nền văn minh Ấn Độ (chữ viết, tôn giáo, kiến trúc)[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Nhu cầu trị thủy, làm thủy lợi và bảo vệ cuộc sống chung của cộng đồng là cơ sở quan trọng hình thành nhà nước Văn Lang - Âu Lạc.",
+            "is_true": true,
+            "explanation": "Xuất phát từ yêu cầu phát triển nông nghiệp (trị thủy, khai hoang) và bảo vệ cộng đồng, các làng đã liên kết lại tạo cơ sở hình thành nhà nước đầu tiên ở Việt Nam[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Cảng thị Óc Eo là một di chỉ khảo cổ học nổi tiếng thuộc nền văn minh Chăm-pa.",
+            "is_true": false,
+            "explanation": "Cảng thị Óc Eo nằm ở khu vực Nam Bộ, thuộc về nền văn minh Phù Nam, không phải Chăm-pa[cite: 3]."
+          },
+          {
+            "id": "d",
+            "statement": "Tổ chức bộ máy nhà nước Văn Lang - Âu Lạc tuy đơn giản, sơ khai nhưng đã thoát khỏi tổ chức bộ lạc.",
+            "is_true": true,
+            "explanation": "Nhà nước Văn Lang đứng đầu là Hùng Vương, có Lạc hầu, Lạc tướng giúp việc. Tuy còn sơ khai nhưng đây là một tổ chức nhà nước, tạo tiền đề cho sự phát triển văn minh[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 350,
+        "card_id": "ARTIFACT_OC_EO_COIN"
+      },
+      "prerequisite_node_ids": [
+        "NODE_10_10"
+      ]
+    },
+    {
+      "_id": "NODE_10_12",
+      "campaign_id": "CAMP_THPT_10_06",
+      "title": "Kỷ nguyên Văn minh Đại Việt",
+      "map_coordinates": {"x": 250, "y": 350},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Văn minh Đại Việt là những sáng tạo vật chất và tinh thần của cộng đồng dân tộc sinh sống trên lãnh thổ Việt Nam thời kì phong kiến độc lập (từ thế kỉ X đến giữa thế kỉ XIX)[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Nền văn minh này phát triển dựa trên nền nông nghiệp lúa nước và văn hoá làng xã, là kết tinh trí tuệ trong công cuộc xây dựng, bảo vệ Tổ quốc và tiếp thu có chọn lọc tinh hoa từ bên ngoài (Trung Hoa, Ấn Độ, phương Tây)[cite: 3]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_08",
+            "title": "Tư liệu: Chuyển biến tư tưởng và văn hóa",
+            "excerpt": "Nếu thời Lý - Trần đặc trưng bởi sự kết hợp hài hòa 'Tam giáo đồng nguyên' (Nho - Phật - Đạo), thì từ thế kỉ XV đến thế kỉ XIX (đặc biệt là thời Lê sơ), Nho giáo vươn lên giữ địa vị thống trị[cite: 3]. Trên lĩnh vực văn học, sự ra đời của văn học chữ Nôm là biểu hiện mạnh mẽ của tinh thần tự chủ[cite: 3].",
+            "instruction": "Chỉ ra sự thay đổi về hệ tư tưởng thống trị giữa thời Lý - Trần và thời Lê sơ."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Dựa vào kiến thức về văn minh Đại Việt, hãy xác định tính Đúng/Sai của các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Đặc trưng nổi bật của văn minh Đại Việt thời nhà Nguyễn là tính thống nhất cao độ về mặt lãnh thổ và thiết chế chính trị.",
+            "is_true": true,
+            "explanation": "Nhà Nguyễn đã xây dựng được một quốc gia thống nhất rộng lớn, kéo theo đặc trưng của văn minh thời kỳ này là tính thống nhất[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Thương nghiệp Đại Việt phát triển chủ yếu là do sức ép mở cửa từ các nước phương Tây.",
+            "is_true": false,
+            "explanation": "Thương nghiệp Đại Việt phát triển có nguyên nhân chủ quan từ sự phát triển nội tại của nông nghiệp, thủ công nghiệp và các chính sách khuyến khích của một số triều đại[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Sự ra đời của chữ Quốc ngữ vào thế kỉ XVII xuất phát ban đầu từ nhu cầu truyền bá đạo Công giáo của các giáo sĩ phương Tây.",
+            "is_true": true,
+            "explanation": "Chữ Quốc ngữ (sử dụng chữ cái La-tinh để ghi âm tiếng Việt) ra đời từ nhu cầu truyền đạo của các giáo sĩ phương Tây, sau đó dần trở thành văn tự chính thức[cite: 3]."
+          },
+          {
+            "id": "d",
+            "statement": "Trong kỷ nguyên Đại Việt, Phật giáo luôn luôn giữ vị trí độc tôn và là hệ tư tưởng thống trị xuyên suốt từ thế kỉ X đến XIX.",
+            "is_true": false,
+            "explanation": "Phật giáo phát triển mạnh thời Lý - Trần (cùng với Nho và Đạo giáo tạo nên Tam giáo đồng nguyên), nhưng từ thế kỉ XV (thời Lê sơ), Nho giáo mới vươn lên giữ địa vị thống trị[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 300,
+        "card_id": "ARTIFACT_QUOC_TRIEU_HINH_LUAT"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_10_13",
+      "campaign_id": "CAMP_THPT_10_06",
+      "title": "Bức tranh Văn hóa 54 Dân tộc",
+      "map_coordinates": {"x": 400, "y": 450},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Cộng đồng 54 dân tộc ở Việt Nam được phân chia thành 5 ngữ hệ chính: Nam Á, Thái – Ka-đai, Nam Đảo, Mông – Dao và Hán – Tạng[cite: 3]. Trong đó, người Kinh (thuộc ngữ hệ Nam Á) chiếm đa số và phân bố chủ yếu ở đồng bằng[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Hoạt động kinh tế chính của người Kinh và nhiều dân tộc thiểu số là nông nghiệp lúa nước, kết hợp với các nghề thủ công truyền thống. Ở vùng núi cao, đồng bào sáng tạo ra ruộng bậc thang để thích ứng với địa hình dốc[cite: 3]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Di sản kiến trúc dân gian",
+            "task": "Khám phá không gian sống",
+            "items": [
+              {"id": "item_1", "clue": "Nhà trệt", "info": "Nhà ở truyền thống của người Kinh thường là nhà trệt xây bằng gạch hoặc đắp bằng đất, phản ánh lối sống đồng bằng[cite: 3]."},
+              {"id": "item_2", "clue": "Nhà sàn", "info": "Các dân tộc thiểu số vùng núi thường ở nhà sàn làm bằng gỗ, tre, nứa để phòng thú dữ và thích ứng với môi trường[cite: 3]."}
+            ]
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Đánh giá các nhận định sau về đời sống vật chất và tinh thần của các dân tộc Việt Nam:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Tất cả các dân tộc thiểu số ở Việt Nam đều sử dụng chung một nhóm ngôn ngữ thuộc ngữ hệ Nam Đảo.",
+            "is_true": false,
+            "explanation": "54 dân tộc ở Việt Nam có sự đa dạng rất lớn về ngôn ngữ, được chia thành tới 5 ngữ hệ khác nhau (Nam Á, Thái – Ka-đai, Nam Đảo, Mông – Dao, Hán – Tạng)[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Điểm chung trong tín ngưỡng của các dân tộc Việt Nam là đều có tín ngưỡng 'vạn vật hữu linh' (mọi vật đều có linh hồn) và thờ cúng tổ tiên.",
+            "is_true": true,
+            "explanation": "Tín ngưỡng vạn vật hữu linh và tục thờ cúng tổ tiên là nét chung mang tính cốt lõi trong đời sống tâm linh của cộng đồng các dân tộc Việt Nam[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Đời sống tinh thần của người Kinh và các dân tộc thiểu số luôn khép kín, tuyệt đối không tiếp thu văn hóa tiên tiến từ bên ngoài.",
+            "is_true": false,
+            "explanation": "Người Kinh và các dân tộc thiểu số luôn giữ gìn bản sắc nhưng không ngừng giao lưu, tiếp thu và phát triển những giá trị tôn giáo, văn hoá phù hợp từ bên ngoài[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 250,
+        "card_id": "ARTIFACT_RUONG_BAC_THANG"
+      },
+      "prerequisite_node_ids": [
+        "NODE_10_12"
+      ]
+    },
+    {
+      "_id": "NODE_10_14",
+      "campaign_id": "CAMP_THPT_10_06",
+      "title": "Khối Đại đoàn kết dân tộc trong lịch sử",
+      "map_coordinates": {"x": 600, "y": 550},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Các dân tộc ở Việt Nam sống xen kẽ nhau, không có dân tộc thiểu số nào cư trú theo vùng lãnh thổ riêng biệt. Tính chất cư trú đan xen này tạo điều kiện thuận lợi để các dân tộc tăng cường hiểu biết, đoàn kết tương trợ nhau cùng phát triển[cite: 3]."
+        },
+        {
+          "type": "text",
+          "data": "Khối đại đoàn kết dân tộc được hình thành trong cuộc đấu tranh hàng nghìn năm chống phong kiến phương Bắc, trở thành nhân tố quan trọng nhất quyết định sự thành công của công cuộc dựng nước và giữ nước[cite: 3]."
+        },
+        {
+          "type": "policy_game",
+          "data": {
+            "question": "Tư liệu Lịch sử: 'Đoàn kết toàn dân không phân biệt giống nòi, gái, trai, giai cấp, tôn giáo' (Hiến pháp 1946). Hãy xác định nguyên tắc cốt lõi trong xây dựng khối đại đoàn kết hiện nay?",
+            "options": [
+              "Chỉ ưu tiên phát triển văn hóa cho người Kinh ở khu vực đồng bằng.",
+              "Đoàn kết, bình đẳng, tôn trọng và tương trợ nhau cùng phát triển.",
+              "Phân chia các dân tộc thiểu số về sống tập trung tại các khu tự trị độc lập."
+            ],
+            "correct_option": 1,
+            "effect": "Tuyệt vời! Chính sách dân tộc của Nhà nước Việt Nam hiện nay mang tính toàn diện, dựa trên nguyên tắc: bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển, nghiêm cấm mọi hành vi kì thị, chia rẽ[cite: 3]."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Xác định tính Đúng/Sai của các nhận định về lịch sử khối đại đoàn kết dân tộc:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Việc triều đình nhà Lý gả công chúa cho các thủ lĩnh người dân tộc thiểu số miền biên giới là một biện pháp củng cố khối đại đoàn kết dân tộc.",
+            "is_true": true,
+            "explanation": "Chính sách phong tước và gả công chúa (ví dụ như gả công chúa Thiều Dung cho Dương Tự Minh) là cách các vương triều phong kiến thắt chặt quan hệ với tộc người thiểu số miền biên cương[cite: 3]."
+          },
+          {
+            "id": "b",
+            "statement": "Dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, khối đại đoàn kết dân tộc phát triển đến đỉnh cao thông qua tổ chức Mặt trận dân tộc thống nhất Việt Nam.",
+            "is_true": true,
+            "explanation": "Mặt trận dân tộc thống nhất là tổ chức tập hợp, đoàn kết toàn dân tộc dưới sự lãnh đạo của Đảng Cộng sản Việt Nam[cite: 3]."
+          },
+          {
+            "id": "c",
+            "statement": "Trong công cuộc bảo vệ Tổ quốc ngày nay, khối đại đoàn kết toàn dân tộc chỉ được xem là một sách lược tạm thời, không có giá trị chiến lược.",
+            "is_true": false,
+            "explanation": "Khối đại đoàn kết toàn dân tộc được Đảng Cộng sản Việt Nam xác định là đường lối chiến lược xuyên suốt của cách mạng Việt Nam[cite: 3]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 400,
+        "card_id": "CARD_MAT_TRAN_DAN_TOC"
+      },
+      "prerequisite_node_ids": [
+        "NODE_10_13"
+      ]
+    },
+    {
+      "_id": "NODE_10_CD1",
+      "campaign_id": "CAMP_THPT_10_CHUYENDE",
+      "title": "Thông sử và Lịch sử theo lĩnh vực",
+      "map_coordinates": {"x": 200, "y": 200},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Thông sử là hình thức trình bày lịch sử một cách tổng hợp, đề cập đến tất cả các lĩnh vực đời sống trong quá khứ (chính trị, kinh tế, văn hóa, xã hội...) từ khởi nguyên đến ngày nay của một địa phương, quốc gia hay toàn thế giới[cite: 1]."
+        },
+        {
+          "type": "text",
+          "data": "Bên cạnh thông sử, để đáp ứng nhu cầu nghiên cứu chuyên sâu, lịch sử được chia thành các lĩnh vực như: lịch sử văn hoá, lịch sử tư tưởng, lịch sử xã hội, lịch sử kinh tế[cite: 1]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Dựa vào kiến thức về các lĩnh vực Sử học, hãy xác định tính Đúng/Sai của các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Tư tưởng Hồ Chí Minh và đường lối cách mạng Việt Nam dưới sự lãnh đạo của Đảng Cộng sản là đỉnh cao của lịch sử tư tưởng Việt Nam.",
+            "is_true": true,
+            "explanation": "Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng sáng tạo chủ nghĩa Mác - Lê-nin, kế thừa tinh hoa dân tộc và nhân loại, được xem là một đỉnh cao trong tiến trình lịch sử tư tưởng Việt Nam[cite: 1]."
+          },
+          {
+            "id": "b",
+            "statement": "Đại Việt sử ký toàn thư do Ngô Sỹ Liên biên soạn là một tác phẩm viết theo hình thức lịch sử theo lĩnh vực.",
+            "is_true": false,
+            "explanation": "Đại Việt sử ký toàn thư là một bộ 'thông sử' dân tộc tiêu biểu của Việt Nam, ghi chép lại một cách toàn diện lịch sử nước ta[cite: 1]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 250,
+        "card_id": "CARD_THONG_SU"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_10_CD2",
+      "campaign_id": "CAMP_THPT_10_CHUYENDE",
+      "title": "Bảo tồn di sản - Hành trình giữ lửa",
+      "map_coordinates": {"x": 400, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Bảo tồn là bảo vệ và giữ gìn sự tồn tại của di sản theo dạng thức vốn có của nó[cite: 1]. Phát huy giá trị di sản là đưa di sản văn hoá vào thực tiễn xã hội, biến nó thành nội lực góp phần phát triển kinh tế - xã hội[cite: 1]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_10_CD2",
+            "title": "Tư liệu: Tác động của con người đến di sản",
+            "excerpt": "Trường hợp Thung lũng En-bơ (Đức) bị UNESCO tước danh hiệu Di sản thế giới vì chính quyền địa phương đã xây dựng một cây cầu bắc ngang qua sông, làm hỏng cảnh quan thiên nhiên và biến dạng giá trị cốt lõi của di sản này[cite: 1].",
+            "instruction": "Chỉ ra nguyên tắc cơ bản trong bảo tồn di sản đã bị vi phạm trong đoạn tư liệu trên."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Đánh giá các nhận định sau về công tác bảo tồn di sản văn hóa:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Di sản văn hóa phi vật thể (như Hát Xoan, Đờn ca tài tử) được xếp hạng theo các cấp độ quốc gia và thế giới để phân biệt cao - thấp.",
+            "is_true": false,
+            "explanation": "Công ước năm 2003 của UNESCO bác bỏ việc xếp hạng di sản phi vật thể thành thứ bậc cao - thấp, vì tất cả di sản phi vật thể đều bình đẳng và có giá trị riêng đối với cộng đồng sáng tạo ra chúng[cite: 1]."
+          },
+          {
+            "id": "b",
+            "statement": "Điều cốt lõi trong hoạt động bảo tồn di sản là phải đảm bảo tính nguyên trạng, giữ được 'yếu tố gốc cấu thành di tích'.",
+            "is_true": true,
+            "explanation": "Bảo tồn luôn đòi hỏi việc đảm bảo tính nguyên trạng, tính xác thực và toàn vẹn của di sản dựa trên cơ sở khoa học[cite: 1]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 300,
+        "card_id": "ARTIFACT_NHA_NHAC_CUNG_DINH"
+      },
+      "prerequisite_node_ids": [
+        "NODE_10_CD1"
+      ]
+    },
+    {
+      "_id": "NODE_10_CD3",
+      "campaign_id": "CAMP_THPT_10_CHUYENDE",
+      "title": "Hành trình lập pháp và Lịch sử Hiến pháp",
+      "map_coordinates": {"x": 600, "y": 400},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Lịch sử pháp luật Việt Nam thời phong kiến ghi dấu ấn với hai bộ luật lớn: Quốc triều hình luật (Luật Hồng Đức thời Lê sơ) và Hoàng Việt luật lệ (Luật Gia Long thời Nguyễn)[cite: 1]."
+        },
+        {
+          "type": "text",
+          "data": "Bước sang thời kỳ hiện đại, từ năm 1946 đến nay, Nhà nước Việt Nam đã ban hành 5 bản Hiến pháp (1946, 1959, 1980, 1992, 2013)[cite: 1]. Các bản Hiến pháp này đều là đạo luật gốc, phản ánh bối cảnh lịch sử và làm nền tảng pháp lý cho sự phát triển của đất nước[cite: 1]."
+        },
+        {
+          "type": "policy_game",
+          "data": {
+            "question": "Bộ luật thời quân chủ nào có những quy định tiến bộ vượt thời đại như bảo vệ quyền lợi của người già, trẻ em, phụ nữ và người tàn tật?",
+            "options": [
+              "Hình thư (Thời Lý)",
+              "Hoàng Việt luật lệ (Luật Gia Long)",
+              "Cả Quốc triều hình luật và Hoàng Việt luật lệ"
+            ],
+            "correct_option": 2,
+            "effect": "Chính xác! Cả hai bộ Quốc triều hình luật và Hoàng Việt luật lệ đều có nhiều quy định tiến bộ, nhân văn nhằm bảo vệ những người yếu thế trong xã hội, dù bản chất của chúng vẫn là bảo vệ chế độ quân chủ[cite: 1]."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Xác định tính Đúng/Sai của các nhận định về lịch sử Nhà nước và pháp luật Việt Nam:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Mô hình nhà nước quân chủ thời Lý - Trần nổi bật với đặc điểm 'thân dân', thể hiện qua việc vua tự cày ruộng tịch điền và kế sách 'khoan thư sức dân'.",
+            "is_true": true,
+            "explanation": "Đặc điểm nổi bật của mô hình nhà nước Lý - Trần là tính thân dân, thông qua các hành động cụ thể của vua quan nhằm chăm lo cho dân chúng[cite: 1]."
+          },
+          {
+            "id": "b",
+            "statement": "Bản Hiến pháp năm 1946 là bản hiến pháp đầu tiên của nước ta, quy định chế độ chính trị là một nước Dân chủ Cộng hòa, bảo đảm quyền tự do, bình đẳng của mọi công dân.",
+            "is_true": true,
+            "explanation": "Hiến pháp 1946 là bản hiến pháp đầu tiên, dân chủ và tiến bộ nhất ở Đông Nam Á lúc bấy giờ, ghi nhận thành quả Cách mạng tháng Tám và thiết lập thể chế Dân chủ Cộng hòa[cite: 1]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 350,
+        "card_id": "ARTIFACT_HIEN_PHAP_1946"
+      },
+      "prerequisite_node_ids": [
+        "NODE_10_CD2"
+      ]
+    },
+    {
+      "_id": "NODE_11_01",
+      "campaign_id": "CAMP_THPT_11_01",
+      "title": "Giải mã Cách mạng Tư sản",
+      "map_coordinates": {"x": 200, "y": 250},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Cách mạng tư sản là cuộc cách mạng do giai cấp tư sản lãnh đạo nhằm chống lại chế độ phong kiến, thiết lập nhà nước tư sản, mở đường cho chủ nghĩa tư bản phát triển[cite: 5]. Các cuộc cách mạng này bùng nổ từ giữa thế kỉ XVI đến đầu thế kỉ XX dựa trên các tiền đề về kinh tế, chính trị, xã hội và tư tưởng[cite: 5]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_11_01",
+            "title": "Tư liệu: Tiền đề Tư tưởng",
+            "excerpt": "Để tập hợp quần chúng nhân dân, giai cấp tư sản cần có hệ tư tưởng để chống lại hệ tư tưởng phong kiến bảo thủ. Ở Nê-đéc-lan và Anh, họ mượn 'ngọn cờ' tôn giáo cải cách[cite: 5]. Tại Pháp, nền tảng của hệ tư tưởng dân chủ tư sản chính là Triết học Ánh sáng với các đại diện tiêu biểu là S. Mông-te-xki-ơ, Ph. Vôn-te, G. G. Rút-xô[cite: 5].",
+            "instruction": "Chỉ ra điểm chung về mục đích sử dụng các trào lưu tư tưởng hoặc tôn giáo của giai cấp tư sản."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Dựa vào kiến thức về Cách mạng tư sản, hãy xác định tính Đúng/Sai của các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Nhiệm vụ cơ bản của mọi cuộc cách mạng tư sản chỉ là giải quyết vấn đề dân chủ: xóa bỏ chế độ phong kiến chuyên chế.",
+            "is_true": false,
+            "explanation": "Cách mạng tư sản bao gồm hai nhiệm vụ cơ bản: dân tộc (xoá bỏ cát cứ phong kiến, hình thành thị trường dân tộc thống nhất hoặc giải phóng dân tộc) và dân chủ (xoá bỏ phong kiến chuyên chế, xác lập nền dân chủ tư sản)[cite: 5]."
+          },
+          {
+            "id": "b",
+            "statement": "Động lực quyết định thắng lợi của các cuộc cách mạng tư sản là quần chúng nhân dân.",
+            "is_true": true,
+            "explanation": "Trong các cuộc cách mạng tư sản, giai cấp lãnh đạo và quần chúng nhân dân giữ vai trò quan trọng và là động lực quyết định thắng lợi của cách mạng[cite: 5]."
+          },
+          {
+            "id": "c",
+            "statement": "Giai cấp lãnh đạo các cuộc cách mạng tư sản luôn luôn và duy nhất chỉ có giai cấp tư sản.",
+            "is_true": false,
+            "explanation": "Lãnh đạo cách mạng tư sản là giai cấp tư sản và đồng minh của họ (chủ nô ở Mỹ, quý tộc mới ở Anh, quý tộc tư sản hoá,...)[cite: 5, 6]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 300,
+        "card_id": "CARD_PHILOSOPHES"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_11_02",
+      "campaign_id": "CAMP_THPT_11_01",
+      "title": "Sự phát triển của Chủ nghĩa Tư bản",
+      "map_coordinates": {"x": 450, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Thời kì xác lập chủ nghĩa tư bản là thời kỳ tự do cạnh tranh. Đến cuối thế kỉ XIX - đầu thế kỉ XX, chủ nghĩa tư bản chuyển sang giai đoạn độc quyền. Các tổ chức tư bản độc quyền đã chi phối sự phát triển của toàn bộ nền kinh tế[cite: 5]."
+        },
+        {
+          "type": "text",
+          "data": "Chủ nghĩa tư bản hiện đại là thuật ngữ chỉ giai đoạn phát triển từ sau Chiến tranh thế giới thứ hai đến nay. Tiêu biểu là sự kết hợp giữa sức mạnh kinh tế của các tổ chức độc quyền tư nhân với sức mạnh chính trị của nhà nước tư sản[cite: 5]."
+        },
+        {
+          "type": "policy_game",
+          "data": {
+            "question": "Dù sở hữu tiềm năng to lớn nhờ áp dụng Cách mạng công nghiệp lần thứ tư, Chủ nghĩa Tư bản hiện đại vẫn đang phải đối mặt với thách thức nan giải nào mang tính bản chất?",
+            "options": [
+              "Thiếu hụt nguồn vốn đầu tư và tư bản tài chính.",
+              "Sự chênh lệch giàu nghèo làm sâu sắc thêm tình trạng bất bình đẳng trong xã hội.",
+              "Sự can thiệp quá mức của các tổ chức tôn giáo vào nền kinh tế."
+            ],
+            "correct_option": 1,
+            "effect": "Chính xác! Chủ nghĩa tư bản không có khả năng giải quyết triệt để mâu thuẫn xã hội ngày càng gia tăng. Phong trào 'Chiếm lấy phố Uôn' (99% chống lại 1%) là một ví dụ điển hình cho sự chênh lệch giàu nghèo này[cite: 5]."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Đánh giá các nhận định sau về sự phát triển của Chủ nghĩa Tư bản:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Chủ nghĩa đế quốc là hệ quả trực tiếp của quá trình xâm lược thuộc địa nhằm tìm kiếm thị trường, thu lợi nhuận và đầu tư tư bản ở nước ngoài.",
+            "is_true": true,
+            "explanation": "Sự phát triển nhanh chóng của chủ nghĩa tư bản kéo theo nhu cầu cao về nguyên liệu và nhân công, dẫn tới tăng cường xâm lược, từ đó hình thành Chủ nghĩa đế quốc[cite: 5]."
+          },
+          {
+            "id": "b",
+            "statement": "Trong giai đoạn hiện đại, Chủ nghĩa tư bản đã hoàn toàn giải quyết được các cuộc khủng hoảng kinh tế, tài chính mang tính toàn cầu.",
+            "is_true": false,
+            "explanation": "Một trong những thách thức lớn nhất của Chủ nghĩa tư bản hiện đại là vẫn đang phải đối mặt và khó có thể giải quyết được những cuộc khủng hoảng kinh tế, tài chính mang tính toàn cầu[cite: 5]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 350,
+        "card_id": "ARTIFACT_MONOPOLY_CARTOON"
+      },
+      "prerequisite_node_ids": [
+        "NODE_11_01"
+      ]
+    },
+    {
+      "_id": "NODE_11_03",
+      "campaign_id": "CAMP_THPT_11_01",
+      "title": "Chủ nghĩa Xã hội: Từ một nước đến Hệ thống thế giới",
+      "map_coordinates": {"x": 700, "y": 450},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Ngày 30-12-1922, tại Mát-xcơ-va, dưới sự chỉ đạo trực tiếp của Lê-nin, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã thông qua bản Tuyên ngôn thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô)[cite: 5]."
+        },
+        {
+          "type": "text",
+          "data": "Sau Chiến tranh thế giới thứ hai, chủ nghĩa xã hội từ phạm vi một nước đã trở thành một hệ thống thế giới, trải dài từ châu Âu sang châu Á (Trung Quốc, Việt Nam, Lào...), lan tới vùng biển Ca-ri-bê thuộc khu vực Mỹ La-tinh (Cu-ba)[cite: 5]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Phân tích nguyên nhân khủng hoảng và sự phát triển của Chủ nghĩa Xã hội hiện nay qua các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Sự sụp đổ của mô hình chủ nghĩa xã hội ở Đông Âu và Liên Xô là do đường lối lãnh đạo mang tính chủ quan, duy ý chí và áp dụng máy móc mô hình kinh tế tập trung quan liêu, bao cấp.",
+            "is_true": true,
+            "explanation": "Đây là nguyên nhân cơ bản đầu tiên. Cùng với việc chậm áp dụng khoa học - công nghệ và sai lầm trong quá trình cải tổ, đã dẫn đến sự sụp đổ của mô hình này[cite: 5, 6]."
+          },
+          {
+            "id": "b",
+            "statement": "Sau sự kiện Liên Xô tan rã (1991), hệ thống xã hội chủ nghĩa trên thế giới hoàn toàn chấm dứt sự tồn tại.",
+            "is_true": false,
+            "explanation": "Từ năm 1991 đến nay, các nước như Trung Quốc, Việt Nam, Lào, Cu-ba từng bước tiến hành cải cách, đổi mới, kiên định đi lên con đường xây dựng xã hội chủ nghĩa và đạt được những thành tựu to lớn[cite: 5]."
+          },
+          {
+            "id": "c",
+            "statement": "Tư tưởng chỉ đạo của Lê-nin trong việc thành lập Liên Xô là dựa trên sự bình đẳng về mọi mặt, quyền dân tộc tự quyết và xây dựng một cộng đồng anh em giữa các dân tộc.",
+            "is_true": true,
+            "explanation": "Bản Hiến pháp năm 1924 của Liên Xô phản ánh con đường giải quyết vấn đề dân tộc trong một quốc gia nhiều dân tộc trên cơ sở nguyên tắc bình đẳng và tình hữu nghị do Lê-nin chỉ đạo[cite: 5]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 400,
+        "card_id": "ARTIFACT_USSR_EMBLEM"
+      },
+      "prerequisite_node_ids": [
+        "NODE_11_02"
+      ]
+    },
+    {
+      "_id": "NODE_11_04",
+      "campaign_id": "CAMP_THPT_11_02",
+      "title": "Đông Nam Á: Ách đô hộ và Sự trỗi dậy",
+      "map_coordinates": {"x": 250, "y": 350},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Từ đầu thế kỉ XVI đến đầu thế kỉ XX, các nước thực dân phương Tây đã hoàn thành quá trình xâm lược Đông Nam Á bằng các chính sách tàn bạo: 'chia để trị', 'ngu dân', cướp đoạt ruộng đất lập đồn điền và bóc lột tài nguyên[cite: 5]."
+        },
+        {
+          "type": "text",
+          "data": "Hành trình đi đến độc lập của khu vực trải qua ba giai đoạn: Cuối thế kỉ XIX - 1920 (khởi đầu theo xu hướng tư sản); 1920 - 1945 (xuất hiện xu hướng vô sản); và 1945 - 1975 (hoàn thành giành độc lập)[cite: 5]."
+        },
+        {
+          "type": "simulation_game",
+          "data": {
+            "task": "Tái thiết nền kinh tế",
+            "instruction": "Sau độc lập, các nước Đông Nam Á đối mặt với nghèo nàn, lạc hậu. Để phát triển, hãy chọn chiến lược kinh tế phù hợp theo đúng tiến trình lịch sử: Bắt đầu từ 'Công nghiệp hoá thay thế nhập khẩu' sau đó chuyển sang 'Công nghiệp hoá hướng về xuất khẩu'[cite: 5]."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Phân tích tình hình Đông Nam Á cận hiện đại qua các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Tất cả các nước Đông Nam Á đều giành được độc lập hoàn toàn vào năm 1945.",
+            "is_true": false,
+            "explanation": "Năm 1945, chỉ có In-đô-nê-xi-a, Việt Nam, Lào tuyên bố độc lập. Các nước khác phải tiếp tục đấu tranh đến năm 1975, riêng Bru-nây được trao trả độc lập năm 1984[cite: 5]."
+          },
+          {
+            "id": "b",
+            "statement": "Một trong những hậu quả chính trị nặng nề nhất của chế độ thực dân là việc áp dụng chính sách 'chia để trị', gây ra sự chia rẽ sâu sắc về sắc tộc và tôn giáo.",
+            "is_true": true,
+            "explanation": "Chính sách 'chia để trị' nhằm làm suy yếu sức mạnh dân tộc, để lại hệ lụy xung đột sắc tộc, tôn giáo kéo dài ở nhiều nước Đông Nam Á sau khi độc lập[cite: 5, 6]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 250,
+        "card_id": "ARTIFACT_PHLO_DO_MA"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_11_05",
+      "campaign_id": "CAMP_THPT_11_02",
+      "title": "Ngoại lệ duy nhất: Cải cách ở Xiêm",
+      "map_coordinates": {"x": 450, "y": 200},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Vào giữa thế kỉ XIX, trong khi các nước láng giềng lần lượt rơi vào tay thực dân, Vương quốc Xiêm (Thái Lan) đã giữ được nền độc lập nhờ công cuộc cải cách toàn diện của vua Ra-ma IV và đặc biệt là Ra-ma V (Chu-la-long-kon)[cite: 5]."
+        },
+        {
+          "type": "policy_game",
+          "data": {
+            "question": "Bạn là Vua Ra-ma V. Nước Anh và Pháp đang đe dọa biên giới quốc gia. Bạn sẽ áp dụng chiến lược ngoại giao nào?",
+            "options": [
+              "Đóng cửa biên giới, cắt đứt mọi quan hệ thương mại với phương Tây.",
+              "Áp dụng chính sách 'ngoại giao cây tre', nhượng bộ một số vùng ảnh hưởng ở Lào, Cam-pu-chia để bảo vệ vùng lãnh thổ cốt lõi.",
+              "Phát động chiến tranh toàn diện chống lại cả Anh và Pháp."
+            ],
+            "correct_option": 1,
+            "effect": "Tuyệt vời! Bằng chính sách ngoại giao mềm dẻo, lợi dụng vị thế 'vùng đệm' và chấp nhận cắt nhượng một số vùng phụ thuộc, Xiêm là nước duy nhất ở Đông Nam Á không trở thành thuộc địa[cite: 5, 6]."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Xác định tính Đúng/Sai của các nhận định về công cuộc cải cách ở Xiêm:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Công cuộc cải cách ở Xiêm chỉ tập trung vào lĩnh vực quân sự mà bỏ qua kinh tế, giáo dục.",
+            "is_true": false,
+            "explanation": "Cải cách diễn ra đồng bộ trên nhiều lĩnh vực: kinh tế (khuyến khích công nghiệp, miễn giảm thuế nông nghiệp), hành chính, giáo dục theo mô hình phương Tây và ngoại giao mềm dẻo[cite: 5]."
+          },
+          {
+            "id": "b",
+            "statement": "Nhờ cuộc cải cách này, Xiêm đã phát triển theo con đường tư bản chủ nghĩa và từng bước hội nhập với thế giới.",
+            "is_true": true,
+            "explanation": "Cải cách đã thúc đẩy sản xuất, mở cửa thương mại, đưa Xiêm phát triển theo hướng tư bản chủ nghĩa và hội nhập quốc tế[cite: 5]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 300,
+        "card_id": "CARD_RAMA_V"
+      },
+      "prerequisite_node_ids": [
+        "NODE_11_04"
+      ]
+    },
+    {
+      "_id": "NODE_11_06",
+      "campaign_id": "CAMP_THPT_11_02",
+      "title": "Nghệ thuật Giữ nước của dân tộc Việt Nam",
+      "map_coordinates": {"x": 700, "y": 400},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Việt Nam có vị trí địa chiến lược quan trọng, nằm trên trục giao thông kết nối châu Á và châu Đại Dương, là cầu nối giữa Trung Quốc và Đông Nam Á. Điều này khiến Việt Nam luôn phải đối phó với nhiều thế lực ngoại xâm[cite: 5, 6]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_11_03",
+            "title": "Tư liệu: Bài học từ sự thất bại",
+            "excerpt": "Cuộc kháng chiến chống Minh của nhà Hồ (1406-1407) đã thất bại nhanh chóng dù quân đội mạnh và thành lũy kiên cố (thành Tây Đô, Đa Bang). Hồ Nguyên Trừng từng nói: 'Thần không sợ đánh, chỉ sợ lòng dân không theo mà thôi'[cite: 5].",
+            "instruction": "Chỉ ra nguyên nhân chủ quan cốt lõi dẫn đến sự thất bại của các cuộc kháng chiến thời Hồ và Nguyễn."
+          }
+        },
+        {
+          "type": "text",
+          "data": "Ngược lại, nghệ thuật quân sự độc đáo như 'tiên phát chế nhân' (Lý Thường Kiệt), 'lấy đoản binh chế trường trận' (Trần Quốc Tuấn) hay 'đánh nhanh, thắng nhanh' (Quang Trung) kết hợp với khối đại đoàn kết toàn dân đã làm nên những chiến thắng vĩ đại[cite: 5, 6]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Phân tích nguyên nhân và bài học từ các cuộc chiến tranh bảo vệ Tổ quốc:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Nguyên nhân chính dẫn đến sự thất bại của nhà Hồ và nhà Nguyễn là do tương quan lực lượng quá chênh lệch, không liên quan đến lòng dân.",
+            "is_true": false,
+            "explanation": "Nguyên nhân chủ quan quyết định sự thất bại là những người lãnh đạo đã không tập hợp được đông đảo nhân dân, không xây dựng được khối đại đoàn kết toàn dân[cite: 5]."
+          },
+          {
+            "id": "b",
+            "statement": "Trần Quốc Tuấn đề ra chiến thuật 'dùng đoản binh chế trường trận', lợi dụng địa hình tự nhiên để tổ chức các trận phục kích tiêu diệt giặc.",
+            "is_true": true,
+            "explanation": "Đây là nghệ thuật quân sự sáng tạo, dựa vào sức mạnh linh hoạt của quân đội ta để chế ngự đội quân lớn của kẻ thù, điển hình là chiến thắng Bạch Đằng năm 1288[cite: 5, 6]."
+          },
+          {
+            "id": "c",
+            "statement": "Chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam chỉ có ý nghĩa về mặt quân sự, không ảnh hưởng đến văn hóa và kinh tế.",
+            "is_true": false,
+            "explanation": "Thắng lợi của các cuộc kháng chiến không chỉ bảo vệ độc lập mà còn giữ gìn bản sắc văn hoá, tạo điều kiện thuận lợi cho quá trình xây dựng và phát triển đất nước[cite: 5]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 400,
+        "artifact_id": "ARTIFACT_HICH_TUONG_SI"
+      },
+      "prerequisite_node_ids": [
+        "NODE_11_04"
+      ]
+    },
+    {
+      "_id": "NODE_11_07",
+      "campaign_id": "CAMP_THPT_11_03",
+      "title": "Những cuộc cải cách vĩ đại",
+      "map_coordinates": {"x": 200, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Lịch sử phong kiến Việt Nam ghi nhận ba cuộc cải cách hành chính, kinh tế tiêu biểu nhằm củng cố tập quyền: Cải cách của Hồ Quý Ly (cuối thế kỉ XIV), Cải cách của Lê Thánh Tông (thế kỉ XV) và Cải cách của Minh Mạng (nửa đầu thế kỉ XIX)[cite: 5]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_11_04",
+            "title": "Phân tích Chính sách Cải cách",
+            "excerpt": "Hồ Quý Ly ban hành chính sách 'hạn điền' và 'hạn nô' nhằm làm suy yếu thế lực quý tộc Trần[cite: 5]. Vua Lê Thánh Tông chia đất nước thành 13 đạo thừa tuyên và hoàn thiện Lục Bộ ở trung ương[cite: 5]. Vua Minh Mạng chia cả nước thành 30 tỉnh và phủ Thừa Thiên (1831-1832), xoá bỏ các tổng trấn[cite: 5].",
+            "instruction": "Hãy chỉ ra điểm chung lớn nhất trong mục đích cải cách của Lê Thánh Tông và Minh Mạng."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Dựa vào kiến thức về các cuộc cải cách, hãy xác định tính Đúng/Sai của các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Cuộc cải cách của Hồ Quý Ly thành công rực rỡ và nhận được sự ủng hộ tuyệt đối của mọi tầng lớp nhân dân.",
+            "is_true": false,
+            "explanation": "Cải cách của Hồ Quý Ly có nhiều điểm tiến bộ nhưng chưa triệt để, thiếu sự ủng hộ của đông đảo nhân dân, dẫn đến thất bại trong cuộc kháng chiến chống Minh[cite: 5, 6]."
+          },
+          {
+            "id": "b",
+            "statement": "Một trong những di sản lớn nhất của cuộc cải cách Minh Mạng là việc phân chia đơn vị hành chính cấp tỉnh, có giá trị đến tận ngày nay.",
+            "is_true": true,
+            "explanation": "Việc vua Minh Mạng chia đất nước thành 30 tỉnh và phủ Thừa Thiên đã thống nhất hệ thống hành chính toàn quốc, là di sản lớn còn giá trị đến nay[cite: 5]."
+          },
+          {
+            "id": "c",
+            "statement": "Dưới thời vua Lê Thánh Tông, hệ thống quân đội được cải tổ, chia làm hai loại: cấm binh (bảo vệ kinh thành) và ngoại binh (quân các đạo).",
+            "is_true": true,
+            "explanation": "Năm 1466, Lê Thánh Tông cải tổ quân đội quy củ, chia làm cấm binh và ngoại binh, kết hợp với chế độ kiểm tra võ nghệ định kỳ[cite: 5]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 250,
+        "card_id": "CARD_MINH_MANG"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_11_08",
+      "campaign_id": "CAMP_THPT_11_03",
+      "title": "Biển Đông - Huyết mạch của khu vực",
+      "map_coordinates": {"x": 450, "y": 400},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Biển Đông là một trong những biển lớn nhất thế giới, nối liền Thái Bình Dương và Ấn Độ Dương[cite: 5]. Đây là tuyến đường giao thông biển huyết mạch, với 5 trong số 10 tuyến đường vận tải biển trọng yếu của thế giới đi qua[cite: 5]."
+        },
+        {
+          "type": "text",
+          "data": "Biển Đông là khu vực có nguồn tài nguyên phong phú: hải sản (chiếm 10% khối lượng đánh bắt toàn thế giới), khoáng sản (ti-tan, thiếc, băng cháy) và đặc biệt là bồn trũng chứa dầu khí lớn[cite: 5]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Đánh giá các nhận định sau về tầm quan trọng của Biển Đông đối với Việt Nam và khu vực:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Eo biển Ma-lắc-ca không liên quan gì đến tuyến đường hàng hải trên Biển Đông.",
+            "is_true": false,
+            "explanation": "Eo Ma-lắc-ca là điểm điều tiết giao thông đường biển quan trọng bậc nhất kết nối với Biển Đông, tạo nên hành lang hàng hải chính của châu Á[cite: 5]."
+          },
+          {
+            "id": "b",
+            "statement": "Biển Đông đóng vai trò là tuyến phòng thủ phía đông của đất nước Việt Nam về quốc phòng, an ninh.",
+            "is_true": true,
+            "explanation": "Hệ thống các đảo, quần đảo của Việt Nam trên Biển Đông hợp thành tuyến phòng thủ vững chắc bảo vệ vùng trời, vùng biển và đất liền[cite: 5]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 200,
+        "artifact_id": "ARTIFACT_BIEN_DONG_MAP"
+      },
+      "prerequisite_node_ids": [
+        "NODE_11_07"
+      ]
+    },
+    {
+      "_id": "NODE_11_09",
+      "campaign_id": "CAMP_THPT_11_03",
+      "title": "Hành trình thực thi và bảo vệ Chủ quyền Biển Đảo",
+      "map_coordinates": {"x": 700, "y": 250},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Việt Nam là nhà nước đầu tiên xác lập chủ quyền và thực hiện quản lí liên tục đối với quần đảo Hoàng Sa và quần đảo Trường Sa[cite: 5]. Các triều đại quân chủ Việt Nam đã vẽ bản đồ, tổ chức đội Hoàng Sa, Bắc Hải để khai thác và quản lý[cite: 5]."
+        },
+        {
+          "type": "interactive_dossier",
+          "data": {
+            "concept": "Hồ sơ pháp lý chủ quyền",
+            "task": "Nghiên cứu bằng chứng lịch sử",
+            "items": [
+              {"id": "item_1", "clue": "Bản đồ cổ", "info": "Đại Nam nhất thống toàn đồ (1838) và Toàn tập Thiên Nam tứ chí lộ đồ thư (1686) thể hiện rõ Hoàng Sa, Trường Sa thuộc lãnh thổ Việt Nam[cite: 5]."},
+              {"id": "item_2", "clue": "Thực thi chủ quyền thời Nguyễn", "info": "Dưới thời vua Gia Long và Minh Mạng, triều đình dựng miếu, trồng cây, cắm mốc, tổ chức thủy quân đo đạc bản đồ hàng năm[cite: 5]."}
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "data": "Nhà nước Cộng hòa Xã hội Chủ nghĩa Việt Nam luôn kiên trì đấu tranh ngoại giao và pháp lý, dựa trên Công ước Luật Biển của Liên hợp quốc (UNCLOS) năm 1982 để bảo vệ chủ quyền[cite: 5]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Phân tích quá trình bảo vệ chủ quyền biển đảo của Việt Nam qua các nhận định (Đúng/Sai):",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Hoạt động của đội Hoàng Sa, Bắc Hải từ thế kỉ XVII đến đầu thế kỉ XIX là minh chứng cho việc xác lập chủ quyền mang tính nhà nước của Việt Nam.",
+            "is_true": true,
+            "explanation": "Đội Hoàng Sa, Bắc Hải do chúa Nguyễn lập ra chuyên trách thu lượm sản vật, thực thi chủ quyền biển đảo liên tục mang tính nhà nước[cite: 5]."
+          },
+          {
+            "id": "b",
+            "statement": "Việt Nam chủ trương sử dụng vũ lực quân sự như biện pháp duy nhất để giải quyết tranh chấp tại Biển Đông.",
+            "is_true": false,
+            "explanation": "Việt Nam luôn chủ trương giải quyết các tranh chấp trên Biển Đông thông qua biện pháp hoà bình, tuân thủ luật pháp quốc tế (UNCLOS 1982, DOC)[cite: 5]."
+          },
+          {
+            "id": "c",
+            "statement": "Cuối thế kỷ XIX - đầu thế kỷ XX, chính quyền thực dân Pháp (với tư cách đại diện ngoại giao của triều Nguyễn) đã liên tục khẳng định và bảo vệ chủ quyền của Việt Nam tại Hoàng Sa và Trường Sa.",
+            "is_true": true,
+            "explanation": "Chính quyền thực dân Pháp đã tiến hành khảo sát khoa học, sáp nhập hành chính, xây dựng đèn biển, cột mốc chủ quyền tại Hoàng Sa và Trường Sa nhân danh triều đình An Nam[cite: 5]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 450,
+        "card_id": "ARTIFACT_DAI_NAM_MAP"
+      },
+      "prerequisite_node_ids": [
+        "NODE_11_08"
+      ]
+    },
+    {
+      "_id": "NODE_12_01",
+      "campaign_id": "CAMP_THPT_12_01",
+      "title": "Trật tự I-an-ta và Sứ mệnh của Liên hợp quốc",
+      "map_coordinates": {"x": 250, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Hội nghị I-an-ta (tháng 2-1945) với sự tham gia của ba nước Liên Xô, Mỹ, Anh đã đưa ra những quyết định quan trọng về việc phân chia phạm vi ảnh hưởng ở châu Âu và châu Á sau chiến tranh. Những quyết định này trở thành khuôn khổ cho sự thiết lập Trật tự thế giới hai cực I-an-ta[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Ngày 24-10-1945, Liên hợp quốc chính thức được thành lập. Nguyên tắc hoạt động cốt lõi bao gồm: Bình đẳng về chủ quyền quốc gia; Tôn trọng toàn vẹn lãnh thổ; Không can thiệp vào công việc nội bộ; Giải quyết tranh chấp bằng biện pháp hoà bình[cite: 9]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_12_01",
+            "title": "Tư liệu: Mục tiêu của Liên hợp quốc",
+            "excerpt": "Liên hợp quốc được thành lập nhằm bốn mục tiêu: 1. Duy trì hoà bình và an ninh quốc tế; 2. Thúc đẩy quan hệ hữu nghị giữa các dân tộc...; 3. Thúc đẩy hợp tác quốc tế để giải quyết các vấn đề kinh tế, xã hội, văn hoá, nhân đạo...; 4. Liên hợp quốc đóng vai trò là trung tâm điều hoà các nỗ lực quốc tế[cite: 9].",
+            "instruction": "Trong các mục tiêu trên, hãy chỉ ra mục tiêu nào được xem là nền tảng và cơ sở để thực hiện các mục tiêu còn lại."
+          }
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Đánh giá tính Đúng/Sai của các nhận định sau về Trật tự thế giới hai cực I-an-ta và Liên hợp quốc:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Sự sụp đổ của chủ nghĩa xã hội ở Đông Âu và sự tan rã của Liên Xô (1991) đã chấm dứt sự tồn tại của Trật tự thế giới hai cực I-an-ta.",
+            "is_true": true,
+            "explanation": "Sự tan rã của Liên Xô - quốc gia đứng đầu hệ thống xã hội chủ nghĩa - đã trực tiếp làm sụp đổ hoàn toàn Trật tự thế giới hai cực I-an-ta kéo dài từ 1945 đến 1991[cite: 9]."
+          },
+          {
+            "id": "b",
+            "statement": "Một trong những nguyên nhân khiến Trật tự hai cực I-an-ta sụp đổ là do sự vươn lên mạnh mẽ của Nhật Bản và Tây Âu đã tạo ra các trung tâm kinh tế cạnh tranh với Mỹ.",
+            "is_true": true,
+            "explanation": "Sự thay đổi cán cân kinh tế thế giới, sự vươn lên của Tây Âu và Nhật Bản, cùng với sự suy giảm sức mạnh kinh tế của Liên Xô và chi phí tốn kém do chạy đua vũ trang là những nguyên nhân dẫn đến sự suy yếu và sụp đổ của trật tự này[cite: 9]."
+          },
+          {
+            "id": "c",
+            "statement": "Mục tiêu quan trọng và hàng đầu của Liên hợp quốc là thúc đẩy sự phát triển kinh tế, thương mại và tài chính toàn cầu.",
+            "is_true": false,
+            "explanation": "Mục tiêu duy trì hoà bình và an ninh quốc tế mới là mục tiêu được chú trọng nhất và là cơ sở để thực hiện các mục tiêu khác của Liên hợp quốc[cite: 9]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 300,
+        "card_id": "ARTIFACT_UN_CHARTER"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_12_02",
+      "campaign_id": "CAMP_THPT_12_01",
+      "title": "Hành trình ASEAN",
+      "map_coordinates": {"x": 550, "y": 450},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Ngày 8-8-1967, tại Băng Cốc (Thái Lan), Ngoại trưởng năm nước: In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan đã thông qua Tuyên bố ASEAN, chính thức thành lập Hiệp hội các quốc gia Đông Nam Á[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Ngày 22-11-2015, các nhà lãnh đạo ASEAN đã ký Tuyên bố Cu-a-la Lăm-pơ chính thức thành lập Cộng đồng ASEAN kể từ ngày 31-12-2015, dựa trên ba trụ cột: Cộng đồng Chính trị - An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hoá - Xã hội (ASCC)[cite: 9]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Phân tích quá trình phát triển của ASEAN qua các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Mục đích thành lập ban đầu của ASEAN là thiết lập một liên minh quân sự chung để đối phó với sự ảnh hưởng của các nước lớn trong bối cảnh Chiến tranh lạnh.",
+            "is_true": false,
+            "explanation": "Mục đích chính của ASEAN khi thành lập là tăng cường hợp tác kinh tế, văn hoá, xã hội, tạo điều kiện phát triển và phấn đấu để Đông Nam Á trở thành khu vực hoà bình, tự do, thịnh vượng[cite: 9]."
+          },
+          {
+            "id": "b",
+            "statement": "Việt Nam gia nhập ASEAN vào năm 1995, trở thành thành viên thứ 7 của tổ chức này.",
+            "is_true": true,
+            "explanation": "Ngày 28-7-1995, tại Hội nghị Bộ trưởng Ngoại giao ASEAN lần thứ 28 (Bru-nây), Việt Nam chính thức được kết nạp, đánh dấu mốc quan trọng trong quá trình mở rộng từ ASEAN 5 thành ASEAN 10[cite: 9]."
+          },
+          {
+            "id": "c",
+            "statement": "Cộng đồng Văn hoá - Xã hội ASEAN (ASCC) là trụ cột tạo nền tảng, gắn kết và tạo thuận lợi cho việc xây dựng hai trụ cột Kinh tế và Chính trị - An ninh.",
+            "is_true": true,
+            "explanation": "Có nền tảng từ sự phát triển các giá trị văn hóa truyền thống, Cộng đồng Văn hóa - Xã hội là khuôn khổ hợp tác chặt chẽ tạo sự hài hòa, bình đẳng xã hội, tạo thuận lợi xây dựng hai trụ cột còn lại[cite: 9]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 350,
+        "card_id": "ARTIFACT_ASEAN_DECLARATION"
+      },
+      "prerequisite_node_ids": [
+        "NODE_12_01"
+      ]
+    },
+    {
+      "_id": "NODE_12_03",
+      "campaign_id": "CAMP_THPT_12_02",
+      "title": "Cách mạng tháng Tám năm 1945",
+      "map_coordinates": {"x": 200, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Ngày 15-8-1945, Nhật Bản tuyên bố đầu hàng Đồng minh không điều kiện. Quân Nhật ở Đông Dương rệu rã, Chính phủ thân Nhật hoang mang. Điều kiện khách quan thuận lợi cho cuộc Tổng khởi nghĩa đã đến[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Cách mạng tháng Tám năm 1945 là sự kiện lịch sử vĩ đại, đã lật đổ ách cai trị của thực dân Pháp trong hơn 80 năm, của quân phiệt Nhật Bản gần 5 năm; chấm dứt thời kì quân chủ hơn 1000 năm; lập nên nước Việt Nam Dân chủ Cộng hòa[cite: 9]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Dựa vào kiến thức lịch sử về Cách mạng tháng Tám, đánh giá tính Đúng/Sai của các nhận định sau:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Cuộc Tổng khởi nghĩa tháng Tám bùng nổ và giành thắng lợi trong hoàn cảnh quân phiệt Nhật Bản vẫn còn đang mở rộng xâm lược tại khu vực Đông Bắc Á.",
+            "is_true": false,
+            "explanation": "Cuộc Tổng khởi nghĩa diễn ra trong bối cảnh Nhật Bản đã tuyên bố đầu hàng Đồng minh không điều kiện (15-8-1945), quân Nhật ở Đông Dương rệu rã[cite: 9]."
+          },
+          {
+            "id": "b",
+            "statement": "Cách mạng tháng Tám đã đánh dấu một bước tiến nhảy vọt trong lịch sử dân tộc: mở ra kỉ nguyên độc lập, tự do và phát triển dưới chế độ dân chủ cộng hoà.",
+            "is_true": true,
+            "explanation": "Với thắng lợi này, nhân dân Việt Nam từ thân phận nô lệ trở thành người làm chủ đất nước, mở ra kỷ nguyên độc lập, tự do[cite: 9]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 250,
+        "card_id": "ARTIFACT_TUYEN_NGON_DOC_LAP"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_12_04",
+      "campaign_id": "CAMP_THPT_12_02",
+      "title": "9 năm Kháng chiến chống Pháp",
+      "map_coordinates": {"x": 400, "y": 350},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Sau khi thực dân Pháp gây hấn ở nhiều nơi, ngày 19-12-1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến. Cuộc chiến đấu ở các đô thị phía Bắc vĩ tuyến 16 đã giam chân quân Pháp, tạo điều kiện để cơ quan đầu não rút lên chiến khu an toàn[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Từ thế phòng ngự, bộ đội ta chuyển sang phản công với Chiến dịch Việt Bắc thu-đông 1947, và giành thế chủ động trên chiến trường chính Bắc Bộ qua Chiến dịch Biên giới thu-đông 1950[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Chiến dịch Điện Biên Phủ (13-3 đến 7-5-1954) đã đập tan Kế hoạch Na-va, tạo cơ sở cho việc đàm phán và ký kết Hiệp định Giơ-ne-vơ về chấm dứt chiến tranh, lập lại hoà bình ở Đông Dương (21-7-1954)[cite: 9]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Phân tích các chiến dịch tiêu biểu trong kháng chiến chống Pháp qua các nhận định:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Chiến dịch Việt Bắc thu-đông năm 1947 đã làm thất bại hoàn toàn chiến lược 'đánh nhanh, thắng nhanh' của thực dân Pháp.",
+            "is_true": true,
+            "explanation": "Đây là chiến dịch phản công lớn đầu tiên của ta, bảo vệ an toàn cơ quan đầu não và đập tan âm mưu đánh nhanh thắng nhanh của địch[cite: 9]."
+          },
+          {
+            "id": "b",
+            "statement": "Chiến dịch Điện Biên Phủ năm 1954 là cuộc tiến công lớn đầu tiên, giúp quân đội Việt Nam giành được thế chủ động trên chiến trường chính Bắc Bộ.",
+            "is_true": false,
+            "explanation": "Chiến dịch Biên giới thu-đông năm 1950 mới là chiến dịch tiến công lớn đầu tiên giúp ta giành thế chủ động trên chiến trường chính Bắc Bộ. Điện Biên Phủ là chiến dịch quyết chiến chiến lược cuối cùng[cite: 9]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 350,
+        "card_id": "ARTIFACT_DIEN_BIEN_PHU"
+      },
+      "prerequisite_node_ids": [
+        "NODE_12_03"
+      ]
+    },
+    {
+      "_id": "NODE_12_05",
+      "campaign_id": "CAMP_THPT_12_02",
+      "title": "21 năm Kháng chiến chống Mỹ",
+      "map_coordinates": {"x": 600, "y": 400},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Để đối phó với phong trào cách mạng miền Nam, Mỹ lần lượt áp dụng các chiến lược chiến tranh thực dân kiểu mới: Chiến tranh đặc biệt (1961-1965), Chiến tranh cục bộ (1965-1968), và Việt Nam hóa chiến tranh (1969-1973)[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Thắng lợi của trận 'Điện Biên Phủ trên không' (12-1972) đã buộc Mỹ trở lại bàn hội nghị và kí Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam (27-1-1973)[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Cuộc Tổng tiến công và nổi dậy Xuân 1975 trải qua ba chiến dịch lớn: Tây Nguyên, Huế - Đà Nẵng và Chiến dịch Hồ Chí Minh, đã kết thúc thắng lợi vào 11 giờ 30 phút ngày 30-4-1975 khi lá cờ cách mạng tung bay trên nóc Dinh Độc Lập[cite: 9]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Xác định tính Đúng/Sai của các nhận định về quá trình kháng chiến chống Mỹ:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Chiến lược 'Chiến tranh cục bộ' được Mỹ thực hiện chủ yếu bằng lực lượng quân đội Sài Gòn, dưới sự chỉ huy của hệ thống cố vấn Mỹ.",
+            "is_true": false,
+            "explanation": "Đó là đặc điểm của 'Chiến tranh đặc biệt'. Chiến lược 'Chiến tranh cục bộ' được tiến hành bằng lực lượng quân đội Mỹ, quân đồng minh của Mỹ và quân đội Sài Gòn[cite: 9]."
+          },
+          {
+            "id": "b",
+            "statement": "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 đã buộc Mỹ phải 'phi Mỹ hoá' chiến tranh xâm lược và chấp nhận đàm phán ở Pa-ri.",
+            "is_true": true,
+            "explanation": "Cuộc Tổng tiến công này đã làm lung lay ý chí xâm lược của Mỹ, buộc Mỹ tuyên bố 'phi Mỹ hoá' chiến tranh (thừa nhận thất bại của Chiến tranh cục bộ) và ngồi vào bàn đàm phán[cite: 9]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 400,
+        "card_id": "CARD_VO_NGUYEN_GIAP"
+      },
+      "prerequisite_node_ids": [
+        "NODE_12_04"
+      ]
+    },
+    {
+      "_id": "NODE_12_06",
+      "campaign_id": "CAMP_THPT_12_02",
+      "title": "Bảo vệ toàn vẹn Lãnh thổ và Chủ quyền",
+      "map_coordinates": {"x": 800, "y": 450},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Từ sau tháng 4-1975, Việt Nam phải tiếp tục tiến hành các cuộc chiến đấu để bảo vệ Tổ quốc ở vùng biên giới Tây Nam trước sự xâm lược của chính quyền Pôn Pốt (1977-1979) và ở vùng biên giới phía Bắc trước sự tấn công của Trung Quốc (1979)[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Trong công cuộc bảo vệ chủ quyền biển đảo, Nhà nước đã thiết lập các huyện đảo Hoàng Sa và Trường Sa (1982), phê chuẩn Công ước Liên hợp quốc về Luật Biển - UNCLOS 1982 (năm 1994), và thông qua Luật biển Việt Nam (2012)[cite: 9]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Nhận định nào sau đây là Đúng/Sai về các cuộc chiến đấu bảo vệ Tổ quốc sau năm 1975:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Theo yêu cầu của Mặt trận Đoàn kết dân tộc cứu nước Cam-pu-chia, quân tình nguyện Việt Nam đã cùng quân dân Cam-pu-chia đánh đổ chính quyền Pôn Pốt vào đầu năm 1979.",
+            "is_true": true,
+            "explanation": "Sau khi đánh tan quân Pôn Pốt xâm phạm lãnh thổ, thể theo yêu cầu của nước bạn, quân tình nguyện Việt Nam đã tiến sang giúp giải phóng Phnôm Pênh vào ngày 7-1-1979[cite: 9]."
+          },
+          {
+            "id": "b",
+            "statement": "Luật biển Việt Nam năm 2012 là cơ sở pháp lý để bảo vệ vững chắc chủ quyền biển đảo và phát triển kinh tế biển của Việt Nam hiện nay.",
+            "is_true": true,
+            "explanation": "Năm 2012, Quốc hội thông qua Luật biển Việt Nam. Đây là cơ sở pháp lí quan trọng để bảo vệ chủ quyền biển đảo và phát triển kinh tế biển[cite: 9]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 300,
+        "card_id": "ARTIFACT_LUAT_BIEN"
+      },
+      "prerequisite_node_ids": [
+        "NODE_12_05"
+      ]
+    },
+    {
+      "_id": "NODE_12_07",
+      "campaign_id": "CAMP_THPT_12_03",
+      "title": "Công cuộc Đổi mới toàn diện",
+      "map_coordinates": {"x": 200, "y": 250},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (12-1986) đã đề ra đường lối đổi mới toàn diện, đồng bộ, trong đó trọng tâm là đổi mới về kinh tế[cite: 9]. Quyết tâm xoá bỏ cơ chế quản lý kinh tế tập trung quan liêu, bao cấp, hình thành cơ chế thị trường có sự quản lý của Nhà nước[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Giai đoạn 1996 - 2006, Đảng chủ trương đẩy mạnh công nghiệp hoá, hiện đại hoá đất nước[cite: 9]. Từ năm 2006 đến nay, Việt Nam chuyển sang 'chủ động, tích cực hội nhập quốc tế toàn diện và sâu rộng', xây dựng nền kinh tế thị trường định hướng xã hội chủ nghĩa[cite: 9]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Phân tích các giai đoạn và nội dung của công cuộc Đổi mới qua các nhận định (Đúng/Sai):",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Mục tiêu của công cuộc Đổi mới là thay đổi mục tiêu xã hội chủ nghĩa để chuyển sang phát triển hoàn toàn theo mô hình tư bản chủ nghĩa.",
+            "is_true": false,
+            "explanation": "Đổi mới không phải là thay đổi mục tiêu xã hội chủ nghĩa mà là làm cho mục tiêu ấy được thực hiện có hiệu quả bằng những hình thức, bước đi và biện pháp thích hợp[cite: 9]."
+          },
+          {
+            "id": "b",
+            "statement": "Nhờ công cuộc Đổi mới, Việt Nam đã thoát khỏi tình trạng khủng hoảng kinh tế - xã hội, đạt tốc độ tăng trưởng GDP cao và tương đối bền vững.",
+            "is_true": true,
+            "explanation": "Từ 1986 đến nay, Việt Nam đạt tốc độ tăng trưởng GDP trên 6%/năm (trừ thời kỳ đại dịch COVID-19), thoát khỏi kém phát triển và mở rộng quy mô nền kinh tế đáng kể[cite: 9]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 300,
+        "card_id": "ARTIFACT_DOI_MOI_1986"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_12_08",
+      "campaign_id": "CAMP_THPT_12_03",
+      "title": "Nghệ thuật Ngoại giao Việt Nam",
+      "map_coordinates": {"x": 500, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Đầu thế kỷ XX, Phan Bội Châu chủ trương tìm kiếm sự giúp đỡ từ Nhật Bản, Trung Quốc (phong trào Đông Du), trong khi Phan Châu Trinh hướng tới Pháp để vận động cải cách[cite: 9]. Suốt hai cuộc kháng chiến chống Pháp và Mỹ, nghệ thuật ngoại giao của Đảng luôn kết hợp chặt chẽ giữa 'vừa đánh, vừa đàm', tiêu biểu là Hiệp định Giơ-ne-vơ (1954) và Hiệp định Pa-ri (1973)[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Thời kỳ Đổi mới, Việt Nam đã phá thế bao vây cấm vận, bình thường hóa quan hệ với Trung Quốc (1991), với Mỹ (1995), gia nhập ASEAN (1995) và trở thành Ủy viên không thường trực Hội đồng Bảo an Liên hợp quốc[cite: 9]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Đánh giá các nhận định sau về lịch sử đối ngoại của Việt Nam:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Hoạt động đối ngoại của Nhà nước Việt Nam Dân chủ Cộng hoà trong kháng chiến chống Pháp (1945-1954) nhằm mục đích bảo vệ vững chắc chính quyền cách mạng, tranh thủ sự ủng hộ quốc tế và tránh đối đầu cùng lúc với nhiều kẻ thù.",
+            "is_true": true,
+            "explanation": "Chính phủ ta đã rất khéo léo dùng ngoại giao để gạt quân Trung Hoa Dân quốc, hòa hoãn với Pháp (Hiệp định Sơ bộ, Tạm ước) để có thêm thời gian chuẩn bị lực lượng[cite: 9]."
+          },
+          {
+            "id": "b",
+            "statement": "Trong thời kỳ Đổi mới, Việt Nam chỉ thiết lập quan hệ đối ngoại với các nước xã hội chủ nghĩa truyền thống và từ chối hợp tác với các nước tư bản.",
+            "is_true": false,
+            "explanation": "Việt Nam thực hiện đa phương hoá, đa dạng hoá quan hệ đối ngoại, làm bạn với tất cả các nước, vươn lên thiết lập quan hệ đối tác chiến lược toàn diện với cả Mỹ, Nhật Bản, Ấn Độ, Hàn Quốc...[cite: 9]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 350,
+        "card_id": "CARD_NGOAI_GIAO"
+      },
+      "prerequisite_node_ids": [
+        "NODE_12_07"
+      ]
+    },
+    {
+      "_id": "NODE_12_09",
+      "campaign_id": "CAMP_THPT_12_03",
+      "title": "Hồ Chí Minh - Anh hùng giải phóng dân tộc",
+      "map_coordinates": {"x": 750, "y": 450},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Rời bến Nhà Rồng năm 1911, trải qua gần 10 năm nghiên cứu, Nguyễn Ái Quốc đã tìm ra con đường cứu nước khi đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lê-nin (tháng 7-1920)[cite: 9]."
+        },
+        {
+          "type": "text",
+          "data": "Người đã chuẩn bị về chính trị, tư tưởng và tổ chức, dẫn đến sự ra đời của Đảng Cộng sản Việt Nam (đầu năm 1930). Tiếp đó, Người trực tiếp lãnh đạo Cách mạng tháng Tám 1945 thành công và chèo lái con thuyền cách mạng qua hai cuộc kháng chiến chống Pháp và chống Mỹ[cite: 9]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Phân tích vai trò và con đường cứu nước của Hồ Chí Minh qua các nhận định:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Nguyễn Ái Quốc khẳng định con đường giành độc lập và tự do cho dân tộc Việt Nam là đi theo con đường cách mạng vô sản, gắn giải phóng dân tộc với giải phóng giai cấp.",
+            "is_true": true,
+            "explanation": "Luận cương của Lê-nin đã giúp Người nhận ra chỉ có chủ nghĩa xã hội, chủ nghĩa cộng sản mới giải phóng được các dân tộc bị áp bức, gắn độc lập dân tộc với chủ nghĩa xã hội[cite: 9]."
+          },
+          {
+            "id": "b",
+            "statement": "Đảng Cộng sản Việt Nam ra đời năm 1930 là sự kết hợp duy nhất của chủ nghĩa Mác - Lê-nin với phong trào công nhân ở châu Âu.",
+            "is_true": false,
+            "explanation": "Sự ra đời của Đảng Cộng sản Việt Nam là sản phẩm của sự kết hợp chủ nghĩa Mác - Lê-nin, tư tưởng Nguyễn Ái Quốc với phong trào công nhân và phong trào yêu nước Việt Nam[cite: 9]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 400,
+        "card_id": "CARD_HO_CHI_MINH"
+      },
+      "prerequisite_node_ids": [
+        "NODE_12_08"
+      ]
+    },
+    {
+      "_id": "NODE_12_10",
+      "campaign_id": "CAMP_THPT_12_04",
+      "title": "Tín ngưỡng & Tôn giáo ở Việt Nam",
+      "map_coordinates": {"x": 250, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Tín ngưỡng thờ cúng tổ tiên và Quốc tổ Hùng Vương là đặc trưng bản sắc Việt, thể hiện đạo lý 'uống nước nhớ nguồn'. Lễ hội Đền Hùng được xem là lễ hội đặc biệt quan trọng của quốc gia[cite: 8]."
+        },
+        {
+          "type": "text",
+          "data": "Tín ngưỡng thờ Mẫu là tín ngưỡng bản địa đặc sắc, tôn vinh người phụ nữ, người mẹ. Năm 2016, 'Thực hành Tín ngưỡng Thờ Mẫu Tam phủ của người Việt' được UNESCO ghi danh là Di sản văn hoá phi vật thể đại diện của nhân loại[cite: 8]."
+        },
+        {
+          "type": "text",
+          "data": "Về tôn giáo, Việt Nam là quốc gia đa tôn giáo, có sự dung hợp độc đáo giữa Phật giáo, Nho giáo, Đạo giáo, Công giáo, Tin Lành, Hồi giáo và các tôn giáo bản địa như Đạo Cao Đài, Phật giáo Hòa Hảo[cite: 8]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Dựa vào kiến thức về Tín ngưỡng, Tôn giáo ở Việt Nam, hãy đánh giá tính Đúng/Sai:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Tôn giáo khác tín ngưỡng ở chỗ tôn giáo có hệ thống giáo lý, giáo luật, lễ nghi và tổ chức cơ sở thờ tự rõ ràng.",
+            "is_true": true,
+            "explanation": "Đây là tiêu chí cơ bản để phân biệt tôn giáo (có hệ thống chặt chẽ) và tín ngưỡng (niềm tin gắn với phong tục tập quán)[cite: 8]."
+          },
+          {
+            "id": "b",
+            "statement": "Đạo Cao Đài và Phật giáo Hoà Hảo là những tôn giáo được du nhập từ phương Tây vào Việt Nam đầu thế kỷ XX.",
+            "is_true": false,
+            "explanation": "Đạo Cao Đài và Phật giáo Hoà Hảo là các tôn giáo có nguồn gốc bản địa, được hình thành và phát triển ở khu vực Nam Bộ, Việt Nam[cite: 8]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 250,
+        "card_id": "ARTIFACT_MAU_TAM_PHU"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_12_11",
+      "campaign_id": "CAMP_THPT_12_04",
+      "title": "Nhật Bản: Sự trỗi dậy từ tro tàn",
+      "map_coordinates": {"x": 500, "y": 400},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Sau Thế chiến II, Nhật Bản bị tàn phá nặng nề. Dưới sự chiếm đóng của Mỹ (1945-1952), Nhật Bản đã thực hiện các cải cách dân chủ hóa: ban hành Hiến pháp 1946, giải thể các tập đoàn độc quyền (Zaibatsu), cải cách ruộng đất và giáo dục[cite: 8]."
+        },
+        {
+          "type": "historical_source_analysis",
+          "data": {
+            "source_id": "SRC_12_04",
+            "title": "Sự phát triển 'Thần kì'",
+            "excerpt": "Trong giai đoạn 1952-1973, kinh tế Nhật Bản đạt tốc độ tăng trưởng 'thần kì' (bình quân khoảng 10%/năm). Từ năm 1968, Nhật Bản đã vươn lên thành nền kinh tế lớn thứ hai thế giới tư bản, chỉ sau Mỹ[cite: 8].",
+            "instruction": "Hãy xác định nhân tố chủ quan nào được đánh giá là quan trọng nhất dẫn đến sự phát triển thần kỳ này?"
+          }
+        },
+        {
+          "type": "text",
+          "data": "Từ 1973 đến 2000, do khủng hoảng dầu mỏ và các yếu tố tài chính (kinh tế bong bóng), kinh tế Nhật Bản phát triển không ổn định. Bước sang thế kỷ XXI, với chính sách 'Abenomics', Nhật Bản từng bước phục hồi đà tăng trưởng, tuy nhiên vẫn đối mặt với thách thức lớn về dân số già hóa[cite: 8]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Phân tích nguyên nhân và đặc điểm phát triển của Nhật Bản:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Một trong những nguyên nhân khách quan giúp kinh tế Nhật Bản phục hồi nhanh chóng sau chiến tranh là nhờ những đơn đặt hàng quân sự của Mỹ trong chiến tranh Triều Tiên và chiến tranh Việt Nam.",
+            "is_true": true,
+            "explanation": "Nhật Bản đã tận dụng 'ngọn gió thần' này để tích lũy vốn và đẩy mạnh sản xuất công nghiệp, xuất khẩu[cite: 8]."
+          },
+          {
+            "id": "b",
+            "statement": "Nhà nước Nhật Bản không can thiệp vào nền kinh tế mà để thị trường tự do hoàn toàn điều tiết.",
+            "is_true": false,
+            "explanation": "Điểm khác biệt của Nhật Bản là Nhà nước đảm nhận chức năng điều phối, đầu tư vào các ngành công nghiệp then chốt và hỗ trợ mạnh mẽ cho các doanh nghiệp[cite: 8]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 300,
+        "card_id": "CARD_IKEDA_HAYATO"
+      },
+      "prerequisite_node_ids": []
+    },
+    {
+      "_id": "NODE_12_12",
+      "campaign_id": "CAMP_THPT_12_04",
+      "title": "Việt Nam vươn ra biển lớn",
+      "map_coordinates": {"x": 750, "y": 300},
+      "content_blocks": [
+        {
+          "type": "text",
+          "data": "Toàn cầu hóa mang lại cả cơ hội (thu hút vốn đầu tư, chuyển giao công nghệ, mở rộng thị trường) và thách thức (cạnh tranh kinh tế gay gắt, nguy cơ đánh mất bản sắc văn hóa, ô nhiễm môi trường)[cite: 8]."
+        },
+        {
+          "type": "text",
+          "data": "Việt Nam đã chủ động hội nhập quốc tế toàn diện: Gia nhập Liên hợp quốc (1977), trở thành thành viên ASEAN (1995), APEC (1998) và bước ngoặt lớn là chính thức gia nhập Tổ chức Thương mại Thế giới (WTO) vào năm 2007 sau hơn một thập kỷ đàm phán[cite: 8]."
+        }
+      ],
+      "quiz": {
+        "type": "true_false_cluster",
+        "question": "Đánh giá quá trình hội nhập quốc tế của Việt Nam:",
+        "sub_statements": [
+          {
+            "id": "a",
+            "statement": "Việt Nam gia nhập ASEAN năm 1995 đánh dấu bước chuyển mình quan trọng từ đối đầu sang đối thoại, hòa nhập với khu vực.",
+            "is_true": true,
+            "explanation": "Sự kiện này phá vỡ thế bao vây cấm vận, tạo tiền đề để Việt Nam tiếp tục tham gia APEC và WTO sau này[cite: 8]."
+          },
+          {
+            "id": "b",
+            "statement": "Trong quá trình hội nhập, Việt Nam chỉ tập trung vào lĩnh vực kinh tế mà bỏ qua các vấn đề an ninh, quốc phòng và văn hóa.",
+            "is_true": false,
+            "explanation": "Việt Nam thực hiện hội nhập toàn diện: chính trị, kinh tế, an ninh - quốc phòng (như tham gia lực lượng gìn giữ hòa bình LHQ), và cả giao lưu văn hóa[cite: 8]."
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 350,
+        "card_id": "ARTIFACT_WTO_MEMBERSHIP"
+      },
+      "prerequisite_node_ids": []
+    }
+  ],
+  "cards": [
+    {
+      "_id": "CARD_THAI_SU_TE",
+      "name": "Thái sử nước Tề",
+      "rarity": "Legendary",
+      "type": "Character",
+      "stats": {
+        "integrity": 100,
+        "courage": 95,
+        "intelligence": 80
+      },
+      "historical_fact": "Đại diện biểu tượng cho ngòi bút sử học chân chính thời Xuân Thu. Sự kiện những viên Thái sử thà chịu chết chứ không chịu bẻ cong ngòi bút là bài học kinh điển về việc bảo vệ nguyên tắc trung thực và khách quan tuyệt đối của khoa học lịch sử[cite: 3].",
+      "image_url": "/assets/cards/card_thai_su_te.jpg"
+    },
+    {
+      "_id": "CARD_NGO_SY_LIEN",
+      "name": "Sử gia Ngô Sỹ Liên",
+      "rarity": "Legendary",
+      "type": "Character",
+      "stats": {
+        "integrity": 95,
+        "intelligence": 98,
+        "dedication": 90
+      },
+      "historical_fact": "Nhà sử học lỗi lạc thời Lê Sơ, tác giả chính của bộ 'Đại Việt sử ký toàn thư'. Ông là người đưa ra nguyên lý sâu sắc: 'Sử để ghi việc, mà việc hay hoặc dở đều dùng làm gương răn cho đời sau'[cite: 3].",
+      "image_url": "/assets/cards/card_ngo_sy_lien.jpg"
+    },
+    {
+      "_id": "ARTIFACT_C14_DATING",
+      "name": "Máy đo đồng vị Cacbon-14",
+      "rarity": "Epic",
+      "type": "Science_Tool",
+      "description": "Minh chứng cho tính liên ngành của Sử học, thiết bị này sử dụng các nguyên lý Vật lý - Hóa học để xác định niên đại tuyệt đối của các di vật khảo cổ như trống đồng Đông Sơn[cite: 3].",
+      "image_url": "/assets/cards/card_c14_dating.jpg"
+    },
+    {
+      "_id": "ARTIFACT_HOANG_THANH_THANG_LONG",
+      "name": "Hoàng thành Thăng Long",
+      "rarity": "Legendary",
+      "type": "Heritage",
+      "description": "Di sản văn hóa thế giới, điểm thu hút khách du lịch hàng đầu tại Hà Nội. Đây là minh chứng rõ nét cho việc bảo tồn di sản mang lại lợi ích kép: vừa gìn giữ lịch sử, vừa phát triển du lịch văn hóa bền vững[cite: 3].",
+      "image_url": "/assets/cards/card_hoang_thanh_thang_long.jpg"
+    },
+    {
+      "_id": "ARTIFACT_ROSETTA_STONE",
+      "name": "Bia đá Rô-sét-ta",
+      "rarity": "Legendary",
+      "type": "Artifact",
+      "era": "Ai Cập cổ đại",
+      "historical_fact": "Được phát hiện ở Mem-phít (niên đại 196 TCN). Nhờ tấm bia này, năm 1822 nhà ngôn ngữ học Săm-pô-li-ông đã giải mã thành công hệ thống chữ tượng hình của Ai Cập cổ đại, mở ra cánh cửa nghiên cứu nền văn minh này[cite: 3].",
+      "image_url": "/assets/cards/card_rosetta_stone.jpg"
+    },
+    {
+      "_id": "CARD_LEONARDO_DA_VINCI",
+      "name": "Lê-ô-na đờ Vanh-xi",
+      "rarity": "Legendary",
+      "type": "Character",
+      "era": "Phục Hưng (Tây Âu)",
+      "stats": {
+        "creativity": 100,
+        "logic": 95,
+        "influence": 100
+      },
+      "historical_fact": "Thiên tài toàn năng thời Phục hưng. Đóng góp khổng lồ trên nghệ thuật hội họa (Bữa tiệc cuối cùng, Nàng Mô-na Li-sa) và khoa học, thể hiện mạnh mẽ tinh thần đề cao giá trị con người và quyền tự do cá nhân chống lại Giáo hội Cơ Đốc[cite: 3].",
+      "image_url": "/assets/cards/card_leonardo_da_vinci.jpg"
+    },
+    {
+      "_id": "CARD_JAMES_WATT",
+      "name": "Giêm Oát (James Watt)",
+      "rarity": "Legendary",
+      "type": "Character",
+      "era": "Cách mạng Công nghiệp lần 1",
+      "stats": {
+        "innovation": 98,
+        "engineering": 100,
+        "influence": 95
+      },
+      "historical_fact": "Năm 1784, ông phát minh ra động cơ hơi nước hoàn chỉnh. Đây là nguồn động lực mới vĩ đại, giải phóng sức lao động cơ bắp của con người, khởi đầu cho quá trình cơ giới hóa và công nghiệp hóa toàn cầu[cite: 3].",
+      "image_url": "/assets/cards/card_james_watt.jpg"
+    },
+    {
+      "_id": "ARTIFACT_ENIAC_COMPUTER",
+      "name": "Siêu máy tính ENIAC",
+      "rarity": "Epic",
+      "type": "Artifact",
+      "era": "Cách mạng Công nghiệp lần 3",
+      "historical_fact": "Ra đời năm 1946 tại Mỹ, ENIAC là chiếc máy tính điện tử đầu tiên trên thế giới. Dù có kích thước khổng lồ bằng một căn phòng, nó đã đặt nền móng cho kỷ nguyên tin học và số hóa của nhân loại[cite: 3].",
+      "image_url": "/assets/cards/card_eniac_computer.jpg"
+    },
+    {
+      "_id": "ARTIFACT_DONG_SON_DRUM",
+      "name": "Trống đồng Ngọc Lũ",
+      "rarity": "Legendary",
+      "type": "Artifact",
+      "era": "Văn Lang - Âu Lạc",
+      "historical_fact": "Biểu tượng đỉnh cao của nền văn minh nông nghiệp lúa nước và nghệ thuật luyện kim Đông Sơn. Hoa văn trên mặt trống phản ánh đời sống vật chất, tinh thần và tín ngưỡng phồn thực của người Việt cổ[cite: 3].",
+      "image_url": "/assets/cards/card_dong_son_drum.jpg"
+    },
+    {
+      "_id": "ARTIFACT_ANGKOR_WAT",
+      "name": "Đền Ăng-co Vát",
+      "rarity": "Epic",
+      "type": "Heritage",
+      "era": "Văn minh Đông Nam Á",
+      "historical_fact": "Tuyệt tác kiến trúc Hin-đu giáo và Phật giáo của Cam-pu-chia, minh chứng cho sự tiếp thu sáng tạo văn minh Ấn Độ trên nền tảng bản sắc văn hóa địa phương[cite: 3].",
+      "image_url": "/assets/cards/card_angkor_wat.jpg"
+    },
+    {
+      "_id": "ARTIFACT_OC_EO_COIN",
+      "name": "Tiền đồng La Mã ở Óc Eo",
+      "rarity": "Rare",
+      "type": "Artifact",
+      "era": "Văn minh Phù Nam",
+      "historical_fact": "Tiền đồng La Mã được phát hiện tại di chỉ Óc Eo (An Giang) là minh chứng lịch sử về việc Phù Nam từng là một trung tâm thương mại hướng biển kết nối mạng lưới giao thương toàn cầu[cite: 3].",
+      "image_url": "/assets/cards/card_oc_eo_coin.jpg"
+    },
+    {
+      "_id": "ARTIFACT_QUOC_TRIEU_HINH_LUAT",
+      "name": "Quốc triều hình luật (Luật Hồng Đức)",
+      "rarity": "Legendary",
+      "type": "Artifact",
+      "era": "Đại Việt (Lê sơ)",
+      "historical_fact": "Được ban hành thời Lê Sơ. Bên cạnh việc bảo vệ quyền lợi của giai cấp thống trị, bộ luật có những điểm tiến bộ vượt thời đại như bảo vệ quyền lợi của phụ nữ (chia tài sản, thừa kế hương hỏa) và người yếu thế[cite: 3].",
+      "image_url": "/assets/cards/card_quoc_trieu_hinh_luat.jpg"
+    },
+    {
+      "_id": "ARTIFACT_RUONG_BAC_THANG",
+      "name": "Ruộng bậc thang",
+      "rarity": "Epic",
+      "type": "Heritage",
+      "era": "Văn hóa bản địa",
+      "historical_fact": "Biểu tượng cho trí tuệ sáng tạo và khả năng thích ứng tuyệt vời với tự nhiên của đồng bào các dân tộc thiểu số vùng núi cao trong việc canh tác nông nghiệp lúa nước[cite: 3].",
+      "image_url": "/assets/cards/card_ruong_bac_thang.jpg"
+    },
+    {
+      "_id": "CARD_MAT_TRAN_DAN_TOC",
+      "name": "Mặt trận Dân tộc Thống nhất",
+      "rarity": "Legendary",
+      "type": "Organization",
+      "era": "Hiện đại",
+      "historical_fact": "Là biểu tượng đỉnh cao của khối đại đoàn kết 54 dân tộc anh em. Dưới sự lãnh đạo của Đảng, Mặt trận đã tập hợp sức mạnh toàn dân, trở thành nhân tố quyết định mọi thắng lợi của cách mạng Việt Nam[cite: 3].",
+      "image_url": "/assets/cards/card_mat_tran_dan_toc.jpg"
+    },
+    {
+      "_id": "CARD_THONG_SU",
+      "name": "Bộ Đại Việt sử ký toàn thư",
+      "rarity": "Epic",
+      "type": "Historical_Book",
+      "era": "Lê sơ",
+      "historical_fact": "Do Ngô Sỹ Liên và các sử thần nhà Lê biên soạn. Đây là bộ 'thông sử' dân tộc tiêu biểu, ghi chép toàn diện lịch sử nước ta trên các lĩnh vực chính trị, kinh tế, xã hội qua nhiều thời kỳ[cite: 1].",
+      "image_url": "/assets/cards/card_thong_su.jpg"
+    },
+    {
+      "_id": "ARTIFACT_NHA_NHAC_CUNG_DINH",
+      "name": "Nhã nhạc cung đình Huế",
+      "rarity": "Legendary",
+      "type": "Intangible_Heritage",
+      "era": "Nhà Nguyễn",
+      "historical_fact": "Một di sản văn hóa phi vật thể đại diện của nhân loại. Việc bảo tồn Nhã nhạc không chỉ là giữ gìn nghệ thuật diễn xướng mà còn là bảo vệ linh hồn văn hóa cung đình truyền thống của dân tộc[cite: 1].",
+      "image_url": "/assets/cards/card_nha_nhac_cung_dinh.jpg"
+    },
+    {
+      "_id": "ARTIFACT_HIEN_PHAP_1946",
+      "name": "Bản thảo Hiến pháp 1946",
+      "rarity": "Legendary",
+      "type": "Document",
+      "era": "Hiện đại",
+      "historical_fact": "Bản hiến pháp đầu tiên của nước Việt Nam độc lập, khẳng định mạnh mẽ chủ quyền quốc gia và các quyền tự do, dân chủ cốt lõi của công dân. Ngày 9/11 hàng năm (ngày thông qua Hiến pháp 1946) đã được chọn làm Ngày Pháp luật Việt Nam[cite: 1].",
+      "image_url": "/assets/cards/card_hien_phap_1946.jpg"
+    },
+    {
+      "_id": "CARD_PHILOSOPHES",
+      "name": "Các nhà Khai sáng Pháp",
+      "rarity": "Legendary",
+      "type": "Character",
+      "era": "Thế kỷ Ánh sáng",
+      "stats": {
+        "intellect": 100,
+        "influence": 98,
+        "revolution": 95
+      },
+      "historical_fact": "Mông-te-xki-ơ, Vôn-te, Rút-xô là những đại diện tiêu biểu của Triết học Ánh sáng. Họ đã dùng ngòi bút để dọn đường cho Cách mạng tư sản Pháp, cung cấp nền tảng tư tưởng dân chủ tư sản chống lại phong kiến chuyên chế[cite: 5].",
+      "image_url": "/assets/cards/card_philosophers.jpg"
+    },
+    {
+      "_id": "ARTIFACT_MONOPOLY_CARTOON",
+      "name": "Bức biếm họa 'Con bạch tuộc' Standard Oil",
+      "rarity": "Epic",
+      "type": "Artifact",
+      "era": "Chủ nghĩa Tư bản Độc quyền",
+      "historical_fact": "Bức tranh biếm họa năm 1904 miêu tả công ty độc quyền dầu mỏ của Rốc-cơ-pheo-lơ như một con bạch tuộc khổng lồ, dùng vòi quấn lấy Nhà Trắng, Quốc hội và nền kinh tế, thể hiện sự chi phối của tư bản độc quyền đối với nhà nước tư sản[cite: 5, 6].",
+      "image_url": "/assets/cards/card_monopoly_cartoon.jpg"
+    },
+    {
+      "_id": "ARTIFACT_USSR_EMBLEM",
+      "name": "Quốc huy Liên Xô (1923)",
+      "rarity": "Legendary",
+      "type": "Artifact",
+      "era": "Hệ thống Xã hội Chủ nghĩa",
+      "historical_fact": "Bao gồm hình ảnh búa liềm trên quả địa cầu dưới những tia nắng Mặt Trời, xung quanh là bông lúa mì, với dòng chữ 'Giai cấp vô sản thế giới đoàn kết lại'. Đây là biểu tượng của Nhà nước Xô viết và sức mạnh liên minh công - nông[cite: 5].",
+      "image_url": "/assets/cards/card_ussr_emblem.jpg"
+    },
+    {
+      "_id": "ARTIFACT_PHLO_DO_MA",
+      "name": "Mô hình tàu Phlo đơ Ma",
+      "rarity": "Rare",
+      "type": "Artifact",
+      "era": "Thực dân phương Tây",
+      "historical_fact": "Một trong những con tàu thuộc hạm đội Bồ Đào Nha tấn công xâm lược Ma-lắc-ca năm 1511. Sự kiện này mở đầu cho sự xâm lược và thống trị kéo dài nhiều thế kỷ của phương Tây ở Đông Nam Á[cite: 5].",
+      "image_url": "/assets/cards/card_phlo_do_ma.jpg"
+    },
+    {
+      "_id": "CARD_RAMA_V",
+      "name": "Vua Ra-ma V (Chu-la-long-kon)",
+      "rarity": "Legendary",
+      "type": "Character",
+      "era": "Cận đại",
+      "stats": {
+        "diplomacy": 100,
+        "leadership": 95,
+        "reform": 98
+      },
+      "historical_fact": "Vị vua vĩ đại của Xiêm (Thái Lan) trị vì từ 1868-1910. Ông đã bãi bỏ chế độ nô lệ, cải cách hành chính, giáo dục theo mô hình phương Tây và thực hiện ngoại giao 'cây tre', giữ vững nền độc lập cho Thái Lan[cite: 5, 6].",
+      "image_url": "/assets/cards/card_rama_v.jpg"
+    },
+    {
+      "_id": "ARTIFACT_HICH_TUONG_SI",
+      "name": "Hịch Tướng Sĩ",
+      "rarity": "Legendary",
+      "type": "Document",
+      "era": "Nhà Trần",
+      "historical_fact": "Tác phẩm bất hủ của Trần Quốc Tuấn viết trước cuộc kháng chiến chống Mông - Nguyên lần 2 (1285). Tác phẩm đã khơi dậy lòng yêu nước, tinh thần đoàn kết, góp phần tạo nên khối đại đoàn kết toàn dân vững chắc[cite: 5].",
+      "image_url": "/assets/cards/card_hich_tuong_si.jpg"
+    },
+    {
+      "_id": "CARD_MINH_MANG",
+      "name": "Hoàng đế Minh Mạng",
+      "rarity": "Legendary",
+      "type": "Character",
+      "era": "Nhà Nguyễn",
+      "stats": {
+        "administration": 100,
+        "vision": 95,
+        "sovereignty": 98
+      },
+      "historical_fact": "Vị hoàng đế năng động của triều Nguyễn. Ông đã chia cả nước thành 30 tỉnh và đặc biệt chú trọng việc cắm mốc, vẽ bản đồ, thực thi chủ quyền liên tục tại quần đảo Hoàng Sa và Trường Sa[cite: 5].",
+      "image_url": "/assets/cards/card_minh_mang.jpg"
+    },
+    {
+      "_id": "ARTIFACT_BIEN_DONG_MAP",
+      "name": "Bản đồ hàng hải Biển Đông",
+      "rarity": "Epic",
+      "type": "Artifact",
+      "era": "Hiện đại",
+      "historical_fact": "Biển Đông là tuyến đường vận tải biển trọng yếu của thế giới, kết nối kinh tế giữa Thái Bình Dương và Ấn Độ Dương, lưu thông phần lớn lượng dầu mỏ và hàng hóa toàn cầu[cite: 5].",
+      "image_url": "/assets/cards/card_bien_dong_map.jpg"
+    },
+    {
+      "_id": "ARTIFACT_DAI_NAM_MAP",
+      "name": "Đại Nam nhất thống toàn đồ (1838)",
+      "rarity": "Legendary",
+      "type": "Document",
+      "era": "Nhà Nguyễn",
+      "historical_fact": "Bản đồ chính thức của nhà nước Đại Nam dưới triều Minh Mạng, thể hiện rõ ràng và chính xác 'Hoàng Sa' và 'Vạn lý Trường Sa' là một phần lãnh thổ không thể tách rời của Việt Nam[cite: 5].",
+      "image_url": "/assets/cards/card_dai_nam_map.jpg"
+    },
+    {
+      "_id": "ARTIFACT_UN_CHARTER",
+      "name": "Hiến chương Liên hợp quốc",
+      "rarity": "Legendary",
+      "type": "Document",
+      "era": "Hậu Thế chiến II",
+      "historical_fact": "Được thông qua tại Hội nghị Xan Phran-xi-xcô (Mỹ) năm 1945. Đây là văn kiện nền tảng quy định mục tiêu và nguyên tắc hoạt động của tổ chức toàn cầu lớn nhất hành tinh, với mục tiêu hàng đầu là duy trì hoà bình và an ninh quốc tế[cite: 9].",
+      "image_url": "/assets/cards/card_un_charter.jpg"
+    },
+    {
+      "_id": "ARTIFACT_ASEAN_DECLARATION",
+      "name": "Tuyên bố Băng Cốc (1967)",
+      "rarity": "Epic",
+      "type": "Document",
+      "era": "Chiến tranh Lạnh",
+      "historical_fact": "Văn kiện chính thức khai sinh ra Hiệp hội các quốc gia Đông Nam Á (ASEAN) với 5 thành viên sáng lập, mở ra kỷ nguyên hợp tác khu vực vì hòa bình, ổn định và thịnh vượng[cite: 9].",
+      "image_url": "/assets/cards/card_asean_declaration.jpg"
+    },
+    {
+      "_id": "ARTIFACT_TUYEN_NGON_DOC_LAP",
+      "name": "Tuyên ngôn Độc lập (1945)",
+      "rarity": "Mythic",
+      "type": "Document",
+      "era": "Cách mạng tháng Tám",
+      "historical_fact": "Do Chủ tịch Hồ Chí Minh soạn thảo và tuyên đọc ngày 2-9-1945 tại Quảng trường Ba Đình, chấm dứt hơn 80 năm đô hộ của thực dân Pháp và hàng ngàn năm phong kiến, khai sinh nước Việt Nam Dân chủ Cộng hòa[cite: 9].",
+      "image_url": "/assets/cards/card_tuyen_ngon_doc_lap.jpg"
+    },
+    {
+      "_id": "CARD_VO_NGUYEN_GIAP",
+      "name": "Đại tướng Võ Nguyên Giáp",
+      "rarity": "Mythic",
+      "type": "Character",
+      "era": "Kháng chiến chống Pháp & Mỹ",
+      "stats": {
+        "tactics": 100,
+        "leadership": 99,
+        "resolve": 98
+      },
+      "historical_fact": "Vị Tổng tư lệnh tối cao, người chỉ huy trực tiếp làm nên Chiến thắng Điện Biên Phủ (1954) chấn động địa cầu và là kiến trúc sư trưởng cho các chiến dịch mang tính quyết định trong kháng chiến chống Mỹ[cite: 9].",
+      "image_url": "/assets/cards/card_vo_nguyen_giap.jpg"
+    },
+    {
+      "_id": "ARTIFACT_LUAT_BIEN",
+      "name": "Luật Biển Việt Nam (2012)",
+      "rarity": "Epic",
+      "type": "Document",
+      "era": "Hiện đại",
+      "historical_fact": "Đạo luật quan trọng được Quốc hội thông qua năm 2012, tạo cơ sở pháp lý vững chắc để bảo vệ chủ quyền biển đảo, phát triển kinh tế biển và khẳng định chủ quyền đối với quần đảo Hoàng Sa, Trường Sa[cite: 9].",
+      "image_url": "/assets/cards/card_luat_bien.jpg"
+    },
+    {
+      "_id": "CARD_HO_CHI_MINH",
+      "name": "Chủ tịch Hồ Chí Minh",
+      "rarity": "Mythic",
+      "type": "Character",
+      "era": "Thời đại Hồ Chí Minh",
+      "stats": {
+        "vision": 100,
+        "influence": 100,
+        "diplomacy": 100
+      },
+      "historical_fact": "Anh hùng giải phóng dân tộc, Danh nhân văn hóa thế giới. Người đã tìm ra con đường cứu nước, sáng lập Đảng Cộng sản Việt Nam và dẫn dắt dân tộc qua hai cuộc kháng chiến vĩ đại[cite: 9].",
+      "image_url": "/assets/cards/card_ho_chi_minh.jpg"
+    },
+    {
+      "_id": "ARTIFACT_MAU_TAM_PHU",
+      "name": "Di sản Thực hành Tín ngưỡng Thờ Mẫu",
+      "rarity": "Legendary",
+      "type": "Artifact",
+      "era": "Truyền thống",
+      "historical_fact": "Được UNESCO ghi danh năm 2016 là Di sản văn hoá phi vật thể đại diện của nhân loại, tôn vinh hình tượng người Mẹ, thể hiện khát vọng bình yên và bản sắc văn hóa độc đáo của người Việt[cite: 8].",
+      "image_url": "/assets/cards/card_mau_tam_phu.jpg"
+    },
+    {
+      "_id": "CARD_IKEDA_HAYATO",
+      "name": "Thủ tướng Ikeda Hayato",
+      "rarity": "Epic",
+      "type": "Character",
+      "era": "Chiến tranh Lạnh",
+      "stats": {
+        "vision": 95,
+        "economy": 100,
+        "leadership": 90
+      },
+      "historical_fact": "Người được mệnh danh là 'kiến trúc sư của sự phát triển thần kì'. Ông đề ra Kế hoạch Tăng gấp đôi thu nhập quốc dân (1960-1970), giúp Nhật Bản trỗi dậy mạnh mẽ[cite: 8].",
+      "image_url": "/assets/cards/card_ikeda_hayato.jpg"
+    },
+    {
+      "_id": "ARTIFACT_WTO_MEMBERSHIP",
+      "name": "Hiệp định Gia nhập WTO (2007)",
+      "rarity": "Epic",
+      "type": "Document",
+      "era": "Toàn cầu hóa",
+      "historical_fact": "Sau hơn 11 năm đàm phán, năm 2007 Việt Nam chính thức trở thành thành viên thứ 150 của WTO, đánh dấu bước hội nhập sâu rộng nhất vào nền kinh tế toàn cầu[cite: 8].",
+      "image_url": "/assets/cards/card_wto_membership.jpg"
+    },
+    {
+      "_id": "ARTIFACT_DIEN_BIEN_PHU",
+      "name": "Chiến dịch Điện Biên Phủ (1954)",
+      "rarity": "Epic",
+      "type": "Artifact",
+      "era": "Kháng chiến chống Pháp",
+      "historical_fact": "Chiến dịch Điện Biên Phủ diễn ra từ ngày 13-3 đến 7-5-1954, đập tan Kế hoạch Na-va, tạo cơ sở cho việc đàm phán và ký kết Hiệp định Giơ-ne-vơ về chấm dứt chiến tranh, lập lại hoà bình ở Đông Dương ngày 21-7-1954[cite: 9].",
+      "image_url": "/assets/cards/card_dien_bien_phu.jpg"
+    },
+    {
+      "_id": "ARTIFACT_DOI_MOI_1986",
+      "name": "Đổi mới (1986)",
+      "rarity": "Epic",
+      "type": "Artifact",
+      "era": "Thời kỳ Đổi mới",
+      "historical_fact": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (12-1986) đề ra đường lối đổi mới toàn diện, đồng bộ, trong đó trọng tâm là đổi mới về kinh tế; đồng thời từng bước hình thành cơ chế thị trường có sự quản lý của Nhà nước[cite: 9].",
+      "image_url": "/assets/cards/card_doi_moi_1986.jpg"
+    },
+    {
+      "_id": "CARD_NGOAI_GIAO",
+      "name": "Nghệ thuật Ngoại giao Việt Nam",
+      "rarity": "Epic",
+      "type": "Document",
+      "era": "Lịch sử Việt Nam hiện đại",
+      "historical_fact": "Trong hai cuộc kháng chiến chống Pháp và Mỹ, nghệ thuật ngoại giao kết hợp chặt chẽ giữa 'vừa đánh, vừa đàm', tiêu biểu là Hiệp định Giơ-ne-vơ (1954) và Hiệp định Pa-ri (1973). Thời kỳ Đổi mới, Việt Nam phá thế bao vây cấm vận, bình thường hóa quan hệ với Trung Quốc (1991), với Mỹ (1995) và gia nhập ASEAN (1995)[cite: 9].",
+      "image_url": "/assets/cards/card_ngoai_giao.jpg"
+    }
+  ],
+  "historical_sources": [
+    {
+      "_id": "SRC_11_01",
+      "title": "Vì sao Mỹ làm cách mạng?",
+      "author": "Hồ Chí Minh",
+      "context": "Trích tác phẩm 'Đường Kách mệnh' giải thích về tiền đề bùng nổ Cách mạng tư sản Mỹ.",
+      "excerpt": "1. Có bao nhiêu thổ sản, Mỹ phải cung cấp cho Anh hết, không được bán cho nước khác. 2. Dân Mỹ không được lập ra lò máy và hội buôn bán. 3. Các nước không được vào buôn bán với Mỹ, chỉ Anh được buôn bán mà thôi. Vì ba điều ấy, lại thêm thuế má nặng nề, làm cho kinh tế rất khốn đốn, nên từ năm 1770, dân Mỹ tức mình 'tẩy chay' Anh[cite: 5].",
+      "keywords": ["cung cấp cho Anh", "không được lập ra lò máy", "thuế má nặng nề", "tẩy chay"]
+    },
+    {
+      "_id": "SRC_11_02",
+      "title": "Tuyên bố về Cách ứng xử của các bên ở Biển Đông (DOC)",
+      "author": "ASEAN và Trung Quốc",
+      "context": "Ký ngày 4-11-2002 tại Phnôm Pênh (Cam-pu-chia) nhằm duy trì hòa bình, ổn định khu vực[cite: 5].",
+      "excerpt": "Điều 4: Các bên liên quan chịu trách nhiệm giải quyết các tranh chấp về lãnh thổ và về quyền thực thi luật pháp bằng các phương tiện hoà bình mà không viện đến sự đe doạ hoặc sử dụng vũ lực, thông qua các cuộc tham vấn thân thiện và những cuộc đàm phán... phù hợp với những nguyên tắc được thừa nhận phổ quát của luật pháp quốc tế, kể cả Công ước Liên hợp quốc về Luật Biển năm 1982[cite: 5].",
+      "keywords": ["phương tiện hoà bình", "không viện đến sự đe doạ", "Công ước Liên hợp quốc về Luật Biển năm 1982"]
+    },
+    {
+      "_id": "SRC_11_03",
+      "title": "Lời dụ quân sĩ của Quang Trung",
+      "author": "Quang Trung (Nguyễn Huệ)",
+      "context": "Đọc tại Thanh Hóa trước khi tiến quân ra Bắc đánh đuổi 29 vạn quân Thanh xâm lược (cuối năm 1788)[cite: 5].",
+      "excerpt": "Đánh cho để tóc dài, Đánh cho để răng đen, Đánh cho nó chích luân bất phản, Đánh cho nó phiến giáp bất hoàn, Đánh cho sử tri Nam quốc anh hùng chi hữu chủ[cite: 5].",
+      "keywords": ["tóc dài", "răng đen", "phiến giáp bất hoàn", "Nam quốc anh hùng"]
+    },
+    {
+      "_id": "SRC_11_04",
+      "title": "Bản chất mở rộng của Chủ nghĩa Tư bản",
+      "author": "V. I. Lê-nin",
+      "context": "Trích tác phẩm Toàn tập (Tập 3), đánh giá về quy luật phát triển tất yếu của Chủ nghĩa tư bản sang giai đoạn Chủ nghĩa đế quốc[cite: 5].",
+      "excerpt": "Điều quan trọng là chủ nghĩa tư bản không thể tồn tại và phát triển được nếu không thường xuyên mở rộng phạm vi thống trị của nó, không khai phá những xứ sở mới và không lôi cuốn các xứ sở không phải tư bản chủ nghĩa vào cơn lốc kinh tế thế giới[cite: 5].",
+      "keywords": ["mở rộng phạm vi thống trị", "khai phá những xứ sở mới", "cơn lốc kinh tế thế giới"]
+    },
+    {
+      "_id": "SRC_11_05",
+      "title": "Nguyên nhân sụp đổ của mô hình Chủ nghĩa Xã hội ở Đông Âu và Liên Xô",
+      "author": "Đảng Cộng sản Việt Nam",
+      "context": "Trích Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (năm 1991)[cite: 5].",
+      "excerpt": "Do duy trì quá lâu những khiếm khuyết của mô hình cũ của chủ nghĩa xã hội, chậm trễ trong cách mạng khoa học và công nghệ, nhiều nước xã hội chủ nghĩa đã lâm vào khủng hoảng trầm trọng. Ở một số nước, Đảng Cộng sản và công nhân không còn nắm vai trò lãnh đạo, chế độ xã hội đã thay đổi[cite: 5].",
+      "keywords": ["khiếm khuyết của mô hình cũ", "chậm trễ trong cách mạng khoa học", "Đảng Cộng sản không còn nắm vai trò lãnh đạo"]
+    },
+    {
+      "_id": "SRC_11_06",
+      "title": "Nghệ thuật quân sự Đại Việt",
+      "author": "Trần Quốc Tuấn",
+      "context": "Nhận định của Trần Quốc Tuấn về nghệ thuật tác chiến và sức mạnh đoàn kết trong cuộc kháng chiến chống Mông - Nguyên[cite: 5, 6].",
+      "excerpt": "Nó cậy trường trận, ta dựa vào đoản binh. Dùng đoản [binh] chế trường [trận] là sự thường của binh pháp. Nếu chỉ thấy quân nó kéo đến như lửa, như gió thì thế dễ chế ngự. Nếu nó tiến chậm như cách tằm ăn... thì phải chọn dùng tướng giỏi, xem xét quyền biến, như đánh cờ vậy, tuỳ thời tạo thế, có được đội quân một lòng như cha con thì mới dùng được[cite: 5].",
+      "keywords": ["đoản binh chế trường trận", "tuỳ thời tạo thế", "một lòng như cha con"]
+    },
+    {
+      "_id": "SRC_11_07",
+      "title": "Cải cách hành chính triều Minh Mạng",
+      "author": "Quốc sử quán triều Nguyễn",
+      "context": "Ghi chép về quá trình cải tổ và thống nhất bộ máy hành chính trên toàn quốc dưới thời vua Minh Mạng[cite: 5].",
+      "excerpt": "Năm 1831, xoá bỏ Bắc Thành, chia vùng lãnh thổ từ phủ Phụng Thiên ra Bắc thành 18 tỉnh. Năm 1832, xoá bỏ Gia Định Thành, chia vùng lãnh thổ từ phủ Phụng Thiên vào Nam thành 12 tỉnh. Cả nước được chia thành 30 tỉnh và phủ Thừa Thiên. Đứng đầu tỉnh là Tổng đốc, Tuần phủ[cite: 5].",
+      "keywords": ["xoá bỏ Bắc Thành", "xoá bỏ Gia Định Thành", "chia thành 30 tỉnh", "Tổng đốc", "Tuần phủ"]
+    },
+    {
+      "_id": "SRC_11_08",
+      "title": "Tinh thần đại đoàn kết trong Bình Ngô đại cáo",
+      "author": "Nguyễn Trãi",
+      "context": "Trích đoạn tác phẩm 'Bình Ngô đại cáo' phản ánh sức mạnh đoàn kết toàn dân trong cuộc khởi nghĩa Lam Sơn (1418 - 1427)[cite: 5].",
+      "excerpt": "Dựng gậy làm cờ, tụ hội bốn phương manh lệ,\nHoà rượu mời lính, dưới trên một dạ cha con[cite: 5].",
+      "keywords": ["bốn phương manh lệ", "một dạ cha con", "đại đoàn kết"]
+    },
+    {
+      "_id": "SRC_11_09",
+      "title": "Chính sách hạn điền, hạn nô của triều Hồ",
+      "author": "Đại Việt sử ký toàn thư",
+      "context": "Ghi chép về chính sách cải cách kinh tế, xã hội nhằm củng cố chế độ quân chủ tập quyền của Hồ Quý Ly[cite: 5].",
+      "excerpt": "Các đại vương và trưởng công chúa thì ruộng không hạn chế, cho đến thứ dân thì ruộng chỉ 10 mẫu thôi... Phép hạn gia nô, chiếu theo phẩm cấp mà có số khác nhau, thừa ra thì sung vào Nhà nước[cite: 5].",
+      "keywords": ["ruộng không hạn chế", "thứ dân 10 mẫu", "hạn gia nô", "sung vào Nhà nước"]
+    },
+    {
+      "_id": "SRC_11_10",
+      "title": "Nhiệm vụ cấp bách của Chính quyền Xô viết",
+      "author": "V. I. Lê-nin",
+      "context": "Lời phát biểu của Lê-nin tại Đại hội Xô viết toàn Nga lần thứ hai (1917) ngay sau khi Cách mạng tháng Mười thành công[cite: 5].",
+      "excerpt": "Bây giờ đây, ở nước Nga, chúng ta cần phải đặt hết tâm trí vào việc xây dựng một nhà nước vô sản xã hội chủ nghĩa[cite: 5].",
+      "keywords": ["đặt hết tâm trí", "xây dựng", "nhà nước vô sản xã hội chủ nghĩa"]
+    },
+    {
+      "_id": "SRC_12_01",
+      "title": "Mục tiêu của Liên hợp quốc",
+      "author": "Đại hội đồng Liên hợp quốc",
+      "context": "Trích Điều 1, Hiến chương Liên hợp quốc, được thông qua tại Hội nghị Xan Phran-xi-xcô (Mỹ) năm 1945[cite: 9].",
+      "excerpt": "Liên hợp quốc được thành lập nhằm bốn mục tiêu: 1. Duy trì hoà bình và an ninh quốc tế; 2. Thúc đẩy quan hệ hữu nghị giữa các dân tộc trên cơ sở tôn trọng quyền bình đẳng, quyền tự quyết dân tộc...; 3. Thúc đẩy hợp tác quốc tế để giải quyết các vấn đề kinh tế, xã hội, văn hoá, nhân đạo, đảm bảo quyền con người...; 4. Liên hợp quốc đóng vai trò là trung tâm điều hoà các nỗ lực quốc tế vì những mục tiêu trên[cite: 9].",
+      "keywords": ["duy trì hoà bình và an ninh", "quan hệ hữu nghị", "quyền tự quyết dân tộc", "trung tâm điều hoà"]
+    },
+    {
+      "_id": "SRC_12_02",
+      "title": "Mệnh lệnh Thần tốc",
+      "author": "Đại tướng Võ Nguyên Giáp",
+      "context": "Mệnh lệnh của Đại tướng Võ Nguyên Giáp thay mặt Quân ủy Trung ương và Bộ Tổng Tư lệnh chỉ đạo các cánh quân trong cuộc Tổng tiến công và nổi dậy Xuân 1975[cite: 9].",
+      "excerpt": "Ngày 7 - 4 - 1975, Đại tướng Võ Nguyên Giáp thay mặt Quân uỷ Trung ương và Bộ Tổng Tư lệnh ra mệnh lệnh cho các cánh quân: 'Thần tốc, thần tốc hơn nữa; táo bạo, táo bạo hơn nữa, tranh thủ từng giờ, từng phút xốc tới mặt trận, giải phóng miền Nam. Quyết chiến và toàn thắng...'[cite: 9].",
+      "keywords": ["Thần tốc", "táo bạo", "tranh thủ từng giờ", "giải phóng miền Nam"]
+    },
+    {
+      "_id": "SRC_12_03",
+      "title": "Bản chất của Công cuộc Đổi mới",
+      "author": "Đảng Cộng sản Việt Nam",
+      "context": "Đường lối đổi mới toàn diện và đồng bộ đất nước được đề ra tại Đại hội đại biểu toàn quốc lần thứ VI (1986)[cite: 9].",
+      "excerpt": "Đổi mới không phải là thay đổi mục tiêu xã hội chủ nghĩa mà là làm cho mục tiêu ấy được thực hiện có hiệu quả bằng những quan niệm đúng đắn về chủ nghĩa xã hội, những hình thức, bước đi và biện pháp thích hợp[cite: 9].",
+      "keywords": ["Đổi mới", "không thay đổi mục tiêu", "có hiệu quả", "bước đi và biện pháp thích hợp"]
+    },
+    {
+      "_id": "SRC_12_04",
+      "title": "Tín ngưỡng thờ cúng Quốc tổ Hùng Vương",
+      "author": "Phạm Văn Đồng",
+      "context": "Lời phát biểu của Thủ tướng Phạm Văn Đồng trong ngày giỗ Tổ Hùng Vương mồng Mười tháng Ba năm 1969[cite: 8].",
+      "excerpt": "Từ lòng biết ơn đến sự tôn kính các thế hệ tiền nhân và tổ tiên gia đình, dòng họ, dân tộc ta đã phát triển hình thức sinh hoạt văn hoá tinh thần ấy thành một đạo lý và tín ngưỡng dân tộc độc đáo, là tín ngưỡng và phụng thờ một tổ tiên chung của toàn dân tộc - các Vua Hùng[cite: 8].",
+      "keywords": ["tôn kính các thế hệ tiền nhân", "đạo lí", "tín ngưỡng dân tộc độc đáo", "tổ tiên chung"]
+    },
+    {
+      "_id": "SRC_12_05",
+      "title": "Mục tiêu Kế hoạch Tăng gấp đôi thu nhập của Nhật Bản",
+      "author": "Ikeda Hayato",
+      "context": "Mục tiêu của Kế hoạch Tăng gấp đôi thu nhập do Thủ tướng I-kê-đa Ha-y-a-tô ('kiến trúc sư' của sự phát triển 'thần kì' Nhật Bản) đề ra vào những năm 60 của thế kỷ XX[cite: 8].",
+      "excerpt": "Tăng gấp đôi tổng sản phẩm quốc gia, tạo việc làm cho tất cả mọi người thuộc lực lượng lao động... và nâng cao mức sống của mọi người dân...[cite: 8].",
+      "keywords": ["Tăng gấp đôi tổng sản phẩm", "tạo việc làm", "nâng cao mức sống"]
+    },
+    {
+      "_id": "SRC_12_06",
+      "title": "Nhiệm vụ chiến lược của cách mạng hai miền Nam - Bắc",
+      "author": "Đảng Lao động Việt Nam",
+      "context": "Nghị quyết của Đại hội đại biểu toàn quốc lần thứ III Đảng Lao động Việt Nam (9-1960) xác định vị trí, vai trò của cách mạng từng miền[cite: 9].",
+      "excerpt": "Cách mạng miền Bắc có vai trò quyết định nhất đối với sự phát triển của cách mạng cả nước. Cách mạng dân tộc dân chủ nhân dân ở miền Nam có vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam. Cách mạng hai miền có quan hệ mật thiết và có tác dụng thúc đẩy lẫn nhau[cite: 9].",
+      "keywords": ["quyết định nhất", "quyết định trực tiếp", "quan hệ mật thiết", "thúc đẩy lẫn nhau"]
+    },
+    {
+      "_id": "SRC_12_07",
+      "title": "Hành trình đến với Chủ nghĩa Mác - Lê-nin",
+      "author": "Hồ Chí Minh",
+      "context": "Trích bài viết 'Con đường dẫn tôi đến chủ nghĩa Lê-nin' (1960), lý giải quá trình chuyển biến tư tưởng của Người khi đọc Luận cương của V.I. Lê-nin[cite: 9].",
+      "excerpt": "Lúc đầu, chính là chủ nghĩa yêu nước, chứ chưa phải chủ nghĩa cộng sản đã đưa tôi tin theo Lê-nin, tin theo Quốc tế thứ ba. Từng bước một, trong cuộc đấu tranh, vừa nghiên cứu lí luận Mác - Lê-nin, vừa làm công tác thực tế, dần dần tôi hiểu được rằng chỉ có chủ nghĩa xã hội, chủ nghĩa cộng sản mới giải phóng được các dân tộc bị áp bức và những người lao động trên thế giới khỏi ách nô lệ[cite: 9].",
+      "keywords": ["chủ nghĩa yêu nước", "chủ nghĩa xã hội", "giải phóng được các dân tộc bị áp bức"]
+    },
+    {
+      "_id": "SRC_12_08",
+      "title": "Định hướng đối ngoại thời kỳ Đổi mới",
+      "author": "Đảng Cộng sản Việt Nam",
+      "context": "Trích Văn kiện Đại hội đại biểu toàn quốc lần thứ VII (1991) về phương hướng mở rộng quan hệ quốc tế nhằm đưa đất nước thoát khỏi khủng hoảng[cite: 9].",
+      "excerpt": "Hợp tác, bình đẳng và cùng có lợi với tất cả các nước, không phân biệt chế độ chính trị - xã hội khác nhau trên cơ sở nguyên tắc cùng tồn tại hoà bình[cite: 9].",
+      "keywords": ["Hợp tác, bình đẳng", "không phân biệt chế độ chính trị - xã hội", "cùng tồn tại hoà bình"]
+    },
+    {
+      "_id": "SRC_12_09",
+      "title": "Cơ hội từ Toàn cầu hóa Văn hóa",
+      "author": "UNESCO",
+      "context": "Trích Tài liệu phiên họp thứ 159 của UNESCO tại Pa-ri (Pháp) năm 2000 về tác động của Toàn cầu hóa[cite: 8].",
+      "excerpt": "Toàn cầu hoá mở ra những cơ hội hoàn toàn mới cho đối thoại và hợp tác giữa các nền văn hoá. Toàn cầu hoá cũng mở ra những sân chơi mới để con người và các quốc gia thể hiện văn hoá, sáng tạo văn hoá, trao đổi và đổi mới văn hoá, làm dấy lên những hi vọng to lớn cho sự phát triển mạnh mẽ của văn hoá[cite: 8].",
+      "keywords": ["đối thoại và hợp tác", "thể hiện văn hoá", "trao đổi và đổi mới văn hoá"]
+    }
+  ],
+  "exam_questions": [
+    {
+      "_id": "Q_P2_11_001",
+      "type": "true_false_cluster",
+      "source_id": "SRC_11_01",
+      "topic_id": "CAMP_THPT_11_01",
+      "difficulty": "Vận dụng",
+      "question": "Đọc đoạn tư liệu 'Vì sao Mỹ làm cách mạng?' và xác định tính Đúng/Sai của các nhận định sau:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Đoạn tư liệu cho thấy tiền đề kinh tế của cuộc cách mạng là do chính sách kìm hãm, bóc lột hà khắc của chính quốc Anh đối với 13 thuộc địa.",
+          "is_true": true,
+          "explanation": "Chính phủ Anh ban hành các đạo luật cấm phát triển công nghiệp ('không được lập ra lò máy') và độc quyền thương mại, kìm hãm kinh tế thuộc địa[cite: 5]."
+        },
+        {
+          "id": "b",
+          "statement": "Mục tiêu duy nhất của cuộc cách mạng này là lật đổ chế độ quân chủ chuyên chế đang tồn tại trên đất Mỹ.",
+          "is_true": false,
+          "explanation": "Tại Bắc Mỹ không tồn tại chế độ quân chủ chuyên chế bản địa. Mục tiêu của cách mạng là giải phóng dân tộc khỏi ách thực dân Anh và mở đường cho kinh tế tư bản chủ nghĩa phát triển[cite: 5]."
+        },
+        {
+          "id": "c",
+          "statement": "Cuộc cách mạng này do liên minh giữa giai cấp tư sản và tầng lớp chủ nô lãnh đạo.",
+          "is_true": true,
+          "explanation": "Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ diễn ra dưới sự lãnh đạo của liên minh tư sản (miền Bắc) và chủ nô (miền Nam)[cite: 5]."
+        },
+        {
+          "id": "d",
+          "statement": "Thắng lợi của cuộc đấu tranh này đã đánh dấu sự mở rộng của chủ nghĩa tư bản ra ngoài phạm vi châu Âu.",
+          "is_true": true,
+          "explanation": "Sự ra đời của Hợp chúng quốc Mỹ (một nhà nước tư sản ở Bắc Mỹ) đánh dấu chủ nghĩa tư bản đã vượt ra khỏi châu Âu và lan rộng sang châu Mỹ[cite: 5]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_11_002",
+      "type": "true_false_cluster",
+      "source_id": "SRC_11_02",
+      "topic_id": "CAMP_THPT_11_03",
+      "difficulty": "Vận dụng cao",
+      "question": "Đọc đoạn tư liệu trích từ 'Tuyên bố về Cách ứng xử của các bên ở Biển Đông (DOC)' và xác định tính Đúng/Sai của các nhận định sau:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Văn kiện này là hiệp ước mang tính ràng buộc pháp lý bắt buộc do Liên Hợp Quốc ban hành để áp đặt lên các nước có tranh chấp.",
+          "is_true": false,
+          "explanation": "DOC là một Tuyên bố chung được ký kết giữa các nước ASEAN và Trung Quốc, không phải do Liên Hợp Quốc ban hành để áp đặt[cite: 5]."
+        },
+        {
+          "id": "b",
+          "statement": "Đoạn tư liệu phản ánh chủ trương nhất quán của Việt Nam là giải quyết các tranh chấp ở Biển Đông bằng biện pháp hoà bình.",
+          "is_true": true,
+          "explanation": "Việt Nam luôn chủ trương giải quyết tranh chấp bằng phương pháp hòa bình, thương lượng, tuân thủ luật pháp quốc tế như quy định trong điều 4 của DOC[cite: 5]."
+        },
+        {
+          "id": "c",
+          "statement": "Việc giải quyết tranh chấp trên Biển Đông phải dựa trên cơ sở Công ước của Liên hợp quốc về Luật Biển năm 1982 (UNCLOS).",
+          "is_true": true,
+          "explanation": "UNCLOS 1982 là cơ sở pháp lý quốc tế quan trọng nhất, được quy định rõ trong nguyên tắc giải quyết tranh chấp của DOC[cite: 5]."
+        },
+        {
+          "id": "d",
+          "statement": "Theo Công ước UNCLOS 1982, Việt Nam chỉ có quyền khai thác kinh tế ở quần đảo Hoàng Sa và quần đảo Trường Sa mà không có quyền chủ quyền lãnh thổ.",
+          "is_true": false,
+          "explanation": "Việt Nam có đầy đủ bằng chứng lịch sử và cơ sở pháp lý chứng minh chủ quyền, quyền chủ quyền và quyền tài phán quốc gia đối với hai quần đảo này, phù hợp với UNCLOS 1982[cite: 5]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_11_003",
+      "type": "true_false_cluster",
+      "source_id": "SRC_11_03",
+      "topic_id": "CAMP_THPT_11_02",
+      "difficulty": "Vận dụng",
+      "question": "Đọc đoạn tư liệu 'Lời dụ quân sĩ của Quang Trung' và xác định tính Đúng/Sai của các nhận định sau:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Lời dụ không chỉ thể hiện quyết tâm đánh đuổi ngoại xâm mà còn khẳng định ý thức bảo vệ bản sắc văn hóa truyền thống của dân tộc.",
+          "is_true": true,
+          "explanation": "Câu nói 'Đánh cho để tóc dài, Đánh cho để răng đen' cho thấy mục tiêu chiến đấu của nghĩa quân Tây Sơn còn là để giữ gìn những phong tục, tập quán và bản sắc văn hoá thiêng liêng của người Việt trước âm mưu đồng hóa của kẻ thù[cite: 5]."
+        },
+        {
+          "id": "b",
+          "statement": "Đoạn tư liệu là lời kêu gọi được Quang Trung đọc để khích lệ tướng sĩ trước khi tiến vào Nam đánh đuổi 5 vạn quân Xiêm xâm lược.",
+          "is_true": false,
+          "explanation": "Đây là lời dụ được Quang Trung đọc tại Thanh Hóa nhằm khích lệ tinh thần quân sĩ trước khi tiến quân ra Bắc đánh đuổi 29 vạn quân Thanh xâm lược vào cuối năm 1788, không phải đánh quân Xiêm[cite: 5]."
+        },
+        {
+          "id": "c",
+          "statement": "Các câu 'chích luân bất phản', 'phiến giáp bất hoàn' thể hiện ý chí quyết chiến, quyết thắng và niềm tin mãnh liệt vào sức mạnh quân sự Đại Việt.",
+          "is_true": true,
+          "explanation": "Quang Trung khẳng định quyết tâm tiêu diệt gọn quân xâm lược, đánh cho chúng tơi bời khiến không một mảnh giáp hay một chiếc xe nào có thể trở về nước[cite: 5]."
+        },
+        {
+          "id": "d",
+          "statement": "Đoạn tư liệu là minh chứng rõ nét cho nghệ thuật quân sự 'vườn không nhà trống' được vua Quang Trung áp dụng triệt để trong cuộc kháng chiến này.",
+          "is_true": false,
+          "explanation": "Nghệ thuật quân sự nổi bật của Quang Trung trong cuộc kháng chiến chống Thanh là nghệ thuật 'đánh nhanh, thắng nhanh' (hành quân thần tốc, tiến công mãnh liệt) để giải phóng Thăng Long, chứ không phải 'vườn không nhà trống'[cite: 5, 6]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_11_004",
+      "type": "true_false_cluster",
+      "source_id": "SRC_11_04",
+      "topic_id": "CAMP_THPT_11_01",
+      "difficulty": "Vận dụng",
+      "question": "Đọc đoạn tư liệu của V. I. Lê-nin về Chủ nghĩa tư bản và xác định tính Đúng/Sai của các nhận định sau:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Đoạn tư liệu giải thích nguyên nhân vì sao chủ nghĩa thực dân luôn đồng hành với sự phát triển của chủ nghĩa tư bản.",
+          "is_true": true,
+          "explanation": "Sự phát triển nhanh chóng của chủ nghĩa tư bản kéo theo nhu cầu cao về nguyên liệu, nhân công và thị trường, dẫn tới tất yếu phải mở rộng thống trị và xâm lược thuộc địa[cite: 5, 6]."
+        },
+        {
+          "id": "b",
+          "statement": "Sự ra đời của chủ nghĩa đế quốc là hệ quả trực tiếp của quá trình tìm kiếm thị trường và xuất khẩu tư bản ra nước ngoài.",
+          "is_true": true,
+          "explanation": "Chủ nghĩa đế quốc là hệ quả của việc mở rộng phạm vi thống trị và lôi cuốn các nước khác vào nền kinh tế thế giới nhằm tìm kiếm lợi nhuận[cite: 5]."
+        },
+        {
+          "id": "c",
+          "statement": "Vào cuối thế kỉ XIX - đầu thế kỉ XX, chủ nghĩa tư bản đã chuyển từ giai đoạn độc quyền sang giai đoạn tự do cạnh tranh.",
+          "is_true": false,
+          "explanation": "Cuối thế kỷ XIX - đầu thế kỷ XX, chủ nghĩa tư bản chuyển từ giai đoạn tự do cạnh tranh sang giai đoạn độc quyền (chủ nghĩa đế quốc)[cite: 5]."
+        },
+        {
+          "id": "d",
+          "statement": "Quá trình mở rộng phạm vi thống trị của chủ nghĩa tư bản đã mang lại sự bình đẳng và phồn vinh cho các nước bị xâm lược ở Á, Phi, Mỹ La-tinh.",
+          "is_true": false,
+          "explanation": "Quá trình này biến các nước Á, Phi, Mỹ La-tinh thành thuộc địa, chịu sự bóc lột tàn bạo, kìm hãm kinh tế và xóa bỏ độc lập chủ quyền[cite: 5]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_11_005",
+      "type": "true_false_cluster",
+      "source_id": "SRC_11_05",
+      "topic_id": "CAMP_THPT_11_01",
+      "difficulty": "Thông hiểu",
+      "question": "Dựa vào đoạn tư liệu trích từ Cương lĩnh năm 1991, hãy xác định tính Đúng/Sai của các nhận định:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Sự sụp đổ của chủ nghĩa xã hội ở Liên Xô và Đông Âu là sự sụp đổ của toàn bộ hệ thống chủ nghĩa xã hội trên phạm vi toàn cầu.",
+          "is_true": false,
+          "explanation": "Đây chỉ là sự sụp đổ của một mô hình chủ nghĩa xã hội tồn tại nhiều khiếm khuyết. Các nước XHCN khác (Trung Quốc, Việt Nam, Lào, Cu-ba) vẫn tiếp tục tiến hành cải cách, đổi mới và đạt được nhiều thành tựu[cite: 5, 6]."
+        },
+        {
+          "id": "b",
+          "statement": "Việc chậm thích ứng với cuộc cách mạng khoa học - công nghệ là một trong những nguyên nhân khiến các nước xã hội chủ nghĩa lâm vào trì trệ.",
+          "is_true": true,
+          "explanation": "Thành tựu của cách mạng khoa học - công nghệ hiện đại không được áp dụng kịp thời vào sản xuất làm suy giảm năng suất lao động xã hội, dẫn đến trì trệ kinh tế[cite: 5]."
+        },
+        {
+          "id": "c",
+          "statement": "Đường lối lãnh đạo mang tính chủ quan, duy ý chí và mô hình kinh tế tập trung quan liêu, bao cấp là nguyên nhân sâu xa dẫn đến khủng hoảng.",
+          "is_true": true,
+          "explanation": "Việc áp dụng máy móc mô hình kinh tế tập trung, chậm đổi mới cơ chế quản lý đã đẩy nhiều nước vào khủng hoảng trầm trọng[cite: 5]."
+        },
+        {
+          "id": "d",
+          "statement": "Quá trình cải tổ tại Liên Xô đã giúp Đảng Cộng sản nhanh chóng khôi phục lại vị thế lãnh đạo và vượt qua khủng hoảng.",
+          "is_true": false,
+          "explanation": "Quá trình cải tổ phạm sai lầm nghiêm trọng về đường lối, dẫn đến sự xóa bỏ vai trò lãnh đạo của Đảng Cộng sản, làm khủng hoảng trầm trọng hơn và trực tiếp gây ra sự sụp đổ[cite: 5]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_11_006",
+      "type": "true_false_cluster",
+      "source_id": "SRC_11_06",
+      "topic_id": "CAMP_THPT_11_02",
+      "difficulty": "Vận dụng",
+      "question": "Phân tích đoạn tư liệu của Trần Quốc Tuấn về nghệ thuật quân sự và xác định tính Đúng/Sai của các nhận định sau:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Tư tưởng 'lấy đoản binh chế trường trận' phản ánh nghệ thuật quân sự lấy ít địch nhiều, lấy yếu chống mạnh của dân tộc ta.",
+          "is_true": true,
+          "explanation": "Đây là nghệ thuật quân sự độc đáo, tận dụng sự linh hoạt và mưu trí của quân ta ('đoản binh') để chống lại đạo quân xâm lược có số lượng áp đảo ('trường trận')[cite: 5, 6]."
+        },
+        {
+          "id": "b",
+          "statement": "Nghệ thuật quân sự này chỉ được áp dụng duy nhất một lần trong cuộc kháng chiến chống quân Mông Cổ năm 1258.",
+          "is_true": false,
+          "explanation": "Nghệ thuật này được nhà Trần áp dụng xuyên suốt và đặc biệt phát huy hiệu quả trong cả ba lần kháng chiến chống Mông - Nguyên (1258, 1285, 1287-1288)[cite: 5, 6]."
+        },
+        {
+          "id": "c",
+          "statement": "Cụm từ 'đội quân một lòng như cha con' nhấn mạnh tầm quan trọng của việc xây dựng khối đại đoàn kết toàn dân và sự đồng lòng trong quân đội.",
+          "is_true": true,
+          "explanation": "Đoàn kết là sức mạnh cốt lõi. Sự hòa mục, đồng tâm hiệp lực ('một lòng như cha con') là điều kiện tiên quyết để đánh bại ngoại xâm[cite: 5]."
+        },
+        {
+          "id": "d",
+          "statement": "Sự xuất chúng của các vị tướng lĩnh (như Trần Quốc Tuấn) là nguyên nhân khách quan dẫn đến thắng lợi của các cuộc kháng chiến.",
+          "is_true": false,
+          "explanation": "Sự lãnh đạo tài tình của các vị tướng lĩnh, cùng với tinh thần yêu nước và khối đại đoàn kết, thuộc về nguyên nhân chủ quan đưa đến thắng lợi[cite: 5]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_11_007",
+      "type": "true_false_cluster",
+      "source_id": "SRC_11_07",
+      "topic_id": "CAMP_THPT_11_03",
+      "difficulty": "Thông hiểu",
+      "question": "Đọc đoạn tư liệu về cuộc cải cách hành chính thời Minh Mạng và xác định tính Đúng/Sai của các nhận định:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Cuộc cải cách hành chính này nhằm mục đích phân tán quyền lực về cho các địa phương tự trị.",
+          "is_true": false,
+          "explanation": "Cải cách của Minh Mạng nhằm xóa bỏ tình trạng phân quyền, khắc phục sự thiếu thống nhất để tập trung quyền lực cao độ vào tay Hoàng đế[cite: 5]."
+        },
+        {
+          "id": "b",
+          "statement": "Việc xóa bỏ Bắc Thành và Gia Định Thành là biện pháp nhằm loại bỏ những tàn dư cát cứ, củng cố tính thống nhất của quốc gia.",
+          "is_true": true,
+          "explanation": "Xóa bỏ Bắc Thành và Gia Định Thành giúp triều đình trực tiếp kiểm soát, hoàn thành thống nhất đất nước về mặt hành chính[cite: 5]."
+        },
+        {
+          "id": "c",
+          "statement": "Sau cải cách, bộ máy cai trị ở địa phương được tổ chức thành 30 tỉnh và phủ Thừa Thiên, đứng đầu mỗi tỉnh là Tổng đốc hoặc Tuần phủ.",
+          "is_true": true,
+          "explanation": "Minh Mạng đã thống nhất hệ thống hành chính bằng cách chia cả nước thành 30 tỉnh và phủ Thừa Thiên, thiết lập chức danh Tổng đốc và Tuần phủ[cite: 5]."
+        },
+        {
+          "id": "d",
+          "statement": "Di sản của cuộc cải cách hành chính thời Minh Mạng chỉ có giá trị trong thời kỳ phong kiến và không để lại bài học nào cho hệ thống hành chính Việt Nam hiện đại.",
+          "is_true": false,
+          "explanation": "Cách thức phân chia đơn vị hành chính cấp tỉnh thời Minh Mạng là một di sản lớn, để lại bài học kinh nghiệm và vẫn còn giá trị tham khảo cho nền hành chính hiện đại[cite: 5]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_11_008",
+      "type": "true_false_cluster",
+      "source_id": "SRC_11_08",
+      "topic_id": "CAMP_THPT_11_02",
+      "difficulty": "Vận dụng",
+      "question": "Đọc đoạn tư liệu trích từ 'Bình Ngô đại cáo' và kiến thức đã học, hãy xác định tính Đúng/Sai của các nhận định sau:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Cụm từ 'bốn phương manh lệ' cho thấy lực lượng tham gia khởi nghĩa chủ yếu là những người nông dân, dân nghèo khổ bị bóc lột dưới ách thống trị của nhà Minh.",
+          "is_true": true,
+          "explanation": "Khởi nghĩa Lam Sơn có tính chất nhân dân rộng rãi, lôi cuốn được sự ủng hộ nhiệt tình của đông đảo quần chúng nhân dân, đặc biệt là dân nghèo[cite: 5]."
+        },
+        {
+          "id": "b",
+          "statement": "Sự đoàn kết 'dưới trên một dạ cha con' chứng tỏ bộ chỉ huy nghĩa quân Lam Sơn chỉ bao gồm một tầng lớp duy nhất là quý tộc nhà Trần.",
+          "is_true": false,
+          "explanation": "Bộ chỉ huy nghĩa quân Lam Sơn là hình ảnh thu nhỏ của khối đoàn kết toàn dân, gồm đầy đủ thành phần: địa chủ (Lê Lợi), nho sĩ (Nguyễn Trãi), thương nhân (Nguyễn Xí), dân nghèo (Nguyễn Chích)[cite: 5]."
+        },
+        {
+          "id": "c",
+          "statement": "Cuộc khởi nghĩa Lam Sơn đã áp dụng chiến thuật 'đánh nhanh, thắng nhanh' để quét sạch quân Minh chỉ trong vòng một năm.",
+          "is_true": false,
+          "explanation": "Khởi nghĩa Lam Sơn kéo dài 10 năm (1418 - 1427) trải qua nhiều giai đoạn gian khổ, có lúc phải tạm hòa hoãn để củng cố lực lượng, rút lên núi Chí Linh[cite: 5]."
+        },
+        {
+          "id": "d",
+          "statement": "Thắng lợi của khởi nghĩa Lam Sơn không chỉ khôi phục nền độc lập dân tộc mà còn đập tan âm mưu thủ tiêu nền văn hoá Đại Việt của nhà Minh.",
+          "is_true": true,
+          "explanation": "Thắng lợi này đã chấm dứt ách đô hộ 20 năm của nhà Minh, bảo vệ và khôi phục lại nền văn hóa Đại Việt từng bị nhà Minh tàn phá (đục bia, đốt sách)[cite: 5]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_11_009",
+      "type": "true_false_cluster",
+      "source_id": "SRC_11_09",
+      "topic_id": "CAMP_THPT_11_03",
+      "difficulty": "Thông hiểu",
+      "question": "Dựa vào đoạn tư liệu về chính sách cải cách của Hồ Quý Ly, hãy đánh giá tính Đúng/Sai của các nhận định:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Chính sách 'hạn điền' quy định mức sở hữu tối đa 10 mẫu ruộng áp dụng đồng đều cho tất cả mọi tầng lớp trong xã hội.",
+          "is_true": false,
+          "explanation": "Luật quy định ngoại lệ: 'Các đại vương và trưởng công chúa thì ruộng không hạn chế', do đó không áp dụng đồng đều tuyệt đối cho mọi tầng lớp[cite: 5]."
+        },
+        {
+          "id": "b",
+          "statement": "Mục tiêu sâu xa của chính sách 'hạn điền' và 'hạn nô' là nhằm làm suy yếu thế lực kinh tế và chính trị của tầng lớp quý tộc, tôn thất triều Trần.",
+          "is_true": true,
+          "explanation": "Những chính sách này hạn chế sự phát triển của sở hữu ruộng đất lớn trong điền trang, thái ấp, từ đó làm suy yếu quyền lực của quý tộc Trần và củng cố quyền lực trung ương[cite: 5]."
+        },
+        {
+          "id": "c",
+          "statement": "Việc sung công quỹ số lượng gia nô dôi dư chứng tỏ Hồ Quý Ly muốn xóa bỏ hoàn toàn chế độ nô lệ, giải phóng thân phận cho mọi nô tì.",
+          "is_true": false,
+          "explanation": "Chính sách chỉ 'hạn chế' số lượng gia nô (hạn nô) tùy theo phẩm cấp, thừa ra thì sung công, chứ không nhằm giải phóng hoàn toàn và xóa bỏ triệt để chế độ nô tì[cite: 5]."
+        },
+        {
+          "id": "d",
+          "statement": "Bên cạnh các cải cách về kinh tế, Hồ Quý Ly còn phát hành tiền giấy và thống nhất đơn vị đo lường trong cả nước.",
+          "is_true": true,
+          "explanation": "Triều Hồ đã phát hành tiền giấy, cải cách chế độ thuế khóa và thống nhất đo lường để ổn định tình hình kinh tế[cite: 5]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_11_010",
+      "type": "true_false_cluster",
+      "source_id": "SRC_11_10",
+      "topic_id": "CAMP_THPT_11_01",
+      "difficulty": "Vận dụng",
+      "question": "Dựa vào lời phát biểu của Lê-nin và kiến thức lịch sử, hãy xác định tính Đúng/Sai của các nhận định sau:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Nhiệm vụ đầu tiên và cấp bách nhất của Cách mạng tháng Mười Nga sau khi giành thắng lợi là đập tan bộ máy nhà nước cũ của tư sản và địa chủ.",
+          "is_true": true,
+          "explanation": "Nhiệm vụ hàng đầu của Chính quyền Xô viết là đập tan bộ máy nhà nước cũ, khẩn trương xây dựng bộ máy nhà nước mới của những người lao động[cite: 5, 6]."
+        },
+        {
+          "id": "b",
+          "statement": "Sự ra đời của nhà nước Xô viết (1917) đánh dấu sự hình thành ngay lập tức của Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô).",
+          "is_true": false,
+          "explanation": "Nhà nước Xô viết được thành lập năm 1917, nhưng Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô) được thành lập sau đó vào ngày 30-12-1922[cite: 5, 6]."
+        },
+        {
+          "id": "c",
+          "statement": "Đại hội Xô viết toàn Nga lần thứ hai (1917) đã thông qua các sắc lệnh đầu tiên là Sắc lệnh hoà bình và Sắc lệnh ruộng đất.",
+          "is_true": true,
+          "explanation": "Ngay trong đêm 25-10-1917, Đại hội đã tuyên bố thành lập Chính quyền Xô viết và thông qua hai sắc lệnh đầu tiên là Sắc lệnh hoà bình và Sắc lệnh ruộng đất[cite: 6]."
+        },
+        {
+          "id": "d",
+          "statement": "Nhà nước vô sản xã hội chủ nghĩa do Lê-nin thiết lập đã trở thành hệ thống thế giới ngay sau Đại hội Xô viết toàn Nga lần thứ hai.",
+          "is_true": false,
+          "explanation": "Chủ nghĩa xã hội chỉ trở thành một hệ thống thế giới từ sau Chiến tranh thế giới thứ hai, với sự ra đời của hàng loạt nhà nước dân chủ nhân dân ở Đông Âu và châu Á[cite: 5]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_12_001",
+      "type": "true_false_cluster",
+      "source_id": "SRC_12_01",
+      "topic_id": "CAMP_THPT_12_01",
+      "difficulty": "Vận dụng",
+      "question": "Đọc đoạn tư liệu trích từ Điều 1, Hiến chương Liên hợp quốc và xác định tính Đúng/Sai của các nhận định sau:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Đoạn tư liệu khẳng định việc đảm bảo quyền con người và quyền tự do cơ bản là một trong những mục tiêu cốt lõi của Liên hợp quốc.",
+          "is_true": true,
+          "explanation": "Mục tiêu thứ 3 nêu rõ việc thúc đẩy hợp tác quốc tế nhằm giải quyết các vấn đề nhân đạo và đảm bảo quyền con người không phân biệt chủng tộc, giới tính, tôn giáo[cite: 9]."
+        },
+        {
+          "id": "b",
+          "statement": "Theo Hiến chương, Liên hợp quốc đóng vai trò như một cơ quan quyền lực siêu quốc gia, có quyền áp đặt quyết định kinh tế lên các nước thành viên.",
+          "is_true": false,
+          "explanation": "Mục tiêu thứ 4 quy định Liên hợp quốc đóng vai trò là 'trung tâm điều hoà các nỗ lực quốc tế', không phải là cơ quan siêu quốc gia áp đặt quyết định[cite: 9]."
+        },
+        {
+          "id": "c",
+          "statement": "Việc ủng hộ phong trào giải phóng dân tộc trên thế giới phù hợp với mục tiêu 'tôn trọng quyền bình đẳng, quyền tự quyết dân tộc' của Liên hợp quốc.",
+          "is_true": true,
+          "explanation": "Mục tiêu thứ 2 đề cao quyền tự quyết dân tộc, đây là cơ sở pháp lý quốc tế để Liên hợp quốc thúc đẩy quá trình giành độc lập của các nước thuộc địa[cite: 9]."
+        },
+        {
+          "id": "d",
+          "statement": "Bốn mục tiêu này được đề ra vào giai đoạn mở đầu của Chiến tranh thế giới thứ hai (1939) nhằm nhanh chóng tiêu diệt chủ nghĩa phát xít.",
+          "is_true": false,
+          "explanation": "Hiến chương Liên hợp quốc được thông qua tại Hội nghị Xan Phran-xi-xcô từ tháng 4 đến tháng 6 năm 1945, tức là vào giai đoạn cuối của Chiến tranh thế giới thứ hai, nhằm tổ chức lại thế giới sau chiến tranh[cite: 9]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_12_002",
+      "type": "true_false_cluster",
+      "source_id": "SRC_12_02",
+      "topic_id": "CAMP_THPT_12_02",
+      "difficulty": "Vận dụng",
+      "question": "Đọc đoạn tư liệu về Mệnh lệnh của Đại tướng Võ Nguyên Giáp và xác định tính Đúng/Sai của các nhận định sau:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Mệnh lệnh này được ban hành ngay trước khi diễn ra Chiến dịch Tây Nguyên để đôn đốc các đơn vị tấn công Buôn Ma Thuột.",
+          "is_true": false,
+          "explanation": "Chiến dịch Tây Nguyên diễn ra từ 10-3 đến 24-3-1975. Mệnh lệnh này ban hành ngày 7-4-1975, tức là sau khi kết thúc chiến dịch Tây Nguyên và chiến dịch Huế - Đà Nẵng, chuẩn bị bước vào Chiến dịch Hồ Chí Minh[cite: 9]."
+        },
+        {
+          "id": "b",
+          "statement": "Cụm từ 'tranh thủ từng giờ, từng phút' phản ánh sự chớp thời cơ chiến lược nhanh chóng khi nhận thấy sự suy yếu và bất lực của quân đội Sài Gòn.",
+          "is_true": true,
+          "explanation": "Sau chiến dịch Đường 14 - Phước Long và các chiến dịch mở màn đầu năm 1975, sự suy yếu của quân đội Sài Gòn và khả năng can thiệp hạn chế của Mỹ đã lộ rõ, Bộ Chính trị quyết tâm chớp thời cơ giải phóng miền Nam nhanh chóng[cite: 9]."
+        },
+        {
+          "id": "c",
+          "statement": "Mệnh lệnh này được gửi cho lực lượng vũ trang ở miền Nam sau khi Mỹ kí Hiệp định Pa-ri và rút quân hoàn toàn.",
+          "is_true": true,
+          "explanation": "Mệnh lệnh ban hành năm 1975, trong bối cảnh Mỹ đã rút hết quân viễn chinh về nước theo quy định của Hiệp định Pa-ri được ký kết vào tháng 1-1973[cite: 9]."
+        },
+        {
+          "id": "d",
+          "statement": "Thực hiện mệnh lệnh này, 5 cánh quân đã đồng loạt tiến vào trung tâm Sài Gòn vào ngày 26-4-1975 và kết thúc chiến dịch ngay trong ngày hôm đó.",
+          "is_true": false,
+          "explanation": "Năm cánh quân bắt đầu tiến vào trung tâm thành phố lúc 5 giờ chiều ngày 26-4, nhưng phải đến 11 giờ 30 phút ngày 30-4-1975 lá cờ cách mạng mới tung bay trên nóc Dinh Độc Lập, đánh dấu sự toàn thắng[cite: 9]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_12_003",
+      "type": "true_false_cluster",
+      "source_id": "SRC_12_03",
+      "topic_id": "CAMP_THPT_12_03",
+      "difficulty": "Vận dụng",
+      "question": "Đọc đoạn tư liệu trích từ Văn kiện Đại hội VI của Đảng (1986) và xác định tính Đúng/Sai của các nhận định sau:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Đoạn tư liệu phản ánh chủ trương của Đảng là phải từ bỏ ngay lập tức con đường xã hội chủ nghĩa để áp dụng hoàn toàn mô hình tư bản chủ nghĩa nhằm thoát khỏi khủng hoảng.",
+          "is_true": false,
+          "explanation": "Đoạn tư liệu khẳng định rõ 'Đổi mới không phải là thay đổi mục tiêu xã hội chủ nghĩa', tức là vẫn kiên định con đường xã hội chủ nghĩa nhưng thay đổi cách thức và bước đi[cite: 9]."
+        },
+        {
+          "id": "b",
+          "statement": "Những 'hình thức, bước đi và biện pháp thích hợp' được nhắc đến trong thực tiễn đổi mới kinh tế chính là việc xóa bỏ cơ chế quản lý tập trung quan liêu, bao cấp và chuyển sang nền kinh tế thị trường.",
+          "is_true": true,
+          "explanation": "Trọng tâm của Đổi mới là kiên quyết xóa bỏ cơ chế quản lý kinh tế tập trung quan liêu, bao cấp, hình thành cơ chế thị trường có sự quản lý của Nhà nước[cite: 9]."
+        },
+        {
+          "id": "c",
+          "statement": "Đại hội VI (1986) chỉ đề ra chủ trương đổi mới riêng lĩnh vực chính trị mà không thay đổi hệ thống kinh tế quốc dân.",
+          "is_true": false,
+          "explanation": "Đại hội VI đề ra đường lối đổi mới toàn diện và đồng bộ, trong đó trọng tâm đặc biệt được đặt vào đổi mới về kinh tế[cite: 9]."
+        },
+        {
+          "id": "d",
+          "statement": "Việc đổi mới tư duy, đặc biệt là tư duy kinh tế, là yêu cầu sống còn để đưa đất nước thoát khỏi khủng hoảng kinh tế - xã hội đang diễn ra trầm trọng lúc bấy giờ.",
+          "is_true": true,
+          "explanation": "Công cuộc Đổi mới được tiến hành xuất phát từ yêu cầu sống còn của sự nghiệp xây dựng chủ nghĩa xã hội, nhằm đưa Việt Nam ra khỏi tình trạng khủng hoảng đang gặp phải ở thập niên 80[cite: 9]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_12_004",
+      "type": "true_false_cluster",
+      "source_id": "SRC_12_04",
+      "topic_id": "CAMP_THPT_12_04",
+      "difficulty": "Thông hiểu",
+      "question": "Đọc đoạn tư liệu về Tín ngưỡng thờ cúng Hùng Vương và xác định tính Đúng/Sai của các nhận định sau:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Tín ngưỡng thờ cúng Hùng Vương là sự mở rộng từ tín ngưỡng thờ cúng tổ tiên trong phạm vi gia đình, dòng họ lên phạm vi toàn quốc gia.",
+          "is_true": true,
+          "explanation": "Đoạn tư liệu chỉ rõ từ lòng tôn kính tổ tiên gia đình, dòng họ, dân tộc ta đã phát triển thành tín ngưỡng phụng thờ một tổ tiên chung của toàn dân tộc là các Vua Hùng[cite: 8]."
+        },
+        {
+          "id": "b",
+          "statement": "Tín ngưỡng thờ cúng Vua Hùng chỉ mới xuất hiện ở thế kỷ XX để phục vụ cho mục đích đoàn kết toàn dân trong cuộc kháng chiến chống Mỹ.",
+          "is_true": false,
+          "explanation": "Tín ngưỡng này có nguồn gốc từ rất sớm. Từ thời vua Lê Thánh Tông, lễ hội Đền Hùng đã được coi là lễ tế cấp quốc gia[cite: 8]."
+        },
+        {
+          "id": "c",
+          "statement": "Tín ngưỡng thờ cúng Hùng Vương thể hiện sâu sắc đạo lý 'uống nước nhớ nguồn' và khơi dậy tinh thần đoàn kết, tự hào dân tộc.",
+          "is_true": true,
+          "explanation": "Đoạn tư liệu khẳng định đây là một 'đạo lý và tín ngưỡng dân tộc độc đáo', thể hiện lòng biết ơn sâu sắc đối với các thế hệ tiền nhân có công dựng nước[cite: 8]."
+        },
+        {
+          "id": "d",
+          "statement": "Hiện nay, ngày giỗ Tổ Hùng Vương được Nhà nước quy định là một ngày nghỉ lễ chính thức cho người lao động trên toàn quốc.",
+          "is_true": true,
+          "explanation": "Từ năm 2007, Bộ Luật Lao động quy định người lao động được nghỉ làm việc và hưởng nguyên lương vào ngày giỗ Tổ Hùng Vương (10 tháng Ba âm lịch)[cite: 8]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_12_005",
+      "type": "true_false_cluster",
+      "source_id": "SRC_12_05",
+      "topic_id": "CAMP_THPT_12_04",
+      "difficulty": "Vận dụng",
+      "question": "Dựa vào đoạn tư liệu về Kế hoạch Tăng gấp đôi thu nhập của Nhật Bản, hãy đánh giá các nhận định sau:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Kế hoạch này tập trung mọi nguồn lực quốc gia để tái vũ trang và khôi phục sức mạnh quân sự của Nhật Bản sau Thế chiến II.",
+          "is_true": false,
+          "explanation": "Nhật Bản cam kết từ bỏ việc tiến hành chiến tranh theo Hiến pháp 1946. Kế hoạch của Thủ tướng I-kê-đa Ha-y-a-tô tập trung hoàn toàn vào việc phát triển kinh tế, tăng thu nhập và nâng cao mức sống người dân[cite: 8]."
+        },
+        {
+          "id": "b",
+          "statement": "Sự can thiệp và quản lý có hiệu quả của Nhà nước là một trong những nguyên nhân chủ quan quan trọng dẫn đến sự phát triển 'thần kì' của kinh tế Nhật Bản.",
+          "is_true": true,
+          "explanation": "Chính phủ Nhật Bản đóng vai trò điều phối, đầu tư vào các ngành công nghiệp then chốt, tạo ra chính sách vĩ mô hiệu quả giúp nền kinh tế tăng trưởng vượt bậc[cite: 8]."
+        },
+        {
+          "id": "c",
+          "statement": "Bên cạnh các yếu tố nội lực, Nhật Bản đã từ chối mọi sự viện trợ và hợp tác từ bên ngoài để bảo vệ tính độc lập của nền kinh tế.",
+          "is_true": false,
+          "explanation": "Nhật Bản đã biết tận dụng tối đa các yếu tố bên ngoài, bao gồm nguồn viện trợ của Mỹ và 'ngọn gió thần' từ các đơn đặt hàng quân sự của Mỹ trong chiến tranh Triều Tiên và Việt Nam[cite: 8]."
+        },
+        {
+          "id": "d",
+          "statement": "Kế hoạch này đã thành công rực rỡ, đưa Nhật Bản vươn lên thành nền kinh tế lớn thứ hai thế giới tư bản vào cuối những năm 1960.",
+          "is_true": true,
+          "explanation": "Nhờ chiến lược phát triển đúng đắn, từ năm 1968, kinh tế Nhật Bản đã vượt qua nhiều nước phương Tây để đứng thứ hai trong thế giới tư bản (chỉ sau Mỹ)[cite: 8]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_12_006",
+      "type": "true_false_cluster",
+      "source_id": "SRC_12_06",
+      "topic_id": "CAMP_THPT_12_02",
+      "difficulty": "Vận dụng cao",
+      "question": "Phân tích đoạn tư liệu của Đại hội Đảng lần thứ III (1960) về mối quan hệ giữa cách mạng hai miền Nam - Bắc:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Miền Bắc tiến hành xây dựng chủ nghĩa xã hội và có vai trò quyết định nhất vì miền Bắc đóng vai trò là hậu phương lớn, chi viện sức người, sức của cho tiền tuyến miền Nam.",
+          "is_true": true,
+          "explanation": "Miền Bắc được hoàn toàn giải phóng, có điều kiện xây dựng tiềm lực kinh tế - quốc phòng, làm hậu phương vững chắc và quyết định nhất đối với toàn bộ sự nghiệp cách mạng cả nước[cite: 9]."
+        },
+        {
+          "id": "b",
+          "statement": "Cách mạng miền Nam giữ vai trò quyết định trực tiếp vì đây là tiền tuyến lớn, nơi trực tiếp đụng đầu và đánh bại các chiến lược chiến tranh thực dân kiểu mới của đế quốc Mỹ.",
+          "is_true": true,
+          "explanation": "Miền Nam là tiền tuyến trực tiếp chiến đấu chống Mỹ và chính quyền Sài Gòn, do đó phong trào cách mạng ở miền Nam đóng vai trò quyết định trực tiếp đến thắng lợi của sự nghiệp giải phóng miền Nam[cite: 9]."
+        },
+        {
+          "id": "c",
+          "statement": "Theo Nghị quyết này, cách mạng ở hai miền diễn ra độc lập, không có sự ràng buộc hay tác động qua lại để tránh làm ảnh hưởng đến quá trình xây dựng ở miền Bắc.",
+          "is_true": false,
+          "explanation": "Đoạn tư liệu khẳng định rõ 'Cách mạng hai miền có quan hệ mật thiết và có tác dụng thúc đẩy lẫn nhau', cả hai đều hướng tới mục tiêu chung là giải phóng miền Nam, thống nhất đất nước[cite: 9]."
+        },
+        {
+          "id": "d",
+          "statement": "Việc đề ra đường lối tiến hành đồng thời hai nhiệm vụ chiến lược ở hai miền là một sự sáng tạo độc đáo của Đảng ta, phù hợp với hoàn cảnh lịch sử cụ thể của Việt Nam lúc bấy giờ.",
+          "is_true": true,
+          "explanation": "Đường lối tiến hành đồng thời cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam là đường lối đúng đắn, sáng tạo, là nguyên nhân hàng đầu dẫn đến thắng lợi của cuộc kháng chiến chống Mỹ[cite: 9]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_12_007",
+      "type": "true_false_cluster",
+      "source_id": "SRC_12_07",
+      "topic_id": "CAMP_THPT_12_03",
+      "difficulty": "Vận dụng cao",
+      "question": "Đọc đoạn tư liệu về hành trình đến với Chủ nghĩa Mác - Lê-nin của Hồ Chí Minh và xác định tính Đúng/Sai của các nhận định:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Đoạn tư liệu khẳng định động lực đầu tiên và cốt lõi nhất đưa Nguyễn Ái Quốc đến với chủ nghĩa cộng sản chính là lòng yêu nước sâu sắc.",
+          "is_true": true,
+          "explanation": "Người khẳng định rõ 'Lúc đầu, chính là chủ nghĩa yêu nước, chứ chưa phải chủ nghĩa cộng sản đã đưa tôi tin theo Lê-nin', cho thấy xuất phát điểm của Người là từ chủ nghĩa yêu nước[cite: 9]."
+        },
+        {
+          "id": "b",
+          "statement": "Việc Nguyễn Ái Quốc bỏ phiếu tán thành Quốc tế Cộng sản (1920) ngay lập tức biến phong trào yêu nước Việt Nam thành phong trào cộng sản mà không cần qua quá trình truyền bá lý luận.",
+          "is_true": false,
+          "explanation": "Đoạn tư liệu ghi rõ sự chuyển biến này diễn ra 'từng bước một, trong cuộc đấu tranh, vừa nghiên cứu lý luận... vừa làm công tác thực tế'. Người phải truyền bá lý luận về nước thông qua Hội Việt Nam Cách mạng Thanh niên (1925) rồi mới dẫn tới sự thành lập Đảng (1930)[cite: 9]."
+        },
+        {
+          "id": "c",
+          "statement": "Bước ngoặt quan trọng trong nhận thức của Nguyễn Ái Quốc là việc gắn liền độc lập dân tộc với chủ nghĩa xã hội.",
+          "is_true": true,
+          "explanation": "Người nhận ra rằng 'chỉ có chủ nghĩa xã hội, chủ nghĩa cộng sản mới giải phóng được các dân tộc bị áp bức', đây là cơ sở để Người kết hợp phong trào giải phóng dân tộc với cách mạng vô sản[cite: 9]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_12_008",
+      "type": "true_false_cluster",
+      "source_id": "SRC_12_08",
+      "topic_id": "CAMP_THPT_12_03",
+      "difficulty": "Vận dụng",
+      "question": "Dựa vào đoạn tư liệu trích từ Đại hội VII (1991), hãy đánh giá các nhận định sau về đối ngoại Việt Nam:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Đường lối ngoại giao này thể hiện rõ chủ trương đa phương hóa, đa dạng hóa quan hệ quốc tế của Đảng và Nhà nước ta.",
+          "is_true": true,
+          "explanation": "Chủ trương 'hợp tác... với tất cả các nước, không phân biệt chế độ chính trị - xã hội' chính là tinh thần đa phương hoá, đa dạng hoá, 'muốn làm bạn với tất cả các nước trong cộng đồng thế giới'[cite: 9]."
+        },
+        {
+          "id": "b",
+          "statement": "Quan điểm này đã dọn đường cho việc Việt Nam bình thường hóa quan hệ với các cựu thù như Mỹ và gia nhập các tổ chức như ASEAN trong thập niên 1990.",
+          "is_true": true,
+          "explanation": "Trên cơ sở đường lối này, Việt Nam đã phá thế bao vây cấm vận, bình thường hóa quan hệ với Trung Quốc (1991), Mỹ (1995) và gia nhập ASEAN (1995)[cite: 9]."
+        },
+        {
+          "id": "c",
+          "statement": "Theo đường lối này, Việt Nam sẵn sàng can thiệp vào công việc nội bộ của các nước khác nếu hệ tư tưởng của họ không phù hợp với chủ nghĩa xã hội.",
+          "is_true": false,
+          "explanation": "Đoạn tư liệu nhấn mạnh nguyên tắc 'cùng tồn tại hoà bình' và 'không phân biệt chế độ chính trị - xã hội', hoàn toàn trái ngược với việc can thiệp vào công việc nội bộ của quốc gia khác[cite: 9]."
+        }
+      ]
+    },
+    {
+      "_id": "Q_P2_12_009",
+      "type": "true_false_cluster",
+      "source_id": "SRC_12_09",
+      "topic_id": "CAMP_THPT_12_04",
+      "difficulty": "Thông hiểu",
+      "question": "Đọc đoạn tư liệu của UNESCO về toàn cầu hóa văn hóa và xác định tính Đúng/Sai của các nhận định:",
+      "sub_statements": [
+        {
+          "id": "a",
+          "statement": "Toàn cầu hóa chỉ mang lại tác động tiêu cực, làm mất đi bản sắc văn hóa dân tộc và không tạo ra bất kỳ cơ hội phát triển nào.",
+          "is_true": false,
+          "explanation": "Đoạn tư liệu chỉ ra toàn cầu hoá mang lại mặt tích cực: mở ra sân chơi mới để 'thể hiện, sáng tạo, trao đổi và đổi mới văn hoá'[cite: 8]."
+        },
+        {
+          "id": "b",
+          "statement": "Nhờ toàn cầu hóa, các ngành công nghiệp văn hóa của một quốc gia có cơ hội tiếp cận thị trường toàn cầu và học hỏi tinh hoa văn hóa nhân loại.",
+          "is_true": true,
+          "explanation": "Toàn cầu hoá tạo cơ hội mở rộng đối thoại, hợp tác và làm dấy lên hy vọng phát triển mạnh mẽ của văn hóa trên quy mô thế giới[cite: 8]."
+        },
+        {
+          "id": "c",
+          "statement": "Quá trình giao lưu văn hóa trong toàn cầu hóa sẽ tự động loại bỏ mọi nguy cơ suy thoái đạo đức và lối sống ngoại lai tiêu cực.",
+          "is_true": false,
+          "explanation": "Đoạn tư liệu chỉ nêu cơ hội, nhưng trên thực tế, toàn cầu hoá cũng đặt ra thách thức lớn: nguy cơ đánh mất bản sắc văn hoá dân tộc, xuất hiện lối sống trái thuần phong mỹ tục nếu không tiếp thu có chọn lọc[cite: 8]."
+        }
+      ]
+    }
+  ]
+}

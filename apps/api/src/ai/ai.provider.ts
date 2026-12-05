@@ -4,7 +4,16 @@ export interface AiChatParams {
   userMessage: string;
 }
 
+export interface GroundedAnswer {
+  answer: string;
+  sources: Array<{ title: string; uri: string; index: number }>;
+  searchQueries: string[];
+  searchEntryPoint?: string;
+  supports?: unknown;
+}
+
 export interface AiProvider {
+  searchHistory?(question: string, grade?: number): Promise<GroundedAnswer>;
   chat(params: AiChatParams): Promise<string>;
 }
 

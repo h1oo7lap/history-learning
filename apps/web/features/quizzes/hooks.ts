@@ -1,6 +1,8 @@
+
 'use client';
 
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
+import { toast } from 'sonner';
 import { quizzesApi, type StudentQuizzesQuery } from './api';
 import type {
   SubmitQuizDto,
@@ -9,8 +11,10 @@ import type {
   SubmitPracticeWrongDto,
 } from './api';
 import { useIsAuthenticated, authKeys } from '@/features/auth/hooks';
+import { syncCampaignAfterActivity } from '@/features/campaigns/sync';
 
 // ─── Query keys ──────────────────────────────────────────────
+
 export const quizzesKeys = {
   all: ['quizzes'] as const,
   lists: () => [...quizzesKeys.all, 'list'] as const,
@@ -35,58 +39,111 @@ export function useQuizzes(params?: string | StudentQuizzesQuery) {
   });
 }
 
-// ─── Bắt đầu lượt làm bài mới hoặc dùng lại lượt chưa nộp (Q3) ──
+// ─── Bắt đầu Quiz ────────────────────────────────────────────
+
 export function useStartQuiz() {
   return useMutation({
-    mutationFn: (quizId: string) => quizzesApi.startQuiz(quizId),
+    mutationFn: (input: string | { quizId: string; nodeId: string }) =>
+      typeof input === 'string' ? quizzesApi.startQuiz(input) : quizzesApi.startQuiz(input.quizId, input.nodeId),
   });
 }
 
-// ─── Nộp bài làm chấm điểm trên server (Q4, Q5, Q6) ───────────
+// ─── Submit Quiz + Campaign Sync ─────────────────────────────
+
+type SubmitQuizInput = {
+  quizId: string;
+  dto: SubmitQuizDto;
+  nodeId?: string;
+};
+
 export function useSubmitQuiz() {
   const queryClient = useQueryClient();
 
   return useMutation({
-    mutationFn: ({ quizId, dto }: { quizId: string; dto: SubmitQuizDto }) =>
+    mutationFn: ({
+      quizId,
+      dto,
+    }: SubmitQuizInput) =>
       quizzesApi.submitQuiz(quizId, dto),
-    onSuccess: () => {
-      // Làm mới danh sách quiz để cập nhật trạng thái DONE và điểm số mới
-      queryClient.invalidateQueries({ queryKey: quizzesKeys.lists() });
-      queryClient.invalidateQueries({ queryKey: authKeys.me });
+
+    onSuccess: async (_result, variables) => {
+      // Cập nhật trạng thái Quiz
+      void queryClient.invalidateQueries({
+        queryKey: quizzesKeys.lists(),
+      });
+
+      void queryClient.invalidateQueries({
+        queryKey: authKeys.me,
+      });
+
+      // Chỉ Sync khi Quiz thuộc Campaign
+      if (variables.nodeId) {
+        const synced = await syncCampaignAfterActivity(
+          queryClient,
+          variables.nodeId,
+        );
+
+        if (!synced) {
+          toast.warning(
+            'Quiz đã được nộp nhưng chưa đồng bộ Campaign.',
+          );
+        }
+      }
     },
   });
 }
 
-/** Lưu phần thưởng quiz vào sessionStorage để hiển thị ngay trên trang kết quả */
-export function saveQuizReward(attemptId: string, reward: QuizRewardResultDto) {
+// ─── Lưu phần thưởng Quiz vào sessionStorage ────────────────
+
+export function saveQuizReward(
+  attemptId: string,
+  reward: QuizRewardResultDto,
+) {
   if (typeof window !== 'undefined') {
     try {
-      sessionStorage.setItem(`quiz_reward_${attemptId}`, JSON.stringify(reward));
+      sessionStorage.setItem(
+        `quiz_reward_${attemptId}`,
+        JSON.stringify(reward),
+      );
     } catch {
-      // Bỏ qua lỗi hạn chế quota bộ nhớ trình duyệt
+      // Bỏ qua lỗi hạn chế quota
     }
   }
 }
 
-/** Đọc phần thưởng quiz từ sessionStorage cho attempt tương ứng */
-export function getQuizReward(attemptId: string): QuizRewardResultDto | null {
-  if (typeof window === 'undefined') return null;
+// ─── Đọc phần thưởng Quiz ────────────────────────────────────
+
+export function getQuizReward(
+  attemptId: string,
+): QuizRewardResultDto | null {
+  if (typeof window === 'undefined') {
+    return null;
+  }
+
   try {
-    const raw = sessionStorage.getItem(`quiz_reward_${attemptId}`);
-    return raw ? (JSON.parse(raw) as QuizRewardResultDto) : null;
+    const raw = sessionStorage.getItem(
+      `quiz_reward_${attemptId}`,
+    );
+
+    return raw
+      ? (JSON.parse(raw) as QuizRewardResultDto)
+      : null;
   } catch {
     return null;
   }
 }
 
-// ─── Xem kết quả và review đáp án sau khi nộp (Q10) ───────────
+// ─── Xem kết quả Quiz ────────────────────────────────────────
+
 export function useAttemptReview(attemptId: string) {
   const { isAuthenticated } = useIsAuthenticated();
 
   return useQuery({
     queryKey: quizzesKeys.review(attemptId),
-    queryFn: () => quizzesApi.getAttemptReview(attemptId),
-    enabled: isAuthenticated && Boolean(attemptId),
+    queryFn: () =>
+      quizzesApi.getAttemptReview(attemptId),
+    enabled:
+      isAuthenticated && Boolean(attemptId),
     staleTime: 5 * 60 * 1000,
   });
 }

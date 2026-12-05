@@ -1,0 +1,1 @@
+Local preview only. Rights and historical accuracy unverified. Categories are filename-based candidates. Original archive must be retained; maps may require original resolution. No database mappings. Do not deploy publicly until rights review.

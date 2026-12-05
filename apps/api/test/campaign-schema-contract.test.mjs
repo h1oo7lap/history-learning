@@ -1,0 +1,18 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+const base = new URL('../prisma/', import.meta.url);
+const original = readFileSync(new URL('schema.prisma', base), 'utf8');
+const proposed = readFileSync(new URL('schema.campaign.proposal.prisma', base), 'utf8');
+const modelNames = text => [...text.matchAll(/^model\s+(\w+)\s*\{/gm)].map(m=>m[1]);
+const enumNames = text => [...text.matchAll(/^enum\s+(\w+)\s*\{/gm)].map(m=>m[1]);
+const body = (name) => { const start = proposed.indexOf(`model ${name} {`); assert.ok(start>=0, `Missing model ${name}`); const rest=proposed.slice(start); return rest.slice(0,rest.indexOf('\n}')); };
+test('all existing models are retained in proposal', () => { const set = new Set(modelNames(proposed)); for(const name of modelNames(original)) assert.ok(set.has(name), `Missing existing model ${name}`); });
+test('all existing enums are retained', () => { const set = new Set(enumNames(proposed)); for(const name of enumNames(original)) assert.ok(set.has(name), `Missing enum ${name}`); });
+test('proposal has no duplicate model or enum names', () => { for(const names of [modelNames(proposed),enumNames(proposed)]) assert.equal(new Set(names).size,names.length); });
+test('revision persistence models exist', () => { for(const name of ['LessonRevision','QuizRevision','RevisionQuestion','RevisionAnswer','LessonRevisionCompletion','RevisionAttemptAnswer','LessonRevisionChunk']) body(name); });
+test('campaign lifecycle and progress models exist', () => { for(const name of ['Campaign','CampaignRelease','CampaignNodeIdentity','CampaignNode','NodeActivity','NodePrerequisite','CampaignEnrollment','NodeProgress','NodeActivityProgress','RewardPolicy','RewardGrant']) body(name); });
+test('revision evidence uses user+revision uniqueness', () => { assert.match(body('LessonRevisionCompletion'), /@@unique\(\[userId,\s*lessonRevisionId\]\)/); });
+test('campaign enrollment pins release', () => { assert.match(body('CampaignEnrollment'), /releaseId\s+String/); assert.match(body('CampaignEnrollment'), /@@unique\(\[userId,\s*releaseId\]\)/); });
+test('reward grant records stable node identity', () => { assert.match(body('RewardGrant'), /nodeIdentityId\s+String\?/); });
+test('legacy schema remains unchanged in workspace', () => { assert.match(original, /model LessonProgress/); assert.doesNotMatch(original, /model CampaignRelease/); });

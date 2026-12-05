@@ -1,0 +1,24 @@
+import { describe, it, expect } from 'vitest';
+import { resolveRenderer, initialOrdering, canSubmitOrdering, moveOrdering, orderingContract, type OrderingConfig } from './renderer-registry';
+import { GenericSubmissionGuard } from './submission';
+const config: OrderingConfig = {schemaVersion:1, kind:'ordering', instructions:'Order', payload:{items:[{id:'c',label:'C'},{id:'a',label:'A'},{id:'b',label:'B'}]}};
+const key = '91e60eda-f803-4ecc-af4d-a99e9a5492bf';
+const c = orderingContract(config);
+const answer = ['a','b','c'];
+describe('Ordering renderer', () => {
+  it('resolves public config', () => expect(resolveRenderer(config)?.kind).toBe('ordering'));
+  it('rejects private config', () => expect(resolveRenderer({...config,validation:{}})).toBeNull());
+  it('rejects unknown version', () => expect(resolveRenderer({...config,schemaVersion:2})).toBeNull());
+  it('preserves initial display order', () => expect(initialOrdering(config)).toEqual(['c','a','b']));
+  it('moves up without mutation', () => {const a=initialOrdering(config); expect(moveOrdering(a,1,-1)).toEqual(['a','c','b']); expect(a).toEqual(['c','a','b']);});
+  it('moves down', () => expect(moveOrdering(answer,0,1)).toEqual(['b','a','c']));
+  it('guards boundaries', () => {expect(moveOrdering(answer,0,-1)).toEqual(answer); expect(moveOrdering(answer,2,1)).toEqual(answer);});
+  it('allows complete permutations', () => {expect(canSubmitOrdering(config,answer)).toBe(true); expect(canSubmitOrdering(config,initialOrdering(config))).toBe(true);});
+  it('rejects incomplete answer', () => expect(canSubmitOrdering(config,['a','b'])).toBe(false));
+  it('rejects duplicates', () => expect(canSubmitOrdering(config,['a','a','c'])).toBe(false));
+  it('rejects unknown IDs', () => expect(canSubmitOrdering(config,['a','b','x'])).toBe(false));
+  it('restores initial order without pending', () => expect(c.restoreAnswer(null)).toEqual(['c','a','b']));
+  it('restores pending order', () => expect(c.restoreAnswer(c.submissionSchema.parse({requestKey:key,orderedItemIds:answer}))).toEqual(answer));
+  it('retries same order and key', () => {const g=new GenericSubmissionGuard(c.submissionSchema,c.buildSubmission,()=>key); const first=g.begin(answer); g.uncertain(); expect(g.begin([...answer])).toEqual(first);});
+  it('rejects changed pending order', () => {const g=new GenericSubmissionGuard(c.submissionSchema,c.buildSubmission,()=>key); g.begin(answer); g.uncertain(); expect(()=>g.begin([...answer].reverse())).toThrow();});
+});

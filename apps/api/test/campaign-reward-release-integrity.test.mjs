@@ -1,0 +1,10 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+const schema = readFileSync(new URL('../prisma/schema.campaign.proposal.prisma', import.meta.url), 'utf8');
+const model = name => schema.split(`model ${name} {`)[1]?.split('\n}')[0] ?? '';
+test('RewardGrant pins release', () => assert.match(model('RewardGrant'), /releaseId\s+String\b/));
+test('RewardGrant release belongs to same campaign', () => assert.match(model('RewardGrant'), /release CampaignRelease @relation\(fields: \[releaseId, campaignId\], references: \[id, campaignId\]/));
+test('RewardGrant policy belongs to same release', () => assert.match(model('RewardGrant'), /policy RewardPolicy @relation\(fields: \[policyId, releaseId, scope\], references: \[id, releaseId, scope\]/));
+test('RewardPolicy exposes composite unique target', () => assert.match(model('RewardPolicy'), /@@unique\(\[id, releaseId\]\)/));
+test('CampaignRelease has reverse relation', () => assert.match(model('CampaignRelease'), /rewardGrants RewardGrant\[\]/));

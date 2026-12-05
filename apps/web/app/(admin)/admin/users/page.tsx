@@ -1,5 +1,6 @@
 'use client';
 
+import {useAdminScope} from '@/components/admin/AdminScopeProvider';
 import { useState, useRef, useEffect } from 'react';
 import { useAdminUsers, useUpdateAdminUser, useGradeOptions } from '@/features/admin/hooks';
 import { StatusBadge } from '@/components/admin/StatusBadge';
@@ -197,7 +198,7 @@ function UserModal({ open, user, onClose }: UserModalProps) {
 // ─── Main Page ─────────────────────────────────────────────────
 
 export default function AdminUsersPage() {
-  const { data: users, isLoading, isError } = useAdminUsers();
+  const { data: users, isLoading, isError } = useAdminUsers(useAdminScope().scope);
 
   const [modalOpen, setModalOpen] = useState(false);
   const [editingUser, setEditingUser] = useState<AdminUser | null>(null);

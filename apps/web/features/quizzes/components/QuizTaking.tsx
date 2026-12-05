@@ -1,7 +1,9 @@
 'use client';
 
 import React, { useState, useRef, useEffect, useCallback } from 'react';
+import { useSearchParams } from 'next/navigation';
 import { useQueryClient } from '@tanstack/react-query';
+import { syncCampaignAfterActivity } from '@/features/campaigns/sync';
 import { toast } from 'sonner';
 import type {
   StartQuizResponseDto,
@@ -44,8 +46,10 @@ export function QuizTaking({
   submitFn = quizzesApi.submitQuiz,
   onSaveReward = saveQuizReward,
 }: QuizTakingProps) {
-  const queryClient = useQueryClient();
   const { questions, attemptId, serverTime, expiresAt } = attemptData;
+  const searchParams = useSearchParams();
+  const campaignNodeId = searchParams.get('campaignNodeId');
+  const queryClient = useQueryClient();
   const total = questions.length;
 
   // Tính server offset một lần khi mount
@@ -122,9 +126,27 @@ export function QuizTaking({
           queryClient.invalidateQueries({ queryKey: ['exams'] }),
           queryClient.invalidateQueries({ queryKey: authKeys.me }),
         ]);
-        if (!isAuto) toast.success('Nộp bài thành công!');
+
+        if (!isAuto) {
+          toast.success('Nộp bài thành công!');
+        }
+
+        // Đồng bộ Campaign sau khi Backend đã lưu bài làm.
+        if (campaignNodeId) {
+          const synced = await syncCampaignAfterActivity(
+            queryClient,
+            campaignNodeId,
+          );
+
+          if (!synced) {
+            toast.warning(
+              'Quiz đã nộp thành công nhưng Campaign chưa đồng bộ.',
+            );
+          }
+        }
         onSubmitted(res.attemptId);
         return true;
+
       } catch (err: unknown) {
         if (
           err instanceof ApiClientError &&
@@ -138,7 +160,7 @@ export function QuizTaking({
         throw err;
       }
     },
-    [buildSubmitPayload, quizId, attemptId, onSubmitted, onExpired, submitFn, onSaveReward, queryClient]
+    [buildSubmitPayload, quizId, attemptId, onSubmitted, onExpired, submitFn, onSaveReward, campaignNodeId, queryClient]
   );
 
   // Nộp tự động khi hết giờ (Adjustment 3 & 7)

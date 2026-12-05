@@ -1,0 +1,309 @@
+[
+  {
+    "gradeCode": "GRADE_4",
+    "slug": "video-pho-co-hoi-an-unesco",
+    "title": "Phố cổ Hội An qua tư liệu UNESCO và NHK",
+    "description": "Quan sát đường phố, nhà cổ và dấu tích giao thương của đô thị Hội An. Sau khi xem, chọn một chi tiết trong video và giải thích chi tiết đó giúp em hình dung thế nào về một thương cảng.",
+    "provider": "YOUTUBE",
+    "playbackKey": "N0BIcOTSD9k",
+    "sourceUrl": "https://whc.unesco.org/en/documents/104012",
+    "sourceName": "UNESCO TV / NHK",
+    "publisher": "UNESCO TV / NHK",
+    "kind": "HERITAGE",
+    "language": "und",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": true,
+    "rightsNote": "UNESCO ghi bản quyền NHK. Chỉ dùng bản nhúng từ nguồn chính thức sau khi đối chiếu điều kiện sử dụng, không sao chép phim.",
+    "lessonSlugs": []
+  },
+  {
+    "gradeCode": "GRADE_4",
+    "slug": "video-van-mieu-kien-truc-lop-4",
+    "title": "Độc đáo kiến trúc Văn Miếu – Quốc Tử Giám",
+    "description": "Khám phá một quần thể di tích ở Hà Nội. Tìm và mô tả một chi tiết kiến trúc mà em muốn giới thiệu cho bạn cùng lớp.",
+    "provider": "YOUTUBE",
+    "playbackKey": "qDDmW9haSas",
+    "sourceUrl": "https://www.youtube.com/watch?v=qDDmW9haSas",
+    "sourceName": "Đài Phát thanh và Truyền hình Hà Nội",
+    "publisher": "Đài Phát thanh và Truyền hình Hà Nội",
+    "kind": "HERITAGE",
+    "language": "vi",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": false,
+    "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+    "lessonSlugs": []
+  },
+  {
+    "gradeCode": "GRADE_5",
+    "slug": "video-hao-khi-thang-tu-vtv24",
+    "title": "Hào khí tháng Tư",
+    "description": "Tư liệu truyền hình gợi mở cách tìm hiểu ngày 30 tháng 4 năm 1975 qua hình ảnh và lời kể. Học sinh có thể đối chiếu một chi tiết quan sát được với mốc sự kiện trong bài học.",
+    "provider": "YOUTUBE",
+    "playbackKey": "6w39MvtEgpA",
+    "sourceUrl": "https://www.youtube.com/watch?v=6w39MvtEgpA",
+    "sourceName": "VTV24",
+    "publisher": "VTV24",
+    "kind": "ARCHIVE",
+    "language": "vi",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": false,
+    "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+    "lessonSlugs": [
+      "primary-g05-sgk-16"
+    ]
+  },
+  {
+    "gradeCode": "GRADE_5",
+    "slug": "video-trong-dong-ngoc-lu",
+    "title": "Tìm hiểu trống đồng Ngọc Lũ",
+    "description": "Quan sát hình dáng và hoa văn hiện vật. Phân biệt những gì có thể nhìn thấy trực tiếp với điều người xem suy luận về đời sống cư dân xưa.",
+    "provider": "YOUTUBE",
+    "playbackKey": "d4AyAruCY08",
+    "sourceUrl": "https://www.youtube.com/watch?v=d4AyAruCY08",
+    "sourceName": "Cổ Ngoạn Cần Thơ",
+    "publisher": "Cổ Ngoạn Cần Thơ",
+    "kind": "HERITAGE",
+    "language": "vi",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": false,
+    "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+    "lessonSlugs": [
+      "primary-g05-sgk-05"
+    ]
+  },
+  {
+    "gradeCode": "GRADE_6",
+    "slug": "video-bang-chung-tien-hoa-nguoi-smithsonian",
+    "title": "Bằng chứng về nguồn gốc loài người",
+    "description": "Bảo tàng Smithsonian giới thiệu hóa thạch và hiện vật được dùng trong nghiên cứu nguồn gốc loài người. Dùng clip tiếng Anh như tư liệu quan sát và thử nêu câu hỏi mà mỗi loại bằng chứng có thể giúp trả lời.",
+    "provider": "YOUTUBE",
+    "playbackKey": "RQ7VUZHwbEk",
+    "sourceUrl": "https://humanorigins.si.edu/multimedia/videos",
+    "sourceName": "Smithsonian National Museum of Natural History",
+    "publisher": "Smithsonian National Museum of Natural History",
+    "kind": "LECTURE",
+    "language": "en",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": true,
+    "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+    "lessonSlugs": [
+      "a212c-g06-tu-lieu-lich-su"
+    ]
+  },
+  {
+    "gradeCode": "GRADE_6",
+    "slug": "video-tham-quan-nguon-goc-loai-nguoi",
+    "title": "Tham quan phòng trưng bày về nguồn gốc loài người",
+    "description": "Chuyến tham quan có thuyết minh qua các hiện vật và mô hình của Smithsonian. Đối chiếu hiện vật với mô hình phục dựng và giải thích vì sao chúng có giá trị khác nhau khi học lịch sử.",
+    "provider": "YOUTUBE",
+    "playbackKey": "N-duzrjOIDA",
+    "sourceUrl": "https://www.si.edu/object/narrated-virtual-tour-hall-human-origins-introduction%3Ayt_N-duzrjOIDA",
+    "sourceName": "Smithsonian National Museum of Natural History",
+    "publisher": "Smithsonian National Museum of Natural History",
+    "kind": "HERITAGE",
+    "language": "en",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": false,
+    "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+    "lessonSlugs": [
+      "a212c-g06-tu-lieu-lich-su"
+    ]
+  },
+  {
+    "gradeCode": "GRADE_7",
+    "slug": "video-silk-roads-british-museum",
+    "title": "Con đường Tơ lụa qua hiện vật Bảo tàng Anh",
+    "description": "Theo dõi phần giới thiệu triển lãm về các tuyến giao thương và tiếp xúc văn hóa thời trung đại. Chọn một hiện vật để giải thích vì sao người nghiên cứu cần tìm hiểu nơi chế tác, nơi phát hiện và cách nó di chuyển.",
+    "provider": "YOUTUBE",
+    "playbackKey": "prdfejAsrNI",
+    "sourceUrl": "https://www.youtube.com/watch?v=prdfejAsrNI",
+    "sourceName": "The British Museum",
+    "publisher": "The British Museum",
+    "kind": "HERITAGE",
+    "language": "en",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": false,
+    "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+    "lessonSlugs": []
+  },
+  {
+    "gradeCode": "GRADE_7",
+    "slug": "video-van-mieu-nghe-thuat-sang-tao",
+    "title": "Văn Miếu – Quốc Tử Giám trong nghệ thuật sáng tạo",
+    "description": "Tìm hiểu cách di tích Văn Miếu được diễn giải bằng hoạt động nghệ thuật ngày nay. So sánh tư liệu mô tả di tích với cách di sản được giới thiệu cho công chúng hiện đại.",
+    "provider": "YOUTUBE",
+    "playbackKey": "RmeARwxeHJY",
+    "sourceUrl": "https://www.youtube.com/watch?v=RmeARwxeHJY",
+    "sourceName": "Cơ quan Báo và Phát thanh, truyền hình Hà Nội",
+    "publisher": "Cơ quan Báo và Phát thanh, truyền hình Hà Nội",
+    "kind": "HERITAGE",
+    "language": "vi",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": false,
+    "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+    "lessonSlugs": []
+  },
+  {
+    "gradeCode": "GRADE_8",
+    "slug": "video-dong-co-hoi-nuoc-burnley",
+    "title": "Động cơ hơi nước của nhà máy Burnley",
+    "description": "Quan sát động cơ được giới thiệu tại Science Museum ở London. Liên hệ nguồn động lực trong nhà máy với sự thay đổi trong sản xuất thời công nghiệp. Video tiếng Anh.",
+    "provider": "YOUTUBE",
+    "playbackKey": "1g0bNpKf1jw",
+    "sourceUrl": "https://www.youtube.com/watch?v=1g0bNpKf1jw",
+    "sourceName": "Science Museum",
+    "publisher": "Science Museum",
+    "kind": "HERITAGE",
+    "language": "en",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": false,
+    "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+    "lessonSlugs": [
+      "a212c-g08-cach-mang-cong-nghiep"
+    ]
+  },
+  {
+    "gradeCode": "GRADE_9",
+    "slug": "video-vong-vay-lua-dien-bien-phu",
+    "title": "Vòng vây lửa Điện Biên Phủ",
+    "description": "Tư liệu bổ trợ về Chiến dịch Điện Biên Phủ. Trong khi xem, ghi lại các địa danh và mốc thời gian được nhắc đến để đối chiếu với bài học.",
+    "provider": "YOUTUBE",
+    "playbackKey": "cYTaYyWfoB0",
+    "sourceUrl": "https://www.youtube.com/watch?v=cYTaYyWfoB0",
+    "sourceName": "VTV4",
+    "publisher": "VTV4",
+    "kind": "DOCUMENTARY",
+    "language": "vi",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": true,
+    "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+    "lessonSlugs": [
+      "chien-dich-dien-bien-phu-1954"
+    ]
+  },
+  {
+    "gradeCode": "GRADE_10",
+    "slug": "video-hoang-thanh-thang-long-qpvn",
+    "title": "Khám phá di sản Hoàng thành Thăng Long",
+    "description": "Tư liệu bổ trợ cho bài Sử học và bảo tồn di sản. Liên hệ một dấu tích xuất hiện trong video với các câu hỏi về phát hiện, bảo tồn và giới thiệu di sản đến công chúng.",
+    "provider": "YOUTUBE",
+    "playbackKey": "CriwC41oyWc",
+    "sourceUrl": "https://www.youtube.com/watch?v=CriwC41oyWc",
+    "sourceName": "Kênh Truyền hình Quốc phòng Việt Nam",
+    "publisher": "Kênh Truyền hình Quốc phòng Việt Nam",
+    "kind": "HERITAGE",
+    "language": "vi",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": false,
+    "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+    "lessonSlugs": [
+      "a212c-g10-su-hoc-va-bao-ton-di-san"
+    ]
+  },
+  {
+    "gradeCode": "GRADE_11",
+    "slug": "video-tuyen-ngon-doc-lap-hoa-ky-archives",
+    "title": "Tuyên ngôn Độc lập Hoa Kỳ tại National Archives",
+    "description": "Tìm hiểu cách một văn kiện lập quốc được bảo tồn và giới thiệu cho học sinh. Đọc lại phần bài học về độc lập Bắc Mỹ, rồi xác định vai trò của bản tuyên ngôn như tư liệu gốc cần được đặt trong bối cảnh lịch sử.",
+    "provider": "YOUTUBE",
+    "playbackKey": "oqE32aSzv3c",
+    "sourceUrl": "https://www.youtube.com/watch?v=oqE32aSzv3c",
+    "sourceName": "U.S. National Archives",
+    "publisher": "U.S. National Archives",
+    "kind": "LECTURE",
+    "language": "en",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": false,
+    "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+    "lessonSlugs": [
+      "a212c-g11-doc-lap-bac-my"
+    ]
+  },
+  {
+    "gradeCode": "GRADE_12",
+    "slug": "video-viet-nam-asean-vtv4",
+    "title": "Việt Nam và ASEAN qua tư liệu VTV4",
+    "description": "Video bổ trợ cho bài về quá trình hình thành ASEAN và Việt Nam gia nhập. Tách các thông tin về lịch sử gia nhập khỏi nhận định về hợp tác khu vực trong giai đoạn sau đó.",
+    "provider": "YOUTUBE",
+    "playbackKey": "X0HiJUqqclM",
+    "sourceUrl": "https://www.youtube.com/watch?v=X0HiJUqqclM",
+    "sourceName": "VTV4",
+    "publisher": "VTV4",
+    "kind": "DOCUMENTARY",
+    "language": "vi",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": false,
+    "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+    "lessonSlugs": [
+      "a212c-g12-asean-1967-1995"
+    ]
+  },
+  {
+    "gradeCode": "GRADE_12",
+    "slug": "video-thanh-lap-lien-hop-quoc-1945",
+    "title": "Sự thành lập Liên Hợp Quốc năm 1945",
+    "description": "Tư liệu của Liên Hợp Quốc về sự hình thành tổ chức và Hiến chương. Sau khi xem, nêu một mục tiêu của tổ chức và mở nguồn chính thức để đối chiếu.",
+    "provider": "YOUTUBE",
+    "playbackKey": "3PdRrRJmX8A",
+    "sourceUrl": "https://www.un.org/en/video/founding-united-nations-1945",
+    "sourceName": "United Nations",
+    "publisher": "United Nations",
+    "kind": "ARCHIVE",
+    "language": "en",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": false,
+    "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+    "lessonSlugs": [
+      "a212c-g12-lien-hop-quoc-va-viet-nam"
+    ]
+  },
+  {
+    "gradeCode": "GRADE_12",
+    "slug": "video-apollo-11-this-is-goddard",
+    "title": "Apollo 11 qua tư liệu NASA Goddard",
+    "description": "Phim tư liệu về vai trò của hệ thống liên lạc trong chuyến bay Apollo 11. Có thể sử dụng để tìm hiểu thành tựu khoa học và công nghệ trong bối cảnh cuộc đua không gian. Video tiếng Anh, có nguồn phụ đề gốc.",
+    "provider": "MP4",
+    "playbackKey": "https://svs.gsfc.nasa.gov/vis/a010000/a013200/a013270/Apollo11.mp4",
+    "sourceUrl": "https://svs.gsfc.nasa.gov/13270/",
+    "sourceName": "NASA Goddard Space Flight Center / National Archives",
+    "publisher": "NASA Goddard Space Flight Center / National Archives",
+    "kind": "DOCUMENTARY",
+    "language": "en",
+    "status": "DRAFT",
+    "embedReviewed": false,
+    "featured": false,
+    "rightsNote": "Ưu tiên phát từ NASA, ghi nguồn NASA Goddard và National Archives, kiểm tra điều khoản của tư liệu ghi nguồn bên thứ ba trước khi xuất bản.",
+    "lessonSlugs": [],
+    "transcript": {
+      "sourceUrl": "https://svs.gsfc.nasa.gov/vis/a010000/a013200/a013270/Apollo11.en_US.srt",
+      "segments": [
+        {
+          "at": 19,
+          "text": "Lời dẫn nói rằng công tác chuẩn bị phóng Apollo 11 tại Cape Kennedy đã hoàn tất."
+        },
+        {
+          "at": 28,
+          "text": "Phụ đề nêu ba phi hành gia của Apollo 11 là Armstrong, Aldrin và Collins."
+        },
+        {
+          "at": 222,
+          "text": "Tàu đổ bộ Mặt Trăng Eagle bắt đầu hạ thấp độ cao về phía bề mặt Mặt Trăng."
+        }
+      ]
+    }
+  }
+]

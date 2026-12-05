@@ -1,6 +1,5 @@
 'use client';
 
-import type { CSSProperties } from 'react';
 import { GraduationCap } from 'lucide-react';
 
 // Bộ sinh số giả ngẫu nhiên có hạt giống: cùng seed thì cùng kết quả,
@@ -30,111 +29,19 @@ export const STARS = (() => {
 
 export function AuthHeroContent() {
   return (
-    <div
-      style={{
-        position: 'relative',
-        zIndex: 1,
-        padding: '3rem',
-        textAlign: 'center',
-        maxWidth: 480,
-      }}
-    >
-      {/* Stars */}
-      <div className="auth-stars">
-        {STARS.map((s, i) => (
-          <div
-            key={i}
-            className="auth-star"
-            style={
-              {
-                left: s.left,
-                top: s.top,
-                '--duration': s.duration,
-                '--delay': s.delay,
-                '--max-opacity': s.maxOpacity,
-              } as CSSProperties
-            }
-          />
-        ))}
+    <div className="history-auth-content relative z-10 w-full max-w-xl px-8 py-12 text-center">
+      <div aria-hidden="true" className="history-auth-medallion mx-auto mb-8 flex h-36 w-36 items-center justify-center rounded-full border border-[#d7b778] bg-[#173b33]/80 shadow-lg">
+        <div className="flex h-28 w-28 items-center justify-center rounded-full border-2 border-dashed border-[#d7b778]">
+          <GraduationCap size={54} color="#efd29b" strokeWidth={1.4} />
+        </div>
       </div>
-
-      <div style={{ position: 'relative', zIndex: 1 }}>
-        {/* Icon */}
-        <div
-          style={{
-            width: 96,
-            height: 96,
-            borderRadius: 24,
-            background: 'linear-gradient(135deg, rgba(90, 114, 247, 0.5), rgba(139, 92, 246, 0.4))',
-            border: '1px solid rgba(255,255,255,0.15)',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            margin: '0 auto 2rem',
-            backdropFilter: 'blur(8px)',
-          }}
-        >
-          <GraduationCap size={48} color="white" strokeWidth={1.5} />
-        </div>
-
-        <h2
-          style={{
-            fontSize: 'clamp(1.75rem, 4vw, 2.5rem)',
-            fontWeight: 800,
-            color: 'white',
-            marginBottom: '1rem',
-          }}
-        >
-          Khám phá <br />
-          <span
-            style={{
-              background: 'linear-gradient(135deg, #7c9dff, #c084fc)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent',
-            }}
-          >
-            Lịch Sử Việt Nam
-          </span>
-        </h2>
-
-        <p
-          style={{
-            color: 'rgba(255,255,255,0.7)',
-            lineHeight: 1.7,
-            fontSize: '1.0625rem',
-            marginBottom: '2.5rem',
-          }}
-        >
-          Nền tảng học lịch sử tương tác dành cho học sinh từ lớp 4 đến lớp 12. Học bài, làm quiz và
-          thu thập thẻ nhân vật lịch sử.
-        </p>
-
-        {/* Feature pills */}
-        <div
-          style={{ display: 'flex', flexWrap: 'wrap', gap: '0.625rem', justifyContent: 'center' }}
-        >
-          {[
-            '📚 Bài học phong phú',
-            '🧩 Quiz tương tác',
-            '🃏 Thu thập thẻ',
-            '🎯 Nhiệm vụ hàng ngày',
-          ].map((f) => (
-            <span
-              key={f}
-              style={{
-                padding: '0.375rem 0.875rem',
-                background: 'rgba(255,255,255,0.1)',
-                border: '1px solid rgba(255,255,255,0.15)',
-                borderRadius: 100,
-                color: 'rgba(255,255,255,0.85)',
-                fontSize: '0.875rem',
-                backdropFilter: 'blur(4px)',
-              }}
-            >
-              {f}
-            </span>
-          ))}
-        </div>
+      <p className="mb-4 text-xs font-bold uppercase tracking-[0.22em] text-[#efd29b]">Dấu ấn nghìn năm</p>
+      <h2 className="mb-5 font-serif text-4xl font-bold leading-tight text-[#fff8e7]">Khám phá lịch sử<br /><span className="text-[#efd29b]">Việt Nam</span></h2>
+      <p className="mx-auto mb-8 max-w-md leading-relaxed text-[#f5ebd8]">Mỗi bài học là một dấu mốc trên hành trình tìm hiểu quá khứ, từ buổi đầu dựng nước đến thời đại hôm nay.</p>
+      <div className="grid grid-cols-2 gap-3 text-sm text-[#fff8e7]">
+        {['Bài học lịch sử', 'Quiz tương tác', 'Bộ sưu tập thẻ', 'Hành trình khám phá'].map(label => (
+          <div key={label} className="rounded-xl border border-[#d7b778]/50 bg-[#173b33]/80 px-3 py-4">{label}</div>
+        ))}
       </div>
     </div>
   );

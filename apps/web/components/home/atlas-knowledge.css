@@ -1,0 +1,53 @@
+.ak-panel{min-width:0;max-width:100%;margin-top:1rem;padding:1rem;border:1px solid #b99559;border-radius:14px;background:#fffdf7;color:#243b32;overflow-wrap:anywhere}.ak-panel header{background:#173b33;color:#fff8e7;padding:1rem;border-radius:10px}.ak-panel header small{color:#e6c480}.ak-panel h5{font-size:1.4rem;margin:.3rem 0}.ak-panel h6{font-size:1rem;margin:1rem 0 .5rem}.ak-profile{display:grid;grid-template-columns:minmax(0,140px) minmax(0,1fr);gap:1rem;margin-top:1rem}.ak-profile img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}.ak-biography{white-space:pre-wrap}.ak-graph{display:flex;flex-wrap:wrap;gap:.5rem;align-items:stretch}.ak-center{flex-basis:100%;background:#173b33;color:#fff8e7;padding:.75rem;border-radius:8px;text-align:center}.ak-panel button,.ak-lessons a{border:1px solid #b99559;border-radius:8px;padding:.55rem .75rem;background:#f5ebd8;color:#173b33;text-align:left;max-width:100%;cursor:pointer}.ak-graph button small{display:block;color:#795c32}.ak-lessons{display:grid;gap:.5rem}.ak-panel button:focus-visible,.ak-panel a:focus-visible{outline:2px solid #8c292d;outline-offset:2px}@media(max-width:480px){.ak-profile{grid-template-columns:minmax(0,1fr)}.ak-profile img{max-width:140px}}
+
+/* A211G4B4-C1 — Knowledge UI Polish */
+
+/* Khoảng cách nút Về lựa chọn ban đầu */
+.ak-panel > header + button {
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+/* Khoảng cách thông báo và nút Thử lại */
+.ak-panel > p[role="status"] {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+.ak-panel > p[role="status"] > button {
+    flex-shrink: 0;
+}
+
+/* Nút Đọc tiểu sử */
+.ak-panel details {
+    margin-top: 12px;
+}
+
+.ak-panel details > summary {
+    cursor: pointer;
+    width: fit-content;
+    padding: 4px 0;
+    transition: color 0.2s ease;
+}
+
+.ak-panel details > summary:hover {
+    color: #8c292d;
+}
+
+/* Hiệu ứng khi di chuột vào các nút */
+.ak-panel button:hover,
+.ak-lessons a:hover {
+    background-color: #eadbbd;
+    border-color: #9c783d;
+}
+
+/* Hỗ trợ điều hướng bằng bàn phím */
+.ak-panel details > summary:focus-visible {
+    outline: 2px solid #8c292d;
+    outline-offset: 4px;
+    border-radius: 4px;
+}

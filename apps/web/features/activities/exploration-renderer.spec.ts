@@ -1,0 +1,25 @@
+import { describe, it, expect } from 'vitest';
+import { resolveRenderer, explorationContract, visitPoint, type ExplorationConfig } from './renderer-registry';
+import { GenericSubmissionGuard } from './submission';
+const config: ExplorationConfig = {schemaVersion:1,kind:'exploration',instructions:'Explore',payload:{points:[{id:'a',label:'A',description:'A'},{id:'b',label:'B',description:'B'}]}};
+const c = explorationContract(config);
+const key = '91e60eda-f803-4ecc-af4d-a99e9a5492bf';
+describe('Exploration renderer', () => {
+  it('resolves list', () => expect(resolveRenderer(config)?.kind).toBe('exploration'));
+  it('resolves hotspot', () => expect(resolveRenderer({...config,payload:{imageUrl:'/map.png',imageAlt:'Map',points:config.payload.points.map(p=>({...p,hotspot:{x:50,y:50}}))}})?.kind).toBe('exploration'));
+  it('rejects private config', () => expect(resolveRenderer({...config,validation:{}})).toBeNull());
+  it('rejects unknown version', () => expect(resolveRenderer({...config,schemaVersion:2})).toBeNull());
+  it('starts empty', () => expect(c.initialAnswer).toEqual([]));
+  it('blocks empty', () => expect(c.canSubmit([])).toBe(false));
+  it('blocks partial', () => expect(c.canSubmit(['a'])).toBe(false));
+  it('blocks duplicate', () => expect(c.canSubmit(['a','a'])).toBe(false));
+  it('blocks unknown', () => expect(c.canSubmit(['a','x'])).toBe(false));
+  it('allows complete', () => expect(c.canSubmit(['b','a'])).toBe(true));
+  it('visits point', () => expect(visitPoint(config,[],'a')).toEqual(['a']));
+  it('does not duplicate visit', () => expect(visitPoint(config,['a'],'a')).toEqual(['a']));
+  it('ignores unknown visit', () => expect(visitPoint(config,[],'x')).toEqual([]));
+  it('restores empty', () => expect(c.restoreAnswer(null)).toEqual([]));
+  it('restores detached answer', () => {const body={requestKey:key,visitedPointIds:['a','b']};expect(c.restoreAnswer(body)).toEqual(body.visitedPointIds);expect(c.restoreAnswer(body)).not.toBe(body.visitedPointIds);});
+  it('retries canonical order', () => {const g=new GenericSubmissionGuard(c.submissionSchema,c.buildSubmission,()=>key);const first=g.begin(['a','b']);g.uncertain();expect(g.begin(['b','a'])).toEqual(first);});
+  it('rejects changed pending answer', () => {const g=new GenericSubmissionGuard(c.submissionSchema,c.buildSubmission,()=>key);g.begin(['a','b']);g.uncertain();expect(()=>g.begin(['a'])).toThrow();});
+});

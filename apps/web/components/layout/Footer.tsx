@@ -2,104 +2,49 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { History, ArrowUp } from 'lucide-react';
-import { cn } from '@/lib/cn';
+import { History, ArrowUp, ArrowUpRight } from 'lucide-react';
+import styles from './Footer.module.css';
+
+const groups = [
+  { title: 'Khám phá lịch sử', links: [['Trang chủ', '/'], ['Hành trình lịch sử', '/campaigns'], ['Thư viện bài học', '/lessons'], ['Thư viện video', '/videos']] },
+  { title: 'Học tập & trải nghiệm', links: [['Quiz', '/quiz'], ['Bộ sưu tập', '/collection'], ['Sử Quan AI', '/chat'], ['Tiến độ học tập', '/dashboard'], ['Tài khoản', '/profile']] },
+];
 
 export function Footer() {
   const pathname = usePathname();
-
+  const scrollToTop = () => window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-    if (pathname === href) {
-      e.preventDefault();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
+    if (pathname === href) { e.preventDefault(); scrollToTop(); }
   };
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
   return (
-    <footer className="w-full bg-paper border-t border-line mt-auto">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 md:py-10">
-        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6 border-b border-line/60">
-          {/* Brand info */}
-          <div className="space-y-1.5 max-w-md">
-            <Link
-              href="/"
-              onClick={(e) => handleLinkClick(e, '/')}
-              className="inline-flex items-center gap-2 text-ink hover:text-seal transition-colors font-serif font-bold text-base"
-            >
-              <div className="w-6 h-6 rounded bg-seal text-paper flex items-center justify-center">
-                <History size={14} aria-hidden="true" />
-              </div>
+    <footer className={styles.footer}>
+      <div className={styles.art} aria-hidden="true" />
+      <div className={styles.overlay} aria-hidden="true" />
+      <div className={styles.inner}>
+        <div className={styles.grid}>
+          <div>
+            <p className={styles.eyebrow}>KHÁM PHÁ QUÁ KHỨ · KIẾN TẠO TƯƠNG LAI</p>
+            <Link href="/" onClick={(e) => handleLinkClick(e, '/')} className={styles.brand}>
+              <span className={styles.logo}><History size={23} aria-hidden="true" /></span>
               <span>Học Lịch Sử</span>
             </Link>
-            <p className="text-sm text-muted leading-relaxed">
-              Nền tảng học và ôn tập lịch sử Việt Nam dành cho học sinh từ lớp 4 đến lớp 12.
-            </p>
+            <p className={styles.description}>Nền tảng học và ôn tập lịch sử Việt Nam dành cho học sinh từ lớp 4 đến lớp 12.</p>
+            <p className={styles.motto}>Mỗi trang sử, một hành trình khám phá.</p>
           </div>
-
-          {/* Quick links to real pages */}
-          <nav aria-label="Liên kết chân trang" className="flex flex-wrap items-center gap-6 text-sm">
-            <Link
-              href="/"
-              onClick={(e) => handleLinkClick(e, '/')}
-              className={cn(
-                'transition-colors font-medium',
-                pathname === '/' ? 'text-seal font-semibold' : 'text-ink-soft hover:text-seal'
-              )}
-            >
-              Trang chủ
-            </Link>
-            <Link
-              href="/lessons"
-              onClick={(e) => handleLinkClick(e, '/lessons')}
-              className={cn(
-                'transition-colors font-medium',
-                pathname === '/lessons' ? 'text-seal font-semibold' : 'text-ink-soft hover:text-seal'
-              )}
-            >
-              Danh sách bài học
-            </Link>
-            <Link
-              href="/quiz"
-              onClick={(e) => handleLinkClick(e, '/quiz')}
-              className={cn(
-                'transition-colors font-medium',
-                pathname === '/quiz' ? 'text-seal font-semibold' : 'text-ink-soft hover:text-seal'
-              )}
-            >
-              Quiz
-            </Link>
-            <Link
-              href="/profile"
-              onClick={(e) => handleLinkClick(e, '/profile')}
-              className={cn(
-                'transition-colors font-medium',
-                pathname === '/profile' ? 'text-seal font-semibold' : 'text-ink-soft hover:text-seal'
-              )}
-            >
-              Tài khoản
-            </Link>
-          </nav>
+          {groups.map(group => (
+            <nav key={group.title} aria-label={group.title} className={styles.nav}>
+              <h2>{group.title}</h2>
+              {group.links.map(([label, href]) => (
+                <Link key={href} href={href} onClick={(e) => handleLinkClick(e, href)} aria-current={pathname === href ? 'page' : undefined}>
+                  {label}<ArrowUpRight size={13} aria-hidden="true" />
+                </Link>
+              ))}
+            </nav>
+          ))}
         </div>
-
-        {/* Copyright */}
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
+        <div className={styles.bottom}>
           <p>© {new Date().getFullYear()} Học Lịch Sử. Bản quyền tư liệu thuộc về các tác giả và nguồn lưu trữ lịch sử.</p>
-          <div className="flex items-center gap-4">
-            <p className="text-muted/80">Hệ thiết kế phong cách Sách sử Việt Nam</p>
-            <button
-              type="button"
-              onClick={scrollToTop}
-              className="inline-flex items-center gap-1 text-ink-soft hover:text-seal transition-colors cursor-pointer font-medium"
-              title="Cuộn lên đầu trang"
-            >
-              <span>Lên đầu trang</span>
-              <ArrowUp size={13} aria-hidden="true" />
-            </button>
-          </div>
+          <button type="button" onClick={scrollToTop} className={styles.top}>Lên đầu trang <ArrowUp size={16} aria-hidden="true" /></button>
         </div>
       </div>
     </footer>

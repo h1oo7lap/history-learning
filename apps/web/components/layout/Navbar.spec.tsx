@@ -66,7 +66,8 @@ describe('Navbar Component', () => {
     expect(html).toContain('Cấp 2: Học trò');
     expect(html).toContain('120 EXP');
     expect(html).toContain('Nguyễn Văn Sử');
-    expect(html).not.toContain('nav-link-collection');
+    expect(html).toContain('nav-link-collection');
+    expect(html).toContain('nav-link-exams');
   });
 
   it('hiển thị đúng Cấp 5: Sử gia khi totalExp >= 1000', () => {

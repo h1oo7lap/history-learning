@@ -99,10 +99,9 @@ export class AllExceptionsFilter implements ExceptionFilter {
       });
     }
 
-    this.logger.error(
-      'Unhandled exception',
-      exception instanceof Error ? exception.stack : String(exception),
-    );
+    // Never log arbitrary exception messages or stacks: they may contain credentials,
+    // tokens, SQL connection strings, or other user-controlled sensitive values.
+    this.logger.error('Unhandled exception (details suppressed)');
     return response.status(HttpStatus.INTERNAL_SERVER_ERROR).json({
       success: false,
       message: 'Internal server error',
