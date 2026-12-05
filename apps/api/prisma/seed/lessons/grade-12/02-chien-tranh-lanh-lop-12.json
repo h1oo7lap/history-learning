@@ -3,7 +3,7 @@
   "slug": "02-chien-tranh-lanh-lop-12",
   "chapter": "Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh",
   "summary": "Phân tích nguyên nhân, các sự kiện biểu hiện đối đầu Đông – Tây trong Chiến tranh lạnh (1947–1989) và bài học về hòa bình, đối thoại.",
-  "thumbnail": null,
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 2,
@@ -18,7 +18,36 @@
   ],
   "characters": [],
   "events": [],
-  "media": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Chiến tranh lạnh",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Chiến tranh lạnh\" (Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Chiến tranh lạnh",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Chiến tranh lạnh\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Chiến tranh lạnh",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Chiến tranh lạnh\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Chiến tranh lạnh",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Chiến tranh lạnh\".",
+      "displayOrder": 4
+    }
+  ],
   "blocks": [
     {
       "id": "blk-1",
@@ -29,6 +58,24 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 1. Nguyên nhân bùng nổ\n- Sự đối lập về mục tiêu và chiến lược toàn cầu giữa Mỹ (tham vọng bá chủ thế giới, chống cộng sản) và Liên Xô (bảo vệ thành quả XHCN và mở rộng ảnh hưởng).\n- Tháng 3/1947, Tổng thống Mỹ H. Tru-man đưa ra **Học thuyết Tru-man**, chính thức phát động **Chiến tranh lạnh**.\n\n### 2. Các biểu hiện chính\n- **Kinh tế**: Kế hoạch Mác-san (1947) của Mỹ đối lập với Hội đồng Tương trợ kinh tế SEV (1949) của Liên Xô và Đông Âu.\n- **Quân sự**: Thành lập khối **NATO (1949)** đối đầu với Tổ chức Hiệp ước **Vác-sa-va (1955)**; chạy đua vũ khí hạt nhân, tên lửa và không gian.\n- **Xung đột khu vực**: Chia cắt nước Đức, bán đảo Triều Tiên; Chiến tranh Triều Tiên (1950–1953) và Chiến tranh Việt Nam (1954–1975)."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Chiến tranh lạnh",
+      "caption": "Tư liệu minh họa: Chiến tranh lạnh (Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Chiến tranh lạnh — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
     },
     {
       "id": "blk-3",

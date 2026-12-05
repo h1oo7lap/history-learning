@@ -3,7 +3,7 @@
   "slug": "09-nuoc-ta-duoi-ach-do-ho-cua-cac-trieu-dai-phuong-bac-lop-4",
   "chapter": "Chủ đề 3. Việt Nam trong thời kì Bắc thuộc",
   "summary": "Tìm hiểu thời kì Bắc thuộc kéo dài hơn 1.000 năm cùng các chính sách bóc lột và đồng hóa tàn bạo của phong kiến phương Bắc.",
-  "thumbnail": null,
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 9,
@@ -18,7 +18,36 @@
   ],
   "characters": [],
   "events": [],
-  "media": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Nước ta dưới ách đô hộ của các triều đại phương Bắc",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Nước ta dưới ách đô hộ của các triều đại phương Bắc\" (Chủ đề 3. Việt Nam trong thời kì Bắc thuộc).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Nước ta dưới ách đô hộ của các triều đại phương Bắc",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Nước ta dưới ách đô hộ của các triều đại phương Bắc\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Nước ta dưới ách đô hộ của các triều đại phương Bắc",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Nước ta dưới ách đô hộ của các triều đại phương Bắc\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Nước ta dưới ách đô hộ của các triều đại phương Bắc",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Nước ta dưới ách đô hộ của các triều đại phương Bắc\".",
+      "displayOrder": 4
+    }
+  ],
   "blocks": [
     {
       "id": "blk-1",
@@ -29,6 +58,24 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### Thời kì Bắc thuộc (179 TCN – 938)\n- Từ năm 179 TCN, sau khi Triệu Đà chiếm được Âu Lạc, các triều đại phong kiến phương Bắc (Triệu, Hán, Ngô, Tấn, Tùy, Đường…) liên tiếp đô hộ nước ta trong hơn 1.000 năm.\n\n### Chính sách cai trị tàn bạo\n- **Chia cắt đất nước**: Xóa tên nước ta, chia thành các quận, huyện và sáp nhập vào lãnh thổ Trung Quốc (như Giao Chỉ, Cửu Chân, Nhật Nam, Giao Châu, An Nam Đô hộ phủ).\n- **Bóc lột kinh tế**: Bắt nhân dân nộp nhiều thứ thuế nặng nề (thuế muối, thuế sắt…) và cống nạp sản vật quý (ngà voi, sừng tê, ngọc trai, trầm hương).\n- **Chính sách đồng hóa**: Đưa người Hán sang ở lẫn với người Việt, bắt học chữ Hán, theo phong tục tập quán của người Hán nhằm làm dân ta quên đi cội nguồn."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Nước ta dưới ách đô hộ của các triều đại phương Bắc",
+      "caption": "Tư liệu minh họa: Nước ta dưới ách đô hộ của các triều đại phương Bắc (Chủ đề 3. Việt Nam trong thời kì Bắc thuộc) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Nước ta dưới ách đô hộ của các triều đại phương Bắc — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
     },
     {
       "id": "blk-3",

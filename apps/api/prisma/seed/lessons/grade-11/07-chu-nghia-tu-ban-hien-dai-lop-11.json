@@ -3,7 +3,7 @@
   "slug": "07-chu-nghia-tu-ban-hien-dai-lop-11",
   "chapter": "Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản",
   "summary": "Tìm hiểu quá trình tự điều chỉnh, tiềm năng và những thách thức, mâu thuẫn nội tại của chủ nghĩa tư bản hiện đại từ sau Chiến tranh thế giới thứ hai đến nay.",
-  "thumbnail": null,
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 7,
@@ -20,7 +20,36 @@
   ],
   "characters": [],
   "events": [],
-  "media": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Chủ nghĩa tư bản hiện đại",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Chủ nghĩa tư bản hiện đại\" (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Chủ nghĩa tư bản hiện đại",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Chủ nghĩa tư bản hiện đại\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Chủ nghĩa tư bản hiện đại",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Chủ nghĩa tư bản hiện đại\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Chủ nghĩa tư bản hiện đại",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Chủ nghĩa tư bản hiện đại\".",
+      "displayOrder": 4
+    }
+  ],
   "blocks": [
     {
       "id": "blk-1",
@@ -31,6 +60,24 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 1. Khái niệm và sự tự điều chỉnh\n- **Chủ nghĩa tư bản hiện đại** (từ sau 1945 đến nay) là chủ nghĩa tư bản độc quyền nhà nước và xuyên quốc gia, có khả năng tự điều chỉnh để thích nghi với bối cảnh mới (kết hợp thị trường với điều tiết vĩ mô của nhà nước, xây dựng nhà nước phúc lợi).\n\n### 2. Tiềm năng và thách thức\n- **Tiềm năng**: Đi đầu trong cách mạng khoa học – công nghệ (4.0, AI, kinh tế số), năng suất lao động cao, quản trị hiện đại và mạng lưới các tập đoàn đa quốc gia hùng mạnh.\n- **Thách thức**: Khủng hoảng tài chính – kinh tế chu kì (như năm 2008), phân hóa giàu – nghèo ngày càng sâu sắc, thất nghiệp cơ cấu, xung đột sắc tộc – xã hội và các vấn đề môi trường toàn cầu."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Chủ nghĩa tư bản hiện đại",
+      "caption": "Tư liệu minh họa: Chủ nghĩa tư bản hiện đại (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Chủ nghĩa tư bản hiện đại — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
     },
     {
       "id": "blk-3",

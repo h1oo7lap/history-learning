@@ -3,7 +3,7 @@
   "slug": "03-cac-nguon-tu-lieu-lich-su-lop-4",
   "chapter": "Chủ đề 1. Làm quen với lịch sử",
   "summary": "Phân biệt ba nguồn tư liệu lịch sử cơ bản: tư liệu truyền miệng, tư liệu hiện vật và tư liệu chữ viết.",
-  "thumbnail": null,
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 3,
@@ -16,7 +16,36 @@
   "periods": [],
   "characters": [],
   "events": [],
-  "media": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Các nguồn tư liệu lịch sử",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Các nguồn tư liệu lịch sử\" (Chủ đề 1. Làm quen với lịch sử).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Các nguồn tư liệu lịch sử",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Các nguồn tư liệu lịch sử\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Các nguồn tư liệu lịch sử",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Các nguồn tư liệu lịch sử\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Các nguồn tư liệu lịch sử",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Các nguồn tư liệu lịch sử\".",
+      "displayOrder": 4
+    }
+  ],
   "blocks": [
     {
       "id": "blk-1",
@@ -27,6 +56,24 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 1. Tư liệu truyền miệng\n- Gồm những câu chuyện dân gian, truyền thuyết, cổ tích, ca dao, tục ngữ được truyền từ đời này sang đời khác bằng lời nói.\n- *Ví dụ*: Truyền thuyết *Con Rồng cháu Tiên*, *Thánh Gióng*, *Sơn Tinh – Thủy Tinh*.\n\n### 2. Tư liệu hiện vật\n- Là những đồ vật, công trình kiến trúc của người xưa còn lưu giữ lại đến ngày nay.\n- *Ví dụ*: Trống đồng Đông Sơn, rìu đá, thành Cổ Loa, Hoàng thành Thăng Long.\n\n### 3. Tư liệu chữ viết\n- Là các bản ghi chép, sách sử, bia đá, sắc phong, nhật kí, báo chí… ghi lại sự kiện bằng chữ viết.\n- *Ví dụ*: Bia Tiến sĩ ở Văn Miếu – Quốc Tử Giám, bộ *Đại Việt sử kí toàn thư*."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Các nguồn tư liệu lịch sử",
+      "caption": "Tư liệu minh họa: Các nguồn tư liệu lịch sử (Chủ đề 1. Làm quen với lịch sử) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Các nguồn tư liệu lịch sử — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
     },
     {
       "id": "blk-3",

@@ -3,7 +3,7 @@
   "slug": "04-cach-mang-tu-san-phap-lop-11",
   "chapter": "Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản",
   "summary": "Phân tích tiến trình đi lên đỉnh cao của Cách mạng tư sản Pháp (1789–1794), vai trò của quần chúng nhân dân và ý nghĩa thời đại.",
-  "thumbnail": null,
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 4,
@@ -18,7 +18,36 @@
   ],
   "characters": [],
   "events": [],
-  "media": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Cách mạng tư sản Pháp",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Cách mạng tư sản Pháp\" (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Cách mạng tư sản Pháp",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Cách mạng tư sản Pháp\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Cách mạng tư sản Pháp",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Cách mạng tư sản Pháp\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Cách mạng tư sản Pháp",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Cách mạng tư sản Pháp\".",
+      "displayOrder": 4
+    }
+  ],
   "blocks": [
     {
       "id": "blk-1",
@@ -29,6 +58,24 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 1. Tiến trình đi lên đỉnh cao\n- Từ phá ngục Ba-xti (14/7/1789), cách mạng phát triển qua 3 nấc thang:\n  - Phái Lập hiến (1789–1792): Ban hành *Tuyên ngôn Nhân quyền và Dân quyền*, thiết lập quân chủ lập hiến.\n  - Phái Gi-rông-đanh (1792–1793): Xử tử vua Lu-i XVI, lập nền Cộng hòa thứ nhất.\n  - **Phái Gia-cô-banh** (1793–1794, đứng đầu là **M. Rô-be-spie**): Đưa cách mạng lên đỉnh cao, ban hành sắc lệnh chia ruộng đất cho nông dân, tổng động viên đánh bại liên quân phong kiến châu Âu.\n\n### 2. Ý nghĩa lịch sử\n- Lật đổ tận gốc chế độ phong kiến chuyên chế ở Pháp, giải quyết quyền lợi ruộng đất cho nông dân, mở đường cho chủ nghĩa tư bản phát triển và tạo ra hệ tư tưởng dân chủ tư sản lan rộng toàn châu Âu."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Cách mạng tư sản Pháp",
+      "caption": "Tư liệu minh họa: Cách mạng tư sản Pháp (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Cách mạng tư sản Pháp — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
     },
     {
       "id": "blk-3",

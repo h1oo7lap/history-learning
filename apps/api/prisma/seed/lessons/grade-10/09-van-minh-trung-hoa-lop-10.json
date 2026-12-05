@@ -3,7 +3,7 @@
   "slug": "09-van-minh-trung-hoa-lop-10",
   "chapter": "Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại",
   "summary": "Khám phá nền văn minh Trung Hoa cổ – trung đại với chữ viết, tư tưởng triết học (Nho – Đạo – Pháp – Mặc), văn học, sử học và Tứ đại phát minh.",
-  "thumbnail": null,
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 9,
@@ -19,7 +19,36 @@
   ],
   "characters": [],
   "events": [],
-  "media": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Văn minh Trung Hoa",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Văn minh Trung Hoa\" (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Văn minh Trung Hoa",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Văn minh Trung Hoa\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Văn minh Trung Hoa",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Văn minh Trung Hoa\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Văn minh Trung Hoa",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Văn minh Trung Hoa\".",
+      "displayOrder": 4
+    }
+  ],
   "blocks": [
     {
       "id": "blk-1",
@@ -30,6 +59,24 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 1. Cơ sở hình thành\n- Hình thành trên lưu vực **Hoàng Hà** và **Trường Giang** với nền nông nghiệp trồng kê, lúa nước và lịch sử các triều đại nối tiếp liên tục.\n\n### 2. Thành tựu văn minh tiêu biểu\n- **Chữ viết**: Từ chữ Giáp cốt thời Thương phát triển thành chữ Hán thống nhất từ thời Tần.\n- **Tư tưởng**: Thời Xuân Thu – Chiến Quốc xuất hiện \"Bách gia chư tử\", tiêu biểu là **Nho gia** (Khổng Tử), **Đạo gia** (Lão Tử), **Pháp gia** (Hàn Phi Tử), **Mặc gia**.\n- **Khoa học – Kĩ thuật**: **Tứ đại phát minh** (giấy, nghề in, la bàn, thuốc súng); địa động nghi của Trương Hành; số $\\pi$ chính xác đến 7 chữ số thập phân của Tổ Xung Chi.\n- **Văn học – Sử học**: *Kinh Thi*, Thơ Đường, tiểu thuyết Minh – Thanh; bộ *Sử kí* của Tư Mã Thiên."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Văn minh Trung Hoa",
+      "caption": "Tư liệu minh họa: Văn minh Trung Hoa (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Văn minh Trung Hoa — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
     },
     {
       "id": "blk-3",

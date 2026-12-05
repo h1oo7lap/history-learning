@@ -3,7 +3,7 @@
   "slug": "03-chien-tranh-gianh-doc-lap-cua-13-thuoc-dia-anh-o-bac-my-lop-11",
   "chapter": "Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản",
   "summary": "Phân tích nguyên nhân, tính chất kép và ý nghĩa lịch sử của Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ (1775–1783).",
-  "thumbnail": null,
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 3,
@@ -18,7 +18,36 @@
   ],
   "characters": [],
   "events": [],
-  "media": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ\" (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ\".",
+      "displayOrder": 4
+    }
+  ],
   "blocks": [
     {
       "id": "blk-1",
@@ -29,6 +58,24 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 1. Nguyên nhân và diễn biến\n- Thực dân Anh áp đặt chính sách độc quyền thương mại, cấm 13 thuộc địa phát triển công nghiệp và áp thuế nặng nề.\n- Cuộc chiến bùng nổ (1775) dưới sự chỉ huy của **G. Oa-sinh-tơn**, thông qua **_Tuyên ngôn Độc lập_ (4/7/1776)** khai sinh Hợp chúng quốc Hoa Kỳ, giành thắng lợi quyết định tại I-oóc-tao (1781) và được Anh công nhận qua Hiệp ước Véc-xai (1783).\n\n### 2. Ý nghĩa và hạn chế\n- Giải phóng nhân dân Bắc Mỹ khỏi ách thuộc địa Anh, lập nên nhà nước cộng hòa liên bang đầu tiên theo nguyên tắc **tam quyền phân lập** (Hiến pháp 1787).\n- Cổ vũ phong trào giải phóng dân tộc ở Mỹ La-tinh và cách mạng ở châu Âu, dù vẫn còn hạn chế là duy trì chế độ nô lệ và chưa trao quyền bình đẳng cho phụ nữ, người da đỏ."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
+      "caption": "Tư liệu minh họa: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
     },
     {
       "id": "blk-3",

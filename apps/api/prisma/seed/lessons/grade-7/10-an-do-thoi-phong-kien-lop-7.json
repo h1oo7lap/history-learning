@@ -3,7 +3,7 @@
   "slug": "10-an-do-thoi-phong-kien-lop-7",
   "chapter": "Chủ đề 3. Ấn Độ và Đông Nam Á thời trung đại",
   "summary": "Tìm hiểu các triều đại phong kiến tiêu biểu của Ấn Độ (Gúp-ta, Hồi giáo Đê-li, Mô-gôn) và nền văn hóa đậm đà bản sắc dân tộc.",
-  "thumbnail": null,
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 10,
@@ -19,7 +19,36 @@
   ],
   "characters": [],
   "events": [],
-  "media": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Ấn Độ thời phong kiến",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Ấn Độ thời phong kiến\" (Chủ đề 3. Ấn Độ và Đông Nam Á thời trung đại).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Ấn Độ thời phong kiến",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Ấn Độ thời phong kiến\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Ấn Độ thời phong kiến",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Ấn Độ thời phong kiến\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Ấn Độ thời phong kiến",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Ấn Độ thời phong kiến\".",
+      "displayOrder": 4
+    }
+  ],
   "blocks": [
     {
       "id": "blk-1",
@@ -30,6 +59,24 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 1. Các triều đại phong kiến tiêu biểu\n- **Vương triều Gúp-ta (319–467)**: Được coi là thời kì hoàng kim của văn hóa truyền thống Ấn Độ; thống nhất miền Bắc Ấn Độ, phát triển nông nghiệp và luyện kim.\n- **Vương quốc Hồi giáo Đê-li (1206–1526)**: Do người Hồi giáo gốc Thổ thiết lập, đưa Hồi giáo vào Ấn Độ.\n- **Vương triều Mô-gôn (1526–1857)**: Đỉnh cao dưới thời vua **A-cơ-ba** (thực hiện chính sách hòa hợp tôn giáo, khuyến khích kinh tế – văn hóa).\n\n### 2. Thành tựu văn hóa và ảnh hưởng\n- Văn học chữ Phạn phát triển (Kịch *Sơ-cun-tơ-la* của Ca-li-đa-sa).\n- Kiến trúc tiêu biểu: **Lăng Ta-giơ Ma-han**, Pháo đài Đỏ, các đền thờ Hin-đu giáo và Phật giáo.\n- Văn hóa Ấn Độ (tôn giáo, chữ viết, kiến trúc) truyền bá sâu rộng vào các nước Đông Nam Á."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Ấn Độ thời phong kiến",
+      "caption": "Tư liệu minh họa: Ấn Độ thời phong kiến (Chủ đề 3. Ấn Độ và Đông Nam Á thời trung đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Ấn Độ thời phong kiến — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
     },
     {
       "id": "blk-3",

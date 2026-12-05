@@ -3,7 +3,7 @@
   "slug": "06-cai-cach-ton-giao-lop-7",
   "chapter": "Chủ đề 1. Tây Âu thời trung đại",
   "summary": "Tìm hiểu nguyên nhân, nội dung cuộc Cải cách tôn giáo do M. Lu-thơ và G. Can-vanh khởi xướng cùng tác động đối với xã hội Tây Âu.",
-  "thumbnail": null,
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 6,
@@ -20,7 +20,36 @@
   ],
   "characters": [],
   "events": [],
-  "media": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Cải cách tôn giáo",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Cải cách tôn giáo\" (Chủ đề 1. Tây Âu thời trung đại).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Cải cách tôn giáo",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Cải cách tôn giáo\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Cải cách tôn giáo",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Cải cách tôn giáo\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Cải cách tôn giáo",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Cải cách tôn giáo\".",
+      "displayOrder": 4
+    }
+  ],
   "blocks": [
     {
       "id": "blk-1",
@@ -31,6 +60,24 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 1. Nguyên nhân\n- Bước sang thế kỉ XVI, Giáo hội Thiên Chúa giáo ngày càng suy thoái, tham nhũng (bán \"giấy miễn tội\"), nắm nhiều ruộng đất và cản trở sự phát triển của giai cấp tư sản đang lên.\n\n### 2. Nội dung và hệ quả\n- **Mác-tin Lu-thơ** (ở Đức, năm 1517) và **Giăng Can-vanh** (ở Thụy Sĩ) khởi xướng cải cách, đòi bãi bỏ các nghi lễ rườm rà, không công nhận quyền tối cao của Giáo hoàng, chỉ coi trọng **Kinh Thánh** và đức tin cá nhân (\"Tin lành\").\n- Cải cách tôn giáo dẫn tới sự ra đời của **Đạo Tin Lành**, làm phân hóa sâu sắc Giáo hội Cơ Đốc giáo, châm ngòi cho Chiến tranh nông dân Đức và góp phần mở đường cho chủ nghĩa tư bản phát triển."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Cải cách tôn giáo",
+      "caption": "Tư liệu minh họa: Cải cách tôn giáo (Chủ đề 1. Tây Âu thời trung đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Cải cách tôn giáo — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
     },
     {
       "id": "blk-3",

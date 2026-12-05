@@ -3,7 +3,7 @@
   "slug": "07-nhat-ban-va-cuoc-duy-tan-minh-tri-lop-8",
   "chapter": "Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX",
   "summary": "Tìm hiểu bối cảnh, nội dung toàn diện của cuộc Duy tân Minh Trị năm 1868 và ý nghĩa đưa Nhật Bản thoát khỏi nguy cơ thuộc địa, trở thành cường quốc tư bản.",
-  "thumbnail": null,
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 7,
@@ -18,7 +18,36 @@
   ],
   "characters": [],
   "events": [],
-  "media": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Nhật Bản và cuộc Duy tân Minh Trị",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Nhật Bản và cuộc Duy tân Minh Trị\" (Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Nhật Bản và cuộc Duy tân Minh Trị",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Nhật Bản và cuộc Duy tân Minh Trị\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Nhật Bản và cuộc Duy tân Minh Trị",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Nhật Bản và cuộc Duy tân Minh Trị\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Nhật Bản và cuộc Duy tân Minh Trị",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Nhật Bản và cuộc Duy tân Minh Trị\".",
+      "displayOrder": 4
+    }
+  ],
   "blocks": [
     {
       "id": "blk-1",
@@ -29,6 +58,24 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 1. Bối cảnh trước năm 1868\n- Giữa thế kỉ XIX, chế độ **Mạc phủ Tô-ku-ga-oa** khủng hoảng sâu sắc, trong khi Mỹ và phương Tây dùng vũ lực ép Nhật Bản phải \"mở cửa\".\n- Tháng 1/1868, Thiên hoàng **Minh Trị (Mây-gi)** lên nắm quyền, tiến hành cuộc cải cách toàn diện gọi là **Duy tân Minh Trị**.\n\n### 2. Nội dung và ý nghĩa\n- **Chính trị**: Xóa bỏ chế độ Mạc phủ, lập chính phủ mới, ban hành Hiến pháp 1889 (quân chủ lập hiến).\n- **Kinh tế**: Thống nhất tiền tệ, thị trường, phát triển công nghiệp và giao thông hiện đại.\n- **Giáo dục – Quân sự**: Thực hiện chế độ giáo dục bắt buộc, cử học sinh sang phương Tây học tập; xây dựng quân đội kiểu phương Tây.\n- **Ý nghĩa**: Có tính chất như một cuộc **cách mạng tư sản**, giúp Nhật Bản giữ vững độc lập, phát triển mạnh mẽ và chuyển sang chủ nghĩa đế quốc cuối thế kỉ XIX."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Nhật Bản và cuộc Duy tân Minh Trị",
+      "caption": "Tư liệu minh họa: Nhật Bản và cuộc Duy tân Minh Trị (Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Nhật Bản và cuộc Duy tân Minh Trị — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
     },
     {
       "id": "blk-3",
