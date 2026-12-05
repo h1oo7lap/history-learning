@@ -41,6 +41,7 @@ export default function AdminQuizzesPage() {
     ...resource.query,
     status: resource.query.status as QuizStatus | '' | undefined,
     gradeId: activeGradeId && activeGradeId !== 'ALL' ? activeGradeId : undefined,
+    type: 'LESSON',
   });
 
   const createQuiz = useCreateQuiz();

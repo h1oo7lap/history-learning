@@ -1,10 +1,18 @@
 'use client';
 
 import React, { useState, useRef, useEffect, useCallback } from 'react';
+import { useQueryClient } from '@tanstack/react-query';
 import { toast } from 'sonner';
-import type { StartQuizResponseDto, SubmitAnswerDto } from '../api';
+import type {
+  StartQuizResponseDto,
+  SubmitAnswerDto,
+  SubmitQuizDto,
+  QuizSubmitResponseDto,
+  QuizRewardResultDto,
+} from '../api';
 import { quizzesApi } from '../api';
 import { saveQuizReward } from '../hooks';
+import { authKeys } from '@/features/auth/hooks';
 import { ApiClientError } from '@/lib/api-client';
 import { QuestionCard } from './QuestionCard';
 import { QuestionPalette } from './QuestionPalette';
@@ -24,6 +32,8 @@ export interface QuizTakingProps {
   attemptData: StartQuizResponseDto;
   onSubmitted: (attemptId: string) => void;
   onExpired: () => void;
+  submitFn?: (id: string, dto: SubmitQuizDto) => Promise<QuizSubmitResponseDto>;
+  onSaveReward?: (attemptId: string, reward: QuizRewardResultDto) => void;
 }
 
 export function QuizTaking({
@@ -31,7 +41,10 @@ export function QuizTaking({
   attemptData,
   onSubmitted,
   onExpired,
+  submitFn = quizzesApi.submitQuiz,
+  onSaveReward = saveQuizReward,
 }: QuizTakingProps) {
+  const queryClient = useQueryClient();
   const { questions, attemptId, serverTime, expiresAt } = attemptData;
   const total = questions.length;
 
@@ -95,20 +108,28 @@ export function QuizTaking({
     async (isAuto: boolean): Promise<boolean> => {
       try {
         const payload = buildSubmitPayload();
-        const res = await quizzesApi.submitQuiz(quizId, {
+        const res = await submitFn(quizId, {
           attemptId,
           answers: payload,
         });
 
         clearDraftAnswers(attemptId);
         if (res.reward) {
-          saveQuizReward(res.attemptId, res.reward);
+          onSaveReward(res.attemptId, res.reward);
         }
+        await Promise.all([
+          queryClient.invalidateQueries({ queryKey: ['quizzes'] }),
+          queryClient.invalidateQueries({ queryKey: ['exams'] }),
+          queryClient.invalidateQueries({ queryKey: authKeys.me }),
+        ]);
         if (!isAuto) toast.success('Nộp bài thành công!');
         onSubmitted(res.attemptId);
         return true;
       } catch (err: unknown) {
-        if (err instanceof ApiClientError && err.errorCode === 'QUIZ_TIME_EXPIRED') {
+        if (
+          err instanceof ApiClientError &&
+          (err.errorCode === 'QUIZ_TIME_EXPIRED' || err.errorCode === 'EXAM_TIME_EXPIRED')
+        ) {
           clearDraftAnswers(attemptId);
           toast.error('Thời gian làm bài đã quá hạn.');
           onExpired();
@@ -117,7 +138,7 @@ export function QuizTaking({
         throw err;
       }
     },
-    [buildSubmitPayload, quizId, attemptId, onSubmitted, onExpired]
+    [buildSubmitPayload, quizId, attemptId, onSubmitted, onExpired, submitFn, onSaveReward, queryClient]
   );
 
   // Nộp tự động khi hết giờ (Adjustment 3 & 7)

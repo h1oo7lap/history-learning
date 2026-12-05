@@ -1,0 +1,86 @@
+{
+  "title": "Đời sống người nguyên thủy",
+  "slug": "05-doi-song-nguoi-nguyen-thuy-lop-6",
+  "chapter": "Chủ đề 2. Nguồn gốc loài người",
+  "summary": "Khám phá cách kiếm sống, công cụ lao động, tổ chức xã hội (bầy người nguyên thủy, công xã thị tộc) và đời sống tinh thần của người nguyên thủy.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "MEDIUM",
+  "estimatedTime": 12,
+  "displayOrder": 5,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_6",
+  "topics": [
+    "nguon-goc-loai-nguoi-va-nguyen-thuy"
+  ],
+  "periods": [
+    "thoi-ky-nguyen-thuy"
+  ],
+  "characters": [],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Đời sống người nguyên thủy",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Đời sống người nguyên thủy\" (Chủ đề 2. Nguồn gốc loài người).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Đời sống người nguyên thủy",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Đời sống người nguyên thủy\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Đời sống người nguyên thủy",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Đời sống người nguyên thủy\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Đời sống người nguyên thủy",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Đời sống người nguyên thủy\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được sự chuyển biến trong cách thức lao động từ săn bắt – hái lượm sang trồng trọt – chăn nuôi.\n- Phân biệt được tổ chức bầy người nguyên thủy và công xã thị tộc.\n- Nêu được những nét chính về đời sống tinh thần của người nguyên thủy."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Đời sống vật chất và bước ngoặt trồng trọt, chăn nuôi\n- Ban đầu (thời đá cũ), người nguyên thủy sống bằng **săn bắt và hái lượm**, dùng công cụ đá ghè đẽo thô sơ, phụ thuộc hoàn toàn vào thiên nhiên.\n- Sang thời đá mới (khoảng 1 vạn năm trước), họ biết mài đá làm rìu, làm đồ gốm, dệt vải và bước đầu biết **trồng trọt, chăn nuôi** – chuyển từ khai thác tự nhiên sang tự sản xuất lương thực.\n\n### 2. Tổ chức xã hội và đời sống tinh thần\n- Người tối cổ sống theo **bầy người nguyên thủy** (vài chục người); Người tinh khôn sống thành **thị tộc** (gồm các gia đình có quan hệ huyết thống, làm chung và hưởng chung).\n- Về tinh thần: họ biết làm đồ trang sức, vẽ tranh trên vách hang động (hang Lascaux ở Pháp, hang Đồng Nội ở Hòa Bình), và có tục chôn người chết kèm công cụ."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Đời sống người nguyên thủy",
+      "caption": "Tư liệu minh họa: Đời sống người nguyên thủy (Chủ đề 2. Nguồn gốc loài người) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Đời sống người nguyên thủy — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Sự xuất hiện của trồng trọt và chăn nuôi có ý nghĩa gì đối với người nguyên thủy? (Gợi ý: Giúp con người chủ động nguồn thức ăn, bớt phụ thuộc tự nhiên và định cư lâu dài.)\n2. Thị tộc khác với bầy người nguyên thủy như thế nào? (Gợi ý: Tổ chức chặt chẽ hơn, gắn kết bằng quan hệ huyết thống, đứng đầu là tộc trưởng.)\n3. Kể tên một dấu tích văn hóa thời đá mới nổi tiếng ở Việt Nam. (Gợi ý: Văn hóa Hòa Bình, Bắc Sơn.)"
+    }
+  ]
+}

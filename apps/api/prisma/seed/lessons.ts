@@ -4,7 +4,7 @@ import { marked } from 'marked';
 import type { PrismaClient } from '../../src/generated/prisma/client.js';
 import { Prisma } from '../../src/generated/prisma/client.js';
 import { ContentJsonSchema } from '@history-learning/shared';
-import { seedQuizzes } from './quizzes.js';
+import { collectSeedJsonFiles, readSeedJson } from './seed-utils.js';
 
 interface CharacterRef {
   slug: string;
@@ -19,15 +19,17 @@ interface MediaRef {
   displayOrder: number;
 }
 
-interface LessonJsonData {
+export interface LessonJsonData {
   title: string;
   slug: string;
+  chapter?: string | null;
   summary?: string | null;
   thumbnail?: string | null;
   difficulty: 'EASY' | 'MEDIUM' | 'HARD';
   estimatedTime: number;
   displayOrder: number;
   status: 'PUBLISHED' | 'DRAFT' | 'ARCHIVED';
+  isFeatured?: boolean;
   grade?: string;
   grades?: string[];
   topics?: string[];
@@ -35,8 +37,10 @@ interface LessonJsonData {
   characters?: CharacterRef[];
   events?: string[];
   media?: MediaRef[];
-  blocks: any[];
+  blocks: Array<Record<string, unknown>>;
 }
+
+const SLUG_RE = /^[a-z0-9-]+$/;
 
 export async function seedLessons(prisma: PrismaClient) {
   console.log('  Seeding lessons from JSON Block files...');
@@ -62,53 +66,42 @@ export async function seedLessons(prisma: PrismaClient) {
   const events = await prisma.historicalEvent.findMany();
   const eventMap = new Map(events.map((e) => [e.slug, e.id]));
 
-  const files = fs
-    .readdirSync(lessonsDir)
-    .filter((f) => f.endsWith('.json'))
-    .sort();
-
+  const files = collectSeedJsonFiles(lessonsDir);
   const seenSlugs = new Set<string>();
+  const seenOrderByGrade = new Map<string, string>();
   const lessonSlugToIdMap = new Map<string, string>();
   let count = 0;
 
-  for (const filename of files) {
-    const filePath = path.join(lessonsDir, filename);
-    const fileSlug = path.basename(filename, '.json');
-
-    let fileContent: string;
-    try {
-      fileContent = fs.readFileSync(filePath, 'utf8');
-    } catch (err: any) {
-      throw new Error(`[Lỗi File: ${filename}] Không thể đọc file: ${err.message}`);
-    }
-
-    let data: LessonJsonData;
-    try {
-      data = JSON.parse(fileContent);
-    } catch (err: any) {
-      throw new Error(`[Lỗi File: ${filename}] Định dạng JSON không hợp lệ: ${err.message}`);
-    }
+  for (const file of files) {
+    const label = file.relativePath;
+    const data = readSeedJson<LessonJsonData>(file);
 
     // 2. Validation: Required fields
     if (!data.title || typeof data.title !== 'string' || !data.title.trim()) {
-      throw new Error(`[Lỗi File: ${filename}] Thiếu trường bắt buộc "title".`);
+      throw new Error(`[Lỗi File: ${label}] Thiếu trường bắt buộc "title".`);
     }
 
     if (!data.slug || typeof data.slug !== 'string' || !data.slug.trim()) {
-      throw new Error(`[Lỗi File: ${filename}] Thiếu trường bắt buộc "slug".`);
+      throw new Error(`[Lỗi File: ${label}] Thiếu trường bắt buộc "slug".`);
+    }
+
+    if (!SLUG_RE.test(data.slug)) {
+      throw new Error(
+        `[Lỗi File: ${label}] Trường "slug" ("${data.slug}") chỉ được chứa chữ thường, số và dấu gạch ngang (-).`,
+      );
     }
 
     // Tên file phải khớp với slug
-    if (fileSlug !== data.slug) {
+    if (file.fileSlug !== data.slug) {
       throw new Error(
-        `[Lỗi File: ${filename}] Tên file "${filename}" không khớp với trường "slug" ("${data.slug}").`,
+        `[Lỗi File: ${label}] Tên file "${file.filename}" không khớp với trường "slug" ("${data.slug}").`,
       );
     }
 
     // Trùng slug
     if (seenSlugs.has(data.slug)) {
       throw new Error(
-        `[Lỗi File: ${filename}] Trùng slug bài học "${data.slug}" ở trường "slug".`,
+        `[Lỗi File: ${label}] Trùng slug bài học "${data.slug}" ở trường "slug".`,
       );
     }
     seenSlugs.add(data.slug);
@@ -118,19 +111,27 @@ export async function seedLessons(prisma: PrismaClient) {
       !['EASY', 'MEDIUM', 'HARD'].includes(data.difficulty)
     ) {
       throw new Error(
-        `[Lỗi File: ${filename}] Trường "difficulty" không hợp lệ (phải là EASY, MEDIUM hoặc HARD).`,
+        `[Lỗi File: ${label}] Trường "difficulty" không hợp lệ (phải là EASY, MEDIUM hoặc HARD).`,
       );
     }
 
-    if (typeof data.estimatedTime !== 'number' || data.estimatedTime <= 0) {
+    if (
+      typeof data.estimatedTime !== 'number' ||
+      !Number.isInteger(data.estimatedTime) ||
+      data.estimatedTime <= 0
+    ) {
       throw new Error(
-        `[Lỗi File: ${filename}] Trường "estimatedTime" phải là số phút nguyên dương.`,
+        `[Lỗi File: ${label}] Trường "estimatedTime" phải là số phút nguyên dương.`,
       );
     }
 
-    if (typeof data.displayOrder !== 'number') {
+    if (
+      typeof data.displayOrder !== 'number' ||
+      !Number.isInteger(data.displayOrder) ||
+      data.displayOrder < 1
+    ) {
       throw new Error(
-        `[Lỗi File: ${filename}] Thiếu trường bắt buộc "displayOrder" (phải là số nguyên).`,
+        `[Lỗi File: ${label}] Trường "displayOrder" phải là số nguyên >= 1 (ví dụ 1..10).`,
       );
     }
 
@@ -139,19 +140,35 @@ export async function seedLessons(prisma: PrismaClient) {
       !['PUBLISHED', 'DRAFT', 'ARCHIVED'].includes(data.status)
     ) {
       throw new Error(
-        `[Lỗi File: ${filename}] Trường "status" không hợp lệ (phải là PUBLISHED, DRAFT hoặc ARCHIVED).`,
+        `[Lỗi File: ${label}] Trường "status" không hợp lệ (phải là PUBLISHED, DRAFT hoặc ARCHIVED).`,
       );
     }
 
-    const gradeCode = data.grade || (Array.isArray(data.grades) ? data.grades[0] : null);
+    const gradeCode =
+      data.grade || (Array.isArray(data.grades) ? data.grades[0] : null);
     if (!gradeCode || typeof gradeCode !== 'string') {
-      throw new Error(`[Lỗi File: ${filename}] Thiếu trường bắt buộc "grade".`);
+      throw new Error(`[Lỗi File: ${label}] Thiếu trường bắt buộc "grade".`);
     }
+
+    if (file.folderGradeCode && gradeCode !== file.folderGradeCode) {
+      throw new Error(
+        `[Lỗi File: ${label}] File nằm trong thư mục lớp "${file.folderGradeCode}" nhưng trường "grade" lại là "${gradeCode}".`,
+      );
+    }
+
+    const orderKey = `${gradeCode}:${data.displayOrder}`;
+    const existingOrderFile = seenOrderByGrade.get(orderKey);
+    if (existingOrderFile) {
+      throw new Error(
+        `[Lỗi File: ${label}] Trùng "displayOrder" (${data.displayOrder}) trong lớp "${gradeCode}" với file "${existingOrderFile}".`,
+      );
+    }
+    seenOrderByGrade.set(orderKey, label);
 
     // 3. Validation: Validate reference slugs against existing taxonomy
     if (!gradeMap.has(gradeCode)) {
       throw new Error(
-        `[Lỗi File: ${filename}] Tham chiếu gradeCode không tồn tại: "${gradeCode}" ở trường "grade".`,
+        `[Lỗi File: ${label}] Tham chiếu gradeCode không tồn tại: "${gradeCode}" ở trường "grade".`,
       );
     }
     const gradeId = gradeMap.get(gradeCode)!;
@@ -160,7 +177,7 @@ export async function seedLessons(prisma: PrismaClient) {
     for (const topicSlug of topicSlugs) {
       if (!topicMap.has(topicSlug)) {
         throw new Error(
-          `[Lỗi File: ${filename}] Tham chiếu topicSlug không tồn tại: "${topicSlug}" ở trường "topics".`,
+          `[Lỗi File: ${label}] Tham chiếu topicSlug không tồn tại: "${topicSlug}" ở trường "topics".`,
         );
       }
     }
@@ -169,7 +186,7 @@ export async function seedLessons(prisma: PrismaClient) {
     for (const periodSlug of periodSlugs) {
       if (!periodMap.has(periodSlug)) {
         throw new Error(
-          `[Lỗi File: ${filename}] Tham chiếu periodSlug không tồn tại: "${periodSlug}" ở trường "periods".`,
+          `[Lỗi File: ${label}] Tham chiếu periodSlug không tồn tại: "${periodSlug}" ở trường "periods".`,
         );
       }
     }
@@ -178,7 +195,7 @@ export async function seedLessons(prisma: PrismaClient) {
     for (const charItem of charactersList) {
       if (!charItem.slug || !characterMap.has(charItem.slug)) {
         throw new Error(
-          `[Lỗi File: ${filename}] Tham chiếu characterSlug không tồn tại: "${charItem.slug}" ở trường "characters".`,
+          `[Lỗi File: ${label}] Tham chiếu characterSlug không tồn tại: "${charItem.slug}" ở trường "characters".`,
         );
       }
     }
@@ -187,7 +204,7 @@ export async function seedLessons(prisma: PrismaClient) {
     for (const eventSlug of eventSlugs) {
       if (!eventMap.has(eventSlug)) {
         throw new Error(
-          `[Lỗi File: ${filename}] Tham chiếu eventSlug không tồn tại: "${eventSlug}" ở trường "events".`,
+          `[Lỗi File: ${label}] Tham chiếu eventSlug không tồn tại: "${eventSlug}" ở trường "events".`,
         );
       }
     }
@@ -195,7 +212,7 @@ export async function seedLessons(prisma: PrismaClient) {
     // 4. Validate Block Editor blocks array (ContentJsonSchema)
     if (!Array.isArray(data.blocks) || data.blocks.length === 0) {
       throw new Error(
-        `[Lỗi File: ${filename}] Trường "blocks" phải là mảng chứa ít nhất 1 khối nội dung.`,
+        `[Lỗi File: ${label}] Trường "blocks" phải là mảng chứa ít nhất 1 khối nội dung.`,
       );
     }
 
@@ -207,7 +224,7 @@ export async function seedLessons(prisma: PrismaClient) {
     const blockValidation = ContentJsonSchema.safeParse(contentJsonObj);
     if (!blockValidation.success) {
       throw new Error(
-        `[Lỗi File: ${filename}] Lỗi định dạng khối nội dung ở trường "blocks": ${blockValidation.error.issues.map((i) => i.message).join('; ')}`,
+        `[Lỗi File: ${label}] Lỗi định dạng khối nội dung ở trường "blocks": ${blockValidation.error.issues.map((i) => i.message).join('; ')}`,
       );
     }
 
@@ -215,11 +232,14 @@ export async function seedLessons(prisma: PrismaClient) {
     const htmlParts: string[] = [];
     for (const block of data.blocks) {
       if (block.type === 'text' && typeof block.text === 'string') {
-        const parsed = (await marked.parse(block.text, { breaks: true, gfm: true })).trim();
+        const parsed = (
+          await marked.parse(block.text, { breaks: true, gfm: true })
+        ).trim();
         htmlParts.push(parsed);
       }
     }
     const htmlContent = htmlParts.join('\n\n');
+    const isFeatured = Boolean(data.isFeatured);
 
     // 6. Upsert Lesson with Block Editor contentJson
     const lesson = await prisma.lesson.upsert({
@@ -234,6 +254,7 @@ export async function seedLessons(prisma: PrismaClient) {
         estimatedTime: data.estimatedTime,
         displayOrder: data.displayOrder,
         status: data.status,
+        isFeatured,
         gradeId,
       },
       create: {
@@ -247,6 +268,7 @@ export async function seedLessons(prisma: PrismaClient) {
         estimatedTime: data.estimatedTime,
         displayOrder: data.displayOrder,
         status: data.status,
+        isFeatured,
         gradeId,
       },
     });
@@ -260,43 +282,34 @@ export async function seedLessons(prisma: PrismaClient) {
     await prisma.lessonEvent.deleteMany({ where: { lessonId: lesson.id } });
     await prisma.lessonMedia.deleteMany({ where: { lessonId: lesson.id } });
 
-    // Connect Topics
     for (const slug of topicSlugs) {
-      const topicId = topicMap.get(slug)!;
       await prisma.lessonTopic.create({
-        data: { lessonId: lesson.id, topicId },
+        data: { lessonId: lesson.id, topicId: topicMap.get(slug)! },
       });
     }
 
-    // Connect Periods
     for (const slug of periodSlugs) {
-      const periodId = periodMap.get(slug)!;
       await prisma.lessonPeriod.create({
-        data: { lessonId: lesson.id, periodId },
+        data: { lessonId: lesson.id, periodId: periodMap.get(slug)! },
       });
     }
 
-    // Connect Characters (with role)
     for (const charItem of charactersList) {
-      const characterId = characterMap.get(charItem.slug)!;
       await prisma.lessonCharacter.create({
         data: {
           lessonId: lesson.id,
-          characterId,
+          characterId: characterMap.get(charItem.slug)!,
           role: charItem.role?.trim() || null,
         },
       });
     }
 
-    // Connect Events
     for (const slug of eventSlugs) {
-      const eventId = eventMap.get(slug)!;
       await prisma.lessonEvent.create({
-        data: { lessonId: lesson.id, eventId },
+        data: { lessonId: lesson.id, eventId: eventMap.get(slug)! },
       });
     }
 
-    // Add Media items
     const mediaList = data.media || [];
     for (const mediaItem of mediaList) {
       await prisma.lessonMedia.create({
@@ -315,7 +328,4 @@ export async function seedLessons(prisma: PrismaClient) {
   }
 
   console.log(`  ✓ Seeded ${count} lessons successfully`);
-
-  // 8. Seed quizzes from JSON files
-  await seedQuizzes(prisma, lessonSlugToIdMap);
 }

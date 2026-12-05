@@ -68,11 +68,46 @@ const QUIZ_LIST_SELECT = {
   grade: { select: { id: true, name: true, code: true } },
   lessons: {
     include: {
-      lesson: { select: { id: true, title: true, slug: true } },
+      lesson: { select: { id: true, title: true, slug: true, displayOrder: true } },
     },
+    orderBy: { lesson: { displayOrder: 'asc' as const } },
   },
   _count: { select: { questions: true } },
 } as const;
+
+interface QuizWithLinkedLessons {
+  createdAt?: Date;
+  lessons?: Array<{ lesson: { displayOrder?: number | null } }>;
+}
+
+function getMinLinkedLessonOrder(quiz: QuizWithLinkedLessons): number {
+  const orders = (quiz.lessons ?? [])
+    .map((ql) => ql.lesson?.displayOrder)
+    .filter((order): order is number => typeof order === 'number');
+  return orders.length > 0 ? Math.min(...orders) : Number.POSITIVE_INFINITY;
+}
+
+function sortQuizzesByLinkedLessonOrder<T extends QuizWithLinkedLessons>(
+  quizzes: T[],
+): T[] {
+  return [...quizzes].sort((a, b) => {
+    const orderDiff = getMinLinkedLessonOrder(a) - getMinLinkedLessonOrder(b);
+    if (orderDiff !== 0) return orderDiff;
+    const aTime = a.createdAt ? new Date(a.createdAt).getTime() : 0;
+    const bTime = b.createdAt ? new Date(b.createdAt).getTime() : 0;
+    return bTime - aTime;
+  });
+}
+
+function buildQuizCategoryWhere(type?: string) {
+  if (type === 'LESSON') {
+    return { lessons: { some: {} } };
+  }
+  if (type === 'PRACTICE') {
+    return { lessons: { none: {} } };
+  }
+  return {};
+}
 
 @Injectable()
 export class QuizzesService {
@@ -87,7 +122,14 @@ export class QuizzesService {
   // Admin methods (unchanged)
   // =========================================================================
 
-  async adminFindAll(query: { page?: number; pageSize?: number; search?: string; status?: string; gradeId?: string }) {
+  async adminFindAll(query: {
+    page?: number;
+    pageSize?: number;
+    search?: string;
+    status?: string;
+    gradeId?: string;
+    type?: string;
+  }) {
     const pageSize = Math.min(query.pageSize ?? PAGINATION.DEFAULT_PAGE_SIZE, PAGINATION.MAX_PAGE_SIZE);
     const page = Math.max(query.page ?? 1, 1);
     const skip = (page - 1) * pageSize;
@@ -99,18 +141,17 @@ export class QuizzesService {
         ? { title: { contains: query.search, mode: 'insensitive' as const } }
         : {}),
       ...(query.gradeId ? { gradeId: query.gradeId } : {}),
+      ...buildQuizCategoryWhere(query.type),
     };
 
-    const [items, total] = await this.prisma.$transaction([
-      this.prisma.quiz.findMany({
-        where,
-        select: QUIZ_LIST_SELECT,
-        skip,
-        take,
-        orderBy: [{ createdAt: 'desc' }],
-      }),
-      this.prisma.quiz.count({ where }),
-    ]);
+    const matched = await this.prisma.quiz.findMany({
+      where,
+      select: QUIZ_LIST_SELECT,
+      orderBy: [{ createdAt: 'desc' }],
+    });
+    const sorted = sortQuizzesByLinkedLessonOrder(matched);
+    const total = sorted.length;
+    const items = sorted.slice(skip, skip + take);
 
     return paginate(items, total, { page, pageSize });
   }
@@ -134,22 +175,27 @@ export class QuizzesService {
     if (!grade) throw new AppError(ErrorCodes.VALIDATION_ERROR, 404, 'Khối lớp không tồn tại');
 
     const lessonIds = dto.lessonIds ? Array.from(new Set(dto.lessonIds)) : [];
-    if (lessonIds.length > 0) {
-      const lessons = await this.prisma.lesson.findMany({
-        where: { id: { in: lessonIds } },
-        select: { id: true, gradeId: true },
-      });
-      if (lessons.length !== lessonIds.length) {
-        throw new AppError(ErrorCodes.LESSON_NOT_FOUND, 404, 'Một hoặc nhiều bài học liên kết không tồn tại');
-      }
-      const invalidGradeLessons = lessons.filter((l) => l.gradeId !== dto.gradeId);
-      if (invalidGradeLessons.length > 0) {
-        throw new AppError(
-          ErrorCodes.VALIDATION_ERROR,
-          400,
-          'Tất cả các bài học liên kết phải thuộc khối lớp của quiz',
-        );
-      }
+    if (lessonIds.length === 0) {
+      throw new AppError(
+        ErrorCodes.VALIDATION_ERROR,
+        400,
+        'Mỗi quiz phải liên kết với ít nhất 1 bài học',
+      );
+    }
+    const lessons = await this.prisma.lesson.findMany({
+      where: { id: { in: lessonIds } },
+      select: { id: true, gradeId: true },
+    });
+    if (lessons.length !== lessonIds.length) {
+      throw new AppError(ErrorCodes.LESSON_NOT_FOUND, 404, 'Một hoặc nhiều bài học liên kết không tồn tại');
+    }
+    const invalidGradeLessons = lessons.filter((l) => l.gradeId !== dto.gradeId);
+    if (invalidGradeLessons.length > 0) {
+      throw new AppError(
+        ErrorCodes.VALIDATION_ERROR,
+        400,
+        'Tất cả các bài học liên kết phải thuộc khối lớp của quiz',
+      );
     }
 
     return this.prisma.$transaction(async (tx) => {
@@ -192,6 +238,14 @@ export class QuizzesService {
       dto.lessonIds !== undefined
         ? Array.from(new Set(dto.lessonIds))
         : (existing.lessons?.map((l) => l.lessonId) ?? []);
+
+    if (dto.lessonIds !== undefined && lessonIds.length === 0) {
+      throw new AppError(
+        ErrorCodes.VALIDATION_ERROR,
+        400,
+        'Mỗi quiz phải liên kết với ít nhất 1 bài học',
+      );
+    }
 
     if (lessonIds.length > 0) {
       const lessons = await this.prisma.lesson.findMany({
@@ -401,17 +455,28 @@ export class QuizzesService {
    * returns all published if user has no grade and queryGradeId is omitted.
    * Avoids N+1 query via 3 batch queries.
    */
-  async findStudentQuizzes(userId: string, userRole: string, queryGradeId?: string) {
+  async findStudentQuizzes(
+    userId: string,
+    userRole: string,
+    queryGradeId?: string,
+    type?: 'ALL' | 'LESSON' | 'PRACTICE',
+  ) {
     const user = await this.prisma.user.findUnique({
       where: { id: userId },
       select: { gradeId: true },
     });
-    const effectiveGradeId = queryGradeId ? queryGradeId : (user?.gradeId ?? undefined);
+    const effectiveGradeId =
+      queryGradeId === 'ALL'
+        ? undefined
+        : queryGradeId
+          ? queryGradeId
+          : (user?.gradeId ?? undefined);
 
     const quizzes = await this.prisma.quiz.findMany({
       where: {
         status: PublishStatus.PUBLISHED,
         ...(effectiveGradeId ? { gradeId: effectiveGradeId } : {}),
+        ...buildQuizCategoryWhere(type),
       },
       select: {
         id: true,
@@ -419,13 +484,21 @@ export class QuizzesService {
         title: true,
         description: true,
         timeLimit: true,
+        createdAt: true,
         grade: { select: { id: true, name: true, code: true } },
         lessons: {
           select: {
             lesson: {
-              select: { id: true, title: true, slug: true, status: true },
+              select: {
+                id: true,
+                title: true,
+                slug: true,
+                displayOrder: true,
+                status: true,
+              },
             },
           },
+          orderBy: { lesson: { displayOrder: 'asc' } },
         },
         _count: { select: { questions: true } },
       },
@@ -435,6 +508,8 @@ export class QuizzesService {
     if (quizzes.length === 0) {
       return [];
     }
+
+    const sortedQuizzes = sortQuizzesByLinkedLessonOrder(quizzes);
 
     const allLessonIds = Array.from(
       new Set(quizzes.flatMap((q) => q.lessons.map((ql) => ql.lesson.id))),
@@ -454,7 +529,7 @@ export class QuizzesService {
     const attempts = await this.prisma.quizAttempt.findMany({
       where: { userId, quizId: { in: quizIds }, submittedAt: { not: null } },
       orderBy: { submittedAt: 'desc' },
-      select: { quizId: true, score: true, totalScore: true, passed: true, submittedAt: true },
+      select: { id: true, quizId: true, score: true, totalScore: true, passed: true, submittedAt: true },
     });
     const latestAttemptMap = new Map<string, (typeof attempts)[0]>();
     for (const att of attempts) {
@@ -463,22 +538,37 @@ export class QuizzesService {
       }
     }
 
-    return quizzes.map((q) => {
+    return sortedQuizzes.map((q) => {
       const latest = latestAttemptMap.get(q.id);
       let status: 'LOCKED' | 'AVAILABLE' | 'DONE';
-      let lastAttempt: { score: number; totalScore: number; passed: boolean } | null = null;
+      let lastAttempt: {
+        id: string;
+        score: number;
+        totalScore: number;
+        percentage: number;
+        passed: boolean;
+        submittedAt: string;
+      } | null = null;
 
-      const quizLessonIds = q.lessons.map((ql) => ql.lesson.id);
+      const sortedLessons = [...q.lessons].sort(
+        (a, b) => (a.lesson.displayOrder ?? 0) - (b.lesson.displayOrder ?? 0),
+      );
+      const quizLessonIds = sortedLessons.map((ql) => ql.lesson.id);
       const allLessonsCompleted =
         quizLessonIds.length === 0 ||
         quizLessonIds.every((lid) => completedLessonIdSet.has(lid));
 
       if (latest) {
         status = 'DONE';
+        const score = latest.score ?? 0;
+        const totalScore = latest.totalScore ?? 0;
         lastAttempt = {
-          score: latest.score ?? 0,
-          totalScore: latest.totalScore ?? 0,
+          id: latest.id,
+          score,
+          totalScore,
+          percentage: totalScore > 0 ? Math.round((score / totalScore) * 100) : 0,
           passed: latest.passed ?? false,
+          submittedAt: latest.submittedAt?.toISOString() ?? '',
         };
       } else if (userRole === 'ADMIN' || allLessonsCompleted) {
         status = 'AVAILABLE';
@@ -494,10 +584,13 @@ export class QuizzesService {
         questionCount: q._count.questions,
         gradeId: q.gradeId,
         grade: q.grade,
-        lessons: q.lessons.map((ql) => ({
+        lessons: sortedLessons.map((ql) => ({
           id: ql.lesson.id,
           title: ql.lesson.title,
           slug: ql.lesson.slug,
+          ...(ql.lesson.displayOrder !== undefined
+            ? { displayOrder: ql.lesson.displayOrder }
+            : {}),
         })),
         status,
         lastAttempt,

@@ -484,6 +484,7 @@ export interface QuizListQuery {
   search?: string;
   status?: QuizStatus | '';
   gradeId?: string;
+  type?: 'ALL' | 'LESSON' | 'PRACTICE';
 }
 
 export interface AnswerPayload {
@@ -511,6 +512,7 @@ export const quizzesAdminApi = {
       ...(q.search && { search: q.search }),
       ...(q.status && { status: q.status }),
       ...(q.gradeId && { gradeId: q.gradeId }),
+      ...(q.type && q.type !== 'ALL' && { type: q.type }),
     }),
 
   getOne: (id: string) => api.get<AdminQuiz>(`admin/quizzes/${id}`),
@@ -523,4 +525,62 @@ export const quizzesAdminApi = {
 
   setQuestions: (id: string, questions: QuestionPayload[]) =>
     api.put<AdminQuiz>(`admin/quizzes/${id}/questions`, { questions }),
+};
+
+// ─── Exam types & API ──────────────────────────────────────────
+
+export interface AdminExam {
+  id: string;
+  gradeId: string;
+  title: string;
+  description: string | null;
+  timeLimit: number | null;
+  passScore: number;
+  status: QuizStatus;
+  createdAt: string;
+  updatedAt: string;
+  grade?: AdminQuizGrade;
+  questions?: AdminQuestion[];
+  _count?: { questions: number };
+}
+
+export interface CreateExamPayload {
+  gradeId: string;
+  title: string;
+  description?: string | null;
+  timeLimit?: number | null;
+  passScore?: number;
+  status?: QuizStatus;
+}
+
+export type UpdateExamPayload = Partial<CreateExamPayload>;
+
+export interface ExamListQuery {
+  page?: number;
+  pageSize?: number;
+  search?: string;
+  status?: QuizStatus | '';
+  gradeId?: string;
+}
+
+export const examsAdminApi = {
+  list: (q: ExamListQuery = {}) =>
+    api.get<PaginatedResult<AdminExam>>('admin/exams', {
+      ...(q.page !== undefined && { page: q.page }),
+      ...(q.pageSize !== undefined && { pageSize: q.pageSize }),
+      ...(q.search && { search: q.search }),
+      ...(q.status && { status: q.status }),
+      ...(q.gradeId && { gradeId: q.gradeId }),
+    }),
+
+  getOne: (id: string) => api.get<AdminExam>(`admin/exams/${id}`),
+
+  create: (dto: CreateExamPayload) => api.post<AdminExam>('admin/exams', dto),
+
+  update: (id: string, dto: UpdateExamPayload) => api.patch<AdminExam>(`admin/exams/${id}`, dto),
+
+  delete: (id: string) => api.delete<void>(`admin/exams/${id}`),
+
+  setQuestions: (id: string, questions: QuestionPayload[]) =>
+    api.put<AdminExam>(`admin/exams/${id}/questions`, { questions }),
 };

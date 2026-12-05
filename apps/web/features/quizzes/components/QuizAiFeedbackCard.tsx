@@ -22,18 +22,30 @@ import { Button } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
 import { Skeleton } from '@/components/ui/Skeleton';
 
+export interface QuizAiFeedbackMutation {
+  mutate: () => void;
+  isPending: boolean;
+  error: Error | null;
+  reset: () => void;
+}
+
 export interface QuizAiFeedbackCardProps {
   attemptId: string;
   aiFeedback?: QuizAttemptAiFeedbackDto | null;
   isPerfectScore?: boolean;
+  customMutation?: QuizAiFeedbackMutation;
+  perfectScoreMessage?: string;
 }
 
 export function QuizAiFeedbackCard({
   attemptId,
   aiFeedback,
   isPerfectScore = false,
+  customMutation,
+  perfectScoreMessage,
 }: QuizAiFeedbackCardProps) {
-  const { mutate: getAiFeedback, isPending, error, reset } = useQuizAiFeedback(attemptId);
+  const defaultMutation = useQuizAiFeedback(attemptId);
+  const { mutate: getAiFeedback, isPending, error, reset } = customMutation ?? defaultMutation;
 
   // 1. Trường hợp 100% điểm: Lời chúc cố định, không gọi API, không có nút gọi AI
   if (isPerfectScore) {
@@ -56,7 +68,8 @@ export function QuizAiFeedbackCard({
           <div className="flex items-start gap-3 p-3.5 rounded-md bg-paper border border-line">
             <CheckCircle2 size={18} className="text-success shrink-0 mt-0.5" aria-hidden="true" />
             <p className="text-sm md:text-base text-ink leading-relaxed">
-              Xuất sắc! Em đã trả lời chính xác toàn bộ các câu hỏi trong bài quiz và nắm rất vững kiến thức. Hãy tiếp tục phát huy ở các bài học và bài kiểm tra tiếp theo nhé!
+              {perfectScoreMessage ??
+                'Xuất sắc! Em đã trả lời chính xác toàn bộ các câu hỏi trong bài quiz và nắm rất vững kiến thức. Hãy tiếp tục phát huy ở các bài học và bài kiểm tra tiếp theo nhé!'}
             </p>
           </div>
         </CardContent>

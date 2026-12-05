@@ -1,0 +1,86 @@
+{
+  "title": "Chủ nghĩa phát xít",
+  "slug": "04-chu-nghia-phat-xit-lop-9",
+  "chapter": "Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới",
+  "summary": "Tìm hiểu bản chất của chủ nghĩa phát xít và quá trình hình thành các lò lửa chiến tranh ở châu Âu (Đức, Ý) và châu Á (Nhật Bản) trong thập niên 1930.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "MEDIUM",
+  "estimatedTime": 12,
+  "displayOrder": 4,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_9",
+  "topics": [
+    "lich-su-the-gioi-hien-dai"
+  ],
+  "periods": [
+    "the-gioi-hien-dai"
+  ],
+  "characters": [],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Chủ nghĩa phát xít",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Chủ nghĩa phát xít\" (Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Chủ nghĩa phát xít",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Chủ nghĩa phát xít\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Chủ nghĩa phát xít",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Chủ nghĩa phát xít\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Chủ nghĩa phát xít",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Chủ nghĩa phát xít\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được khái niệm và đặc điểm cơ bản của chủ nghĩa phát xít.\n- Nêu được quá trình lên nắm quyền của phát xít ở I-ta-li-a, Đức (Hít-le) và Nhật Bản.\n- Nhận biết được thái độ nhân nhượng của Anh, Pháp, Mỹ đã tiếp tay cho phát xít như thế nào."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Bản chất của chủ nghĩa phát xít\n- Là nền chuyên chính độc tài tàn bạo nhất của tư bản tài chính hiếu chiến, thủ tiêu mọi quyền tự do dân chủ, bài xích các dân tộc khác (chủ nghĩa phân biệt chủng tộc) và ráo riết gây chiến tranh xâm lược.\n\n### 2. Sự hình thành khối phát xít Đức – Ý – Nhật\n- **I-ta-li-a**: Năm 1922, B. Mút-xô-li-ni lập chế độ phát xít.\n- **Đức**: Năm **1933**, **A. Hít-le** lên làm Thủ tướng, xóa bỏ nền Cộng hòa Vai-ma, xé bỏ Hòa ước Véc-xai, biến Đức thành trại lính khổng lồ.\n- **Nhật Bản**: Giới quân phiệt nắm quyền, xâm lược Đông Bắc Trung Quốc (1931), lập thành liên minh **Trục Béc-lin – Rô-ma – Tô-ki-ô**.\n- Sự dung túng, nhượng bộ của Anh, Pháp (Hiệp ước Muy-ních 1938) đã tạo điều kiện cho phát xít châm ngòi Chiến tranh thế giới thứ hai."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Chủ nghĩa phát xít",
+      "caption": "Tư liệu minh họa: Chủ nghĩa phát xít (Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Chủ nghĩa phát xít — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Chủ nghĩa phát xít có những đặc điểm gì? (Gợi ý: Độc tài tàn bạo, thủ tiêu dân chủ, phân biệt chủng tộc, hiếu chiến.)\n2. Trục phát xít hình thành trong thập niên 1930 gồm những quốc gia nào? (Gợi ý: Đức, I-ta-li-a và Nhật Bản.)\n3. Chính sách nhượng bộ phát xít của Anh, Pháp tại Hội nghị Muy-ních (1938) đã dẫn đến hậu quả gì?"
+    }
+  ]
+}

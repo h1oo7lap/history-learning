@@ -1,0 +1,91 @@
+{
+  "title": "Nước Âu Lạc",
+  "slug": "07-nuoc-au-lac-lop-4",
+  "chapter": "Chủ đề 2. Buổi đầu dựng nước",
+  "summary": "Tìm hiểu quá trình hình thành nhà nước Âu Lạc do Thục Phán – An Dương Vương lập nên sau cuộc kháng chiến chống quân Tần.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "EASY",
+  "estimatedTime": 10,
+  "displayOrder": 7,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_4",
+  "topics": [
+    "lich-su-viet-nam-co-dai"
+  ],
+  "periods": [
+    "thoi-ky-hung-vuong"
+  ],
+  "characters": [
+    {
+      "slug": "an-duong-vuong",
+      "role": "Vua lập nước Âu Lạc"
+    }
+  ],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Nước Âu Lạc",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Nước Âu Lạc\" (Chủ đề 2. Buổi đầu dựng nước).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Nước Âu Lạc",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Nước Âu Lạc\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Nước Âu Lạc",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Nước Âu Lạc\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Nước Âu Lạc",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Nước Âu Lạc\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được hoàn cảnh ra đời của nước Âu Lạc.\n- Trình bày được những điểm mới của nước Âu Lạc so với nước Văn Lang.\n- Hiểu nguyên nhân thất bại của An Dương Vương trước Triệu Đà."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### Sự thành lập nước Âu Lạc\n- Cuối thế kỉ III TCN, quân Tần xâm lược phương Nam. **Thục Phán** (thủ lĩnh người Âu Việt) đã lãnh đạo nhân dân Âu Việt và Lạc Việt đoàn kết đánh bại quân Tần.\n- Năm 208 TCN, Thục Phán lên ngôi vua, xưng là **An Dương Vương**, hợp nhất đất đai của người Âu Việt và Lạc Việt thành **nước Âu Lạc**.\n- Kinh đô được dời từ Phong Châu xuống **Cổ Loa** (Đông Anh, Hà Nội ngày nay).\n\n### Bước phát triển mới và bài học mất nước\n- Quân đội được tổ chức chặt chẽ hơn, vũ khí tiến bộ hơn (nổi bật là **nỏ liên châu** bắn nhiều mũi tên cùng lúc).\n- Năm 179 TCN, do chủ quan, mất cảnh giác trước âm mưu chia rẽ của **Triệu Đà**, An Dương Vương thất bại, nước Âu Lạc rơi vào ách đô hộ phương Bắc."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Nước Âu Lạc",
+      "caption": "Tư liệu minh họa: Nước Âu Lạc (Chủ đề 2. Buổi đầu dựng nước) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Nước Âu Lạc — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Nước Âu Lạc ra đời trong hoàn cảnh nào và do ai đứng đầu? (Gợi ý: Năm 208 TCN, do Thục Phán – An Dương Vương lập nên sau khi đánh bại quân Tần.)\n2. Kinh đô nước Âu Lạc ở đâu? (Gợi ý: Cổ Loa, Đông Anh, Hà Nội.)\n3. Từ sự kiện nước Âu Lạc rơi vào tay Triệu Đà, em rút ra bài học gì? (Gợi ý: Không được chủ quan, mất cảnh giác trước kẻ thù; phải giữ vững đoàn kết.)"
+    }
+  ]
+}

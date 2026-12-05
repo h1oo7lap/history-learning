@@ -1,0 +1,86 @@
+{
+  "title": "Khủng hoảng kinh tế thế giới năm 1929–1933",
+  "slug": "03-khung-hoang-kinh-te-the-gioi-nam-1929-1933-lop-9",
+  "chapter": "Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới",
+  "summary": "Tìm hiểu nguyên nhân, biểu hiện và hậu quả nghiêm trọng của cuộc Đại khủng hoảng kinh tế 1929–1933 cùng hai con đường thoát khỏi khủng hoảng.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "MEDIUM",
+  "estimatedTime": 12,
+  "displayOrder": 3,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_9",
+  "topics": [
+    "lich-su-the-gioi-hien-dai"
+  ],
+  "periods": [
+    "the-gioi-hien-dai"
+  ],
+  "characters": [],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Khủng hoảng kinh tế thế giới năm 1929–1933",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Khủng hoảng kinh tế thế giới năm 1929–1933\" (Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Khủng hoảng kinh tế thế giới năm 1929–1933",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Khủng hoảng kinh tế thế giới năm 1929–1933\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Khủng hoảng kinh tế thế giới năm 1929–1933",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Khủng hoảng kinh tế thế giới năm 1929–1933\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Khủng hoảng kinh tế thế giới năm 1929–1933",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Khủng hoảng kinh tế thế giới năm 1929–1933\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được nguyên nhân và quy mô của cuộc khủng hoảng kinh tế 1929–1933.\n- Phân tích được hậu quả kinh tế, xã hội và chính trị của cuộc khủng hoảng.\n- So sánh được hai con đường thoát khủng hoảng: cải cách (Mỹ – Chính sách mới) và phát xít hóa (Đức, Ý, Nhật)."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Nguyên nhân và diễn biến\n- Do sản xuất ồ ạt chạy theo lợi nhuận vượt quá sức mua của người dân (\"khủng hoảng thừa\").\n- Tháng **10/1929**, khủng hoảng bùng nổ ở **Mỹ** rồi nhanh chóng lan rộng toàn bộ thế giới tư bản, kéo dài tới năm **1933**.\n\n### 2. Hậu quả và hai lối thoát đối lập\n- Hàng chục nghìn ngân hàng, nhà máy phá sản; hàng chục triệu công nhân thất nghiệp; mâu thuẫn xã hội gay gắt.\n- **Lối thoát 1 (Cải cách dân chủ)**: Mỹ (Chính sách mới của Tổng thống **Ph. Ru-dơ-ven**), Anh, Pháp tiến hành cải cách kinh tế – xã hội, nhà nước can thiệp điều tiết kinh tế và duy trì chế độ dân chủ tư sản.\n- **Lối thoát 2 (Phát xít hóa)**: Đức, I-ta-li-a, Nhật Bản thiết lập chế độ độc tài phát xít, quân sự hóa nền kinh tế và chuẩn bị chiến tranh chia lại thế giới."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Khủng hoảng kinh tế thế giới năm 1929–1933",
+      "caption": "Tư liệu minh họa: Khủng hoảng kinh tế thế giới năm 1929–1933 (Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Khủng hoảng kinh tế thế giới năm 1929–1933 — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Cuộc khủng hoảng kinh tế 1929–1933 bắt đầu từ nước nào và vì sao? (Gợi ý: Bắt đầu từ Mỹ do sản xuất ồ ạt vượt quá sức mua.)\n2. Tổng thống Mỹ Ph. Ru-dơ-ven đã làm gì để đưa nước Mỹ thoát khỏi khủng hoảng? (Gợi ý: Thực hiện \"Chính sách mới\" tăng cường vai trò điều tiết của Nhà nước.)\n3. Các nước Đức, Ý, Nhật đã chọn con đường nào để thoát khủng hoảng?"
+    }
+  ]
+}

@@ -60,7 +60,7 @@ async function fetchEducationLevels(): Promise<EducationLevelOption[]> {
   const baseUrl = process.env.API_INTERNAL_URL ?? 'http://localhost:4000';
   try {
     const res = await fetch(`${baseUrl}/api/education-levels`, {
-      next: { revalidate: 3600 },
+      cache: 'no-store',
     });
     if (!res.ok) return [];
     const body = await res.json();

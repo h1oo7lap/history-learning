@@ -77,9 +77,9 @@ async function fetchHomeData(simulateError: boolean): Promise<HomeData> {
 
   try {
     const [levelsRes, lessonsRes, periodsRes] = await Promise.all([
-      fetch(`${baseUrl}/api/education-levels`, { next: { revalidate: 3600 } }),
-      fetch(`${baseUrl}/api/lessons?pageSize=6&isFeatured=true`, { next: { revalidate: 60 } }),
-      fetch(`${baseUrl}/api/periods`, { next: { revalidate: 3600 } }),
+      fetch(`${baseUrl}/api/education-levels`, { cache: 'no-store' }),
+      fetch(`${baseUrl}/api/lessons?pageSize=6&isFeatured=true`, { cache: 'no-store' }),
+      fetch(`${baseUrl}/api/periods`, { cache: 'no-store' }),
     ]);
 
     if (!levelsRes.ok && !lessonsRes.ok) {

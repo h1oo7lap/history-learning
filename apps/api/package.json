@@ -20,6 +20,7 @@
     "test:e2e": "vitest run --config ./vitest.config.e2e.ts",
     "prisma": "prisma",
     "db:seed": "tsx prisma/seed.ts",
+    "seed:catalog": "tsx prisma/seed/generate-catalog.ts",
     "ai:embed-smoke": "tsx src/ai/scripts/embed-smoke.ts",
     "ai:reindex": "tsx src/ai/scripts/reindex.ts",
     "ai:eval": "tsx src/ai/scripts/eval.ts",

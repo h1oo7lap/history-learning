@@ -1,0 +1,57 @@
+{
+  "title": "Kiểm tra: Phong trào đấu tranh chống thực dân",
+  "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Phong trào đấu tranh chống thực dân\" (Chủ đề 3. Quá trình giành độc lập dân tộc ở Đông Nam Á).",
+  "timeLimit": 300,
+  "passScore": 60,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Phong trào đấu tranh chống thực dân\"?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Phong trào đấu tranh chống thực dân\".",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Phương án đúng (mẫu)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phương án nhiễu A (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phương án nhiễu B (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phương án nhiễu C (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "[Khung câu 2] Nhận định mẫu về bài \"Phong trào đấu tranh chống thực dân\" là Đúng hay Sai?",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Phong trào đấu tranh chống thực dân\".",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    }
+  ]
+}

@@ -163,6 +163,14 @@ export function QuizIntro({ quiz, onStart, isStarting, errorCode }: QuizIntroPro
             <Link href="/quiz">Quay lại</Link>
           </Button>
 
+          {quiz.lastAttempt && (
+            <Button asChild variant="secondary" size="md" className="w-full sm:w-auto">
+              <Link href={`/quiz/attempts/${quiz.lastAttempt.id}`}>
+                Xem kết quả lần trước
+              </Link>
+            </Button>
+          )}
+
           {!isLessonLocked && (
             <Button
               variant="primary"

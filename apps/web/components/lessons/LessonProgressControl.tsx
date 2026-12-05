@@ -41,9 +41,14 @@ export function LessonProgressControl({
   const { mutate: completeLesson, isPending: isCompleting } = useCompleteLesson();
 
   // Lưu reward nhận được từ response API completeLesson và điều khiển Modal
+  const [mounted, setMounted] = useState(false);
   const [reward, setReward] = useState<LessonRewardResultDto | null>(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const startedLessonIdRef = useRef<string | null>(null);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   // Gọi start một lần khi mở bài nếu người dùng đã đăng nhập
   useEffect(() => {
@@ -53,8 +58,8 @@ export function LessonProgressControl({
     }
   }, [isAuthenticated, lessonId, startLesson]);
 
-  // Khách chưa đăng nhập: không render gì
-  if (isAuthLoading || !isAuthenticated) {
+  // Tránh hydration mismatch giữa SSR (chưa có auth cache) và client; khách chưa đăng nhập không render gì
+  if (!mounted || isAuthLoading || !isAuthenticated) {
     return null;
   }
 

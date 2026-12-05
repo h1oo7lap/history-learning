@@ -19,6 +19,7 @@ export function OnboardingGradeForm() {
       {
         onSuccess: () => {
           router.push('/');
+          router.refresh();
         },
       },
     );

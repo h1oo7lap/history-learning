@@ -16,6 +16,7 @@ const ADMIN_LINKS = [
   { href: '/admin/events', label: 'Sự kiện' },
   { href: '/admin/lessons', label: 'Bài học' },
   { href: '/admin/quizzes', label: 'Quiz' },
+  { href: '/admin/exams', label: 'Đề luyện thi' },
 ];
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {

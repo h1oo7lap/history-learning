@@ -1,0 +1,86 @@
+{
+  "title": "Ấn Độ cổ đại",
+  "slug": "10-an-do-co-dai-lop-6",
+  "chapter": "Chủ đề 3. Xã hội cổ đại phương Đông",
+  "summary": "Tìm hiểu nền văn minh lưu vực sông Ấn – sông Hằng, chế độ đẳng cấp Vác-na và những di sản văn hóa, tôn giáo lớn của Ấn Độ cổ đại.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "MEDIUM",
+  "estimatedTime": 12,
+  "displayOrder": 10,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_6",
+  "topics": [
+    "lich-su-the-gioi-co-dai"
+  ],
+  "periods": [
+    "the-gioi-co-dai"
+  ],
+  "characters": [],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Ấn Độ cổ đại",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Ấn Độ cổ đại\" (Chủ đề 3. Xã hội cổ đại phương Đông).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Ấn Độ cổ đại",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Ấn Độ cổ đại\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Ấn Độ cổ đại",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Ấn Độ cổ đại\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Ấn Độ cổ đại",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Ấn Độ cổ đại\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được điều kiện tự nhiên của Ấn Độ cổ đại (lưu vực sông Ấn, sông Hằng).\n- Trình bày được đặc điểm của chế độ đẳng cấp Vác-na.\n- Kể được các thành tựu văn hóa tiêu biểu của Ấn Độ cổ đại: chữ số, tôn giáo, kiến trúc."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Điều kiện tự nhiên và chế độ xã hội\n- Ấn Độ là bán đảo rộng lớn ở Nam Á, có hai con sông lớn bồi đắp là **sông Ấn** (phát tích nền văn minh Mô-hen-giô Đa-rô và Ha-ráp-pa khoảng 2500 TCN) và **sông Hằng**.\n- Xã hội Ấn Độ cổ đại phân chia khắt khe theo **chế độ đẳng cấp Vác-na** (Brahman – Tăng lữ, Kshatriya – Quý tộc/Chiến binh, Vaishya – Thương nhân/Nông dân, Shudra – Người hầu hạ).\n\n### 2. Thành tựu văn hóa tiêu biểu\n- **Tôn giáo**: Là cái nôi của **Phật giáo** (do Tất-đạt-đa Cồ-đàm sáng lập thế kỉ VI TCN) và **Ấn Độ giáo (Hin-đu giáo)**.\n- **Chữ viết & Toán học**: Tạo ra chữ **Phạn (Sanskrit)** và hệ thống **10 chữ số (0 đến 9)** mà ngày nay thế giới dùng rộng rãi.\n- **Văn học & Kiến trúc**: Hai bộ sử thi đồ sộ *Ma-ha-bha-ra-ta* và *Ra-ma-y-a-na*; nhiều công trình chùa hang A-gian-ta, đại bảo tháp San-chi."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Ấn Độ cổ đại",
+      "caption": "Tư liệu minh họa: Ấn Độ cổ đại (Chủ đề 3. Xã hội cổ đại phương Đông) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Ấn Độ cổ đại — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Nêu tên 4 đẳng cấp trong chế độ Vác-na của Ấn Độ cổ đại. (Gợi ý: Brahman, Kshatriya, Vaishya, Shudra.)\n2. Thành tựu toán học vĩ đại nào của người Ấn Độ cổ đại đã trở thành phổ biến toàn cầu? (Gợi ý: Hệ thống 10 chữ số từ 0 đến 9, đặc biệt là số 0.)\n3. Hai tôn giáo lớn nào ra đời tại Ấn Độ cổ đại và có ảnh hưởng sâu rộng tới Đông Nam Á?"
+    }
+  ]
+}

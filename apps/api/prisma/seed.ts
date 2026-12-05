@@ -12,13 +12,21 @@ async function main() {
   const { seedCore } = await import('./seed/core.js');
   await seedCore(prisma);
 
-  // Seed taxonomy
+  // Seed taxonomy (topics, periods, characters, events)
   const { seedTaxonomy } = await import('./seed/taxonomy.js');
   await seedTaxonomy(prisma);
 
   // Seed lessons
   const { seedLessons } = await import('./seed/lessons.js');
   await seedLessons(prisma);
+
+  // Seed lesson-attached quizzes
+  const { seedQuizzes } = await import('./seed/quizzes.js');
+  await seedQuizzes(prisma);
+
+  // Seed standalone exam practice quizzes ("Luyện đề")
+  const { seedExams } = await import('./seed/exams.js');
+  await seedExams(prisma);
 
   // Seed gamification (levels, missions, cards)
   const { seedGamification } = await import('./seed/gamification.js');

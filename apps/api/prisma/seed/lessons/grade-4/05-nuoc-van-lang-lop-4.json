@@ -1,0 +1,86 @@
+{
+  "title": "Nước Văn Lang",
+  "slug": "05-nuoc-van-lang-lop-4",
+  "chapter": "Chủ đề 2. Buổi đầu dựng nước",
+  "summary": "Tìm hiểu sự ra đời của nhà nước Văn Lang – nhà nước đầu tiên của dân tộc Việt Nam dưới thời các Vua Hùng.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "EASY",
+  "estimatedTime": 10,
+  "displayOrder": 5,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_4",
+  "topics": [
+    "lich-su-viet-nam-co-dai"
+  ],
+  "periods": [
+    "thoi-ky-hung-vuong"
+  ],
+  "characters": [],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Nước Văn Lang",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Nước Văn Lang\" (Chủ đề 2. Buổi đầu dựng nước).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Nước Văn Lang",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Nước Văn Lang\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Nước Văn Lang",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Nước Văn Lang\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Nước Văn Lang",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Nước Văn Lang\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được thời gian ra đời, địa bàn và người đứng đầu nhà nước Văn Lang.\n- Mô tả sơ lược bộ máy tổ chức nhà nước Văn Lang.\n- Hiểu ý nghĩa của nhà nước Văn Lang đối với lịch sử dựng nước của dân tộc."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### Sự ra đời của nhà nước Văn Lang\n- Khoảng thế kỉ VII TCN (cách ngày nay hơn 2.700 năm), trên lưu vực sông Hồng, sông Mã, sông Cả (Bắc Bộ và Bắc Trung Bộ ngày nay), các bộ lạc Lạc Việt đã hợp nhất lập nên **nước Văn Lang**.\n- Đây là **nhà nước đầu tiên** trong lịch sử Việt Nam. Kinh đô đặt tại **Phong Châu** (Phú Thọ ngày nay).\n\n### Tổ chức bộ máy nhà nước\n- Đứng đầu nhà nước là **Hùng Vương** (cha truyền con nối qua 18 đời).\n- Giúp việc cho vua Hùng có các **Lạc hầu** (quan văn) và **Lạc tướng** (quan võ).\n- Cả nước chia làm 15 bộ do Lạc tướng cai quản; dưới bộ là các **chiềng, chạ** (làng bản) do **Bồ chính** đứng đầu."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Nước Văn Lang",
+      "caption": "Tư liệu minh họa: Nước Văn Lang (Chủ đề 2. Buổi đầu dựng nước) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Nước Văn Lang — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Nhà nước Văn Lang ra đời vào khoảng thời gian nào và ở đâu? (Gợi ý: Khoảng thế kỉ VII TCN ở Bắc Bộ và Bắc Trung Bộ.)\n2. Kinh đô nước Văn Lang đặt ở đâu? Ai đứng đầu nhà nước? (Gợi ý: Phong Châu; Hùng Vương.)\n3. Hãy vẽ hoặc kể lại sơ đồ tổ chức nhà nước thời Hùng Vương."
+    }
+  ]
+}

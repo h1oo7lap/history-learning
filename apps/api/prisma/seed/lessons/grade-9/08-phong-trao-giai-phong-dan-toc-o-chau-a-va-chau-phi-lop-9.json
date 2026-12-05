@@ -1,0 +1,84 @@
+{
+  "title": "Phong trào giải phóng dân tộc ở châu Á và châu Phi",
+  "slug": "08-phong-trao-giai-phong-dan-toc-o-chau-a-va-chau-phi-lop-9",
+  "chapter": "Chủ đề 2. Thế giới sau năm 1945",
+  "summary": "Tìm hiểu làn sóng đấu tranh giải phóng dân tộc mạnh mẽ ở châu Á, châu Phi và Mỹ La-tinh sau năm 1945 làm sụp đổ hệ thống thuộc địa thực dân.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "MEDIUM",
+  "estimatedTime": 12,
+  "displayOrder": 8,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_9",
+  "topics": [
+    "van-hoa-nghe-thuat-truyen-thong"
+  ],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Phong trào giải phóng dân tộc ở châu Á và châu Phi",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Phong trào giải phóng dân tộc ở châu Á và châu Phi\" (Chủ đề 2. Thế giới sau năm 1945).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Phong trào giải phóng dân tộc ở châu Á và châu Phi",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Phong trào giải phóng dân tộc ở châu Á và châu Phi\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Phong trào giải phóng dân tộc ở châu Á và châu Phi",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Phong trào giải phóng dân tộc ở châu Á và châu Phi\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Phong trào giải phóng dân tộc ở châu Á và châu Phi",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Phong trào giải phóng dân tộc ở châu Á và châu Phi\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được các giai đoạn và thắng lợi tiêu biểu của phong trào giải phóng dân tộc ở châu Á, châu Phi sau 1945.\n- Nêu được ý nghĩa của sự kiện Năm châu Phi (1960) và cuộc đấu tranh chống chế độ A-pác-thai ở Nam Phi.\n- Hiểu được vai trò của phong trào giải phóng dân tộc đối với bản đồ chính trị thế giới."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Thắng lợi ở châu Á\n- Ngay sau Chiến tranh thế giới thứ hai, hàng loạt quốc gia tuyên bố độc lập: **In-đô-nê-xi-a, Việt Nam, Lào (1945)**, **Ấn Độ (1947–1950)**, **Trung Quốc (1949)**.\n- Chiến thắng Điện Biên Phủ (1954) của Việt Nam và thắng lợi năm 1975 góp phần cổ vũ mạnh mẽ các dân tộc thuộc địa.\n\n### 2. Làn sóng độc lập ở châu Phi\n- Mở đầu với cách mạng Ai Cập (1952), An-giê-ri (1954–1962).\n- Năm **1960** được gọi là **\"Năm châu Phi\"** khi có **17 nước** ở lục địa này giành được độc lập.\n- Năm 1993–1994, chế độ phân biệt chủng tộc **A-pác-thai** ở Nam Phi bị xóa bỏ, **Nen-xơn Man-đê-la** trở thành Tổng thống da đen đầu tiên."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Phong trào giải phóng dân tộc ở châu Á và châu Phi",
+      "caption": "Tư liệu minh họa: Phong trào giải phóng dân tộc ở châu Á và châu Phi (Chủ đề 2. Thế giới sau năm 1945) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Phong trào giải phóng dân tộc ở châu Á và châu Phi — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Vì sao năm 1960 được lịch sử gọi là \"Năm châu Phi\"? (Gợi ý: Có tới 17 nước châu Phi giành được độc lập trong năm này.)\n2. Những nước nào ở Đông Nam Á giành được độc lập ngay trong năm 1945? (Gợi ý: In-đô-nê-xi-a, Việt Nam, Lào.)\n3. Tên vị anh hùng lãnh đạo nhân dân Nam Phi xóa bỏ chế độ phân biệt chủng tộc A-pác-thai là ai? (Gợi ý: Nen-xơn Man-đê-la.)"
+    }
+  ]
+}

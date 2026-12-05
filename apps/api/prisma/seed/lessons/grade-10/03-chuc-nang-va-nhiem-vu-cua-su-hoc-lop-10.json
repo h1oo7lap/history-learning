@@ -1,0 +1,84 @@
+{
+  "title": "Chức năng và nhiệm vụ của Sử học",
+  "slug": "03-chuc-nang-va-nhiem-vu-cua-su-hoc-lop-10",
+  "chapter": "Chủ đề 1. Lịch sử và Sử học",
+  "summary": "Phân tích hai chức năng cơ bản của Sử học (khoa học và xã hội) cùng ba nhiệm vụ cốt lõi (nhận thức, giáo dục, dự báo).",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "HARD",
+  "estimatedTime": 15,
+  "displayOrder": 3,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_10",
+  "topics": [
+    "nhap-mon-lich-su-va-su-hoc"
+  ],
+  "periods": [],
+  "characters": [],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Chức năng và nhiệm vụ của Sử học",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Chức năng và nhiệm vụ của Sử học\" (Chủ đề 1. Lịch sử và Sử học).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Chức năng và nhiệm vụ của Sử học",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Chức năng và nhiệm vụ của Sử học\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Chức năng và nhiệm vụ của Sử học",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Chức năng và nhiệm vụ của Sử học\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Chức năng và nhiệm vụ của Sử học",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Chức năng và nhiệm vụ của Sử học\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được chức năng khoa học và chức năng xã hội của Sử học.\n- Phân tích được nhiệm vụ nhận thức, giáo dục và dự báo của Sử học.\n- Vận dụng giải thích ý nghĩa câu nói của Chủ tịch Hồ Chí Minh: \"Dân ta phải biết sử ta...\"."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Hai chức năng cơ bản của Sử học\n- **Chức năng khoa học**: Khôi phục hiện thực lịch sử một cách chân thực, khách quan; tìm ra quy luật vận động và phát triển của xã hội loài người.\n- **Chức năng xã hội**: Phục vụ cuộc sống hiện tại thông qua việc giáo dục tư tưởng, tình cảm, đạo đức và rút ra bài học kinh nghiệm thực tiễn.\n\n### 2. Ba nhiệm vụ chính của Sử học\n- **Nhiệm vụ nhận thức**: Cung cấp tri thức khoa học giúp con người hiểu đúng quá khứ.\n- **Nhiệm vụ giáo dục**: Bồi dưỡng lòng yêu nước, tinh thần dân tộc, nhân văn và ý thức trách nhiệm công dân.\n- **Nhiệm vụ dự báo**: Trên cơ sở nắm bắt quy luật quá khứ – hiện tại, dự đoán xu hướng phát triển của tương lai."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Chức năng và nhiệm vụ của Sử học",
+      "caption": "Tư liệu minh họa: Chức năng và nhiệm vụ của Sử học (Chủ đề 1. Lịch sử và Sử học) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Chức năng và nhiệm vụ của Sử học — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Sử học có hai chức năng cơ bản nào? (Gợi ý: Chức năng khoa học và chức năng xã hội.)\n2. Vì sao Sử học có thể thực hiện nhiệm vụ dự báo tương lai? (Gợi ý: Vì giúp nhận diện quy luật vận động lịch sử từ quá khứ đến hiện tại.)\n3. Nhiệm vụ giáo dục của Sử học có ý nghĩa gì đối với thế hệ trẻ hiện nay?"
+    }
+  ]
+}

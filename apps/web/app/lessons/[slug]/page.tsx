@@ -30,7 +30,7 @@ import type { PublicLessonDetail } from '@/features/lessons/api';
 async function fetchLesson(
   slug: string,
   token?: string,
-): Promise<{ data: PublicLessonDetail | null; restricted?: boolean; message?: string }> {
+): Promise<{ data: PublicLessonDetail | null; restricted?: boolean; locked?: boolean; message?: string }> {
   try {
     const baseUrl = process.env.API_INTERNAL_URL ?? 'http://localhost:4000';
     const res = await fetch(`${baseUrl}/api/lessons/${slug}`, {
@@ -39,10 +39,12 @@ async function fetchLesson(
     });
     if (res.status === 403) {
       const body = await res.json().catch(() => null);
+      const isLocked = body?.error?.code === 'LESSON_LOCKED' || body?.code === 'LESSON_LOCKED';
       return {
         data: null,
         restricted: true,
-        message: body?.message || 'Bài học này thuộc lớp cao hơn lớp của bạn',
+        locked: isLocked,
+        message: body?.error?.message || body?.message || 'Bài học này thuộc lớp cao hơn lớp của bạn',
       };
     }
     if (res.status === 404) return { data: null };
@@ -99,7 +101,7 @@ export default async function LessonPage({
   const cookieStore = await cookies();
   const token = cookieStore.get('access_token')?.value;
 
-  const { data: lesson, restricted, message } = await fetchLesson(slug, token);
+  const { data: lesson, restricted, locked, message } = await fetchLesson(slug, token);
 
   if (restricted) {
     if (!token) {
@@ -115,7 +117,9 @@ export default async function LessonPage({
             {message || 'Bài học này thuộc lớp cao hơn lớp của bạn'}
           </h1>
           <p className="text-muted text-sm sm:text-base max-w-md mx-auto">
-            Nội dung bài học này nằm ngoài phạm vi khối lớp hiện tại của bạn. Bạn có thể quay lại danh sách để tiếp tục các bài học trong chương trình của mình.
+            {locked
+              ? 'Hãy hoàn thành bài học trước và đạt bài quiz liên quan (nếu có) để mở khóa bài học này.'
+              : 'Nội dung bài học này nằm ngoài phạm vi khối lớp hiện tại của bạn. Bạn có thể quay lại danh sách để tiếp tục các bài học trong chương trình của mình.'}
           </p>
         </div>
         <div className="pt-2">
@@ -208,6 +212,12 @@ export default async function LessonPage({
           <header className="mb-8 space-y-4">
             {/* Meta badges row */}
             <div className="flex items-center flex-wrap gap-2.5 sm:gap-3 text-xs sm:text-sm text-muted">
+              {lesson.displayOrder > 0 && (
+                <span className="text-xs font-semibold px-2 py-0.5 rounded bg-seal/10 text-seal">
+                  Bài {lesson.displayOrder}
+                </span>
+              )}
+
               <Badge variant={difficultyVariant}>{difficultyLabel}</Badge>
 
               <span className="inline-flex items-center gap-1.5 font-medium">

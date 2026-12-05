@@ -30,16 +30,40 @@ export const lessonTitleColumn: ColumnDef<Lesson> = {
         )}
         <div style={{ minWidth: 0, flex: 1 }}>
           <div
-            title={item.title}
+            title={item.displayOrder > 0 ? `Bài ${item.displayOrder}: ${item.title}` : item.title}
             style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '0.4rem',
               fontWeight: 600,
               color: 'var(--foreground)',
-              overflow: 'hidden',
-              textOverflow: 'ellipsis',
-              whiteSpace: 'nowrap',
+              minWidth: 0,
             }}
           >
-            {item.title}
+            {item.displayOrder > 0 && (
+              <span
+                style={{
+                  fontSize: '0.72rem',
+                  fontWeight: 600,
+                  padding: '0.1rem 0.4rem',
+                  borderRadius: 4,
+                  background: 'var(--surface-2)',
+                  color: 'var(--brand-600, var(--foreground))',
+                  flexShrink: 0,
+                }}
+              >
+                Bài {item.displayOrder}
+              </span>
+            )}
+            <span
+              style={{
+                overflow: 'hidden',
+                textOverflow: 'ellipsis',
+                whiteSpace: 'nowrap',
+              }}
+            >
+              {item.title}
+            </span>
           </div>
           {item.summary && (
             <div

@@ -81,7 +81,9 @@ export function validateQuizQuestions(questions: unknown):
 
 export const CreateQuizSchema = z.object({
   gradeId: z.string().min(1, 'Khối lớp là bắt buộc'),
-  lessonIds: z.array(z.string().min(1)).optional().default([]),
+  lessonIds: z
+    .array(z.string().min(1))
+    .min(1, 'Mỗi quiz phải liên kết với ít nhất 1 bài học'),
   title: z.string().min(1).max(200),
   description: z.string().max(1000).optional().nullable(),
   timeLimit: z.number().int().positive().optional().nullable(),
@@ -135,8 +137,12 @@ export const AttemptIdParamSchema = z.object({
 });
 export type AttemptIdParamDto = z.infer<typeof AttemptIdParamSchema>;
 
+export const QuizCategoryFilterEnum = z.enum(['ALL', 'LESSON', 'PRACTICE']);
+export type QuizCategoryFilter = z.infer<typeof QuizCategoryFilterEnum>;
+
 export const StudentQuizListQuerySchema = z.object({
   gradeId: z.string().optional(),
+  type: QuizCategoryFilterEnum.optional(),
 });
 export type StudentQuizListQueryDto = z.infer<typeof StudentQuizListQuerySchema>;
 
@@ -157,14 +163,18 @@ export const StudentQuizItemSchema = z.object({
       id: z.string(),
       title: z.string(),
       slug: z.string(),
+      displayOrder: z.number().int().optional(),
     }),
   ),
   status: z.enum(['LOCKED', 'AVAILABLE', 'DONE']),
   lastAttempt: z
     .object({
+      id: z.string(),
       score: z.number(),
       totalScore: z.number(),
+      percentage: z.number(),
       passed: z.boolean(),
+      submittedAt: z.string(),
     })
     .nullable(),
 });

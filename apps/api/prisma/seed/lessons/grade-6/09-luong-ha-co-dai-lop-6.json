@@ -1,0 +1,86 @@
+{
+  "title": "Lưỡng Hà cổ đại",
+  "slug": "09-luong-ha-co-dai-lop-6",
+  "chapter": "Chủ đề 3. Xã hội cổ đại phương Đông",
+  "summary": "Khám phá vùng đất Lưỡng Hà giữa hai dòng sông Ơ-phơ-rát và Ti-gơ-rơ, Bộ luật Ha-mu-ra-bi và các thành tựu văn hóa cổ đại.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "MEDIUM",
+  "estimatedTime": 12,
+  "displayOrder": 9,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_6",
+  "topics": [
+    "lich-su-the-gioi-co-dai"
+  ],
+  "periods": [
+    "the-gioi-co-dai"
+  ],
+  "characters": [],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Lưỡng Hà cổ đại",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Lưỡng Hà cổ đại\" (Chủ đề 3. Xã hội cổ đại phương Đông).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Lưỡng Hà cổ đại",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Lưỡng Hà cổ đại\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Lưỡng Hà cổ đại",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Lưỡng Hà cổ đại\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Lưỡng Hà cổ đại",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Lưỡng Hà cổ đại\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Xác định được vị trí địa lí của Lưỡng Hà cổ đại bên lưu vực sông Ti-gơ-rơ và Ơ-phơ-rát.\n- Nêu được nội dung, ý nghĩa của Bộ luật Ha-mu-ra-bi.\n- Kể được các thành tựu văn hóa tiêu biểu của Lưỡng Hà."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Điều kiện tự nhiên và quá trình thành lập nhà nước\n- **Lưỡng Hà** (vùng đất giữa hai sông **Ti-gơ-rơ** và **Ơ-phơ-rát** thuộc Tây Á ngày nay) là vùng đồng bằng phì nhiêu nhưng địa hình mở, dễ xảy ra giao lưu và chiến tranh.\n- Khoảng thiên niên kỉ IV TCN, người Xu-me lập ra các thành bang đầu tiên; sau đó vương quốc **Ba-bi-lon** nổi lên rực rỡ dưới thời vua **Ha-mu-ra-bi** (thế kỉ XVIII TCN).\n\n### 2. Thành tựu văn hóa tiêu biểu\n- **Luật pháp**: **Bộ luật Ha-mu-ra-bi** là một trong những bộ luật thành văn cổ nhất thế giới, quy định chặt chẽ về hình phạt, hôn nhân, tài sản.\n- **Chữ viết**: Sáng tạo **chữ hình nêm** (chữ tiết hình) khắc trên các tấm đất sét nung.\n- **Toán học & Kiến trúc**: Phát minh hệ đếm cơ số 60 (chia 1 giờ = 60 phút, 1 vòng tròn = 360 độ); xây dựng **Vườn treo Ba-bi-lon** – một trong bảy kì quan thế giới cổ đại."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Lưỡng Hà cổ đại",
+      "caption": "Tư liệu minh họa: Lưỡng Hà cổ đại (Chủ đề 3. Xã hội cổ đại phương Đông) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Lưỡng Hà cổ đại — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Tên gọi \"Lưỡng Hà\" bắt nguồn từ đâu? (Gợi ý: Vùng đất nằm giữa hai con sông lớn Ti-gơ-rơ và Ơ-phơ-rát.)\n2. Bộ luật Ha-mu-ra-bi có giá trị như thế nào trong lịch sử nhân loại? (Gợi ý: Bộ luật thành văn cổ xưa, phản ánh đời sống xã hội Ba-bi-lon cổ đại.)\n3. Thành tựu toán học nào của người Lưỡng Hà vẫn đang được sử dụng hằng ngày hiện nay? (Gợi ý: Hệ đếm 60 để tính giờ, phút, giây và đo góc 360 độ.)"
+    }
+  ]
+}
