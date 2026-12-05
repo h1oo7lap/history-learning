@@ -47,7 +47,7 @@ export function LessonCard({ lesson, className }: LessonCardProps) {
     <Card
       interactive={!isLocked}
       className={cn(
-        'h-full flex flex-col overflow-hidden',
+        'relative h-full flex flex-col overflow-hidden',
         isLocked && 'opacity-85',
         className,
       )}
@@ -136,7 +136,10 @@ export function LessonCard({ lesson, className }: LessonCardProps) {
           {isLocked ? (
             <span>{lesson.title}</span>
           ) : (
-            <Link href={`/lessons/${lesson.slug}`} className="hover:text-seal">
+            <Link
+              href={`/lessons/${lesson.slug}`}
+              className="hover:text-seal after:absolute after:inset-0 after:z-0 focus-visible:outline-none"
+            >
               {lesson.title}
             </Link>
           )}

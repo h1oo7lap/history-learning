@@ -2,7 +2,7 @@
   "title": "Thời gian và mốc thời gian lịch sử",
   "slug": "04-thoi-gian-va-moc-thoi-gian-lich-su-lop-4",
   "chapter": "Chủ đề 1. Làm quen với lịch sử",
-  "summary": "Bài học thuộc Chủ đề 1. Làm quen với lịch sử (Lớp 4): Thời gian và mốc thời gian lịch sử.",
+  "summary": "Hướng dẫn cách xác định thời gian trong lịch sử: năm, thập kỉ, thế kỉ, thiên niên kỉ và khái niệm Trước Công nguyên – Công nguyên.",
   "thumbnail": null,
   "difficulty": "EASY",
   "estimatedTime": 10,
@@ -21,17 +21,17 @@
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nắm được kiến thức trọng tâm về **Thời gian và mốc thời gian lịch sử**.\n- Xác định được bối cảnh, mốc thời gian và ý nghĩa lịch sử liên quan."
+      "text": "## 1. Mục tiêu bài học\n\n- Biết các đơn vị đo thời gian trong lịch sử: năm, thập kỉ, thế kỉ, thiên niên kỉ.\n- Phân biệt được thời gian Trước Công nguyên (TCN) và Công nguyên (CN).\n- Biết cách tính số năm và xác định thế kỉ của một năm cho trước."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n*Đang biên soạn nội dung chi tiết cho bài \"Thời gian và mốc thời gian lịch sử\" (Chủ đề 1. Làm quen với lịch sử — Lớp 4).*"
+      "text": "## 2. Kiến thức trọng tâm\n\n### Các đơn vị đo thời gian phổ biến\n- **1 thập kỉ** = 10 năm.\n- **1 thế kỉ** = 100 năm.\n- **1 thiên niên kỉ** = 1.000 năm.\n\n### Công lịch: Trước Công nguyên và Công nguyên\n- Thế giới dùng chung **Công lịch** (dương lịch), lấy năm Chúa Giê-su ra đời làm năm thứ 1 (bắt đầu **Công nguyên – CN**).\n- Những năm trước năm 1 gọi là **Trước Công nguyên (TCN)**.\n- **Cách tính khoảng cách thời gian**:\n  - Cùng TCN hoặc cùng CN: lấy số lớn trừ số nhỏ.\n  - Một mốc TCN, một mốc CN: cộng hai số lại (hoặc trừ thêm 1 nếu tính sát theo năm 1).\n- **Cách xác định thế kỉ**: Lấy chữ số hàng nghìn, hàng trăm cộng thêm 1 (nếu năm không tròn trăm), ví dụ năm 938 thuộc **thế kỉ X**, năm 1945 thuộc **thế kỉ XX**."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n- Câu hỏi gợi mở 1.\n- Câu hỏi gợi mở 2."
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Một thế kỉ có bao nhiêu năm? Một thiên niên kỉ có bao nhiêu năm? (Gợi ý: 100 năm và 1.000 năm.)\n2. Chiến thắng Bạch Đằng năm 938 thuộc thế kỉ nào? (Gợi ý: Thế kỉ X.)\n3. Tính đến năm 2026, chiến thắng Bạch Đằng năm 938 đã diễn ra cách đây bao nhiêu năm? (Gợi ý: 2026 - 938 = 1088 năm.)"
     }
   ]
 }

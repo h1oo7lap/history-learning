@@ -2,7 +2,7 @@
   "title": "Sử học là gì?",
   "slug": "02-su-hoc-la-gi-lop-10",
   "chapter": "Chủ đề 1. Lịch sử và Sử học",
-  "summary": "Bài học thuộc Chủ đề 1. Lịch sử và Sử học (Lớp 10): Sử học là gì?.",
+  "summary": "Tìm hiểu đối tượng nghiên cứu của Sử học và mối liên hệ đa ngành giữa Sử học với khảo cổ học, nhân học, địa lí học và các ngành khoa học khác.",
   "thumbnail": null,
   "difficulty": "HARD",
   "estimatedTime": 15,
@@ -21,17 +21,17 @@
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nắm được kiến thức trọng tâm về **Sử học là gì?**.\n- Xác định được bối cảnh, mốc thời gian và ý nghĩa lịch sử liên quan."
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được khái niệm Sử học và đối tượng nghiên cứu của Sử học.\n- Hiểu được tính liên ngành trong nghiên cứu Sử học.\n- Nhận thức được vị trí của Sử học trong hệ thống khoa học xã hội và nhân văn."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n*Đang biên soạn nội dung chi tiết cho bài \"Sử học là gì?\" (Chủ đề 1. Lịch sử và Sử học — Lớp 10).*"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Khái niệm và đối tượng nghiên cứu của Sử học\n- **Sử học** là ngành khoa học nghiên cứu về quá khứ của loài người.\n- **Đối tượng nghiên cứu** của Sử học là toàn bộ quá trình hình thành và phát triển của xã hội loài người trên mọi lĩnh vực (chính trị, kinh tế, xã hội, văn hóa, quân sự, tư tưởng…) trong không gian và thời gian cụ thể.\n\n### 2. Tính liên ngành của Sử học\n- Để phục dựng quá khứ chính xác và toàn diện, Sử học thường xuyên kết hợp với các ngành khoa học khác như **Khảo cổ học** (khai quật di chỉ, giám định niên đại C14), **Dân tộc học / Nhân học**, **Địa lí học**, **Ngôn ngữ học** và công nghệ thông tin."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n- Câu hỏi gợi mở 1.\n- Câu hỏi gợi mở 2."
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Đối tượng nghiên cứu của Sử học là gì? (Gợi ý: Quá khứ của xã hội loài người trên mọi lĩnh vực đời sống.)\n2. Vì sao Sử học cần sự hỗ trợ của Khảo cổ học và Địa lí học?\n3. Nêu một ví dụ về việc ứng dụng khoa học tự nhiên (như đồng vị phóng xạ C14) vào nghiên cứu lịch sử."
     }
   ]
 }
