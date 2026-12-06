@@ -7,6 +7,7 @@ import cookieParser from 'cookie-parser';
 import helmet from 'helmet';
 import { ResponseEnvelopeInterceptor } from './common/interceptors/response-envelope.interceptor';
 import { AllExceptionsFilter } from './common/filters/all-exceptions.filter';
+import type { Request, Response } from 'express';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule, { bufferLogs: true });
@@ -20,6 +21,12 @@ async function bootstrap() {
 
   // Global prefix
   app.setGlobalPrefix('api');
+
+  // Temporary endpoint to inspect Render outbound IP (remove after debugging)
+  app.getHttpAdapter().get('/debug/ip', async (_req: Request, res: Response) => {
+    const r = await fetch('https://ipinfo.io/json');
+    res.status(r.status).json(await r.json());
+  });
 
   // Global interceptor and filter
   app.useGlobalInterceptors(new ResponseEnvelopeInterceptor());
