@@ -8,10 +8,10 @@ import { PassportModule, PassportStrategy } from '@nestjs/passport';
 import { Strategy, ExtractJwt } from 'passport-jwt';
 import { JwtService } from '@nestjs/jwt';
 import request from 'supertest';
-import { PrismaService } from '../common/prisma/prisma.service';
-import { JwtAuthGuard } from '../common/guards/jwt-auth.guard';
-import { CampaignRewardService } from '../gamification/campaign-reward.service';
-import { RewardClaimsController } from '../gamification/reward-claims.controller';
+import { PrismaService } from '../../src/common/prisma/prisma.service';
+import { JwtAuthGuard } from '../../src/common/guards/jwt-auth.guard';
+import { CampaignRewardService } from '../../src/gamification/campaign-reward.service';
+import { RewardClaimsController } from '../../src/gamification/reward-claims.controller';
 
 const url = process.env.STAGE27_DISPOSABLE_DATABASE_URL;
 const allowed = (() => {

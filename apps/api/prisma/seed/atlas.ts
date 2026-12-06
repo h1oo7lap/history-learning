@@ -13,6 +13,85 @@ const SCENES = [
   { endYear: 9999, title: 'Đổi mới và hội nhập', color: '#547e91', image: null },
 ];
 
+// Map Atlas character names to official HistoricalCharacter slug + portrait URL
+const ATLAS_CHARACTERS: Array<{ name: string; slug: string; avatar: string | null }> = [
+  { name: 'Phan Bội Châu', slug: 'phan-boi-chau', avatar: '/history/card-candidates/phan-boi-chau-13aa916c3cb0-full.webp' },
+  { name: 'Trịnh Kiểm', slug: 'trinh-kiem', avatar: '/history/card-candidates/trinh-kiem-3b1e681f3634-full.webp' },
+  { name: 'Lý Bí', slug: 'ly-bi', avatar: '/history/card-candidates/ly-bi-18d76f3bf4b2-full.webp' },
+  { name: 'Đinh Bộ Lĩnh', slug: 'dinh-bo-linh', avatar: '/history/card-candidates/dinh-bo-linh-59d86e0a4376-full.webp' },
+  { name: 'Gia Long', slug: 'gia-long', avatar: '/history/card-candidates/gia-long-8c20b89002ec-full.webp' },
+  { name: 'Hồ Chí Minh', slug: 'ho-chi-minh', avatar: '/history/card-candidates/ho-chi-minh-96611d55efa7-full.webp' },
+  { name: 'An Dương Vương', slug: 'an-duong-vuong', avatar: '/history/card-candidates/an-duong-vuong-afb7630a298b-full.webp' },
+  { name: 'Chu Văn An', slug: 'chu-van-an', avatar: '/history/card-candidates/chu-van-an-469af7017b98-full.webp' },
+  { name: 'Lý Công Uẩn', slug: 'ly-cong-uan', avatar: '/history/card-candidates/ly-cong-uan-dd5db27939f0-full.webp' },
+  { name: 'Nguyễn Trãi', slug: 'nguyen-trai', avatar: '/history/card-candidates/nguyen-trai-a583f6565707-full.webp' },
+  { name: 'Các vua Hùng', slug: 'cac-vua-hung', avatar: '/history/card-candidates/vua-hung-6ed0153429ca-full.webp' },
+  { name: 'Trưng Trắc', slug: 'trung-trac', avatar: '/history/card-candidates/trung-trac-2ffe423cb5e4-full.webp' },
+  { name: 'Triệu Quang Phục', slug: 'trieu-quang-phuc', avatar: '/history/card-candidates/trieu-quang-phuc-4ff9167f52fe-full.webp' },
+  { name: 'Trần Nhân Tông', slug: 'tran-nhan-tong', avatar: '/history/card-candidates/tran-nhan-tong-89251bb322a9-full.webp' },
+  { name: 'Phan Châu Trinh', slug: 'phan-chau-trinh', avatar: '/history/card-candidates/phan-chau-trinh-ca8d5d01a040-full.webp' },
+  { name: 'Trưng Nhị', slug: 'trung-nhi', avatar: '/history/card-candidates/trung-nhi-0b813028c579-full.webp' },
+  { name: 'Lê Thánh Tông', slug: 'le-thanh-tong', avatar: '/history/card-candidates/le-thanh-tong-947a72585084-full.webp' },
+  { name: 'Lê Trang Tông', slug: 'le-trang-tong', avatar: '/history/card-candidates/le-trang-tong-cf8fe6314567-full.webp' },
+  { name: 'Võ Nguyên Giáp', slug: 'vo-nguyen-giap', avatar: '/history/card-candidates/vo-nguyen-giap-5c6e192976bf-full.webp' },
+  { name: 'Hồ Quý Ly', slug: 'ho-quy-ly', avatar: '/history/card-candidates/ho-quy-ly-8f7277307a99-full.webp' },
+  { name: 'Minh Mạng', slug: 'minh-mang', avatar: '/history/card-candidates/vua-minh-mang-09385980552d-full.webp' },
+  { name: 'Nguyễn Thị Định', slug: 'nguyen-thi-dinh', avatar: '/history/card-candidates/nguyen-thi-dinh-c23946c25466-full.webp' },
+  { name: 'Hàm Nghi', slug: 'ham-nghi', avatar: '/history/card-candidates/vua-ham-nghi-a158c23f2ea8-full.webp' },
+  { name: 'Hoàng Hoa Thám', slug: 'hoang-hoa-tham', avatar: '/history/card-candidates/hoang-hoa-tham-322aa1204309-full.webp' },
+  { name: 'Ngô Quyền', slug: 'ngo-quyen', avatar: '/history/card-candidates/ngo-quyen-21322268cd6e-full.webp' },
+  { name: 'Nguyễn Hoàng', slug: 'nguyen-hoang', avatar: '/history/card-candidates/nguyen-hoang-ab4dd9f394d7-full.webp' },
+  { name: 'Lê Lợi', slug: 'le-loi', avatar: '/history/card-candidates/le-loi-9e3ea496a0ad-full.webp' },
+  { name: 'Mạc Đăng Dung', slug: 'mac-dang-dung', avatar: '/history/card-candidates/mac-dang-dung-7308c0c5778f-full.webp' },
+  { name: 'Trần Hưng Đạo', slug: 'tran-hung-dao', avatar: '/history/card-candidates/tran-hung-dao-8a69ce2bfea2-full.webp' },
+  { name: 'Nguyễn Nhạc', slug: 'nguyen-nhac', avatar: '/history/card-candidates/nguyen-nhac-5f4d60c0046f-full.webp' },
+  { name: 'Bảo Đại', slug: 'bao-dai', avatar: '/history/card-candidates/bao-dai-21476774d647-full.webp' },
+  { name: 'Quang Trung', slug: 'quang-trung-nguyen-hue', avatar: '/history/card-candidates/quang-trung-0cdd31df08ca-full.webp' },
+  { name: 'Lý Thường Kiệt', slug: 'ly-thuong-kiet', avatar: '/history/card-candidates/ly-thuong-kiet-c8074a8a7cbe-full.webp' },
+  { name: 'Lê Hoàn', slug: 'le-hoan', avatar: '/history/card-candidates/le-hoan-le-dai-hanh-19854c866b4c-full.webp' },
+];
+
+const ENTRY_PERIOD_SLUGS: Record<string, string> = {
+  'Văn Lang – Âu Lạc': 'thoi-ky-hung-vuong',
+  'Bắc thuộc': 'bac-thuoc-va-dau-tranh-gianh-doc-lap',
+  'Nhà Ngô': 'trieu-ngo-dinh-tien-le',
+  'Nhà Đinh': 'trieu-ngo-dinh-tien-le',
+  'Tiền Lê': 'trieu-ngo-dinh-tien-le',
+  'Nhà Lý': 'trieu-ly',
+  'Nhà Trần': 'trieu-tran',
+  'Nhà Hồ': 'nha-ho-va-khang-chien-chong-minh',
+  'Lê sơ': 'trieu-le-so',
+  'Nhà Nguyễn': 'trieu-nguyen',
+  'Thời thuộc địa': 'thoi-ky-phap-thuoc',
+  'Kháng chiến chống Pháp': 'viet-nam-1945-1954',
+  'Kháng chiến chống Mỹ': 'khang-chien-chong-my-period',
+  'Đổi mới và hội nhập': 'viet-nam-tu-1975-den-nay',
+};
+
+const ENTRY_EVENT_SLUGS: Record<string, string> = {
+  'Khởi nghĩa Hai Bà Trưng40': 'khoi-nghia-hai-ba-trung',
+  'Chiến thắng Bạch Đằng938': 'chien-thang-bach-dang-938',
+  'Dời đô về Thăng Long1010': 'doi-do-ve-thang-long',
+  'Khởi nghĩa Lam Sơn1418': 'khoi-nghia-lam-son',
+  'Đại thắng Ngọc Hồi – Đống Đa1789': 'tran-ngoc-hoi-dong-da',
+  'Thành lập Đảng Cộng sản Việt Nam1930': 'thanh-lap-dang-cong-san-viet-nam',
+  'Tuyên ngôn Độc lập1945': 'tuyen-ngon-doc-lap-1945',
+  'Chiến thắng Điện Biên Phủ1954': 'chien-dich-dien-bien-phu',
+  'Hiệp định Paris1973': 'hiep-dinh-paris-1973',
+  'Thống nhất đất nước1975': 'dai-thang-mua-xuan-1975',
+  'Đổi mới1986': 'cong-cuoc-doi-moi-1986',
+  'Gia nhập ASEAN1995': 'viet-nam-gia-nhap-asean-1995',
+};
+
+const EVENT_ART: Record<string, string> = {
+  'Khởi nghĩa Hai Bà Trưng40': '/history/illustrations/hai-ba-trung-393ba62f4c61-full.webp',
+  'Khởi nghĩa Bà Triệu248': '/history/illustrations/khoi-nghia-ba-trieu-65b7e6f6450f-full.webp',
+  'Chiến thắng Bạch Đằng938': '/history/illustrations/ngo-quyen-11ba6877b600-full.webp',
+  'Dời đô về Thăng Long1010': '/history/illustrations/chieu-doi-do-64c66ba6c971-full.webp',
+  'Khởi nghĩa Lam Sơn1418': '/history/illustrations/le-loi-d153bb52bad4-full.webp',
+  'Đại thắng Ngọc Hồi – Đống Đa1789': '/history/illustrations/nguyen-hue-b3ce6874f9dc-full.webp',
+};
+
 const ANCIENT_ENTRIES = [
   { name: 'Văn Lang – Âu Lạc', startYear: -700, endYear: -179, lane: 0, role: 'Thời kỳ', description: 'Niên đại dựng nước chỉ mang tính quy ước minh họa.', people: ['Các vua Hùng', 'An Dương Vương'] },
   { name: 'Bắc thuộc', startYear: -179, endYear: 938, lane: 1, role: 'Thời kỳ', description: 'Các thời kỳ Bắc thuộc xen kẽ những giai đoạn tự chủ.', people: [] },
@@ -45,15 +124,6 @@ const MODERN_ENTRIES = [
   { name: 'Đổi mới và hội nhập', startYear: 1986, endYear: 2026, lane: 2, role: 'Thời kỳ', description: 'Đổi mới kinh tế và hội nhập quốc tế.', people: ['Nguyễn Văn Linh'] },
 ];
 
-const EVENT_ART: Record<string, string> = {
-  'Khởi nghĩa Hai Bà Trưng40': '/history/illustrations/hai-ba-trung-393ba62f4c61-full.webp',
-  'Khởi nghĩa Bà Triệu248': '/history/illustrations/khoi-nghia-ba-trieu-65b7e6f6450f-full.webp',
-  'Chiến thắng Bạch Đằng938': '/history/illustrations/ngo-quyen-11ba6877b600-full.webp',
-  'Dời đô về Thăng Long1010': '/history/illustrations/chieu-doi-do-64c66ba6c971-full.webp',
-  'Khởi nghĩa Lam Sơn1418': '/history/illustrations/le-loi-d153bb52bad4-full.webp',
-  'Đại thắng Ngọc Hồi – Đống Đa1789': '/history/illustrations/nguyen-hue-b3ce6874f9dc-full.webp',
-};
-
 const EVENT_ENTRIES: Array<[string, number]> = [
   ['Khởi nghĩa Hai Bà Trưng', 40],
   ['Khởi nghĩa Bà Triệu', 248],
@@ -78,43 +148,6 @@ const EVENT_ENTRIES: Array<[string, number]> = [
   ['Gia nhập ASEAN', 1995],
   ['Gia nhập WTO', 2007],
 ];
-
-const PORTRAITS: Record<string, { thumb: string; full: string }> = {
-  'Phan Bội Châu': { thumb: '/history/card-candidates/phan-boi-chau-13aa916c3cb0-thumb.webp', full: '/history/card-candidates/phan-boi-chau-13aa916c3cb0-full.webp' },
-  'Trịnh Kiểm': { thumb: '/history/card-candidates/trinh-kiem-3b1e681f3634-thumb.webp', full: '/history/card-candidates/trinh-kiem-3b1e681f3634-full.webp' },
-  'Lý Bí': { thumb: '/history/card-candidates/ly-bi-18d76f3bf4b2-thumb.webp', full: '/history/card-candidates/ly-bi-18d76f3bf4b2-full.webp' },
-  'Đinh Bộ Lĩnh': { thumb: '/history/card-candidates/dinh-bo-linh-59d86e0a4376-thumb.webp', full: '/history/card-candidates/dinh-bo-linh-59d86e0a4376-full.webp' },
-  'Gia Long': { thumb: '/history/card-candidates/gia-long-8c20b89002ec-thumb.webp', full: '/history/card-candidates/gia-long-8c20b89002ec-full.webp' },
-  'Hồ Chí Minh': { thumb: '/history/card-candidates/ho-chi-minh-96611d55efa7-thumb.webp', full: '/history/card-candidates/ho-chi-minh-96611d55efa7-full.webp' },
-  'An Dương Vương': { thumb: '/history/card-candidates/an-duong-vuong-afb7630a298b-thumb.webp', full: '/history/card-candidates/an-duong-vuong-afb7630a298b-full.webp' },
-  'Chu Văn An': { thumb: '/history/card-candidates/chu-van-an-469af7017b98-thumb.webp', full: '/history/card-candidates/chu-van-an-469af7017b98-full.webp' },
-  'Lý Công Uẩn': { thumb: '/history/card-candidates/ly-cong-uan-dd5db27939f0-thumb.webp', full: '/history/card-candidates/ly-cong-uan-dd5db27939f0-full.webp' },
-  'Nguyễn Trãi': { thumb: '/history/card-candidates/nguyen-trai-a583f6565707-thumb.webp', full: '/history/card-candidates/nguyen-trai-a583f6565707-full.webp' },
-  'Các vua Hùng': { thumb: '/history/card-candidates/vua-hung-6ed0153429ca-thumb.webp', full: '/history/card-candidates/vua-hung-6ed0153429ca-full.webp' },
-  'Trưng Trắc': { thumb: '/history/card-candidates/trung-trac-2ffe423cb5e4-thumb.webp', full: '/history/card-candidates/trung-trac-2ffe423cb5e4-full.webp' },
-  'Triệu Quang Phục': { thumb: '/history/card-candidates/trieu-quang-phuc-4ff9167f52fe-thumb.webp', full: '/history/card-candidates/trieu-quang-phuc-4ff9167f52fe-full.webp' },
-  'Trần Nhân Tông': { thumb: '/history/card-candidates/tran-nhan-tong-89251bb322a9-thumb.webp', full: '/history/card-candidates/tran-nhan-tong-89251bb322a9-full.webp' },
-  'Phan Châu Trinh': { thumb: '/history/card-candidates/phan-chau-trinh-ca8d5d01a040-thumb.webp', full: '/history/card-candidates/phan-chau-trinh-ca8d5d01a040-full.webp' },
-  'Trưng Nhị': { thumb: '/history/card-candidates/trung-nhi-0b813028c579-thumb.webp', full: '/history/card-candidates/trung-nhi-0b813028c579-full.webp' },
-  'Lê Thánh Tông': { thumb: '/history/card-candidates/le-thanh-tong-947a72585084-thumb.webp', full: '/history/card-candidates/le-thanh-tong-947a72585084-full.webp' },
-  'Lê Trang Tông': { thumb: '/history/card-candidates/le-trang-tong-cf8fe6314567-thumb.webp', full: '/history/card-candidates/le-trang-tong-cf8fe6314567-full.webp' },
-  'Võ Nguyên Giáp': { thumb: '/history/card-candidates/vo-nguyen-giap-5c6e192976bf-thumb.webp', full: '/history/card-candidates/vo-nguyen-giap-5c6e192976bf-full.webp' },
-  'Hồ Quý Ly': { thumb: '/history/card-candidates/ho-quy-ly-8f7277307a99-thumb.webp', full: '/history/card-candidates/ho-quy-ly-8f7277307a99-full.webp' },
-  'Minh Mạng': { thumb: '/history/card-candidates/vua-minh-mang-09385980552d-thumb.webp', full: '/history/card-candidates/vua-minh-mang-09385980552d-full.webp' },
-  'Nguyễn Thị Định': { thumb: '/history/card-candidates/nguyen-thi-dinh-c23946c25466-thumb.webp', full: '/history/card-candidates/nguyen-thi-dinh-c23946c25466-full.webp' },
-  'Hàm Nghi': { thumb: '/history/card-candidates/vua-ham-nghi-a158c23f2ea8-thumb.webp', full: '/history/card-candidates/vua-ham-nghi-a158c23f2ea8-full.webp' },
-  'Hoàng Hoa Thám': { thumb: '/history/card-candidates/hoang-hoa-tham-322aa1204309-thumb.webp', full: '/history/card-candidates/hoang-hoa-tham-322aa1204309-full.webp' },
-  'Ngô Quyền': { thumb: '/history/card-candidates/ngo-quyen-21322268cd6e-thumb.webp', full: '/history/card-candidates/ngo-quyen-21322268cd6e-full.webp' },
-  'Nguyễn Hoàng': { thumb: '/history/card-candidates/nguyen-hoang-ab4dd9f394d7-thumb.webp', full: '/history/card-candidates/nguyen-hoang-ab4dd9f394d7-full.webp' },
-  'Lê Lợi': { thumb: '/history/card-candidates/le-loi-9e3ea496a0ad-thumb.webp', full: '/history/card-candidates/le-loi-9e3ea496a0ad-full.webp' },
-  'Mạc Đăng Dung': { thumb: '/history/card-candidates/mac-dang-dung-7308c0c5778f-thumb.webp', full: '/history/card-candidates/mac-dang-dung-7308c0c5778f-full.webp' },
-  'Trần Hưng Đạo': { thumb: '/history/card-candidates/tran-hung-dao-8a69ce2bfea2-thumb.webp', full: '/history/card-candidates/tran-hung-dao-8a69ce2bfea2-full.webp' },
-  'Nguyễn Nhạc': { thumb: '/history/card-candidates/nguyen-nhac-5f4d60c0046f-thumb.webp', full: '/history/card-candidates/nguyen-nhac-5f4d60c0046f-full.webp' },
-  'Bảo Đại': { thumb: '/history/card-candidates/bao-dai-21476774d647-thumb.webp', full: '/history/card-candidates/bao-dai-21476774d647-full.webp' },
-  'Quang Trung': { thumb: '/history/card-candidates/quang-trung-0cdd31df08ca-thumb.webp', full: '/history/card-candidates/quang-trung-0cdd31df08ca-full.webp' },
-  'Lý Thường Kiệt': { thumb: '/history/card-candidates/ly-thuong-kiet-c8074a8a7cbe-thumb.webp', full: '/history/card-candidates/ly-thuong-kiet-c8074a8a7cbe-full.webp' },
-  'Lê Hoàn': { thumb: '/history/card-candidates/le-hoan-le-dai-hanh-19854c866b4c-thumb.webp', full: '/history/card-candidates/le-hoan-le-dai-hanh-19854c866b4c-full.webp' },
-};
 
 const RELATIONS = [
   { fromName: 'Trưng Trắc', toName: 'Trưng Nhị', kind: 'family', label: 'Chị em' },
@@ -173,8 +206,47 @@ const FAMILY_TREES = [
 ];
 
 export async function seedAtlas(prisma: PrismaClient) {
-  console.log('  Seeding Historical Atlas data...');
+  console.log('  Seeding Historical Atlas data & linking taxonomy...');
 
+  // 1. Ensure all Atlas characters exist in HistoricalCharacter with avatar
+  const characterByName = new Map<string, string>();
+  for (const c of ATLAS_CHARACTERS) {
+    const existing = await prisma.historicalCharacter.findUnique({
+      where: { slug: c.slug },
+      select: { id: true, name: true, avatar: true },
+    });
+    const record = existing
+      ? await prisma.historicalCharacter.update({
+          where: { id: existing.id },
+          data: existing.avatar ? {} : { avatar: c.avatar },
+          select: { id: true, name: true },
+        })
+      : await prisma.historicalCharacter.create({
+          data: { name: c.name, slug: c.slug, avatar: c.avatar, status: 'ACTIVE' },
+          select: { id: true, name: true },
+        });
+    characterByName.set(c.name, record.id);
+    characterByName.set(record.name, record.id);
+  }
+
+  // 2. Lookup Periods and Events (and attach EVENT_ART image if missing)
+  const periods = await prisma.historicalPeriod.findMany({ select: { id: true, slug: true } });
+  const periodBySlug = new Map(periods.map((p) => [p.slug, p.id]));
+
+  const events = await prisma.historicalEvent.findMany({
+    select: { id: true, slug: true, image: true },
+  });
+  const eventBySlug = new Map(events.map((e) => [e.slug, e]));
+
+  for (const [key, slug] of Object.entries(ENTRY_EVENT_SLUGS)) {
+    const ev = eventBySlug.get(slug);
+    const art = EVENT_ART[key];
+    if (ev && !ev.image && art) {
+      await prisma.historicalEvent.update({ where: { id: ev.id }, data: { image: art } });
+    }
+  }
+
+  // 3. Scenes
   for (const [index, s] of SCENES.entries()) {
     await prisma.atlasScene.upsert({
       where: { endYear: s.endYear },
@@ -183,9 +255,10 @@ export async function seedAtlas(prisma: PrismaClient) {
     });
   }
 
+  // 4. Entries + FK links (periodId, eventId, AtlasEntryCharacter)
   const allEntries = [
-    ...ANCIENT_ENTRIES.map((e, i) => ({ ...e, mode: 'ancient', image: null, displayOrder: i })),
-    ...MODERN_ENTRIES.map((e, i) => ({ ...e, mode: 'modern', image: null, displayOrder: i })),
+    ...ANCIENT_ENTRIES.map((e, i) => ({ ...e, mode: 'ancient', image: null as string | null, displayOrder: i })),
+    ...MODERN_ENTRIES.map((e, i) => ({ ...e, mode: 'modern', image: null as string | null, displayOrder: i })),
     ...EVENT_ENTRIES.map(([name, year], i) => ({
       mode: 'events',
       name,
@@ -194,44 +267,80 @@ export async function seedAtlas(prisma: PrismaClient) {
       lane: i % 3,
       role: 'Sự kiện',
       description: 'Dấu mốc lịch sử chọn lọc.',
-      people: [],
+      people: [] as string[],
       image: EVENT_ART[`${name}${year}`] ?? null,
       displayOrder: i,
     })),
   ];
 
   for (const e of allEntries) {
-    await prisma.atlasEntry.upsert({
+    const periodSlug = ENTRY_PERIOD_SLUGS[e.name];
+    const eventSlug = ENTRY_EVENT_SLUGS[`${e.name}${e.startYear}`];
+    const periodId = periodSlug ? (periodBySlug.get(periodSlug) ?? null) : null;
+    const eventId = eventSlug ? (eventBySlug.get(eventSlug)?.id ?? null) : null;
+
+    const linkedCharIds: string[] = [];
+    const unlinkedPeople: string[] = [];
+    for (const pName of e.people) {
+      const charId = characterByName.get(pName);
+      if (charId) linkedCharIds.push(charId);
+      else unlinkedPeople.push(pName);
+    }
+
+    const entry = await prisma.atlasEntry.upsert({
       where: { mode_name_startYear: { mode: e.mode, name: e.name, startYear: e.startYear } },
       update: {
         endYear: e.endYear,
         lane: e.lane,
         role: e.role,
         description: e.description,
-        people: e.people,
+        people: unlinkedPeople,
+        periodId,
+        eventId,
         image: e.image,
         displayOrder: e.displayOrder,
       },
-      create: e,
+      create: {
+        mode: e.mode,
+        name: e.name,
+        startYear: e.startYear,
+        endYear: e.endYear,
+        lane: e.lane,
+        role: e.role,
+        description: e.description,
+        people: unlinkedPeople,
+        periodId,
+        eventId,
+        image: e.image,
+        displayOrder: e.displayOrder,
+      },
     });
+
+    await prisma.atlasEntryCharacter.deleteMany({ where: { entryId: entry.id } });
+    if (linkedCharIds.length > 0) {
+      await prisma.atlasEntryCharacter.createMany({
+        data: linkedCharIds.map((characterId, idx) => ({
+          entryId: entry.id,
+          characterId,
+          displayOrder: idx,
+        })),
+        skipDuplicates: true,
+      });
+    }
   }
 
-  for (const [name, urls] of Object.entries(PORTRAITS)) {
-    await prisma.atlasPortrait.upsert({
-      where: { name },
-      update: { thumbUrl: urls.thumb, fullUrl: urls.full },
-      create: { name, thumbUrl: urls.thumb, fullUrl: urls.full },
-    });
-  }
-
+  // 5. Relations + FK links (fromCharacterId, toCharacterId)
   for (const [index, r] of RELATIONS.entries()) {
+    const fromCharacterId = characterByName.get(r.fromName) ?? null;
+    const toCharacterId = characterByName.get(r.toName) ?? null;
     await prisma.atlasRelation.upsert({
       where: { fromName_toName_kind: { fromName: r.fromName, toName: r.toName, kind: r.kind } },
-      update: { label: r.label, displayOrder: index },
-      create: { ...r, displayOrder: index },
+      update: { label: r.label, fromCharacterId, toCharacterId, displayOrder: index },
+      create: { ...r, fromCharacterId, toCharacterId, displayOrder: index },
     });
   }
 
+  // 6. Family trees
   for (const [index, t] of FAMILY_TREES.entries()) {
     await prisma.atlasFamilyTree.upsert({
       where: { slug: t.slug },
@@ -252,6 +361,6 @@ export async function seedAtlas(prisma: PrismaClient) {
   }
 
   console.log(
-    `  ✓ Atlas seed done (${SCENES.length} scenes, ${allEntries.length} entries, ${Object.keys(PORTRAITS).length} portraits, ${RELATIONS.length} relations, ${FAMILY_TREES.length} family trees)`,
+    `  ✓ Atlas seed done (${SCENES.length} scenes, ${allEntries.length} entries, ${ATLAS_CHARACTERS.length} characters linked, ${RELATIONS.length} relations, ${FAMILY_TREES.length} family trees)`,
   );
 }

@@ -239,9 +239,10 @@ model HistoricalPeriod {
   createdAt    DateTime     @default(now())
   updatedAt    DateTime     @updatedAt
 
-  lessons LessonPeriod[]
+  lessons         LessonPeriod[]
   revisionPeriods LessonRevisionPeriod[]
-  cards   HistoryCard[]
+  cards           HistoryCard[]
+  atlasEntries    AtlasEntry[]
 
   @@map("historical_periods")
 }
@@ -261,9 +262,12 @@ model HistoricalCharacter {
   createdAt        DateTime     @default(now())
   updatedAt        DateTime     @updatedAt
 
-  lessons        LessonCharacter[]
+  lessons            LessonCharacter[]
   revisionCharacters LessonRevisionCharacter[]
-  userCharacters UserCharacter[]
+  userCharacters     UserCharacter[]
+  atlasEntries       AtlasEntryCharacter[]
+  atlasRelationsFrom AtlasRelation[] @relation("AtlasRelationFrom")
+  atlasRelationsTo   AtlasRelation[] @relation("AtlasRelationTo")
 
   @@map("historical_characters")
 }
@@ -283,9 +287,10 @@ model HistoricalEvent {
   createdAt   DateTime     @default(now())
   updatedAt   DateTime     @updatedAt
 
-  lessons    LessonEvent[]
+  lessons        LessonEvent[]
   revisionEvents LessonRevisionEvent[]
-  userEvents UserEvent[]
+  userEvents     UserEvent[]
+  atlasEntries   AtlasEntry[]
 
   @@map("historical_events")
 }
@@ -1361,22 +1366,50 @@ model AtlasEntry {
   people       String[] @default([])
   image        String?
   displayOrder Int      @default(0)
+  periodId     String?
+  eventId      String?
+
+  period     HistoricalPeriod?     @relation(fields: [periodId], references: [id], onDelete: SetNull)
+  event      HistoricalEvent?      @relation(fields: [eventId], references: [id], onDelete: SetNull)
+  characters AtlasEntryCharacter[]
 
   @@unique([mode, name, startYear])
   @@index([mode, displayOrder])
+  @@index([periodId])
+  @@index([eventId])
   @@map("atlas_entries")
 }
 
+model AtlasEntryCharacter {
+  entryId      String
+  characterId  String
+  displayOrder Int @default(0)
+
+  entry     AtlasEntry          @relation(fields: [entryId], references: [id], onDelete: Cascade)
+  character HistoricalCharacter @relation(fields: [characterId], references: [id], onDelete: Cascade)
+
+  @@id([entryId, characterId])
+  @@index([characterId])
+  @@map("atlas_entry_characters")
+}
+
 model AtlasRelation {
-  id           String @id @default(cuid())
-  fromName     String
-  toName       String
-  kind         String // "family" | "succession" | "service" | "event"
-  label        String
-  displayOrder Int    @default(0)
+  id              String  @id @default(cuid())
+  fromName        String
+  toName          String
+  fromCharacterId String?
+  toCharacterId   String?
+  kind            String  // "family" | "succession" | "service" | "event"
+  label           String
+  displayOrder    Int     @default(0)
+
+  fromCharacter HistoricalCharacter? @relation("AtlasRelationFrom", fields: [fromCharacterId], references: [id], onDelete: SetNull)
+  toCharacter   HistoricalCharacter? @relation("AtlasRelationTo", fields: [toCharacterId], references: [id], onDelete: SetNull)
 
   @@unique([fromName, toName, kind])
   @@index([displayOrder])
+  @@index([fromCharacterId])
+  @@index([toCharacterId])
   @@map("atlas_relations")
 }
 
@@ -1390,14 +1423,6 @@ model AtlasFamilyTree {
 
   @@index([displayOrder])
   @@map("atlas_family_trees")
-}
-
-model AtlasPortrait {
-  name     String @id
-  thumbUrl String
-  fullUrl  String
-
-  @@map("atlas_portraits")
 }
 
 enum VideoProvider {
