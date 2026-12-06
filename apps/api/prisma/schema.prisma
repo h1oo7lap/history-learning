@@ -1337,6 +1337,69 @@ model AtlasAlias {
   @@map("atlas_aliases")
 }
 
+model AtlasScene {
+  id           String  @id @default(cuid())
+  endYear      Int     @unique
+  title        String
+  color        String
+  image        String?
+  displayOrder Int     @default(0)
+
+  @@index([displayOrder])
+  @@map("atlas_scenes")
+}
+
+model AtlasEntry {
+  id           String   @id @default(cuid())
+  mode         String   // "ancient" | "modern" | "events"
+  name         String
+  startYear    Int
+  endYear      Int
+  lane         Int      @default(0)
+  role         String
+  description  String
+  people       String[] @default([])
+  image        String?
+  displayOrder Int      @default(0)
+
+  @@unique([mode, name, startYear])
+  @@index([mode, displayOrder])
+  @@map("atlas_entries")
+}
+
+model AtlasRelation {
+  id           String @id @default(cuid())
+  fromName     String
+  toName       String
+  kind         String // "family" | "succession" | "service" | "event"
+  label        String
+  displayOrder Int    @default(0)
+
+  @@unique([fromName, toName, kind])
+  @@index([displayOrder])
+  @@map("atlas_relations")
+}
+
+model AtlasFamilyTree {
+  id           String   @id @default(cuid())
+  slug         String   @unique
+  title        String
+  matchPeople  String[] @default([])
+  root         Json
+  displayOrder Int      @default(0)
+
+  @@index([displayOrder])
+  @@map("atlas_family_trees")
+}
+
+model AtlasPortrait {
+  name     String @id
+  thumbUrl String
+  fullUrl  String
+
+  @@map("atlas_portraits")
+}
+
 enum VideoProvider {
   YOUTUBE
   MP4

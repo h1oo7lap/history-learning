@@ -23,3 +23,4 @@ export * from './schemas/activity';
 export * from './schemas/timed-interaction';
 
 export * from "./schemas/video";
+export * from './schemas/atlas';

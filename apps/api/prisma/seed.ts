@@ -32,6 +32,10 @@ async function main() {
   const { seedGamification } = await import('./seed/gamification.js');
   await seedGamification(prisma);
 
+  // Seed Historical Atlas (scenes, timeline entries, portraits, relations, family trees)
+  const { seedAtlas } = await import('./seed/atlas.js');
+  await seedAtlas(prisma);
+
   console.log('✅ Seed completed');
 }
 
