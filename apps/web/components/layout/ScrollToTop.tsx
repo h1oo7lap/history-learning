@@ -1,6 +1,7 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { ArrowUp } from 'lucide-react';
 import { usePathname } from 'next/navigation';
 
 export function ScrollToTop() {
@@ -40,5 +41,30 @@ export function ScrollToTop() {
     }
   }, [pathname]);
 
-  return null;
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const update = () => setVisible(window.scrollY > 300);
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    return () => window.removeEventListener('scroll', update);
+  }, [pathname]);
+
+  // Trang chủ đã có nút HistoryMotion riêng.
+  if (pathname === '/' || !visible) return null;
+
+  return (
+    <button
+      type="button"
+      className="living-top transition-colors hover:!bg-[#245348] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c6a15b]"
+      aria-label="Lên đầu trang"
+      title="Lên đầu trang"
+      onClick={() => window.scrollTo({
+        top: 0,
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+      })}
+    >
+      <ArrowUp size={22} aria-hidden="true" />
+    </button>
+  );
 }

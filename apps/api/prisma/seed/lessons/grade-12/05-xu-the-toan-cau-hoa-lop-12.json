@@ -1,0 +1,86 @@
+{
+  "title": "Xu thế toàn cầu hóa",
+  "slug": "05-xu-the-toan-cau-hoa-lop-12",
+  "chapter": "Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh",
+  "summary": "Phân tích bản chất, các biểu hiện chủ yếu và tác động hai mặt (thời cơ – thách thức) của xu thế toàn cầu hóa từ thập niên 1980 đến nay.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "HARD",
+  "estimatedTime": 15,
+  "displayOrder": 5,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_12",
+  "topics": [
+    "lich-su-the-gioi-hien-dai"
+  ],
+  "periods": [
+    "the-gioi-hien-dai"
+  ],
+  "characters": [],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Xu thế toàn cầu hóa",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Xu thế toàn cầu hóa\" (Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Xu thế toàn cầu hóa",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Xu thế toàn cầu hóa\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Xu thế toàn cầu hóa",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Xu thế toàn cầu hóa\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Xu thế toàn cầu hóa",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Xu thế toàn cầu hóa\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được khái niệm và 4 biểu hiện chủ yếu của xu thế toàn cầu hóa.\n- Phân tích được mặt tích cực và tiêu cực của toàn cầu hóa đối với các nước đang phát triển.\n- Đề xuất được giải pháp để Việt Nam chủ động hội nhập quốc tế hiệu quả."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Bản chất và biểu hiện của toàn cầu hóa\n- **Toàn cầu hóa** là quá trình gia tăng mạnh mẽ những mối liên hệ, ảnh hưởng và phụ thuộc lẫn nhau giữa tất cả các khu vực, quốc gia, dân tộc trên thế giới.\n- **4 biểu hiện chủ yếu**:\n  1. Thương mại quốc tế phát triển nhanh (vai trò của WTO).\n  2. Các **công ty xuyên quốc gia (TNCs)** đóng vai trò ngày càng lớn.\n  3. Sự sáp nhập và hợp nhất các công ty thành tập đoàn khổng lồ.\n  4. Sự ra đời của các tổ chức liên kết kinh tế, thương mại khu vực và quốc tế (EU, ASEAN, APEC, NAFTA…).\n\n### 2. Tác động hai mặt\n- **Tích cực**: Thúc đẩy tăng trưởng kinh tế, chuyển giao công nghệ, mở rộng thị trường và giao lưu văn hóa.\n- **Tiêu cực**: Gia tăng bất bình đẳng giàu – nghèo, nguy cơ đánh mất bản sắc văn hóa dân tộc và dễ bị tổn thương trước khủng hoảng tài chính toàn cầu."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Xu thế toàn cầu hóa",
+      "caption": "Tư liệu minh họa: Xu thế toàn cầu hóa (Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Xu thế toàn cầu hóa — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Nêu 4 biểu hiện chủ yếu của xu thế toàn cầu hóa hiện nay.\n2. Tại sao nói toàn cầu hóa vừa là thời cơ, vừa là thách thức đối với các nước đang phát triển như Việt Nam?\n3. Để hội nhập quốc tế mà không bị \"hòa tan\", Việt Nam cần chú trọng điều gì?"
+    }
+  ]
+}

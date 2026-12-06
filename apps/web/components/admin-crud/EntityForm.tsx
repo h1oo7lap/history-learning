@@ -223,7 +223,7 @@ export function EntityForm<T extends object>({
         {field.type === 'textarea' ? (
           <textarea
             id={`field-${field.name}`}
-            className={`input${hasError ? 'error' : ''}`}
+            className={`input${hasError ? ' error' : ''}`}
             rows={field.rows ?? 3}
             placeholder={field.placeholder}
             value={String(form[field.name] ?? '')}
@@ -233,7 +233,7 @@ export function EntityForm<T extends object>({
         ) : field.type === 'select' ? (
           <select
             id={`field-${field.name}`}
-            className={`input${hasError ? 'error' : ''}`}
+            className={`input${hasError ? ' error' : ''}`}
             value={String(form[field.name] ?? '')}
             onChange={(e) => updateField(field.name, e.target.value)}
             style={commonInputStyle}
@@ -262,7 +262,7 @@ export function EntityForm<T extends object>({
                     ? 'url'
                     : 'text'
             }
-            className={`input${hasError ? 'error' : ''}`}
+            className={`input${hasError ? ' error' : ''}`}
             placeholder={field.placeholder}
             value={String(form[field.name] ?? '')}
             onChange={(e) => updateField(field.name, e.target.value)}
@@ -299,7 +299,7 @@ export function EntityForm<T extends object>({
           background: 'var(--surface)',
           border: '1px solid var(--border)',
           borderRadius: 'var(--radius-lg)',
-          padding: '2rem',
+          padding: 'clamp(1rem, 3vw, 2rem)',
           boxShadow: 'var(--shadow-xl)',
           maxHeight: '85vh',
           overflowY: 'auto',
@@ -312,6 +312,8 @@ export function EntityForm<T extends object>({
             alignItems: 'center',
             justifyContent: 'space-between',
             marginBottom: '1.5rem',
+            borderBottom: '2px solid #c6a15b',
+            paddingBottom: '1rem',
           }}
         >
           <h2 style={{ fontSize: '1.2rem', fontWeight: 700, margin: 0 }}>
@@ -353,6 +355,7 @@ export function EntityForm<T extends object>({
             return (
               <div
                 key={`group-${i}`}
+                className="admin-form-group"
                 style={{
                   display: 'grid',
                   gridTemplateColumns: group.fields.map(() => '1fr').join(' '),
@@ -389,6 +392,9 @@ export function EntityForm<T extends object>({
       </div>
 
       <style>{`
+        @media (max-width: 640px) {
+          .admin-form-group { grid-template-columns: minmax(0, 1fr) !important; }
+        }
         dialog::backdrop {
           background: rgb(0 0 0 / 0.4);
           backdrop-filter: blur(2px);

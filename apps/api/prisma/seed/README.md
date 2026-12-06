@@ -1,8 +1,6 @@
-# Hướng dẫn quản lý dữ liệu Seed (Lessons & Quizzes)
+# Hướng dẫn quản lý dữ liệu Seed (Taxonomy, Lessons, Quizzes & Exams)
 
-Hệ thống cho phép tách toàn bộ nội dung bài học và câu hỏi trắc nghiệm ra khỏi mã nguồn để dễ dàng biên tập, cập nhật nội dung mà không làm ảnh hưởng đến logic code hoặc mất dữ liệu khi chạy seed lại.
-
-Cả **Bài học** lẫn **Quiz** đều được lưu trữ dưới dạng **JSON** độc lập, hỗ trợ trực tiếp hệ thống **🧱 Block Editor** (gồm các khối Chữ, Ảnh, Video YouTube, Audio) đồng nhất với giao diện quản trị Admin và ứng dụng học sinh.
+Toàn bộ dữ liệu tham chiếu (`taxonomy/`), bài học (`lessons/`), quiz gắn theo bài (`quizzes/`) và đề luyện thi độc lập (`exams/`) đều được tách riêng thành từng thư mục và nạp từ các file `.json`.
 
 ---
 
@@ -10,166 +8,74 @@ Cả **Bài học** lẫn **Quiz** đều được lưu trữ dưới dạng **J
 
 ```text
 apps/api/prisma/seed/
-├── core.ts             # Seed tài khoản, vai trò, khối lớp nền tảng
-├── taxonomy.ts         # Seed chủ đề, giai đoạn, nhân vật, sự kiện
-├── gamification.ts     # Seed cấp độ, thẻ bài lịch sử, nhiệm vụ
-├── lessons.ts          # Bộ nạp bài học từ JSON Block Editor
-├── quizzes.ts          # Bộ nạp câu hỏi trắc nghiệm từ JSON
-├── README.md           # Tài liệu hướng dẫn này
-├── lessons/            # Thư mục chứa từng bài học (.json)
-│   ├── chien-thang-bach-dang-nam-938.json
-│   └── ...
-└── quizzes/            # Thư mục chứa từng bài trắc nghiệm (.json)
-    ├── chien-thang-bach-dang-nam-938.json
-    └── ...
+├── core.ts                     # Seed tài khoản, vai trò, khối lớp (GRADE_4..GRADE_12), cấp độ
+├── taxonomy.ts                 # Bộ nạp dữ liệu từ taxonomy/{topics,periods,characters,events}/
+├── lessons.ts                  # Bộ nạp bài học từ lessons/grade-4..12/*.json
+├── quizzes.ts                  # Bộ nạp quiz gắn bài học từ quizzes/grade-4..12/*.json
+├── exams.ts                    # Bộ nạp đề luyện thi độc lập từ exams/grade-4..12/*.json
+├── gamification.ts             # Seed nhiệm vụ, thẻ bài lịch sử
+├── seed-utils.ts               # Helper đọc JSON đệ quy theo thư mục
+├── quiz-utils.ts               # Helper validate & đồng bộ câu hỏi dùng chung cho quizzes & exams
+├── generate-catalog.ts         # Sinh mục lục chuẩn CATALOG.md
+├── CATALOG.md                  # Mục lục chuẩn (tự sinh bằng pnpm --filter api seed:catalog)
+├── README.md                   # Tài liệu hướng dẫn này
+├── _templates/                 # Bộ form mẫu (.json) cho tất cả đối tượng
+│   ├── lesson.template.json
+│   ├── lesson-quiz.template.json
+│   ├── exam-quiz.template.json
+│   ├── topic.template.json
+│   ├── period.template.json
+│   ├── character.template.json
+│   ├── event.template.json
+│   └── taxonomy-reference.md   # Bảng tra cứu nhanh các slug hiện có
+├── taxonomy/
+│   ├── topics/                 # Mỗi file <slug>.json là 1 chủ đề
+│   ├── periods/                # Mỗi file <slug>.json là 1 giai đoạn
+│   ├── characters/             # Mỗi file <slug>.json là 1 nhân vật
+│   └── events/                 # Mỗi file <slug>.json là 1 sự kiện
+├── lessons/
+│   └── grade-4/ ... grade-12/  # Các bài học (.json) theo từng lớp
+├── quizzes/
+│   └── grade-4/ ... grade-12/  # Quiz gắn theo bài học (<lesson-slug>.json)
+└── exams/
+    └── grade-4/ ... grade-12/  # Đề luyện thi độc lập, luôn mở (<exam-slug>.json)
 ```
 
 ---
 
-## 2. Cách thêm một bài học mới (Block Editor JSON)
+## 2. Quy trình tự biên soạn dữ liệu
 
-1. Tạo file mới: `apps/api/prisma/seed/lessons/<slug>.json` (tên file **bắt buộc** trùng khớp với trường `"slug"` bên trong).
-2. Định nghĩa thông tin cơ bản, các liên kết taxonomy và danh sách các khối nội dung trong mảng `"blocks"`.
+### A. Thêm Chủ đề / Giai đoạn / Nhân vật / Sự kiện mới (`taxonomy/`)
+1. Copy template tương ứng trong `_templates/` (`topic`, `period`, `character`, `event`) vào đúng thư mục:
+   - `taxonomy/topics/<slug>.json`
+   - `taxonomy/periods/<slug>.json`
+   - `taxonomy/characters/<slug>.json`
+   - `taxonomy/events/<slug>.json`
+2. Tên file `.json` **bắt buộc trùng trường `"slug"`** bên trong.
 
-### Mẫu file bài học (`apps/api/prisma/seed/lessons/mau-bai-hoc.json`):
+### B. Biên soạn Bài học (`lessons/grade-X/`)
+1. Mở trực tiếp file khung đã tạo sẵn trong `lessons/grade-X/` (hoặc copy [lesson.template.json](./_templates/lesson.template.json)).
+2. Điền nội dung vào `blocks` (`text`, `image`, `video`, `audio`), kiểm tra `topics`, `periods`, `characters`, `events` và đổi `"status": "PUBLISHED"` khi hoàn tất.
+3. Quy tắc bắt buộc: `slug` trùng tên file, `grade` khớp thư mục `grade-X/`, `displayOrder` là số nguyên `>= 1` không trùng trong cùng lớp.
 
-```json
-{
-  "title": "Tên bài học lịch sử",
-  "slug": "mau-bai-hoc",
-  "summary": "Tóm tắt ngắn gọn nội dung bài học.",
-  "thumbnail": "https://images.unsplash.com/photo-example?w=800",
-  "difficulty": "EASY",
-  "estimatedTime": 15,
-  "displayOrder": 11,
-  "status": "PUBLISHED",
-  "grades": [
-    "GRADE_4",
-    "GRADE_7"
-  ],
-  "topics": [
-    "cac-tran-danh-lich-su",
-    "doc-lap-va-phong-kien"
-  ],
-  "periods": [
-    "trieu-ngo-dinh-tien-le"
-  ],
-  "characters": [
-    {
-      "slug": "ngo-quyen",
-      "role": "Chủ tướng lãnh đạo"
-    }
-  ],
-  "events": [
-    "chien-thang-bach-dang-938"
-  ],
-  "media": [],
-  "blocks": [
-    {
-      "id": "blk-1",
-      "type": "text",
-      "text": "## 1. Bối cảnh lịch sử\n\nNội dung mở đầu bài học hỗ trợ cú pháp Markdown như **chữ đậm**, *chữ nghiêng*, danh sách và trích dẫn:\n\n> \"Lời trích dẫn hoặc câu nói lịch sử nổi tiếng.\" — *Tên nhân vật*"
-    },
-    {
-      "id": "blk-2",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Mô phỏng bãi cọc nhọn Bạch Đằng",
-      "caption": "Trận địa cọc gỗ bịt sắt độc đáo của Ngô Quyền"
-    },
-    {
-      "id": "blk-3",
-      "type": "text",
-      "text": "## 2. Diễn biến chính\n\n- Nghĩa quân mai phục hai bên bờ sông.\n- Khi thủy triều rút mạnh, ta dốc toàn lực phản công."
-    },
-    {
-      "id": "blk-4",
-      "type": "video",
-      "youtubeId": "dQw4w9WgXcQ"
-    },
-    {
-      "id": "blk-5",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Lời hịch xuất quân hào hùng"
-    }
-  ]
-}
-```
+### C. Tạo Quiz gắn theo bài học (`quizzes/grade-X/`)
+1. Copy [lesson-quiz.template.json](./_templates/lesson-quiz.template.json) vào `apps/api/prisma/seed/quizzes/grade-X/<lesson-slug>.json`.
+2. **Tên file bắt buộc trùng `slug` của bài học** và nằm đúng thư mục `grade-X` của bài học đó.
 
-### Các loại Block được hỗ trợ trong mảng `"blocks"`:
-- **Khối văn bản (`text`)**:
-  - `id`: chuỗi định danh duy nhất (1–64 ký tự).
-  - `type`: `"text"`.
-  - `text`: nội dung văn bản hỗ trợ cú pháp Markdown (`## Tiêu đề`, `### Phụ mục`, `**in đậm**`, `*in nghiêng*`, `- danh sách`, `> trích dẫn`, ngắt dòng `\n`).
-- **Khối hình ảnh (`image`)**:
-  - `id`: chuỗi định danh duy nhất.
-  - `type`: `"image"`.
-  - `url`: đường dẫn ảnh HTTPS (phải thuộc máy chủ `res.cloudinary.com`).
-  - `alt`: văn bản thay thế mô tả ảnh (bắt buộc).
-  - `caption`: chú thích hiển thị dưới ảnh (tùy chọn).
-- **Khối Video YouTube (`video`)**:
-  - `id`: chuỗi định danh duy nhất.
-  - `type`: `"video"`.
-  - `youtubeId`: mã video YouTube gồm đúng 11 ký tự (ví dụ: `"dQw4w9WgXcQ"`).
-- **Khối Âm thanh (`audio`)**:
-  - `id`: chuỗi định danh duy nhất.
-  - `type`: `"audio"`.
-  - `url`: đường dẫn file audio HTTPS (phải thuộc máy chủ `res.cloudinary.com`).
-  - `title`: tiêu đề đoạn âm thanh (tùy chọn).
+### D. Tạo Đề luyện thi độc lập (`exams/grade-X/`)
+1. Copy [exam-quiz.template.json](./_templates/exam-quiz.template.json) vào `apps/api/prisma/seed/exams/grade-X/<exam-slug>.json`.
+2. Khai báo `"grade": "GRADE_X"` khớp thư mục `grade-X/`, `title` không trùng trong cùng lớp. Đề này sẽ không gắn vào bài học nào.
 
 ---
 
-## 3. Cách thêm một bài trắc nghiệm (Quiz) mới
+## 3. Cập nhật Mục lục & Chạy Seed
 
-1. Tạo file mới: `apps/api/prisma/seed/quizzes/<lesson-slug>.json` (tên file **bắt buộc** trùng khớp với slug của bài học tương ứng).
-2. Định dạng JSON với thông tin quiz và danh sách câu hỏi.
-
-### Mẫu file Quiz (`apps/api/prisma/seed/quizzes/mau-bai-hoc.json`):
-
-```json
-{
-  "title": "Kiểm tra nhanh: Tên bài học",
-  "description": "Đánh giá mức độ nắm vững kiến thức sau bài học.",
-  "timeLimit": 300,
-  "passScore": 70,
-  "status": "PUBLISHED",
-  "questions": [
-    {
-      "content": "Ai là người chỉ huy trận đánh?",
-      "type": "SINGLE_CHOICE",
-      "points": 1,
-      "explanation": "Giải thích chi tiết vì sao đáp án này đúng.",
-      "displayOrder": 1,
-      "answers": [
-        { "content": "Ngô Quyền", "isCorrect": true, "displayOrder": 1 },
-        { "content": "Đinh Bộ Lĩnh", "isCorrect": false, "displayOrder": 2 },
-        { "content": "Lý Thường Kiệt", "isCorrect": false, "displayOrder": 3 },
-        { "content": "Trần Hưng Đạo", "isCorrect": false, "displayOrder": 4 }
-      ]
-    }
-  ]
-}
-```
-
-### Các quy tắc kiểm tra Quiz:
-- **Bài học tương ứng**: Tên file `<lesson-slug>.json` phải có bài học tồn tại với slug tương ứng.
-- **Ràng buộc câu hỏi**:
-  - `SINGLE_CHOICE`: Bắt buộc phải có đúng 1 đáp án đúng (`isCorrect: true`).
-  - `TRUE_FALSE`: Bắt buộc đúng 2 đáp án (Đúng/Sai) và đúng 1 đáp án đúng.
-  - `MULTIPLE_CHOICE`: Phải có ít nhất 1 đáp án đúng.
-  - Số lượng câu hỏi và đáp án tuân theo quy tắc kiểm tra `validateQuizQuestions` của hệ thống.
-
----
-
-## 4. Chạy nạp dữ liệu
-
-- Chạy seed cập nhật (idempotent, không tạo trùng, giữ nguyên tài khoản và tiến độ học/làm bài):
+- **Cập nhật file mục lục chuẩn [CATALOG.md](./CATALOG.md):**
+  ```bash
+  pnpm --filter api seed:catalog
+  ```
+- **Chạy seed cập nhật vào DB (idempotent):**
   ```bash
   pnpm --filter api db:seed
   ```
-
-- Reset toàn bộ DB dev và seed lại từ đầu:
-  ```bash
-  pnpm db:reset
-  ```
+- **Khi muốn xóa sạch dữ liệu cũ ở DB dev để nạp mới:** chạy `pnpm db:reset`, sau đó `pnpm --filter api db:seed` (và `pnpm --filter api ai:reindex` nếu dùng AI RAG).

@@ -1,21 +1,20 @@
 'use client';
 
+import {AdminScopeProvider,ScopeSelector,ScopedContent} from '@/components/admin/AdminScopeProvider';
 import React, { useEffect } from 'react';
 import { useRouter, usePathname } from 'next/navigation';
 import { useMe } from '@/features/auth/hooks';
-import { Loader2, ShieldX } from 'lucide-react';
+import { Loader2, ShieldX, LayoutDashboard, Users, FolderOpen, Clock, UserRound, CalendarDays, Map, BookOpen, ListChecks, ClipboardList, Film, Layers, Route, Award } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/lib/cn';
 
-const ADMIN_LINKS = [
-  { href: '/admin/users', label: 'Người dùng' },
-  { href: '/admin/topics', label: 'Chủ đề' },
-  { href: '/admin/periods', label: 'Giai đoạn' },
-  { href: '/admin/characters', label: 'Nhân vật' },
-  { href: '/admin/events', label: 'Sự kiện' },
-  { href: '/admin/lessons', label: 'Bài học' },
-  { href: '/admin/quizzes', label: 'Quiz' },
+const NAV_ICONS = { '/admin': LayoutDashboard, '/admin/users': Users, '/admin/topics': FolderOpen, '/admin/periods': Clock, '/admin/characters': UserRound, '/admin/events': CalendarDays, '/admin/atlas': Map, '/admin/lessons': BookOpen, '/admin/quizzes': ListChecks, '/admin/exams': ClipboardList, '/admin/videos': Film, '/admin/revisions': Layers, '/admin/campaigns': Route, '/admin/cards': Award };
+const ADMIN_GROUPS = [
+  { label: 'Hệ thống', links: [{ href: '/admin', label: 'Tổng quan' }, { href: '/admin/users', label: 'Người dùng' }] },
+  { label: 'Kho tư liệu', links: [{ href: '/admin/topics', label: 'Chủ đề' }, { href: '/admin/periods', label: 'Giai đoạn' }, { href: '/admin/characters', label: 'Nhân vật' }, { href: '/admin/events', label: 'Sự kiện' }, { href: '/admin/atlas', label: 'Historical Atlas' }] },
+  { label: 'Học tập', links: [{ href: '/admin/lessons', label: 'Bài học' }, { href: '/admin/quizzes', label: 'Quiz' }, { href: '/admin/exams', label: 'Đề luyện thi' }, { href: '/admin/videos', label: 'Video lịch sử' }, { href: '/admin/revisions', label: 'Phiên bản bài học / Quiz' }, { href: '/admin/campaigns', label: 'Hành trình' }] },
+  { label: 'Gamification', links: [{ href: '/admin/cards', label: 'Thẻ lịch sử' }] },
 ];
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
@@ -63,21 +62,25 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   }
 
   return (
-    <div className="flex min-h-screen bg-paper text-ink font-sans">
+    <AdminScopeProvider><div className="a15-shell flex flex-col lg:flex-row min-h-screen bg-paper text-ink font-sans">
       {/* Admin sidebar */}
-      <aside className="w-60 shrink-0 bg-card border-r border-line py-6 sticky top-0 h-screen overflow-y-auto">
-        <div className="px-5 pb-5 border-b border-line mb-3">
-          <Link href="/admin" className="block text-ink hover:text-seal transition-colors">
+      <aside className="a15-sidebar w-full lg:w-64 shrink-0 bg-[#173b33] text-[#fff8e7] border-b lg:border-r border-[#c6a15b] py-2 lg:py-3 lg:sticky lg:top-0 lg:h-screen overflow-y-auto">
+        <div className="px-5 pb-3 border-b border-[#c6a15b]/40 mb-3">
+          <Link href="/admin" className="block text-[#fff8e7] hover:text-[#e6c58b] transition-colors">
             <span className="font-serif font-bold text-lg tracking-tight block">
               Quản trị hệ thống
             </span>
-            <span className="text-xs text-muted">History Learning CMS</span>
+            <span className="text-xs text-[#e6c58b]">History Learning CMS</span>
           </Link>
         </div>
 
-        <nav aria-label="Menu quản trị" className="space-y-0.5 px-3">
-          {ADMIN_LINKS.map(({ href, label }) => {
-            const isActive = pathname === href || pathname.startsWith(href + '/');
+        <ScopeSelector/><nav aria-label="Menu quản trị" className="grid grid-cols-1 sm:grid-cols-2 lg:block gap-3 px-3">
+          {ADMIN_GROUPS.map(group => (
+            <section key={group.label} className="mb-1">
+              <h2 className="px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#e6c58b]">{group.label}</h2>
+              {group.links.map(({ href, label }) => {
+            const Icon = NAV_ICONS[href as keyof typeof NAV_ICONS];
+            const isActive = pathname === href || (href !== '/admin' && pathname.startsWith(href + '/'));
 
             return (
               <Link
@@ -85,21 +88,23 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
                 href={href}
                 aria-current={isActive ? 'page' : undefined}
                 className={cn(
-                  'flex items-center h-10 px-3 rounded-md text-sm transition-colors',
+                  'flex items-center min-h-9 py-1.5 px-3 rounded-md text-sm transition-colors',
                   isActive
-                    ? 'bg-paper text-seal font-semibold border-l-2 border-seal shadow-card'
-                    : 'text-ink-soft hover:bg-paper hover:text-ink font-medium'
+                    ? 'bg-[#e6c58b] text-[#173b33] font-semibold border-l-2 border-[#fff8e7]'
+                    : 'text-[#fff8e7] hover:bg-white/10 font-medium'
                 )}
               >
-                {label}
+                {Icon && <Icon size={17} aria-hidden="true" />} {label}
               </Link>
             );
-          })}
+              })}
+            </section>
+          ))}
 
-          <div className="pt-4 mt-4 border-t border-line/60">
+          <div className="pt-2 mt-2 border-t border-[#c6a15b]/40">
             <Link
               href="/"
-              className="flex items-center h-10 px-3 rounded-md text-sm text-muted hover:text-ink hover:bg-paper transition-colors"
+              className="flex items-center h-10 px-3 rounded-md text-sm text-[#e6c58b] hover:bg-white/10 transition-colors"
             >
               ← Về trang học sinh
             </Link>
@@ -108,9 +113,9 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
       </aside>
 
       {/* Main content */}
-      <main className="flex-1 p-6 md:p-8 overflow-x-auto bg-paper">
-        {children}
+      <main className="a15-main flex-1 min-w-0 p-3 md:p-8 overflow-x-auto bg-paper">
+        <div className="a15-top"><span>HISTORY LEARNING / CMS</span><strong>{ADMIN_GROUPS.flatMap(group => group.links).find(link => link.href === pathname)?.label ?? "Quản trị hệ thống"}</strong><span className="a15-role">Quản trị viên</span></div><ScopedContent>{children}</ScopedContent>
       </main>
-    </div>
+    </div></AdminScopeProvider>
   );
 }

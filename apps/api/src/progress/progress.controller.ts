@@ -1,5 +1,5 @@
 import { Controller, Get, Param, Post } from '@nestjs/common';
-import { ApiOperation, ApiTags } from '@nestjs/swagger';
+import { ApiOperation, ApiParam, ApiTags } from '@nestjs/swagger';
 import { ZodValidationPipe } from 'nestjs-zod';
 import { IdParamSchema, type IdParamDto } from '@history-learning/shared';
 import { CurrentUser } from '../common/decorators/current-user';
@@ -21,10 +21,16 @@ export class ProgressController {
     @CurrentUser() user: User,
     @Param(new ZodValidationPipe(IdParamSchema)) { id }: IdParamDto,
   ) {
-    return this.progressService.startLesson(user.id, id);
+    return this.progressService.startLesson(user.id, id, user);
   }
 
   @Post('lessons/:id/complete')
+  @ApiParam({
+    name: 'id',
+    type: String,
+    required: true,
+    description: 'ID của bài học cần hoàn thành',
+  })
   @ApiOperation({
     summary: 'Complete a lesson (sets status to COMPLETED)',
     description:
@@ -34,7 +40,7 @@ export class ProgressController {
     @CurrentUser() user: User,
     @Param(new ZodValidationPipe(IdParamSchema)) { id }: IdParamDto,
   ) {
-    return this.progressService.completeLesson(user.id, id);
+    return this.progressService.completeLesson(user.id, id, user);
   }
 
   @Get('progress/me')

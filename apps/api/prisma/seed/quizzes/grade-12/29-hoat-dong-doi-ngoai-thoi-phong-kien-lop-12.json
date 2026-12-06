@@ -1,0 +1,57 @@
+{
+  "title": "Kiểm tra: Hoạt động đối ngoại thời phong kiến",
+  "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Hoạt động đối ngoại thời phong kiến\" (Chủ đề 6. Lịch sử đối ngoại Việt Nam thời cận – hiện đại).",
+  "timeLimit": 300,
+  "passScore": 60,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Hoạt động đối ngoại thời phong kiến\"?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Hoạt động đối ngoại thời phong kiến\".",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Phương án đúng (mẫu)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phương án nhiễu A (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phương án nhiễu B (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phương án nhiễu C (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "[Khung câu 2] Nhận định mẫu về bài \"Hoạt động đối ngoại thời phong kiến\" là Đúng hay Sai?",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Hoạt động đối ngoại thời phong kiến\".",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    }
+  ]
+}

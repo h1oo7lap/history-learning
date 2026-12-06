@@ -26,6 +26,7 @@ export interface Grade {
 }
 
 export interface EducationLevel {
+  code: string;
   id: string;
   name: string;
   grades: Grade[];

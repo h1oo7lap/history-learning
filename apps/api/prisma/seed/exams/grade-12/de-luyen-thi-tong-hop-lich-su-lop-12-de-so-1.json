@@ -1,0 +1,654 @@
+{
+  "title": "Đề luyện thi tổng hợp Lịch sử Lớp 12 - Đề số 1",
+  "description": "Đề luyện tập tổng hợp 50 câu hỏi kiến thức Lịch sử Lớp 12: Thế giới sau Chiến tranh lạnh, ASEAN, Cách mạng tháng Tám và kháng chiến 1945–1975, Đổi mới từ 1986, Đối ngoại Việt Nam và Hồ Chí Minh trong lịch sử.",
+  "grade": "GRADE_12",
+  "timeLimit": 3000,
+  "passScore": 60,
+  "status": "PUBLISHED",
+  "questions": [
+    {
+      "content": "Trật tự thế giới được thiết lập sau Chiến tranh thế giới thứ hai (1945) dựa trên những quyết định của Hội nghị I-an-ta được gọi là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hội nghị I-an-ta (2/1945) đã phân chia phạm vi ảnh hưởng giữa Liên Xô và Mỹ – Anh, hình thành Trật tự thế giới hai cực I-an-ta.",
+      "displayOrder": 1,
+      "answers": [
+        { "content": "Trật tự hai cực I-an-ta", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Trật tự Véc-xai – Oa-sinh-tơn", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Trật tự đa cực, nhiều trung tâm", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Trật tự đơn cực do châu Âu chi phối", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Tổ chức quốc tế nào được thành lập năm 1945 nhằm duy trì hòa bình và an ninh thế giới sau Chiến tranh thế giới thứ hai?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Liên hợp quốc (UN) được thành lập năm 1945 với mục tiêu hàng đầu là duy trì hòa bình, an ninh quốc tế và thúc đẩy hợp tác giữa các quốc gia.",
+      "displayOrder": 2,
+      "answers": [
+        { "content": "Hội Quốc liên", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Liên hợp quốc", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Liên minh châu Âu", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Tổ chức Thương mại Thế giới", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Sự kiện nào tháng 12/1989 đánh dấu Chiến tranh lạnh chính thức chấm dứt giữa hai siêu cường Mỹ và Liên Xô?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tại cuộc gặp gỡ cấp cao ở đảo Man-ta (12/1989), Tổng thống Mỹ G. Bu-sơ và Tổng Bí thư Liên Xô M. Goóc-ba-chốp cùng tuyên bố chấm dứt Chiến tranh lạnh.",
+      "displayOrder": 3,
+      "answers": [
+        { "content": "Hiệp ước cắt giảm vũ khí hạt nhân START I", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Bức tường Béc-lin được xây dựng", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Cuộc gặp gỡ cấp cao Mỹ – Xô tại đảo Man-ta", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Mỹ thành lập khối quân sự NATO", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Sau khi Trật tự hai cực I-an-ta sụp đổ (1991), cục diện thế giới phát triển theo xu thế chủ đạo nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sau Chiến tranh lạnh, thế giới chuyển dần sang xu thế đa cực, nhiều trung tâm với sự vươn lên của Mỹ, EU, Trung Quốc, Nhật Bản, Ấn Độ, Nga...",
+      "displayOrder": 4,
+      "answers": [
+        { "content": "Xu thế đa cực, nhiều trung tâm", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Quay trở lại trật tự hai cực cũ", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Đối đầu quân sự trực tiếp giữa các siêu cường", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Đóng cửa kinh tế ở tất cả các châu lục", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Xu thế toàn cầu hóa phát triển mạnh mẽ từ cuối thế kỷ XX chủ yếu là hệ quả của yếu tố nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Toàn cầu hóa là kết quả tất yếu của quá trình tăng tiến mạnh mẽ của lực lượng sản xuất và cuộc cách mạng khoa học – công nghệ hiện đại.",
+      "displayOrder": 5,
+      "answers": [
+        { "content": "Cuộc chạy đua vũ trang thời Chiến tranh lạnh", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sự phát triển của cuộc cách mạng khoa học – công nghệ và lực lượng sản xuất", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Sự sụp đổ của tất cả các tổ chức quốc tế", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chính sách bảo hộ thương mại cực đoan", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hiệp hội các quốc gia Đông Nam Á (ASEAN) được thành lập vào ngày 8/8/1967 tại Băng Cốc (Thái Lan) với sự tham gia ban đầu của mấy nước?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "ASEAN được thành lập ngày 8/8/1967 bởi 5 nước sáng lập: In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan.",
+      "displayOrder": 6,
+      "answers": [
+        { "content": "5 nước", "isCorrect": true, "displayOrder": 1 },
+        { "content": "7 nước", "isCorrect": false, "displayOrder": 2 },
+        { "content": "9 nước", "isCorrect": false, "displayOrder": 3 },
+        { "content": "10 nước", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Văn kiện nào được ký kết năm 1976 đã xác định những nguyên tắc cơ bản trong quan hệ giữa các nước thành viên ASEAN?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á (Hiệp ước Ba-li, 2/1976) đặt nền móng cho sự phát triển và nguyên tắc ứng xử của ASEAN.",
+      "displayOrder": 7,
+      "answers": [
+        { "content": "Tuyên bố Băng Cốc (1967)", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Hiệp ước Ba-li (1976)", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Hiến chương ASEAN (2007)", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Tuyên bố Cua-la Lăm-pơ (2015)", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Quốc gia thứ 10 hoàn tất việc mở rộng ASEAN thành tổ chức bao gồm toàn bộ 10 nước Đông Nam Á vào năm 1999 là nước nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sau Bru-nây (1984), Việt Nam (1995), Lào và Mi-an-ma (1997), Cam-pu-chia gia nhập ASEAN ngày 30/4/1999, đưa ASEAN lên 10 thành viên.",
+      "displayOrder": 8,
+      "answers": [
+        { "content": "Việt Nam", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Lào", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Cam-pu-chia", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Đông Ti-mo", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cộng đồng ASEAN chính thức được thành lập vào cuối năm 2015 dựa trên ba trụ cột chính nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cộng đồng ASEAN (31/12/2015) gồm 3 trụ cột: Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hóa – Xã hội (ASCC).",
+      "displayOrder": 9,
+      "answers": [
+        { "content": "Chính trị – An ninh, Kinh tế, Văn hóa – Xã hội", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Quân sự, Tài chính, Nông nghiệp", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Ngoại giao, Hàng không, Du lịch", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chính trị, Khoa học vũ trụ, Thể thao", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Từ khi gia nhập ASEAN năm 1995 đến nay, Việt Nam đã đóng góp nổi bật nào cho tổ chức này?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Việt Nam đã 3 lần đảm nhiệm thành công vai trò Chủ tịch ASEAN (1998, 2010, 2020), thúc đẩy kết nạp Lào, Mi-an-ma, Cam-pu-chia và xây dựng Cộng đồng ASEAN.",
+      "displayOrder": 10,
+      "answers": [
+        { "content": "Chỉ tham gia với tư cách quan sát viên", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Tích cực, chủ động đóng góp và đảm nhiệm thành công vai trò Chủ tịch ASEAN (1998, 2010, 2020)", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Đề nghị giải thể Cộng đồng Kinh tế ASEAN", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Không tham gia các hội nghị cấp cao ASEAN", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong Cách mạng tháng Tám năm 1945, ngay khi nhận được tin Nhật Bản đầu hàng Đồng minh, Đảng Cộng sản Đông Dương đã có hành động kịp thời nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đêm 13/8/1945, Ủy ban Khởi nghĩa toàn quốc được thành lập và ra Quân lệnh số 1, chính thức phát động Tổng khởi nghĩa trên cả nước.",
+      "displayOrder": 11,
+      "answers": [
+        { "content": "Thành lập Ủy ban Khởi nghĩa toàn quốc và ban bố Quân lệnh số 1 (13/8/1945)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Ký Hiệp định Sơ bộ với quân đội Nhật", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chờ quân Đồng minh vào giải giáp Nhật rồi mới khởi nghĩa", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Giải tán Mặt trận Việt Minh", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Đại hội Quốc dân tại Tân Trào (16–17/8/1945) đã thông qua quyết định quan trọng nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đại hội Quốc dân Tân Trào tán thành chủ trương Tổng khởi nghĩa, thông qua 10 chính sách của Việt Minh và cử ra Ủy ban Dân tộc Giải phóng Việt Nam do Hồ Chí Minh làm Chủ tịch.",
+      "displayOrder": 12,
+      "answers": [
+        { "content": "Chuyển hướng đấu tranh sang hợp pháp, công khai", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Tán thành chủ trương Tổng khởi nghĩa và cử Ủy ban Dân tộc Giải phóng Việt Nam", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Thông qua Hiến pháp năm 1959", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Quyết định đổi tên nước thành Cộng hòa xã hội chủ nghĩa Việt Nam", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Thắng lợi của Cách mạng tháng Tám năm 1945 có ý nghĩa lịch sử to lớn như thế nào đối với dân tộc Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cách mạng tháng Tám đập tan xiềng xích nô lệ của thực dân, phát xít, lật đổ chế độ quân chủ chuyên chế, mở ra kỷ nguyên độc lập, tự do và dân chủ nhân dân.",
+      "displayOrder": 13,
+      "answers": [
+        { "content": "Mở ra kỷ nguyên mới: kỷ nguyên độc lập, tự do và nhân dân làm chủ đất nước", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Hoàn thành ngay công cuộc công nghiệp hóa đất nước", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Đưa Việt Nam trở thành cường quốc hạt nhân", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chấm dứt hoàn toàn sự can thiệp của mọi thế lực bên ngoài trong 100 năm", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Đường lối kháng chiến chống thực dân Pháp (1945–1954) của Đảng và Chính phủ Việt Nam được xác định là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đường lối kháng chiến chống Pháp được thể hiện rõ trong các văn kiện cuối năm 1946: toàn dân, toàn diện, trường kỳ, tự lực cánh sinh và tranh thủ sự ủng hộ quốc tế.",
+      "displayOrder": 14,
+      "answers": [
+        { "content": "Đánh nhanh, thắng nhanh dựa vào viện trợ nước ngoài", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Toàn dân, toàn diện, trường kỳ, tự lực cánh sinh và tranh thủ ủng hộ quốc tế", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Chỉ đấu tranh trên mặt trận ngoại giao", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chỉ tập trung bảo vệ các đô thị lớn", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong cuộc tiến công chiến lược Đông – Xuân 1953–1954, quân dân Việt Nam đã làm phá sản kế hoạch quân sự nào của Pháp – Mỹ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Với phương châm \"tích cực, chủ động, cơ động, linh hoạt\", ta buộc quân Pháp phải phân tán lực lượng, làm phá sản Kế hoạch Na-va và kết thúc bằng chiến thắng Điện Biên Phủ.",
+      "displayOrder": 15,
+      "answers": [
+        { "content": "Kế hoạch Rơ-ve", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Kế hoạch Đờ Lát đơ Tát-xi-nhi", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Kế hoạch Na-va", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Kế hoạch Xta-lây – Tay-lo", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong giai đoạn 1954–1975, đế quốc Mỹ đã lần lượt triển khai các chiến lược chiến tranh nào ở miền Nam Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Mỹ lần lượt thực hiện 4 chiến lược chiến tranh: Chiến tranh đơn phương (1954–1960), Chiến tranh đặc biệt (1961–1965), Chiến tranh cục bộ (1965–1968) và Việt Nam hóa chiến tranh (1969–1973).",
+      "displayOrder": 16,
+      "answers": [
+        { "content": "Chiến tranh đơn phương, Chiến tranh đặc biệt, Chiến tranh cục bộ, Việt Nam hóa chiến tranh", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chiến tranh chớp nhoáng, Chiến tranh lạnh, Chiến tranh tổng lực", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chiến tranh biên giới, Chiến tranh ủy nhiệm, Chiến tranh không gian", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chỉ duy nhất chiến lược Chiến tranh đặc biệt trong suốt 21 năm", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chiến thắng nào đầu năm 1965 đã mở đầu cho cao trào \"Tìm Mỹ mà đánh, lùng ngụy mà diệt\" trên khắp miền Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến thắng Vạn Tường (Quảng Ngãi, 18/8/1965) chứng minh quân dân miền Nam hoàn toàn có khả năng đánh thắng quân viễn chinh Mỹ trong chiến lược Chiến tranh cục bộ.",
+      "displayOrder": 17,
+      "answers": [
+        { "content": "Chiến thắng Ấp Bắc (1963)", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Chiến thắng Vạn Tường (8/1965)", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Chiến thắng Đường 9 – Nam Lào (1971)", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chiến thắng Phước Long (1975)", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Phương châm tác chiến của quân dân ta trong Chiến dịch Hồ Chí Minh (4/1975) là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bộ Chính trị chỉ đạo Chiến dịch Hồ Chí Minh với phương châm \"Thần tốc, táo bạo, bất ngờ, chắc thắng\".",
+      "displayOrder": 18,
+      "answers": [
+        { "content": "Đánh chắc, tiến chắc", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Tích cực, chủ động, cơ động, linh hoạt", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Thần tốc, táo bạo, bất ngờ, chắc thắng", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Vườn không nhà trống", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cuộc đấu tranh bảo vệ biên giới phía Bắc và biên giới Tây Nam (1975–1989) của nhân dân Việt Nam mang ý nghĩa lịch sử gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các cuộc chiến đấu bảo vệ Tổ quốc sau năm 1975 đã giữ vững độc lập, chủ quyền, toàn vẹn lãnh thổ của Việt Nam và làm tròn nghĩa vụ quốc tế cao cả giúp nhân dân Cam-pu-chia thoát khỏi họa diệt chủng.",
+      "displayOrder": 19,
+      "answers": [
+        { "content": "Bảo vệ vững chắc độc lập, chủ quyền, toàn vẹn lãnh thổ và thực hiện nghĩa vụ quốc tế", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Mở rộng lãnh thổ sang các nước láng giềng", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chấm dứt quan hệ ngoại giao với tất cả các nước xã hội chủ nghĩa", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Thay đổi chế độ chính trị ở Việt Nam", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Ngày 5/3/1979, Chủ tịch nước Tôn Đức Thắng đã ký lệnh nào để huy động sức mạnh cả nước bảo vệ biên giới phía Bắc?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 5/3/1979, Chủ tịch nước Tôn Đức Thắng ký lệnh Tổng động viên toàn quốc để bảo vệ Tổ quốc.",
+      "displayOrder": 20,
+      "answers": [
+        { "content": "Lệnh Tổng khởi nghĩa", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Lệnh Tổng động viên toàn quốc", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Lệnh đình chiến vô điều kiện", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Lệnh cải cách ruộng đất", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Bối cảnh kinh tế – xã hội nào ở Việt Nam trước năm 1986 đã đặt ra yêu cầu cấp bách phải tiến hành Đổi mới?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trước năm 1986, Việt Nam lâm vào khủng hoảng kinh tế – xã hội trầm trọng, sản xuất đình trệ, lạm phát phi mã và đời sống nhân dân gặp nhiều khó khăn.",
+      "displayOrder": 21,
+      "answers": [
+        { "content": "Kinh tế phát triển quá nóng, dư thừa hàng hóa xuất khẩu", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Đất nước lâm vào tình trạng khủng hoảng kinh tế – xã hội trầm trọng, lạm phát cao", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Việt Nam đã hoàn thành công nghiệp hóa hiện đại hóa", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Tất cả các nước phương Tây đã dỡ bỏ cấm vận từ năm 1976", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trọng tâm của đường lối Đổi mới do Đại hội VI của Đảng (12/1986) đề ra là đổi mới trên lĩnh vực nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đại hội VI xác định đổi mới toàn diện, đồng bộ, trong đó trọng tâm là đổi mới kinh tế, từng bước đổi mới chính trị phù hợp.",
+      "displayOrder": 22,
+      "answers": [
+        { "content": "Đổi mới về văn hóa", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Đổi mới về quân sự", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Đổi mới về kinh tế", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Đổi mới về thể thao", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong đổi mới kinh tế từ năm 1986, Việt Nam chủ trương phát triển nền kinh tế theo cơ cấu nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Việt Nam xóa bỏ cơ chế tập trung quan liêu bao cấp, chuyển sang phát triển nền kinh tế hàng hóa nhiều thành phần theo định hướng xã hội chủ nghĩa.",
+      "displayOrder": 23,
+      "answers": [
+        { "content": "Kinh tế thị trường định hướng xã hội chủ nghĩa với nhiều thành phần kinh tế", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chỉ duy trì kinh tế quốc doanh và kinh tế tập thể", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Kinh tế tự cung tự cấp khép kín", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Kinh tế bao cấp hoàn toàn theo tem phiếu", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chương trình kinh tế lớn nào được Đại hội VI (1986) đề ra nhằm nhanh chóng ổn định đời sống nhân dân và kiểm soát lạm phát?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ba chương trình kinh tế lớn giai đoạn 1986–1990 là: Lương thực – thực phẩm, Hàng tiêu dùng và Hàng xuất khẩu.",
+      "displayOrder": 24,
+      "answers": [
+        { "content": "Công nghiệp vũ trụ, năng lượng hạt nhân và đóng tàu", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Lương thực – thực phẩm, hàng tiêu dùng và hàng xuất khẩu", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Khai thác dầu khí, luyện kim và hóa chất nặng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Du lịch biển, tài chính ngân hàng và viễn thông", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chính sách \"Khoán 10\" (Nghị quyết 10 của Bộ Chính trị năm 1988) đã tạo ra bước đột phá trực tiếp trong lĩnh vực nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khoán 10 giao quyền sử dụng ruộng đất ổn định lâu dài cho hộ nông dân, giúp sản lượng lương thực tăng vọt và từ năm 1989 Việt Nam bắt đầu xuất khẩu gạo.",
+      "displayOrder": 25,
+      "answers": [
+        { "content": "Công nghiệp nặng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Nông nghiệp", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Thương mại điện tử", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Giáo dục đại học", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Thành tựu nổi bật của công cuộc Đổi mới về mặt xã hội ở Việt Nam được cộng đồng quốc tế đánh giá cao là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Việt Nam là điểm sáng toàn cầu về xóa đói giảm nghèo, hoàn thành sớm nhiều Mục tiêu Thiên niên kỷ của Liên hợp quốc, nâng cao chỉ số phát triển con người (HDI).",
+      "displayOrder": 26,
+      "answers": [
+        { "content": "Công tác xóa đói, giảm nghèo đạt kết quả ấn tượng và hoàn thành sớm nhiều Mục tiêu Thiên niên kỷ", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Giảm tỉ lệ biết chữ xuống mức thấp", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Xóa bỏ hoàn toàn hệ thống y tế công lập", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Tăng tỉ lệ hộ nghèo ở khu vực nông thôn", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Một trong những hạn chế, thách thức lớn mà Việt Nam đang phải đối mặt trong quá trình Đổi mới và hội nhập hiện nay là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Việt Nam đối mặt với nguy cơ tụt hậu kinh tế, chênh lệch giàu nghèo giữa các vùng, biến đổi khí hậu, ô nhiễm môi trường và năng suất lao động còn thấp so với khu vực.",
+      "displayOrder": 27,
+      "answers": [
+        { "content": "Không có quan hệ ngoại giao với các nước lớn", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Biến đổi khí hậu, ô nhiễm môi trường, chênh lệch giàu nghèo và nguy cơ tụt hậu", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Thiếu lực lượng lao động trẻ", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Bị cô lập hoàn toàn khỏi chuỗi cung ứng toàn cầu", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong thời kỳ phong kiến (thế kỷ X–XIX), chính sách đối ngoại truyền thống của các triều đại Đại Việt đối với các triều đại phương Bắc thường mang đặc trưng gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các triều đại Việt Nam thực hiện đường lối ngoại giao khôn khéo: giữ vững độc lập tự chủ, mềm dẻo về sách lược (\"trong xưng đế, ngoài xưng vương\", triều cống hòa hiếu) để tránh chiến tranh.",
+      "displayOrder": 28,
+      "answers": [
+        { "content": "Thường xuyên phát động chiến tranh xâm lược lên phía Bắc", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Kiên quyết giữ vững độc lập, chủ quyền kết hợp với sách lược ngoại giao hòa hiếu, mềm dẻo", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Cắt đất cầu hòa ngay khi có yêu sách từ bên ngoài", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Từ chối mọi quan hệ bang giao chính thức", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hoạt động đối ngoại nổi bật của Phan Bội Châu đầu thế kỷ XX gắn với phong trào nào nhằm tranh thủ sự giúp đỡ của nước ngoài chống Pháp?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phan Bội Châu tổ chức phong trào Đông Du (1905–1908), đưa thanh niên Việt Nam sang Nhật Bản học tập nhằm chuẩn bị lực lượng cứu nước.",
+      "displayOrder": 29,
+      "answers": [
+        { "content": "Phong trào Đông Du sang Nhật Bản", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Phong trào Cần vương", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Phong trào Đồng khởi", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Phong trào Bình dân học vụ", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong giai đoạn 1945–1946, chính sách đối ngoại \"hòa để tiến\" của Chính phủ Hồ Chí Minh thể hiện rõ nhất qua văn kiện nào ký với Pháp ngày 6/3/1946?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hiệp định Sơ bộ (6/3/1946) giúp ta đuổi 20 vạn quân Trung Hoa Dân quốc về nước, tránh phải đối phó cùng lúc với nhiều kẻ thù và có thêm thời gian chuẩn bị lực lượng.",
+      "displayOrder": 30,
+      "answers": [
+        { "content": "Hiệp định Giơ-ne-vơ", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Hiệp định Sơ bộ", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Hiệp định Pa-ri", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Hiệp ước Hác-măng", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong kháng chiến chống Mỹ (1954–1975), mặt trận ngoại giao Việt Nam đã phối hợp chặt chẽ với mặt trận quân sự theo phương châm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Từ năm 1968, Việt Nam thực hiện nghệ thuật kết hợp \"vừa đánh, vừa đàm\" trên bàn đàm phán Pa-ri, biến thắng lợi quân sự thành thắng lợi pháp lý.",
+      "displayOrder": 31,
+      "answers": [
+        { "content": "\"Vừa đánh, vừa đàm\"", "isCorrect": true, "displayOrder": 1 },
+        { "content": "\"Đàm phán trước, chiến đấu sau\"", "isCorrect": false, "displayOrder": 2 },
+        { "content": "\"Chỉ đánh không đàm\"", "isCorrect": false, "displayOrder": 3 },
+        { "content": "\"Trung lập đứng ngoài cuộc chiến\"", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Sau năm 1975, sự kiện nào năm 1977 đánh dấu bước tiến quan trọng trong hoạt động đối ngoại đa phương của nước Cộng hòa xã hội chủ nghĩa Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 20/9/1977, Việt Nam chính thức trở thành thành viên thứ 149 của Liên hợp quốc.",
+      "displayOrder": 32,
+      "answers": [
+        { "content": "Việt Nam gia nhập Liên hợp quốc (20/9/1977)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Việt Nam gia nhập WTO", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Việt Nam gia nhập APEC", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Việt Nam ký Hiệp định thương mại Việt – Mỹ", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Đường lối đối ngoại của Việt Nam từ Đại hội VII (1991) đến nay được xác định theo phương châm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Việt Nam thực hiện nhất quán đường lối đối ngoại độc lập, tự chủ, hòa bình, hợp tác và phát triển; đa phương hóa, đa dạng hóa quan hệ quốc tế; là bạn, là đối tác tin cậy.",
+      "displayOrder": 33,
+      "answers": [
+        { "content": "Chỉ thiết lập quan hệ với các nước láng giềng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Độc lập, tự chủ, đa phương hóa, đa dạng hóa quan hệ quốc tế", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Tham gia các liên minh quân sự để đối phó nước lớn", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Hạn chế hội nhập kinh tế quốc tế", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Yếu tố gia đình và quê hương nào đã hun đúc tinh thần yêu nước, thương dân cho Nguyễn Tất Thành (Hồ Chí Minh) từ thuở thiếu thời?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sinh ra trong gia đình nhà nho yêu nước tại Kim Liên, Nam Đàn (Nghệ An) – vùng đất giàu truyền thống hiếu học và đấu tranh quật cường chống ngoại xâm.",
+      "displayOrder": 34,
+      "answers": [
+        { "content": "Truyền thống gia đình nhà nho yêu nước và quê hương Nghệ An giàu truyền thống cách mạng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Xuất thân trong gia đình đại địa chủ thân Pháp", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Lớn lên tại thủ đô Pa-ri từ khi mới sinh", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Được đào tạo tại trường sĩ quan thực dân", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Ngày 5/6/1911, từ bến cảng Nhà Rồng (Sài Gòn), Nguyễn Tất Thành lên tàu Đô đốc La-tu-sơ Tơ-rê-vin đi sang phương Tây với tên gọi là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người lấy tên là Văn Ba, xin làm phụ bếp trên tàu buôn Pháp để sang phương Tây tìm hiểu chân tướng thực dân và con đường cứu nước mới.",
+      "displayOrder": 35,
+      "answers": [
+        { "content": "Nguyễn Ái Quốc", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Văn Ba", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Lý Thụy", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Tống Văn Sơ", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Tác phẩm nào của Nguyễn Ái Quốc xuất bản năm 1927 tập hợp các bài giảng huấn luyện cán bộ cho Hội Việt Nam Cách mạng Thanh niên?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tác phẩm \"Đường Kách mệnh\" (1927) trình bày những vấn đề cơ bản về chiến lược và sách lược của cách mạng giải phóng dân tộc ở Việt Nam.",
+      "displayOrder": 36,
+      "answers": [
+        { "content": "Bản án chế độ thực dân Pháp", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Đường Kách mệnh", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Nhật ký trong tù", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Tuyên ngôn Độc lập", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Công lao to lớn đầu tiên của Nguyễn Ái Quốc đối với cách mạng Việt Nam trong năm 1930 là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nguyễn Ái Quốc chủ trì Hội nghị hợp nhất ba tổ chức cộng sản thành lập Đảng Cộng sản Việt Nam và soạn thảo Cương lĩnh chính trị đầu tiên.",
+      "displayOrder": 37,
+      "answers": [
+        { "content": "Lãnh đạo Chiến dịch Điện Biên Phủ", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Hợp nhất các tổ chức cộng sản, thành lập Đảng Cộng sản Việt Nam và soạn thảo Cương lĩnh đầu tiên", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Ký Hiệp định Pa-ri năm 1973", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Đề ra đường lối Đổi mới năm 1986", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Sau 30 năm bôn ba tìm đường cứu nước, ngày 28/1/1941, Nguyễn Ái Quốc trở về Tổ quốc và chọn địa bàn nào làm căn cứ địa cách mạng đầu tiên?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nguyễn Ái Quốc vượt qua cột mốc 108 biên giới Việt – Trung về Pác Bó (huyện Hà Quảng, tỉnh Cao Bằng) để trực tiếp lãnh đạo phong trào cách mạng.",
+      "displayOrder": 38,
+      "answers": [
+        { "content": "Pác Bó (Cao Bằng)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chiến khu Đ (Đồng Nai)", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Côn Đảo (Bà Rịa – Vũng Tàu)", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Mỹ Tho (Tiền Giang)", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Vai trò trực tiếp của Hồ Chí Minh trong thắng lợi của Cách mạng tháng Tám năm 1945 được thể hiện nổi bật qua việc gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người chủ trì Hội nghị Trung ương 8 (1941), sáng lập Mặt trận Việt Minh, chớp thời cơ phát động Tổng khởi nghĩa và soạn thảo, đọc bản Tuyên ngôn Độc lập (2/9/1945).",
+      "displayOrder": 39,
+      "answers": [
+        { "content": "Xây dựng lực lượng, chớp thời cơ phát động Tổng khởi nghĩa và khai sinh nước Việt Nam Dân chủ Cộng hòa", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chỉ hoạt động ở nước ngoài, không trực tiếp về nước chỉ đạo", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Thương lượng nhượng bộ để Nhật Bản tiếp tục cai trị", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Trực tiếp chỉ huy quân Đồng minh đổ bộ vào Sài Gòn", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong hai cuộc kháng chiến chống Pháp và chống Mỹ, Chủ tịch Hồ Chí Minh đã nêu chân lý bất hủ nào trở thành ngọn cờ cổ vũ toàn dân tộc?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 17/7/1966, trong Lời kêu gọi chống Mỹ cứu nước, Chủ tịch Hồ Chí Minh khẳng định chân lý: \"Không có gì quý hơn độc lập, tự do\".",
+      "displayOrder": 40,
+      "answers": [
+        { "content": "\"Không có gì quý hơn độc lập, tự do\"", "isCorrect": true, "displayOrder": 1 },
+        { "content": "\"Tiên phát chế nhân\"", "isCorrect": false, "displayOrder": 2 },
+        { "content": "\"Đánh nhanh, thắng nhanh\"", "isCorrect": false, "displayOrder": 3 },
+        { "content": "\"Dĩ bất biến, ứng vạn biến\" chỉ áp dụng cho kinh tế", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Bản Di chúc lịch sử của Chủ tịch Hồ Chí Minh (1965–1969) để lại cho toàn Đảng, toàn dân điều mong muốn cuối cùng là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trong Di chúc, Người căn dặn giữ gìn sự đoàn kết trong Đảng, chăm lo đời sống nhân dân, bồi dưỡng thế hệ trẻ và xây dựng một nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh.",
+      "displayOrder": 41,
+      "answers": [
+        { "content": "Xây dựng một nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Xây dựng lăng tẩm thật đồ sộ sau khi Người qua đời", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Ngừng cuộc đấu tranh giải phóng miền Nam", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Đóng cửa giao lưu văn hóa với thế giới", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Nhật Bản sau Chiến tranh thế giới thứ hai (từ năm 1945 đến nay) đã vươn lên từ đống tro tàn để trở thành gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhờ cải cách dân chủ, chú trọng giáo dục – con người và ứng dụng khoa học – kỹ thuật, Nhật Bản trở thành một trong ba trung tâm kinh tế – tài chính lớn của thế giới.",
+      "displayOrder": 42,
+      "answers": [
+        { "content": "Một trong những trung tâm kinh tế, tài chính, khoa học – công nghệ hàng đầu thế giới", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Một nước nông nghiệp lạc hậu ở Đông Á", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Quốc gia có nền kinh tế kế hoạch hóa tập trung", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Quốc gia giữ vai trò lãnh đạo khối quân sự Vác-sa-va", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Thực chất của chính sách \"Kinh tế thị trường định hướng xã hội chủ nghĩa\" trong công cuộc Đổi mới ở Việt Nam là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Vận hành đầy đủ, đồng bộ theo các quy luật của kinh tế thị trường, đồng thời có sự quản lý của Nhà nước pháp quyền xã hội chủ nghĩa nhằm mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh.",
+      "displayOrder": 43,
+      "answers": [
+        { "content": "Vận hành theo quy luật kinh tế thị trường dưới sự quản lý của Nhà nước pháp quyền XHCN vì mục tiêu dân giàu, nước mạnh", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Xóa bỏ hoàn toàn vai trò điều tiết của Nhà nước", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Cấm sự tồn tại của doanh nghiệp tư nhân", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Quay lại cơ chế phân phối hiện vật theo tem phiếu", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP) hay Hiệp định Thương mại tự do Việt Nam – EU (EVFTA) thể hiện bước tiến nào của Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tham gia các FTA thế hệ mới khẳng định Việt Nam đang hội nhập kinh tế quốc tế sâu rộng, toàn diện và nâng cao vị thế trên thị trường toàn cầu.",
+      "displayOrder": 44,
+      "answers": [
+        { "content": "Hội nhập kinh tế quốc tế sâu rộng, toàn diện thông qua các FTA thế hệ mới", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Thu hẹp thị trường xuất khẩu hàng hóa", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chấm dứt hợp tác kinh tế với khu vực châu Á", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Áp đặt thuế quan cao tuyệt đối với hàng nhập khẩu", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trật tự thế giới hai cực I-an-ta tồn tại từ năm 1945 đến năm 1991 mới chính thức sụp đổ.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Trật tự hai cực I-an-ta được thiết lập năm 1945 và chấm dứt hoàn toàn khi Liên Xô tan rã vào tháng 12/1991.",
+      "displayOrder": 45,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Trong Cách mạng tháng Tám năm 1945, Hà Nội, Huế và Sài Gòn giành được chính quyền trước khi phát xít Nhật đầu hàng Đồng minh.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Nhật Bản đầu hàng Đồng minh ngày 15/8/1945; Hà Nội giành chính quyền ngày 19/8, Huế ngày 23/8 và Sài Gòn ngày 25/8/1945.",
+      "displayOrder": 46,
+      "answers": [
+        { "content": "Đúng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": true, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Việc Việt Nam gia nhập ASEAN (1995) đã mở ra thời kỳ hòa bình, ổn định, hợp tác và phát triển chung ở khu vực Đông Nam Á.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Việt Nam gia nhập ASEAN góp phần xóa bỏ nghi kỵ, thúc đẩy đối thoại, hợp tác giữa các nước Đông Nam Á.",
+      "displayOrder": 47,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Những bài học kinh nghiệm nào từ công cuộc Đổi mới ở Việt Nam từ năm 1986 đến nay vẫn giữ nguyên giá trị thời sự?",
+      "type": "MULTIPLE_CHOICE",
+      "points": 1,
+      "explanation": "Các bài học cốt lõi gồm: kiên định mục tiêu độc lập dân tộc gắn liền với CNXH, đổi mới toàn diện có trọng tâm, kết hợp sức mạnh dân tộc với sức mạnh thời đại và lấy dân làm gốc.",
+      "displayOrder": 48,
+      "answers": [
+        { "content": "Đổi mới phải vì lợi ích của nhân dân, dựa vào nhân dân (\"dân là gốc\")", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Đổi mới toàn diện, đồng bộ, có bước đi phù hợp với thực tiễn Việt Nam", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Kết hợp sức mạnh dân tộc với sức mạnh thời đại trong hội nhập quốc tế", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Đóng cửa nền kinh tế, từ chối hợp tác đầu tư nước ngoài", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Những thách thức toàn cầu nổi cộm nào thế giới đang phải chung tay giải quyết trong thế kỷ XXI?",
+      "type": "MULTIPLE_CHOICE",
+      "points": 1,
+      "explanation": "Thế kỷ XXI đối mặt với các vấn đề an ninh phi truyền thống như biến đổi khí hậu, dịch bệnh xuyên biên giới, an ninh mạng, xung đột khu vực và chênh lệch phát triển.",
+      "displayOrder": 49,
+      "answers": [
+        { "content": "Biến đổi khí hậu và suy thoái môi trường", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Dịch bệnh toàn cầu và an ninh lương thực", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Tội phạm xuyên quốc gia, khủng bố và an ninh mạng", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Sự quay trở lại của chế độ phong kiến lãnh chúa ở Tây Âu", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Những giá trị di sản nổi bật nào Chủ tịch Hồ Chí Minh đã để lại cho dân tộc Việt Nam và nhân loại tiến bộ?",
+      "type": "MULTIPLE_CHOICE",
+      "points": 1,
+      "explanation": "Di sản của Hồ Chí Minh gồm tư tưởng cách mạng giải phóng dân tộc và CNXH, tấm gương đạo đức cần kiệm liêm chính, phong cách giản dị và sự nghiệp văn hóa – ngoại giao hòa bình.",
+      "displayOrder": 50,
+      "answers": [
+        { "content": "Tư tưởng Hồ Chí Minh – kim chỉ nam cho cách mạng Việt Nam", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Tấm gương đạo đức sáng ngời: cần, kiệm, liêm, chính, chí công vô tư", "isCorrect": true, "displayOrder": 2 },
+        { "content": "Đóng góp to lớn vào phong trào giải phóng dân tộc và hòa bình thế giới", "isCorrect": true, "displayOrder": 3 },
+        { "content": "Chủ trương thực dân hóa các nước láng giềng", "isCorrect": false, "displayOrder": 4 }
+      ]
+    }
+  ]
+}

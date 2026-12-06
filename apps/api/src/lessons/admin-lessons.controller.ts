@@ -37,8 +37,9 @@ export class AdminLessonsController {
   async findAll(
     @Query(new ZodValidationPipe(LessonListQuerySchema))
     query: LessonListQueryDto,
+    @Query('scope') scope?: string,
   ) {
-    return this.lessonsService.adminFindAll(query);
+    return this.lessonsService.adminFindAll(query, scope);
   }
 
   @Get(':id')

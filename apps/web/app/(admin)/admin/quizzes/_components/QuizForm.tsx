@@ -129,6 +129,10 @@ export function QuizForm({
       errs.gradeId = 'Vui lòng chọn khối lớp cho bài quiz';
     }
 
+    if (lessonIds.length === 0) {
+      errs.lessonIds = 'Mỗi quiz phải liên kết với ít nhất 1 bài học';
+    }
+
     const ps = Number(passScore);
     if (isNaN(ps) || ps < 0 || ps > 100) {
       errs.passScore = 'Điểm đạt phải từ 0 đến 100%';
@@ -173,7 +177,7 @@ export function QuizForm({
 
     setErrors(errs);
     if (Object.keys(errs).length > 0) {
-      if (errs.title || errs.gradeId) {
+      if (errs.title || errs.gradeId || errs.lessonIds) {
         setActiveTab('basic');
       } else if (errs.passScore || errs.timeLimit) {
         setActiveTab('settings');

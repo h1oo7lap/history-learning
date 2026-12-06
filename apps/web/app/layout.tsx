@@ -2,6 +2,10 @@ import type { Metadata } from 'next';
 import { Source_Serif_4, Be_Vietnam_Pro } from 'next/font/google';
 import { Providers } from './providers';
 import './globals.css';
+import '@/components/ui/ui15.css';
+import '@/components/ui/ui14v.css';
+import { HeritageMotion } from '@/components/ui/HeritageMotion';
+import '@/components/ui/ui14.css';
 
 const serif = Source_Serif_4({
   subsets: ['latin', 'vietnamese'],
@@ -33,7 +37,7 @@ export default function RootLayout({
   return (
     <html lang="vi" className={`${serif.variable} ${sans.variable}`}>
       <body>
-        <Providers>{children}</Providers>
+        <Providers><HeritageMotion />{children}</Providers>
       </body>
     </html>
   );

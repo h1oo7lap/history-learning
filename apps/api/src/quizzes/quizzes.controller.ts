@@ -45,7 +45,9 @@ export class QuizzesController {
     @CurrentUser() user: User,
     @Query(new ZodValidationPipe(StudentQuizListQuerySchema)) query: StudentQuizListQueryDto,
   ) {
-    return this.quizzesService.findStudentQuizzes(user.id, user.role, query.gradeId);
+    return query.type !== undefined
+      ? this.quizzesService.findStudentQuizzes(user.id, user.role, query.gradeId, query.type)
+      : this.quizzesService.findStudentQuizzes(user.id, user.role, query.gradeId);
   }
 
   @Post(':id/start')
@@ -73,6 +75,17 @@ export class QuizzesController {
     @Body(new ZodValidationPipe(SubmitQuizSchema)) dto: SubmitQuizDto,
   ) {
     return this.quizzesService.submitQuiz(user.id, id, dto);
+  }
+
+  @Get('attempts/:attemptId/recovery')
+  async recoverAttempt(
+    @CurrentUser() user: User,
+    @Param(new ZodValidationPipe(AttemptIdParamSchema)) { attemptId }: AttemptIdParamDto,
+    @Query('quizId') quizId: string,
+    @Query('nodeId') nodeId?: string,
+  ) {
+    if (typeof quizId !== 'string' || !quizId || (nodeId !== undefined && typeof nodeId !== 'string')) return null;
+    return this.quizzesService.recoverAttempt(user.id, user.role, attemptId, quizId, nodeId);
   }
 
   @Get('attempts/:attemptId')

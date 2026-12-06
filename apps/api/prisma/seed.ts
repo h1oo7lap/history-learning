@@ -12,7 +12,7 @@ async function main() {
   const { seedCore } = await import('./seed/core.js');
   await seedCore(prisma);
 
-  // Seed taxonomy
+  // Seed taxonomy (topics, periods, characters, events)
   const { seedTaxonomy } = await import('./seed/taxonomy.js');
   await seedTaxonomy(prisma);
 
@@ -20,9 +20,25 @@ async function main() {
   const { seedLessons } = await import('./seed/lessons.js');
   await seedLessons(prisma);
 
+  // Seed lesson-attached quizzes
+  const { seedQuizzes } = await import('./seed/quizzes.js');
+  await seedQuizzes(prisma);
+
+  // Seed standalone exam practice quizzes ("Luyện đề")
+  const { seedExams } = await import('./seed/exams.js');
+  await seedExams(prisma);
+
   // Seed gamification (levels, missions, cards)
   const { seedGamification } = await import('./seed/gamification.js');
   await seedGamification(prisma);
+
+  // Seed Historical Atlas (scenes, timeline entries, portraits, relations, family trees)
+  const { seedAtlas } = await import('./seed/atlas.js');
+  await seedAtlas(prisma);
+
+  // Seed sample Campaigns (published journeys with lessons, interactive activities, rewards)
+  const { seedCampaigns } = await import('./seed/campaigns.js');
+  await seedCampaigns(prisma);
 
   console.log('✅ Seed completed');
 }

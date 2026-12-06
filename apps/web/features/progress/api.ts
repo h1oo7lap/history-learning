@@ -14,8 +14,8 @@ export const progressApi = {
     api.post<LessonProgressResponseDto>(`lessons/${lessonId}/start`),
 
   /** Mark a lesson as complete — sets status to COMPLETED. Authenticated. */
-  completeLesson: (lessonId: string) =>
-    api.post<LessonProgressResponseDto>(`lessons/${lessonId}/complete`),
+  completeLesson: (lessonId: string, nodeId?: string) =>
+    api.post<LessonProgressResponseDto>(nodeId ? `campaigns/nodes/${encodeURIComponent(nodeId)}/lesson/complete` : `lessons/${lessonId}/complete`),
 
   /** Get all lesson progress records for current user. Authenticated. */
   getMyProgress: () =>

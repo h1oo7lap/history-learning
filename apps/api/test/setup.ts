@@ -5,6 +5,7 @@
 import { INestApplication } from '@nestjs/common';
 import { Test, TestingModule } from '@nestjs/testing';
 import cookieParser from 'cookie-parser';
+import { ThrottlerGuard } from '@nestjs/throttler';
 import { AppModule } from '../src/app.module';
 import { PrismaService } from '../src/common/prisma/prisma.service';
 import { AllExceptionsFilter } from '../src/common/filters/all-exceptions.filter';
@@ -61,9 +62,14 @@ export async function createTestApp(): Promise<{
   console.log(`[Test DB] Connected to: ${dbName}`);
 
   // Safety rule: Always override EMBEDDING_PROVIDER with FakeEmbeddingProvider for tests
-  const moduleFixture: TestingModule = await Test.createTestingModule({
+  const moduleFixture: TestingModule =
+  await Test.createTestingModule({
     imports: [AppModule],
   })
+    .overrideGuard(ThrottlerGuard)
+    .useValue({
+      canActivate: () => true,
+    })
     .overrideProvider(EMBEDDING_PROVIDER)
     .useClass(FakeEmbeddingProvider)
     .compile();
@@ -84,6 +90,23 @@ export async function createTestApp(): Promise<{
   }
 
   const prisma = app.get(PrismaService);
+
+  const [database] = await prisma.$queryRaw<
+    Array<{ name: string }>
+  >`SELECT current_database() AS name`;
+
+  if (database?.name !== 'history_learning_test') {
+    await app.close();
+
+    throw new Error(
+      '[E2E Safety] Connected to an unsafe database.',
+    );
+  }
+
+  console.log(
+    '[E2E Safety] Verified database: history_learning_test',
+  );
+
   return { app, prisma };
 }
 

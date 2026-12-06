@@ -1,0 +1,91 @@
+{
+  "title": "Thành Cổ Loa và An Dương Vương",
+  "slug": "08-thanh-co-loa-va-an-duong-vuong-lop-4",
+  "chapter": "Chủ đề 2. Buổi đầu dựng nước",
+  "summary": "Khám phá kiến trúc độc đáo của thành Cổ Loa và công lao xây dựng, bảo vệ đất nước của An Dương Vương.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "EASY",
+  "estimatedTime": 10,
+  "displayOrder": 8,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_4",
+  "topics": [
+    "lich-su-viet-nam-co-dai"
+  ],
+  "periods": [
+    "thoi-ky-hung-vuong"
+  ],
+  "characters": [
+    {
+      "slug": "an-duong-vuong",
+      "role": "Vua lập nước Âu Lạc"
+    }
+  ],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Thành Cổ Loa và An Dương Vương",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Thành Cổ Loa và An Dương Vương\" (Chủ đề 2. Buổi đầu dựng nước).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Thành Cổ Loa và An Dương Vương",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Thành Cổ Loa và An Dương Vương\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Thành Cổ Loa và An Dương Vương",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Thành Cổ Loa và An Dương Vương\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Thành Cổ Loa và An Dương Vương",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Thành Cổ Loa và An Dương Vương\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Mô tả được cấu trúc cơ bản của thành Cổ Loa.\n- Nêu được công lao của An Dương Vương và giá trị của di tích Cổ Loa.\n- Biết bảo vệ và trân trọng các di tích lịch sử của dân tộc."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### Kiến trúc độc đáo của thành Cổ Loa\n- **Thành Cổ Loa** được xây dựng dưới thời An Dương Vương theo hình **xoáy trôn ốc**, tương truyền gồm nhiều vòng thành (di tích còn lại 3 vòng: Thành Nội, Thành Trung, Thành Ngoại).\n- Bao quanh các vòng thành là hệ thống **hào sâu** nối với sông Hoàng, vừa giúp phòng thủ kiên cố vừa thuận tiện cho thuyền bè qua lại.\n\n### Công lao của An Dương Vương và vũ khí Cổ Loa\n- An Dương Vương có công hợp nhất Âu Việt – Lạc Việt, xây dựng kinh đô Cổ Loa và chế tạo **nỏ thần (nỏ liên châu)** cùng hàng vạn mũi tên đồng.\n- Ngày nay, khu di tích Cổ Loa (Hà Nội) là nơi nhân dân tưởng nhớ công ơn dựng nước, giữ nước của An Dương Vương."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Thành Cổ Loa và An Dương Vương",
+      "caption": "Tư liệu minh họa: Thành Cổ Loa và An Dương Vương (Chủ đề 2. Buổi đầu dựng nước) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Thành Cổ Loa và An Dương Vương — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Thành Cổ Loa có hình dáng đặc biệt như thế nào? (Gợi ý: Hình xoáy trôn ốc với 3 vòng thành và hào nước bao quanh.)\n2. Vì sao thành Cổ Loa được coi là công trình quân sự lợi hại? (Gợi ý: Kết hợp thành cao, hào sâu, vừa phòng thủ vừa cơ động thủy binh.)\n3. Em biết truyền thuyết nào gắn liền với thành Cổ Loa và An Dương Vương? (Gợi ý: Truyền thuyết Mỵ Châu – Trọng Thủy.)"
+    }
+  ]
+}

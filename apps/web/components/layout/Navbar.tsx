@@ -27,8 +27,12 @@ export interface NavItem {
  */
 export const NAV_ITEMS: NavItem[] = [
   { href: '/', label: 'Trang chủ' },
+  { href: '/campaigns', label: 'Hành trình', authRequired: true },
   { href: '/lessons', label: 'Bài học' },
-  { href: '/quiz', label: 'Quiz', authRequired: true },
+  { href: '/videos', label: 'Video', authRequired: true },
+  { href: '/collection', label: 'Bộ sưu tập', authRequired: true },
+  { href: '/exams', label: 'Luyện đề', authRequired: true },
+  { href: '/quiz', label: 'Quiz bài học', authRequired: true },
   { href: '/chat', label: 'Hỏi đáp', authRequired: true },
 ];
 
@@ -60,6 +64,25 @@ export function Navbar() {
     setMobileOpen(false);
     setDropdownOpen(false);
   }, [pathname]);
+
+  // Đóng mobile menu khi chuyển sang desktop
+  useEffect(() => {
+    const desktop = window.matchMedia('(min-width: 1024px)');
+
+    const handleBreakpointChange = () => {
+      if (desktop.matches) {
+        setMobileOpen(false);
+      }
+    };
+
+    handleBreakpointChange();
+
+    desktop.addEventListener('change', handleBreakpointChange);
+
+    return () => {
+      desktop.removeEventListener('change', handleBreakpointChange);
+    };
+  }, []);
 
   // Khóa cuộn nền khi menu mobile mở
   useEffect(() => {
@@ -140,31 +163,38 @@ export function Navbar() {
       e.preventDefault();
       setDropdownOpen(false);
       setMobileOpen(false);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
   };
 
   return (
     <>
-      <header className="sticky top-0 z-40 h-16 w-full bg-paper border-b border-line">
-        <div className="max-w-6xl mx-auto h-full px-4 sm:px-6 flex items-center justify-between gap-4">
+      <header className="sticky top-0 z-40 h-16 w-full bg-gradient-to-r from-[#102c26] via-[#21483d] to-[#142f29] border-b-2 border-[#c6a15b] shadow-md text-[#fff9e9]">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+          <svg viewBox="0 0 200 200" className="absolute -top-24 right-[8%] h-64 w-64 text-[#e9c57b] opacity-[0.16] motion-safe:animate-[spin_90s_linear_infinite]" fill="none" stroke="currentColor">
+            {[98, 91, 75, 68, 45, 39].map((r) => <circle key={r} cx="100" cy="100" r={r} />)}
+            {Array.from({ length: 16 }, (_, i) => <path key={i} d="M100 100 L94 65 L100 45 L106 65 Z M94 22 L100 12 L106 22 L100 28 Z" transform={`rotate(${i * 22.5} 100 100)`} fill="currentColor" />)}
+          </svg>
+          <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-[#fff0bd] to-transparent motion-safe:animate-pulse" />
+        </div>
+        <div className="relative max-w-screen-2xl mx-auto h-full min-w-0 px-3 sm:px-4 xl:px-6 flex items-center justify-between gap-2 sm:gap-4">
           {/* ─── Logo ─── */}
           <Link
             href="/"
             onClick={(e) => handleLinkClick(e, '/')}
             id="nav-logo"
-            className="flex items-center gap-2.5 text-ink hover:text-seal transition-colors shrink-0 select-none group"
+            className="flex items-center gap-2.5 text-[#fff9e9] hover:text-[#f2d08d] transition-colors shrink-0 select-none group"
           >
-            <div className="w-8 h-8 rounded-md bg-seal text-paper flex items-center justify-center shadow-card group-hover:bg-seal-dark transition-colors">
+            <div className="w-8 h-8 rounded-md bg-seal text-[#f5d694] border border-[#c6a15b] flex items-center justify-center shadow-card group-hover:bg-seal-dark transition-colors">
               <History size={18} aria-hidden="true" />
             </div>
-            <span className="font-serif font-bold text-lg tracking-tight text-ink">
+            <span className="font-serif font-bold text-lg tracking-tight text-[#fff9e9]">
               Học Lịch Sử
             </span>
           </Link>
 
           {/* ─── Desktop Navigation Links ─── */}
-          <nav aria-label="Điều hướng chính" className="hidden md:flex items-center gap-1 h-full">
+          <nav aria-label="Điều hướng chính" className="hidden lg:flex items-center gap-0 xl:gap-1 h-full min-w-0">
             {visibleLinks.map((item) => {
               const isActive =
                 pathname === item.href ||
@@ -178,10 +208,10 @@ export function Navbar() {
                   id={`nav-link-${item.href.replace('/', '') || 'home'}`}
                   aria-current={isActive ? 'page' : undefined}
                   className={cn(
-                    'h-full flex items-center px-3.5 text-[15px] font-sans border-b-2 transition-colors',
+                    'h-full flex items-center px-2 xl:px-3.5 text-sm xl:text-[15px] whitespace-nowrap font-sans border-b-2 transition-colors',
                     isActive
-                      ? 'border-seal text-seal font-semibold'
-                      : 'border-transparent text-ink-soft hover:text-ink hover:border-line font-medium'
+                      ? 'border-[#e6c58b] text-[#f2d08d] bg-white/10 font-semibold'
+                      : 'border-transparent text-[#fff9e9] hover:text-[#f2d08d] hover:border-[#c6a15b] hover:bg-white/5 font-medium'
                   )}
                 >
                   {item.label}
@@ -191,39 +221,54 @@ export function Navbar() {
           </nav>
 
           {/* ─── Right Actions ─── */}
-          <div className="flex items-center gap-3">
+          <div className="flex shrink-0 items-center gap-1 sm:gap-3">
             {isLoading ? (
               <div className="w-8 h-8 rounded-full bg-line/60 animate-pulse" />
             ) : user ? (
               <>
-                {/* Level & EXP Badge (Lấy từ dữ liệu thật qua API /auth/me do DB tính toán) */}
-                {user.level ? (
-                  <Badge
-                    variant="warning"
-                    id="nav-level-exp-badge"
-                    className="hidden sm:inline-flex items-center gap-1.5 font-medium px-2.5 py-1 text-xs"
-                  >
-                    <Award size={13} className="text-bronze-ink shrink-0" aria-hidden="true" />
-                    <span className="font-semibold text-ink">
-                      Cấp {user.level.currentLevel.displayOrder}: {user.level.currentLevel.name}
-                    </span>
-                    <span className="text-line-heavy">·</span>
-                    <span className="text-bronze-ink font-semibold">
-                      {user.level.totalExp.toLocaleString('vi-VN')} EXP
-                    </span>
-                  </Badge>
-                ) : typeof user.totalExp === 'number' ? (
-                  <Badge
-                    variant="warning"
-                    id="nav-level-exp-badge"
-                    className="hidden sm:inline-flex items-center gap-1.5 font-medium px-2.5 py-1 text-xs"
-                  >
-                    <Award size={13} className="text-bronze-ink shrink-0" aria-hidden="true" />
-                    <span className="text-bronze-ink font-semibold">
-                      {user.totalExp.toLocaleString('vi-VN')} EXP
-                    </span>
-                  </Badge>
-                ) : null}
+                {/* Level & EXP Badge */}
+                <div className="hidden 2xl:flex shrink-0">
+                  {user.level ? (
+                    <Badge
+                      variant="warning"
+                      id="nav-level-exp-badge"
+                      className="items-center gap-1.5 font-medium px-2.5 py-1 text-xs"
+                    >
+                      <Award
+                        size={13}
+                        className="text-bronze-ink shrink-0"
+                        aria-hidden="true"
+                      />
+
+                      <span className="font-semibold text-ink">
+                        Cấp {user.level.currentLevel.displayOrder}:{" "}
+                        {user.level.currentLevel.name}
+                      </span>
+
+                      <span className="text-line-heavy">·</span>
+
+                      <span className="text-bronze-ink font-semibold">
+                        {user.level.totalExp.toLocaleString('vi-VN')} EXP
+                      </span>
+                    </Badge>
+                  ) : typeof user.totalExp === 'number' ? (
+                    <Badge
+                      variant="warning"
+                      id="nav-level-exp-badge"
+                      className="items-center gap-1.5 font-medium px-2.5 py-1 text-xs"
+                    >
+                      <Award
+                        size={13}
+                        className="text-bronze-ink shrink-0"
+                        aria-hidden="true"
+                      />
+
+                      <span className="text-bronze-ink font-semibold">
+                        {user.totalExp.toLocaleString('vi-VN')} EXP
+                      </span>
+                    </Badge>
+                  ) : null}
+                </div>
 
                 {/* User Dropdown */}
                 <div className="relative" ref={dropdownRef}>
@@ -233,27 +278,27 @@ export function Navbar() {
                     onClick={() => setDropdownOpen((v) => !v)}
                     aria-expanded={dropdownOpen}
                     aria-haspopup="menu"
-                    className="flex items-center gap-2 p-1 rounded-md hover:bg-card border border-transparent hover:border-line transition-colors cursor-pointer"
+                    className="flex items-center gap-2 p-1 rounded-md hover:bg-white/10 border border-transparent hover:border-[#c6a15b] transition-colors cursor-pointer"
                   >
                     {user.avatar ? (
                       // eslint-disable-next-line @next/next/no-img-element
                       <img
                         src={user.avatar}
                         alt={user.fullName}
-                        className="w-8 h-8 rounded-full object-cover border border-line"
+                        className="w-8 h-8 rounded-full object-cover border border-[#c6a15b]"
                       />
                     ) : (
-                      <div className="w-8 h-8 rounded-full bg-card border border-line text-ink-soft font-semibold text-xs flex items-center justify-center">
+                      <div className="w-8 h-8 rounded-full bg-[#21483d] border border-[#c6a15b] text-[#f2d08d] font-semibold text-xs flex items-center justify-center">
                         {initials}
                       </div>
                     )}
-                    <span className="hidden sm:inline-block text-sm font-medium text-ink max-w-[120px] truncate">
+                    <span className="hidden sm:inline-block lg:hidden 2xl:inline-block text-sm font-medium text-[#fff9e9] max-w-[120px] truncate">
                       {user.fullName}
                     </span>
                     <ChevronDown
                       size={14}
                       className={cn(
-                        'text-muted transition-transform duration-150',
+                        'text-[#e6c58b] transition-transform duration-150',
                         dropdownOpen && 'rotate-180'
                       )}
                       aria-hidden="true"
@@ -265,7 +310,7 @@ export function Navbar() {
                     <div
                       role="menu"
                       aria-orientation="vertical"
-                      className="absolute right-0 top-full mt-1.5 w-64 rounded-md border border-line bg-card shadow-pop py-1 z-50 text-sm font-sans"
+                      className="absolute right-0 top-full mt-1.5 w-64 max-w-[calc(100vw-5rem)] rounded-md border border-line bg-card shadow-pop py-1 z-50 text-sm font-sans"
                     >
                       <div className="px-3 py-2 border-b border-line/60 space-y-2">
                         <div>
@@ -367,7 +412,7 @@ export function Navbar() {
                   onClick={() => setMobileOpen((v) => !v)}
                   aria-expanded={mobileOpen}
                   aria-label={mobileOpen ? 'Đóng menu điều hướng' : 'Mở menu điều hướng'}
-                  className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-md text-ink hover:bg-card border border-transparent hover:border-line transition-colors cursor-pointer"
+                  className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-md text-[#fff9e9] hover:bg-white/10 border border-transparent hover:border-[#c6a15b] transition-colors cursor-pointer"
                 >
                   {mobileOpen ? <X size={20} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />}
                 </button>
@@ -378,7 +423,7 @@ export function Navbar() {
                   <Link
                     href="/login"
                     id="nav-login-btn"
-                    className={buttonStyles({ variant: 'ghost', size: 'sm' })}
+                    className="rounded-md px-3 py-2 text-sm font-medium text-[#fff9e9] hover:bg-white/10"
                   >
                     Đăng nhập
                   </Link>
@@ -399,7 +444,7 @@ export function Navbar() {
                   onClick={() => setMobileOpen((v) => !v)}
                   aria-expanded={mobileOpen}
                   aria-label={mobileOpen ? 'Đóng menu điều hướng' : 'Mở menu điều hướng'}
-                  className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-md text-ink hover:bg-card border border-transparent hover:border-line transition-colors cursor-pointer"
+                  className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-md text-[#fff9e9] hover:bg-white/10 border border-transparent hover:border-[#c6a15b] transition-colors cursor-pointer"
                 >
                   {mobileOpen ? <X size={20} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />}
                 </button>
@@ -415,12 +460,12 @@ export function Navbar() {
           role="dialog"
           aria-modal="true"
           aria-label="Menu điều hướng di động"
-          className="fixed inset-0 z-50 md:hidden bg-ink/40 flex justify-end"
+          className="fixed inset-0 z-50 lg:hidden bg-ink/40 flex justify-end"
           onClick={closeMobileMenu}
         >
           <div
             ref={drawerRef}
-            className="w-full max-w-xs h-full bg-paper border-l border-line p-6 flex flex-col justify-between shadow-pop"
+            className="w-full max-w-xs h-full min-w-0 overflow-y-auto bg-paper border-l border-line p-4 sm:p-6 flex flex-col justify-between shadow-pop"
             onClick={(e) => e.stopPropagation()}
           >
             <div>

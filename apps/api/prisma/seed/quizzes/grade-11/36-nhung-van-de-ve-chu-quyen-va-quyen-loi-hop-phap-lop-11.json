@@ -1,0 +1,57 @@
+{
+  "title": "Kiểm tra: Những vấn đề về chủ quyền và quyền lợi hợp pháp",
+  "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Những vấn đề về chủ quyền và quyền lợi hợp pháp\" (Chủ đề 6. Lịch sử bảo vệ chủ quyền Việt Nam ở Biển Đông).",
+  "timeLimit": 300,
+  "passScore": 60,
+  "status": "DRAFT",
+  "questions": [
+    {
+      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Những vấn đề về chủ quyền và quyền lợi hợp pháp\"?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Những vấn đề về chủ quyền và quyền lợi hợp pháp\".",
+      "displayOrder": 1,
+      "answers": [
+        {
+          "content": "Phương án đúng (mẫu)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phương án nhiễu A (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phương án nhiễu B (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phương án nhiễu C (mẫu)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "[Khung câu 2] Nhận định mẫu về bài \"Những vấn đề về chủ quyền và quyền lợi hợp pháp\" là Đúng hay Sai?",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Những vấn đề về chủ quyền và quyền lợi hợp pháp\".",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    }
+  ]
+}

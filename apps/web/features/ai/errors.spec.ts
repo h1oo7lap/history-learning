@@ -5,11 +5,11 @@ import { ApiClientError } from '@/lib/api-client';
 describe('getAiErrorMessage', () => {
   it('maps 429 AI_RATE_LIMITED or RATE_LIMITED to a polite wait message', () => {
     const err1 = new ApiClientError('AI_RATE_LIMITED', 429, 'Rate limit exceeded');
-    expect(getAiErrorMessage(err1)).toContain('quá nhanh');
+    expect(getAiErrorMessage(err1)).toContain('giới hạn số lượt yêu cầu');
     expect(getAiErrorMessage(err1)).toContain('chờ một lúc');
 
     const err2 = new ApiClientError('RATE_LIMITED', 429, 'Too many requests');
-    expect(getAiErrorMessage(err2)).toContain('quá nhanh');
+    expect(getAiErrorMessage(err2)).toContain('giới hạn số lượt yêu cầu');
   });
 
   it('maps 503 AI_BUSY to system busy message', () => {

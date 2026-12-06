@@ -1,7 +1,13 @@
+import { scopeFilters } from '../common/admin-scope';
 import { Injectable, Optional, Inject, forwardRef } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { LessonIndexingService } from '../ai/lesson-indexing.service';
-import { PublishStatus } from '@history-learning/shared';
+import { ProgressStatus, PublishStatus } from '@history-learning/shared';
+import {
+  assertLessonUnlockedForUser,
+  computeGradeLessonUnlockMap,
+  type LessonUnlockInfo,
+} from './lesson-unlock.util';
 import { Prisma } from '../generated/prisma/client';
 import type {
   CreateLessonDto,
@@ -34,6 +40,7 @@ const LESSON_INCLUDE = {
 /** Fields for list endpoints — excludes content/contentJson for performance */
 const LESSON_LIST_SELECT = {
   id: true,
+  gradeId: true,
   title: true,
   slug: true,
   summary: true,
@@ -147,7 +154,54 @@ export class LessonsService {
       this.prisma.lesson.count({ where }),
     ]);
 
-    return paginate(items, total, { page, pageSize });
+    if (!user?.id || items.length === 0) {
+      return paginate(items, total, { page, pageSize });
+    }
+
+    const gradeUnlockMap =
+      user.role !== 'ADMIN' && user.gradeId
+        ? await computeGradeLessonUnlockMap(this.prisma, user.id, user.gradeId)
+        : new Map<string, LessonUnlockInfo>();
+
+    const remainingIds = items
+      .filter((item) => !gradeUnlockMap.has(item.id))
+      .map((item) => item.id);
+
+    const remainingProgressList =
+      remainingIds.length > 0 && this.prisma.lessonProgress?.findMany
+        ? await this.prisma.lessonProgress.findMany({
+            where: { userId: user.id, lessonId: { in: remainingIds } },
+            select: { lessonId: true, status: true },
+          })
+        : [];
+    const remainingProgressMap = new Map(
+      remainingProgressList.map((p) => [p.lessonId, p.status]),
+    );
+
+    const enrichedItems = items.map((item) => {
+      const gradeInfo = gradeUnlockMap.get(item.id);
+      if (gradeInfo) {
+        return {
+          ...item,
+          unlockStatus: gradeInfo.unlockStatus,
+          unlockRequirement: gradeInfo.unlockRequirement,
+        };
+      }
+      const progress = remainingProgressMap.get(item.id);
+      const unlockStatus =
+        progress === ProgressStatus.COMPLETED
+          ? ('COMPLETED' as const)
+          : progress === ProgressStatus.IN_PROGRESS
+            ? ('IN_PROGRESS' as const)
+            : ('AVAILABLE' as const);
+      return {
+        ...item,
+        unlockStatus,
+        unlockRequirement: null,
+      };
+    });
+
+    return paginate(enrichedItems, total, { page, pageSize });
   }
 
   /**
@@ -158,10 +212,24 @@ export class LessonsService {
     slug: string,
     user?: { id?: string; gradeId?: string | null; role?: string },
   ) {
-    const lesson = await this.prisma.lesson.findFirst({
-      where: { slug, status: PublishStatus.PUBLISHED },
-      include: LESSON_INCLUDE,
-    });
+    let lesson;
+
+    try {
+      console.log('[LESSON DEBUG] Finding lesson:', slug);
+
+      lesson = await this.prisma.lesson.findFirst({
+        where: {
+          slug,
+          status: PublishStatus.PUBLISHED,
+        },
+        include: LESSON_INCLUDE,
+      });
+
+      console.log('[LESSON DEBUG] Lesson found:', lesson?.id);
+    } catch (error) {
+      console.error('[LESSON DEBUG] Prisma query failed:', error);
+      throw error;
+    }
     if (!lesson) {
       throw new AppError(
         ErrorCodes.LESSON_NOT_FOUND,
@@ -171,6 +239,7 @@ export class LessonsService {
     }
 
     if (user?.role === 'ADMIN') {
+      await assertLessonUnlockedForUser(this.prisma, lesson, user);
       return this.attachNextLesson(lesson, user);
     }
 
@@ -197,6 +266,7 @@ export class LessonsService {
           );
         }
       }
+      await assertLessonUnlockedForUser(this.prisma, lesson, user);
       return this.attachNextLesson(lesson, user);
     }
 
@@ -261,10 +331,11 @@ export class LessonsService {
    * Supports pagination + search + status/grade/topic/difficulty filters.
    * Does NOT return content or contentJson.
    */
-  async adminFindAll(query: LessonListQueryDto) {
+  async adminFindAll(query: LessonListQueryDto, scope?: string) {
     const { skip, take, page, pageSize } = getPaginationArgs(query);
 
     const where = {
+      AND: [scopeFilters(scope).lesson],
       ...(query.status ? { status: query.status } : {}),
       ...(query.isFeatured !== undefined ? { isFeatured: query.isFeatured } : {}),
       ...(query.search

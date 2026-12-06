@@ -1,3 +1,4 @@
+import "@/components/ui/heritage-learning.css";
 import React from 'react';
 import { QuestionType } from '@history-learning/shared';
 import { Check, CheckSquare, Square } from 'lucide-react';
@@ -42,7 +43,7 @@ export function QuestionCard({
   const isTrueFalse = question.type === QuestionType.TRUE_FALSE;
 
   return (
-    <Card className="border-line shadow-card">
+    <Card className="hl-question border-line shadow-card rounded-2xl">
       <CardHeader className="pb-4 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2">
@@ -79,6 +80,7 @@ export function QuestionCard({
         </CardTitle>
       </CardHeader>
 
+      <div className="hl-steps" aria-hidden="true">{Array.from({ length: totalQuestions }, (_, i) => <span key={i} className={i < questionNumber ? "hl-step-active" : ""} />)}</div>
       <CardContent className="pt-2">
         <div
           role={isMultiple ? 'group' : 'radiogroup'}

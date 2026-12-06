@@ -1,0 +1,23 @@
+{
+  "title": "Đề luyện tập tổng hợp Lớp 6 - Đề số 1",
+  "description": "Đề thi tổng hợp kiến thức lịch sử Lớp 6 (luôn mở cho học sinh luyện tập).",
+  "grade": "GRADE_6",
+  "timeLimit": 900,
+  "passScore": 60,
+  "status": "PUBLISHED",
+  "questions": [
+    {
+      "content": "Câu hỏi số 1 của đề luyện tập?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Giải thích đáp án câu 1.",
+      "displayOrder": 1,
+      "answers": [
+        { "content": "Đáp án A (đúng)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Đáp án B", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Đáp án C", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Đáp án D", "isCorrect": false, "displayOrder": 4 }
+      ]
+    }
+  ]
+}

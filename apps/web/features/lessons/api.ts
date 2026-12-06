@@ -5,6 +5,18 @@ import type { ContentJsonDto } from '@history-learning/shared';
 
 export type Difficulty = 'EASY' | 'MEDIUM' | 'HARD';
 export type LessonStatus = 'DRAFT' | 'PUBLISHED' | 'ARCHIVED';
+export type LessonUnlockStatus = 'LOCKED' | 'AVAILABLE' | 'IN_PROGRESS' | 'COMPLETED';
+
+export interface LessonUnlockRequirement {
+  reason: 'COMPLETE_PREV_LESSON' | 'PASS_PREV_QUIZ';
+  prevLesson: {
+    id: string;
+    title: string;
+    slug: string;
+    displayOrder: number;
+  };
+  pendingQuizzes?: { id: string; title: string }[];
+}
 
 export interface PublicLessonSummary {
   id: string;
@@ -22,9 +34,13 @@ export interface PublicLessonSummary {
   grades?: { gradeId: string; grade: { id: string; name: string; code: string } }[];
   topics: { topicId: string; topic: { id: string; name: string; slug: string } }[];
   periods?: { periodId: string; period: { id: string; name: string; slug: string } }[];
+  unlockStatus?: LessonUnlockStatus;
+  unlockRequirement?: LessonUnlockRequirement | null;
 }
 
 export interface PublicLessonDetail extends PublicLessonSummary {
+  revisionId?: string;
+  revisionCompleted?: boolean;
   content: string;
   contentJson: ContentJsonDto | null;
   characters: {

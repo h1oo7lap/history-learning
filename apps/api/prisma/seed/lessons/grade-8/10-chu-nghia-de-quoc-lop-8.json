@@ -1,0 +1,86 @@
+{
+  "title": "Chủ nghĩa đế quốc",
+  "slug": "10-chu-nghia-de-quoc-lop-8",
+  "chapter": "Chủ đề 3. Thế giới cuối thế kỉ XIX – đầu thế kỉ XX",
+  "summary": "Giải thích sự chuyển biến của chủ nghĩa tư bản sang giai đoạn đế quốc chủ nghĩa cuối thế kỉ XIX – đầu thế kỉ XX và mâu thuẫn dẫn tới chiến tranh thế giới.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "MEDIUM",
+  "estimatedTime": 12,
+  "displayOrder": 10,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_8",
+  "topics": [
+    "lich-su-the-gioi-can-dai"
+  ],
+  "periods": [
+    "the-gioi-can-dai"
+  ],
+  "characters": [],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Chủ nghĩa đế quốc",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Chủ nghĩa đế quốc\" (Chủ đề 3. Thế giới cuối thế kỉ XIX – đầu thế kỉ XX).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Chủ nghĩa đế quốc",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Chủ nghĩa đế quốc\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Chủ nghĩa đế quốc",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Chủ nghĩa đế quốc\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Chủ nghĩa đế quốc",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Chủ nghĩa đế quốc\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được các đặc trưng cơ bản của chủ nghĩa đế quốc cuối thế kỉ XIX – đầu XX.\n- So sánh được đặc điểm của các nước đế quốc lớn: Anh, Pháp, Đức, Mỹ.\n- Hiểu được nguyên nhân sâu xa dẫn tới sự hình thành các khối quân sự đối đầu."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Sự ra đời của chủ nghĩa đế quốc\n- Cuối thế kỉ XIX – đầu thế kỉ XX, quá trình tập trung sản xuất và tư bản dẫn tới sự hình thành các **tổ chức độc quyền** (các-ten, xanh-đi-ca, tơ-rớt) chi phối kinh tế và chính trị -> chủ nghĩa tư bản bước sang giai đoạn **chủ nghĩa đế quốc**.\n- Các nước đế quốc đẩy mạnh xuất khẩu tư bản và tranh giành thuộc địa quyết liệt.\n\n### 2. Đặc điểm các nước đế quốc lớn\n- **Anh**: \"Chủ nghĩa đế quốc thực dân\" (hệ thống thuộc địa rộng lớn nhất thế giới).\n- **Pháp**: \"Chủ nghĩa đế quốc cho vay nặng lãi\".\n- **Đức**: \"Chủ nghĩa đế quốc quân phiệt, hiếu chiến\" (kinh tế vươn lên đứng đầu châu Âu, ít thuộc địa nên ráo riết đòi chia lại thế giới).\n- **Mỹ**: \"Xứ sở của các ông vua công nghiệp\" (nhiều tơ-rớt khổng lồ)."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Chủ nghĩa đế quốc",
+      "caption": "Tư liệu minh họa: Chủ nghĩa đế quốc (Chủ đề 3. Thế giới cuối thế kỉ XIX – đầu thế kỉ XX) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Chủ nghĩa đế quốc — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Dấu hiệu kinh tế quan trọng nhất đánh dấu chủ nghĩa tư bản chuyển sang chủ nghĩa đế quốc là gì? (Gợi ý: Sự xuất hiện và thống trị của các tổ chức độc quyền.)\n2. Vì sao đế quốc Đức mang tính chất \"quân phiệt, hiếu chiến\"? (Gợi ý: Công nghiệp phát triển vượt Anh, Pháp nhưng có ít thuộc địa nên muốn dùng vũ lực chia lại thế giới.)\n3. Mâu thuẫn giữa các nước đế quốc \"già\" (Anh, Pháp) và \"trẻ\" (Đức) đã dẫn tới nguy cơ gì đầu thế kỉ XX?"
+    }
+  ]
+}

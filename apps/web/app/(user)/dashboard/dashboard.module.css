@@ -1,0 +1,21 @@
+/* Scoped dashboard motion and heritage surfaces. */
+.dashboard { --gold: #b58a43; }
+.hero { isolation:isolate; background: radial-gradient(ellipse at 85% 30%, #42634b 0%, transparent 52%), linear-gradient(120deg,#102d26,#193c35 65%,#25483a); box-shadow:0 12px 32px #193c351a; }
+.hero::before { content:""; position:absolute; inset:0; pointer-events:none; background:repeating-linear-gradient(135deg,transparent 0 24px,#e6c38309 25px 26px); }
+.seal { position:absolute; right:8%; top:50%; transform:translateY(-50%); width:220px; aspect-ratio:1; display:grid; place-items:center; color:#e6c38355; border:1px solid #e6c38355; border-radius:50%; outline:8px double #e6c38322; outline-offset:14px; pointer-events:none; }
+.stat { position:relative; overflow:hidden; border-top:3px solid #b58a43; }
+.statIcon { display:grid; place-items:center; width:48px; height:48px; border-radius:14px; background:#eee4ce; color:#79551e; margin-bottom:16px; }
+.stat:nth-child(2) .statIcon { background:#f5e6bd; color:#8a5c13; }
+.stat:nth-child(3) .statIcon { background:#f4e2dc; color:#922b2b; }
+.stat:nth-child(4) .statIcon { background:#e1ebe2; color:#326c56; }
+.eyebrow { display:flex; align-items:center; gap:8px; font-size:11px; letter-spacing:.12em; color:#79551e; font-weight:700; }
+.journey { background:linear-gradient(135deg,#fffdf8,#f4eddf); }
+.shortcut:focus-visible,.journey a:focus-visible,.hero a:focus-visible { outline:3px solid #b58a43; outline-offset:3px; }
+@keyframes enter { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+@media (prefers-reduced-motion:no-preference) {
+ .hero,.stat,.reveal,.level { animation:enter .48s ease-out both; }
+ .stat:nth-child(2){animation-delay:70ms}.stat:nth-child(3){animation-delay:140ms}.stat:nth-child(4){animation-delay:210ms}
+ .stat,.journey,.shortcut,.hero a { transition:box-shadow .22s ease,translate .22s ease,border-color .22s ease; }
+ .stat:hover,.journey:hover,.shortcut:hover,.hero a:hover { translate:0 -3px; box-shadow:0 10px 25px #193c351c; border-color:#b58a43; }
+}
+@media(max-width:640px){.seal{right:-90px;opacity:.45}.hero{background:linear-gradient(120deg,#102d26,#25483a)}}

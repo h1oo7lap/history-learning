@@ -1,3 +1,6 @@
+import { BannerParticles } from "../../components/ui/BannerParticles";
+import "@/components/ui/heritage-learning.css";
+import { officialEducationLevels } from '@/lib/curriculum';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { cookies } from 'next/headers';
@@ -11,7 +14,6 @@ import {
 import type { PaginatedLessons } from '@/features/lessons/api';
 import { LessonCard } from '@/components/lessons/LessonCard';
 import { LessonFilterBar } from '@/components/lessons/LessonFilterBar';
-import { PageHeader } from '@/components/ui/PageHeader';
 import { Button } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { ErrorState } from '@/components/ui/ErrorState';
@@ -60,7 +62,7 @@ async function fetchEducationLevels(): Promise<EducationLevelOption[]> {
   const baseUrl = process.env.API_INTERNAL_URL ?? 'http://localhost:4000';
   try {
     const res = await fetch(`${baseUrl}/api/education-levels`, {
-      next: { revalidate: 3600 },
+      cache: 'no-store',
     });
     if (!res.ok) return [];
     const body = await res.json();
@@ -152,10 +154,12 @@ export default async function LessonsPage({
 
   const sp = await searchParams;
 
-  const [currentUser, educationLevels] = await Promise.all([
+  const [currentUser, rawEducationLevels] = await Promise.all([
     fetchCurrentUser(),
     fetchEducationLevels(),
   ]);
+
+  const educationLevels = officialEducationLevels(rawEducationLevels);
 
   // Tất cả các lớp theo thứ tự cấp học và hiển thị
   const allGrades = educationLevels.flatMap((lvl) => lvl.grades);
@@ -185,7 +189,7 @@ export default async function LessonsPage({
   const difficulty = sp.difficulty ?? '';
 
   // Gọi API lấy bài học cho lớp đang chọn
-  const lessonsResult = await fetchLessons({
+  const lessonsResult = activeGradeId ? await fetchLessons({
     page: sp.page,
     pageSize: sp.pageSize,
     search,
@@ -193,7 +197,7 @@ export default async function LessonsPage({
     gradeId: activeGradeId,
     simulate_error: sp.simulate_error,
     token,
-  });
+  }) : { data: null, error: true };
 
   const { data, error } = lessonsResult;
   const currentPage = data?.page ?? 1;
@@ -222,24 +226,21 @@ export default async function LessonsPage({
   };
 
   return (
-    <div className="max-w-6xl mx-auto px-4 sm:px-6 py-6 md:py-10 space-y-6 md:space-y-8">
+    <div className="ui14-page w-full min-w-0 max-w-6xl mx-auto px-4 sm:px-6 py-6 md:py-10 space-y-6 md:space-y-8">
       {/* ─── Page Header ─── */}
-      <PageHeader
-        title="Bài học Lịch sử"
-        description="Khám phá các trang sử hào hùng của dân tộc Việt Nam phân chia theo từng khối lớp từ lớp 4 đến lớp 12."
-        breadcrumbs={[
-          { label: 'Trang chủ', href: '/' },
-          { label: 'Bài học' },
-        ]}
-      />
+      <section className="ui14-hero ui14-library hl-hero relative overflow-hidden rounded-[28px] bg-[#173b33] p-7 text-[#fff7e8] sm:p-10">
+        <BannerParticles />
+        <div aria-hidden="true" className="absolute -right-16 -top-20 h-64 w-64 rounded-full border-[24px] border-[#c6a15b]/15" />
+        <div className="relative"><p className="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#e7c47d]"><BookOpen size={17}/> Thư viện lịch sử</p><h1 className="font-serif text-3xl font-bold sm:text-5xl">Mở từng trang sử Việt</h1><p className="mt-3 max-w-xl text-sm leading-relaxed text-[#f4e8d0] sm:text-base">Khám phá bài học theo khối lớp, tìm hiểu nhân vật và những dấu mốc lịch sử.</p><p className="mt-5 text-sm font-semibold text-[#e7c47d]">{activeGradeLabel}{data ? ` · ${data.total} bài học phù hợp` : ''}</p></div>
+      </section>
 
       {/* ─── Thông báo ngữ cảnh lớp học ─── */}
-      {userGradeId ? (
+      {userGradeObj ? (
         isViewingUserGrade ? (
           <div className="p-4 rounded-md border border-seal/30 bg-seal/5 flex items-center justify-between flex-wrap gap-3">
-            <div className="flex items-center gap-2.5 text-sm text-ink">
+            <div className="flex min-w-0 max-w-full items-center gap-2.5 text-sm text-ink">
               <CheckCircle2 size={18} className="text-seal shrink-0" aria-hidden="true" />
-              <span>
+              <span className="min-w-0 [overflow-wrap:anywhere]">
                 Đang hiển thị bài học thuộc <strong>{activeGradeLabel}</strong> (Khối lớp của bạn).
               </span>
             </div>
@@ -249,26 +250,26 @@ export default async function LessonsPage({
           </div>
         ) : (
           <div className="p-4 rounded-md border border-bronze/40 bg-bronze/5 flex items-center justify-between flex-wrap gap-3">
-            <div className="flex items-center gap-2.5 text-sm text-ink">
+            <div className="flex min-w-0 max-w-full items-center gap-2.5 text-sm text-ink">
               <GraduationCap size={18} className="text-bronze-ink shrink-0" aria-hidden="true" />
-              <span>
+              <span className="min-w-0 [overflow-wrap:anywhere]">
                 Bạn đang xem bài học của <strong>{activeGradeLabel}</strong>. Khối lớp của bạn là{' '}
                 <strong>{userGradeLabel}</strong>.
               </span>
             </div>
             <Button asChild variant="secondary" size="sm">
-              <Link href="/lessons" className="gap-1.5">
-                <span>Quay về {userGradeLabel} của bạn</span>
-                <ArrowRight size={14} aria-hidden="true" />
+              <Link href="/lessons" className="gap-1.5 min-w-0 max-w-full !whitespace-normal !h-auto">
+                <span className="min-w-0 [overflow-wrap:anywhere]">Quay về {userGradeLabel} của bạn</span>
+                <ArrowRight size={14} className="shrink-0" aria-hidden="true" />
               </Link>
             </Button>
           </div>
         )
       ) : (
         <div className="p-3.5 rounded-md border border-line bg-card/60 flex items-center justify-between flex-wrap gap-3 text-sm text-muted">
-          <div className="flex items-center gap-2">
+          <div className="flex min-w-0 max-w-full items-center gap-2">
             <GraduationCap size={18} className="text-seal shrink-0" aria-hidden="true" />
-            <span>
+            <span className="min-w-0 [overflow-wrap:anywhere]">
               Đang xem bài học theo <strong>{activeGradeLabel}</strong>.
             </span>
           </div>
@@ -297,9 +298,9 @@ export default async function LessonsPage({
             </p>
           </div>
           {userGradeObj && (
-            <span className="text-xs font-medium text-seal bg-seal/10 border border-seal/20 px-2.5 py-1 rounded-full flex items-center gap-1.5">
-              <UserCheck size={14} aria-hidden="true" />
-              Lớp của bạn: <strong>{userGradeLabel}</strong>
+            <span className="text-xs font-medium text-seal bg-seal/10 border border-seal/20 px-2.5 py-1 rounded-full flex min-w-0 max-w-full items-center flex-wrap gap-1.5">
+              <UserCheck size={14} className="shrink-0" aria-hidden="true" />
+              <span className="min-w-0 [overflow-wrap:anywhere]">Lớp của bạn: <strong>{userGradeLabel}</strong></span>
             </span>
           )}
         </div>
@@ -308,12 +309,12 @@ export default async function LessonsPage({
           {educationLevels.map((lvl) => (
             <div
               key={lvl.id}
-              className="flex flex-col sm:flex-row sm:items-center gap-2.5 pt-1.5 border-t border-line/40 first:border-t-0 first:pt-0"
+              className="flex min-w-0 flex-col sm:flex-row sm:items-center gap-2.5 pt-1.5 border-t border-line/40 first:border-t-0 first:pt-0"
             >
-              <span className="text-xs font-semibold uppercase tracking-wider text-bronze-ink sm:w-28 shrink-0">
+              <span className="text-xs font-semibold uppercase tracking-wider text-bronze-ink min-w-0 sm:w-28 shrink-0 [overflow-wrap:anywhere]">
                 {lvl.name}
               </span>
-              <div className="flex flex-wrap gap-2">
+              <div className="flex min-w-0 flex-wrap gap-2">
                 {lvl.grades.map((g) => {
                   const isActive = g.id === activeGradeId;
                   const isUserGrade = g.id === userGradeId;
@@ -322,14 +323,14 @@ export default async function LessonsPage({
                       key={g.id}
                       href={buildGradeUrl(g.id)}
                       className={cn(
-                        'relative inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal min-h-[40px]',
+                        'relative inline-flex min-w-0 max-w-full items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal min-h-[40px]',
                         isActive
                           ? 'bg-seal text-paper shadow-sm'
                           : 'bg-paper hover:bg-line/40 text-ink border border-line hover:border-bronze/60'
                       )}
                       aria-current={isActive ? 'page' : undefined}
                     >
-                      <span>{formatGrade(g)}</span>
+                      <span className="min-w-0 [overflow-wrap:anywhere]">{formatGrade(g)}</span>
                       {isUserGrade && (
                         <span
                           className={cn(
@@ -370,8 +371,8 @@ export default async function LessonsPage({
       {!error && data && (
         <>
           {/* Dòng thông tin số lượng kết quả */}
-          <div className="flex items-center justify-between text-sm text-muted">
-            <p>
+          <div className="flex min-w-0 flex-wrap items-center justify-between gap-2 text-sm text-muted">
+            <p className="min-w-0 [overflow-wrap:anywhere]">
               Có <strong className="font-semibold text-ink">{data.total}</strong> bài học thuộc{' '}
               <strong className="font-semibold text-ink">{activeGradeLabel}</strong>
               {search && (

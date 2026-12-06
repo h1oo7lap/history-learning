@@ -1,3 +1,4 @@
+import "@/components/ui/heritage-learning.css";
 import React from 'react';
 import Link from 'next/link';
 import {
@@ -20,12 +21,22 @@ export interface QuizCardProps {
   quiz: StudentQuizItemDto;
 }
 
+function formatLessonLabel(lesson: { title: string; displayOrder?: number }) {
+  return lesson.displayOrder && lesson.displayOrder > 0
+    ? `Bài ${lesson.displayOrder}: ${lesson.title}`
+    : lesson.title;
+}
+
 export function QuizCard({ quiz }: QuizCardProps) {
   const { status, lastAttempt } = quiz;
-  const firstLessonSlug = quiz.lessons?.[0]?.slug;
+  const sortedLessons = [...(quiz.lessons ?? [])].sort(
+    (a, b) => (a.displayOrder ?? 0) - (b.displayOrder ?? 0),
+  );
+  const primaryLesson = sortedLessons[0];
+  const firstLessonSlug = primaryLesson?.slug;
 
   return (
-    <Card className="flex flex-col h-full transition-shadow duration-150 hover:shadow-pop">
+    <Card className="hl-card hl-quiz-card flex flex-col h-full rounded-2xl overflow-hidden border-t-4 border-t-[#b49a63] motion-safe:transition-all motion-safe:hover:-translate-y-1 hover:shadow-pop">
       <CardHeader className="gap-2">
         <div className="flex items-center justify-between gap-2 flex-wrap">
           <div className="flex items-center gap-1.5">
@@ -33,6 +44,15 @@ export function QuizCard({ quiz }: QuizCardProps) {
             {quiz.grade && (
               <span className="text-xs font-semibold px-2 py-0.5 rounded bg-muted/10 text-muted">
                 {quiz.grade.name}
+              </span>
+            )}
+
+            {/* Thứ tự bài học liên kết */}
+            {primaryLesson?.displayOrder && primaryLesson.displayOrder > 0 && (
+              <span className="text-xs font-semibold px-2 py-0.5 rounded bg-seal/10 text-seal">
+                {sortedLessons.length === 1
+                  ? `Bài ${primaryLesson.displayOrder}`
+                  : `Bài ${primaryLesson.displayOrder}+`}
               </span>
             )}
 
@@ -107,23 +127,37 @@ export function QuizCard({ quiz }: QuizCardProps) {
           )}
         </div>
 
+        {/* Liên kết bài học khi sẵn sàng hoặc đã làm */}
+        {status !== 'LOCKED' && primaryLesson && (
+          <div className="flex items-center gap-1.5 text-xs text-muted">
+            <BookOpen size={13} className="shrink-0 text-bronze-ink" aria-hidden="true" />
+            <Link
+              href={`/lessons/${primaryLesson.slug}`}
+              className="truncate hover:text-seal transition-colors"
+              title={formatLessonLabel(primaryLesson)}
+            >
+              {formatLessonLabel(primaryLesson)}
+            </Link>
+          </div>
+        )}
+
         {/* Thông báo điều kiện mở khóa khi LOCKED (Q12) */}
-        {status === 'LOCKED' && quiz.lessons && quiz.lessons.length > 0 && (
+        {status === 'LOCKED' && sortedLessons.length > 0 && (
           <div className="rounded-md bg-paper border border-line p-2.5 text-xs text-ink-soft">
             <div className="flex items-start gap-1.5">
               <BookOpen size={14} className="shrink-0 text-bronze-ink mt-0.5" aria-hidden="true" />
               <div className="leading-snug">
-                <span>Cần học xong {quiz.lessons.length > 1 ? 'các bài' : 'bài'}: </span>
+                <span>Cần học xong {sortedLessons.length > 1 ? 'các bài' : 'bài'}: </span>
                 <span className="inline-flex flex-wrap gap-1 mt-0.5">
-                  {quiz.lessons.map((lesson, idx) => (
+                  {sortedLessons.map((lesson, idx) => (
                     <span key={lesson.id}>
                       <Link
                         href={`/lessons/${lesson.slug}`}
                         className="font-medium text-seal underline hover:text-seal-dark"
                       >
-                        {lesson.title}
+                        {formatLessonLabel(lesson)}
                       </Link>
-                      {idx < quiz.lessons.length - 1 && ', '}
+                      {idx < sortedLessons.length - 1 && ', '}
                     </span>
                   ))}
                 </span>
@@ -152,13 +186,20 @@ export function QuizCard({ quiz }: QuizCardProps) {
           </Button>
         )}
 
-        {status === 'DONE' && (
-          <Button asChild variant="secondary" size="sm" className="w-full gap-1.5">
-            <Link href={`/quiz/${quiz.id}`}>
-              <RotateCcw size={14} aria-hidden="true" />
-              <span>Làm lại bài</span>
-            </Link>
-          </Button>
+        {status === 'DONE' && lastAttempt && (
+          <div className="w-full flex items-center gap-2">
+            <Button asChild variant="secondary" size="sm" className="flex-1">
+              <Link href={`/quiz/attempts/${lastAttempt.id}`}>
+                <span>Xem lại</span>
+              </Link>
+            </Button>
+            <Button asChild variant="primary" size="sm" className="flex-1 gap-1.5">
+              <Link href={`/quiz/${quiz.id}`}>
+                <RotateCcw size={14} aria-hidden="true" />
+                <span>Làm lại</span>
+              </Link>
+            </Button>
+          </div>
         )}
       </CardFooter>
     </Card>

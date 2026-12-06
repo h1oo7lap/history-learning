@@ -1,0 +1,97 @@
+{
+  "title": "Lê Lợi và Nguyễn Trãi",
+  "slug": "07-le-loi-va-nguyen-trai-lop-5",
+  "chapter": "Chủ đề 2. Đại Việt thời Hậu Lê",
+  "summary": "Tìm hiểu công lao và tư tưởng nhân nghĩa sáng ngời của hai danh nhân Lê Lợi và Nguyễn Trãi trong sự nghiệp giải phóng dân tộc.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "EASY",
+  "estimatedTime": 10,
+  "displayOrder": 7,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_5",
+  "topics": [
+    "doc-lap-va-phong-kien"
+  ],
+  "periods": [
+    "trieu-le-so"
+  ],
+  "characters": [
+    {
+      "slug": "le-loi",
+      "role": "Lãnh tụ khởi nghĩa Lam Sơn"
+    },
+    {
+      "slug": "nguyen-trai",
+      "role": "Quân sư, danh nhân văn hóa"
+    }
+  ],
+  "events": [
+    "khoi-nghia-lam-son"
+  ],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Lê Lợi và Nguyễn Trãi",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Lê Lợi và Nguyễn Trãi\" (Chủ đề 2. Đại Việt thời Hậu Lê).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Lê Lợi và Nguyễn Trãi",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Lê Lợi và Nguyễn Trãi\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Lê Lợi và Nguyễn Trãi",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Lê Lợi và Nguyễn Trãi\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Lê Lợi và Nguyễn Trãi",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Lê Lợi và Nguyễn Trãi\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được vai trò của Lê Lợi và Nguyễn Trãi đối với thắng lợi của khởi nghĩa Lam Sơn.\n- Hiểu được tư tưởng \"lấy đại nghĩa để thắng hung tàn\" qua *Bình Ngô đại cáo*.\n- Biết trân trọng tài năng, đạo đức của các bậc danh nhân dân tộc."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### Lê Lợi – Minh chủ kiên cường\n- **Lê Lợi** (Lê Thái Tổ) là người khởi xướng, quy tụ nhân tài và kiên trì lãnh đạo nghĩa quân suốt 10 năm gian khổ (\"nếm mật nằm gai\") đến thắng lợi cuối cùng.\n- Sau chiến thắng, ông lên ngôi vua năm 1428, lập ra **nhà Hậu Lê**.\n\n### Nguyễn Trãi – Danh nhân văn hóa thế giới\n- **Nguyễn Trãi** là quân sư kiệt xuất của Lê Lợi, người đề ra chiến lược \"tâm công\" (đánh vào lòng người), viết thư dụ hàng các thành giặc mà không tốn xương máu.\n- Đầu năm 1428, ông thay Lê Lợi soạn thảo **_Bình Ngô đại cáo_** – bản tuyên ngôn độc lập hào hùng khẳng định chủ quyền và tư tưởng nhân nghĩa của dân tộc Đại Việt."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Lê Lợi và Nguyễn Trãi",
+      "caption": "Tư liệu minh họa: Lê Lợi và Nguyễn Trãi (Chủ đề 2. Đại Việt thời Hậu Lê) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Lê Lợi và Nguyễn Trãi — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Vai trò của Nguyễn Trãi trong cuộc khởi nghĩa Lam Sơn là gì? (Gợi ý: Quân sư tài ba, thực hiện kế sách tâm công và soạn thảo *Bình Ngô đại cáo*.)\n2. Tư tưởng nhân nghĩa của Nguyễn Trãi thể hiện như thế nào khi quân Minh đầu hàng? (Gợi ý: Tha tội chết cho hàng vạn tù binh, cấp thuyền ngựa cho về nước.)\n3. Vì sao *Bình Ngô đại cáo* có vị trí đặc biệt trong lịch sử văn học và lịch sử dân tộc?"
+    }
+  ]
+}

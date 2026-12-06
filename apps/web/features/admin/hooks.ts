@@ -7,6 +7,7 @@ import {
   lessonsAdminApi,
   usersAdminApi,
   quizzesAdminApi,
+  examsAdminApi,
   relationLookupApi,
 } from './api';
 import type {
@@ -18,8 +19,11 @@ import type {
   CreateLessonPayload,
   UpdateLessonPayload,
   QuizListQuery,
+  ExamListQuery,
   CreateQuizPayload,
   UpdateQuizPayload,
+  CreateExamPayload,
+  UpdateExamPayload,
   QuestionPayload,
 } from './api';
 
@@ -291,10 +295,10 @@ export function useEventOptions() {
 
 export const ADMIN_USERS_KEY = 'admin-users';
 
-export function useAdminUsers() {
+export function useAdminUsers(scope?: string) {
   return useQuery({
-    queryKey: [ADMIN_USERS_KEY],
-    queryFn: () => usersAdminApi.list(),
+    queryKey: [ADMIN_USERS_KEY,scope],
+    queryFn: () => usersAdminApi.list(scope),
   });
 }
 
@@ -359,6 +363,62 @@ export function useSetQuizQuestions() {
     onSuccess: (_data, vars) => {
       qc.invalidateQueries({ queryKey: [QUIZZES_KEY] });
       qc.invalidateQueries({ queryKey: [QUIZZES_KEY, 'detail', vars.id] });
+    },
+  });
+}
+
+// ─── Exams hooks ───────────────────────────────────────────────
+
+export const EXAMS_KEY = 'admin-exams';
+
+export function useAdminExams(query: ExamListQuery) {
+  return useQuery({
+    queryKey: [EXAMS_KEY, query],
+    queryFn: () => examsAdminApi.list(query),
+  });
+}
+
+export function useAdminExam(id: string | null) {
+  return useQuery({
+    queryKey: [EXAMS_KEY, 'detail', id],
+    queryFn: () => examsAdminApi.getOne(id!),
+    enabled: !!id,
+  });
+}
+
+export function useCreateExam() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (dto: CreateExamPayload) => examsAdminApi.create(dto),
+    onSuccess: () => qc.invalidateQueries({ queryKey: [EXAMS_KEY] }),
+  });
+}
+
+export function useUpdateExam() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: ({ id, dto }: { id: string; dto: UpdateExamPayload }) =>
+      examsAdminApi.update(id, dto),
+    onSuccess: () => qc.invalidateQueries({ queryKey: [EXAMS_KEY] }),
+  });
+}
+
+export function useDeleteExam() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (id: string) => examsAdminApi.delete(id),
+    onSuccess: () => qc.invalidateQueries({ queryKey: [EXAMS_KEY] }),
+  });
+}
+
+export function useSetExamQuestions() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: ({ id, questions }: { id: string; questions: QuestionPayload[] }) =>
+      examsAdminApi.setQuestions(id, questions),
+    onSuccess: (_data, vars) => {
+      qc.invalidateQueries({ queryKey: [EXAMS_KEY] });
+      qc.invalidateQueries({ queryKey: [EXAMS_KEY, 'detail', vars.id] });
     },
   });
 }

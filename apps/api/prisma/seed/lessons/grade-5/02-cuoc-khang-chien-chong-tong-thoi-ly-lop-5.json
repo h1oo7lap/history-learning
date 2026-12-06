@@ -1,0 +1,92 @@
+{
+  "title": "Cuộc kháng chiến chống Tống thời Lý",
+  "slug": "02-cuoc-khang-chien-chong-tong-thoi-ly-lop-5",
+  "chapter": "Chủ đề 1. Đại Việt thời Lý – Trần",
+  "summary": "Tìm hiểu cuộc kháng chiến chống quân Tống xâm lược (1075–1077) dưới sự lãnh đạo tài tình của Thái úy Lý Thường Kiệt.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "EASY",
+  "estimatedTime": 10,
+  "displayOrder": 2,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_5",
+  "topics": [
+    "doc-lap-va-phong-kien",
+    "cac-tran-danh-lich-su"
+  ],
+  "periods": [
+    "trieu-ly"
+  ],
+  "characters": [
+    {
+      "slug": "ly-thuong-kiet",
+      "role": "Thái úy chỉ huy kháng chiến"
+    }
+  ],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Cuộc kháng chiến chống Tống thời Lý",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Cuộc kháng chiến chống Tống thời Lý\" (Chủ đề 1. Đại Việt thời Lý – Trần).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Cuộc kháng chiến chống Tống thời Lý",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Cuộc kháng chiến chống Tống thời Lý\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Cuộc kháng chiến chống Tống thời Lý",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Cuộc kháng chiến chống Tống thời Lý\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Cuộc kháng chiến chống Tống thời Lý",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Cuộc kháng chiến chống Tống thời Lý\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được nguyên nhân, diễn biến chính của cuộc kháng chiến chống Tống (1075–1077).\n- Hiểu được chiến lược \"Tiên phát chế nhân\" và phòng tuyến sông Như Nguyệt của Lý Thường Kiệt.\n- Nêu được ý nghĩa bài thơ thần *Nam quốc sơn hà*."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### Chủ động tiến công để tự vệ (1075)\n- Trước âm mưu xâm lược Đại Việt của nhà Tống, Thái úy **Lý Thường Kiệt** chủ trương \"Ngồi yên đợi giặc không bằng đem quân đánh trước để chặn thế mạnh của giặc\".\n- Cuối năm 1075, quân Đại Việt đánh tan các căn cứ tập kết của quân Tống ở Ung Châu, Khâm Châu, Liêm Châu rồi chủ động rút về nước phòng thủ.\n\n### Chiến thắng trên phòng tuyến sông Như Nguyệt (1077)\n- Đầu năm 1077, 30 vạn quân Tống kéo sang bị chặn đứng trước phòng tuyến vững chắc bên bờ nam **sông Như Nguyệt** (sông Cầu).\n- Đêm tối, bài thơ *Nam quốc sơn hà* vang lên khích lệ tinh thần quân sĩ. Lý Thường Kiệt tổ chức phản công bất ngờ, đánh tan quân Tống, buộc chúng phải giảng hòa và rút quân về nước."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Cuộc kháng chiến chống Tống thời Lý",
+      "caption": "Tư liệu minh họa: Cuộc kháng chiến chống Tống thời Lý (Chủ đề 1. Đại Việt thời Lý – Trần) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Cuộc kháng chiến chống Tống thời Lý — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Thế nào là chủ trương \"Tiên phát chế nhân\" của Lý Thường Kiệt? (Gợi ý: Chủ động đánh trước vào nơi tập kết lương thảo, quân đội của giặc để tự vệ.)\n2. Trận quyết chiến chống quân Tống năm 1077 diễn ra ở đâu? (Gợi ý: Trên phòng tuyến sông Như Nguyệt.)\n3. Vì sao bài thơ *Nam quốc sơn hà* được coi là bản Tuyên ngôn Độc lập đầu tiên của nước ta?"
+    }
+  ]
+}

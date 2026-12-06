@@ -1,0 +1,28 @@
+import { describe, it, expect } from 'vitest';
+import { TimedInteractionConfigSchema, TimedStartRequestSchema, TimedEventRequestSchema, publicTimedInteractionConfig, evaluateTimedEvent } from '@history-learning/shared';
+const raw = {schemaVersion:1,kind:'timed_interaction',instructions:'Plant',payload:{durationMs:1000,targetCount:3,minActionIntervalMs:200,actions:[{id:'plant',label:'Plant'},{id:'skip',label:'Skip'}]},validation:{acceptedActionIds:['plant'],explanation:'Done'}};
+const c = TimedInteractionConfigSchema.parse(raw);
+const key='123e4567-e89b-42d3-a456-426614174000';
+const state={startedAtMs:1000,expiresAtMs:2000,nowMs:1000,lastAcceptedAtMs:null,acceptedCount:0};
+describe('Timed interaction contract',()=>{
+ it('parses config',()=>expect(c.kind).toBe('timed_interaction'));
+ it('hides validation',()=>expect(publicTimedInteractionConfig(c)).not.toHaveProperty('validation'));
+ it('rejects unreachable target',()=>expect(TimedInteractionConfigSchema.safeParse({...raw,payload:{...raw.payload,targetCount:6}}).success).toBe(false));
+ it('rejects duplicate actions',()=>expect(TimedInteractionConfigSchema.safeParse({...raw,payload:{...raw.payload,actions:[raw.payload.actions[0],raw.payload.actions[0]]}}).success).toBe(false));
+ it('rejects unknown accepted action',()=>expect(TimedInteractionConfigSchema.safeParse({...raw,validation:{...raw.validation,acceptedActionIds:['missing']}}).success).toBe(false));
+ it('rejects duplicate accepted actions',()=>expect(TimedInteractionConfigSchema.safeParse({...raw,validation:{...raw.validation,acceptedActionIds:['plant','plant']}}).success).toBe(false));
+ it('rejects unsupported version',()=>expect(TimedInteractionConfigSchema.safeParse({...raw,schemaVersion:2}).success).toBe(false));
+ it('accepts start',()=>expect(TimedStartRequestSchema.safeParse({requestKey:key}).success).toBe(true));
+ it('accepts event',()=>expect(TimedEventRequestSchema.safeParse({requestKey:key,actionId:'plant'}).success).toBe(true));
+ it('rejects injected clock',()=>expect(TimedEventRequestSchema.safeParse({requestKey:key,actionId:'plant',receivedAt:1000}).success).toBe(false));
+ it('rejects injected score',()=>expect(TimedEventRequestSchema.safeParse({requestKey:key,actionId:'plant',score:100}).success).toBe(false));
+ it('accepts first event',()=>expect(evaluateTimedEvent(c,state,'plant')).toBe('ACCEPTED'));
+ it('rejects unknown action',()=>expect(evaluateTimedEvent(c,state,'missing')).toBe('UNKNOWN_ACTION'));
+ it('rejects nonaccepted action',()=>expect(evaluateTimedEvent(c,state,'skip')).toBe('NOT_ACCEPTED'));
+ it('rejects deadline equality',()=>expect(evaluateTimedEvent(c,{...state,nowMs:2000},'plant')).toBe('EXPIRED'));
+ it('accepts before deadline',()=>expect(evaluateTimedEvent(c,{...state,nowMs:1999},'plant')).toBe('ACCEPTED'));
+ it('rejects rapid action',()=>expect(evaluateTimedEvent(c,{...state,nowMs:1199,lastAcceptedAtMs:1000,acceptedCount:1},'plant')).toBe('TOO_FAST'));
+ it('accepts interval equality',()=>expect(evaluateTimedEvent(c,{...state,nowMs:1200,lastAcceptedAtMs:1000,acceptedCount:1},'plant')).toBe('ACCEPTED'));
+ it('stops at target',()=>expect(evaluateTimedEvent(c,{...state,nowMs:2000,lastAcceptedAtMs:1400,acceptedCount:3},'plant')).toBe('TARGET_REACHED'));
+ it('rejects inconsistent state',()=>expect(evaluateTimedEvent(c,{...state,acceptedCount:1},'plant')).toBe('INVALID_STATE'));
+});

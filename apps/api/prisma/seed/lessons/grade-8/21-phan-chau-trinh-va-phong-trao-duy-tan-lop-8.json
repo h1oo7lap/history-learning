@@ -1,0 +1,44 @@
+{
+  "title": "Phan Châu Trinh và phong trào Duy Tân",
+  "slug": "21-phan-chau-trinh-va-phong-trao-duy-tan-lop-8",
+  "chapter": "Chủ đề 5. Việt Nam đầu thế kỉ XX đến năm 1918",
+  "summary": "Bài học thuộc Chủ đề 5. Việt Nam đầu thế kỉ XX đến năm 1918 (Lớp 8): Phan Châu Trinh và phong trào Duy Tân.",
+  "thumbnail": null,
+  "difficulty": "MEDIUM",
+  "estimatedTime": 12,
+  "displayOrder": 21,
+  "status": "DRAFT",
+  "isFeatured": false,
+  "grade": "GRADE_8",
+  "topics": [
+    "khang-chien-chong-phap"
+  ],
+  "periods": [
+    "thoi-ky-phap-thuoc"
+  ],
+  "characters": [
+    {
+      "slug": "phan-chau-trinh",
+      "role": "Nhà yêu nước phong trào Duy Tân"
+    }
+  ],
+  "events": [],
+  "media": [],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Nắm được kiến thức trọng tâm về **Phan Châu Trinh và phong trào Duy Tân**.\n- Xác định được bối cảnh, mốc thời gian và ý nghĩa lịch sử liên quan."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n*Đang biên soạn nội dung chi tiết cho bài \"Phan Châu Trinh và phong trào Duy Tân\" (Chủ đề 5. Việt Nam đầu thế kỉ XX đến năm 1918 — Lớp 8).*"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n- Câu hỏi gợi mở 1.\n- Câu hỏi gợi mở 2."
+    }
+  ]
+}

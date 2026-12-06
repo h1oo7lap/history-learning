@@ -1,3 +1,6 @@
+import { BannerParticles } from '@/components/ui/BannerParticles';
+import { HistoryMotion, LivingGallery, HistoricalTimeline, HistoryBackdrop } from '@/components/home/HistoryMotion';
+import { officialEducationLevels } from '@/lib/curriculum';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { cookies } from 'next/headers';
@@ -50,15 +53,7 @@ interface PeriodItem {
 
 // ─── Helpers ───────────────────────────────────────────────────
 
-function formatPeriodYears(startYear: number | null, endYear: number | null): string {
-  if (startYear === null && endYear === null) return '';
-  const fmt = (y: number) => (y < 0 ? `${Math.abs(y)} TCN` : `${y}`);
-  if (startYear !== null && endYear !== null) return `${fmt(startYear)} – ${fmt(endYear)}`;
-  if (startYear !== null) return `Từ ${fmt(startYear)}`;
-  if (endYear !== null) return `Đến ${fmt(endYear)}`;
-  return '';
-}
-
+// Keep test fixtures available to E2E and admin; only curate the public homepage.
 // ─── Data Fetching ──────────────────────────────────────────────
 
 interface HomeData {
@@ -77,9 +72,9 @@ async function fetchHomeData(simulateError: boolean): Promise<HomeData> {
 
   try {
     const [levelsRes, lessonsRes, periodsRes] = await Promise.all([
-      fetch(`${baseUrl}/api/education-levels`, { next: { revalidate: 3600 } }),
-      fetch(`${baseUrl}/api/lessons?pageSize=6&isFeatured=true`, { next: { revalidate: 60 } }),
-      fetch(`${baseUrl}/api/periods`, { next: { revalidate: 3600 } }),
+      fetch(`${baseUrl}/api/education-levels`, { cache: 'no-store' }),
+      fetch(`${baseUrl}/api/lessons?pageSize=6&isFeatured=true`, { cache: 'no-store' }),
+      fetch(`${baseUrl}/api/periods`, { cache: 'no-store' }),
     ]);
 
     if (!levelsRes.ok && !lessonsRes.ok) {
@@ -91,7 +86,7 @@ async function fetchHomeData(simulateError: boolean): Promise<HomeData> {
     const periodsBody = periodsRes.ok ? await periodsRes.json() : null;
 
     return {
-      educationLevels: levelsBody?.success && Array.isArray(levelsBody.data) ? levelsBody.data : [],
+      educationLevels: levelsBody?.success && Array.isArray(levelsBody.data) ? officialEducationLevels(levelsBody.data) : [],
       latestLessons: lessonsBody?.success && lessonsBody.data?.items ? lessonsBody.data.items : [],
       periods: periodsBody?.success && periodsBody.data?.items ? periodsBody.data.items : [],
       error: false,
@@ -116,22 +111,17 @@ export default async function HomePage({
   const isDev = process.env.NODE_ENV !== 'production';
   const simulateError = isDev && sp.simulate_error === '1';
 
-  const { educationLevels, latestLessons, periods, error } = await fetchHomeData(simulateError);
-
-  // Chọn bài học tiêu biểu (isFeatured) cho khung ảnh tư liệu bên phải Hero
-  const featuredLesson =
-    latestLessons.find((l) => l.isFeatured && l.thumbnail) ??
-    latestLessons.find((l) => l.isFeatured) ??
-    latestLessons.find((l) => l.thumbnail) ??
-    latestLessons[0];
+  const { educationLevels, latestLessons, error } = await fetchHomeData(simulateError);
 
   return (
-    <div className="min-h-screen flex flex-col bg-paper">
+    <div className="min-h-screen flex flex-col bg-paper living-page">
       {/* ─── Navbar dùng chung ─── */}
+      <HistoryBackdrop />
       <Navbar />
 
       {/* ─── Nội dung chính ─── */}
-      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12 md:py-16 space-y-16 sm:space-y-20">
+      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12 md:py-16 space-y-16 sm:space-y-20 history-immersive">
+        <HistoryMotion />
         {/* Trường hợp API lỗi */}
         {error ? (
           <div className="py-12">
@@ -144,112 +134,34 @@ export default async function HomePage({
           </div>
         ) : (
           <>
-            {/* ─── 1. Hero: Căn trái, tiêu đề serif, tư liệu thật bên phải ─── */}
-            <section
-              aria-labelledby="hero-title"
-              className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
-            >
-              <div className="lg:col-span-7 space-y-5 text-left">
-                <div className="space-y-2">
-                  <div className="h-[5px] w-16 border-y border-bronze" aria-hidden="true" />
-                  <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-bronze-ink">
-                    Sử liệu & Chương trình phổ thông
-                  </p>
+            <section aria-labelledby="hero-title" className="history-cinematic relative isolate overflow-hidden rounded-2xl bg-[#193c35] text-[#fff8e8] shadow-xl">
+              <div className="absolute inset-0 -z-10 history-drum opacity-90 bg-[url('/history/backgrounds/hinh-nen-powerpoint-lich-su-13-61ced83d7b66-full.webp')] bg-cover bg-center" aria-hidden="true" />
+              <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#102d27] via-[#193c35]/45 to-[#193c35]/15" aria-hidden="true" />
+              <div className="history-spotlight" aria-hidden="true" />
+              <BannerParticles />
+              <div className="grid lg:grid-cols-5 gap-8 p-6 sm:p-12 lg:p-16 items-center min-h-[480px]">
+                <div className="lg:col-span-3 history-hero-copy space-y-6">
+                  <p className="text-xs font-semibold tracking-widest uppercase text-[#e6c480]">Học lịch sử · Khám phá · Sưu tập</p>
+                  <h1 id="hero-title" className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">Mỗi trang sử,<br/>một hành trình.</h1>
+                  <p className="max-w-xl text-base sm:text-lg leading-relaxed text-[#f5ebd8]">Khám phá lịch sử Việt Nam qua các thời đại, chinh phục thử thách và xây dựng bộ sưu tập của riêng bạn.</p>
+                  <div className="flex flex-wrap gap-3">
+                    <Link href={isAuthenticated ? '/campaigns' : '/register'} className="inline-flex items-center gap-2 rounded-lg bg-[#e6c480] px-5 py-3 font-semibold text-[#193c35] hover:bg-[#f5db9e] focus-visible:ring-2 focus-visible:ring-white">Bắt đầu học <ArrowRight size={18}/></Link>
+                    <Link href={isAuthenticated ? '/lessons' : '/login?from=/lessons'} className="rounded-lg border border-[#e6c480] px-5 py-3 font-semibold hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Xem bài học</Link>
+                  </div>
                 </div>
-
-                <h1
-                  id="hero-title"
-                  className="font-serif text-3xl sm:text-4xl lg:text-[44px] font-bold text-ink leading-[1.2] tracking-tight"
-                >
-                  Học lịch sử Việt Nam
-                  <br className="hidden sm:inline" /> theo từng giai đoạn
-                </h1>
-
-                <p className="text-base sm:text-lg text-ink-soft leading-relaxed max-w-xl">
-                  Hệ thống bài học đa phương tiện, niên biểu các thời kỳ và tư liệu lịch sử chọn lọc
-                  dành cho học sinh từ lớp 4 đến lớp 12.
-                </p>
-
-                <div className="flex items-center gap-3 pt-2 flex-wrap">
-                  <Link
-                    href={isAuthenticated ? '/lessons' : '/register'}
-                    className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal rounded-md"
-                  >
-                    <Button variant="primary" size="lg" className="gap-2">
-                      <span>Bắt đầu học</span>
-                      <ArrowRight size={18} aria-hidden="true" />
-                    </Button>
-                  </Link>
-                  <Link
-                    href={isAuthenticated ? '/lessons' : '/login?from=/lessons'}
-                    className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal rounded-md"
-                  >
-                    <Button variant="secondary" size="lg">
-                      <span>Xem bài học</span>
-                    </Button>
-                  </Link>
-                </div>
+                <LivingGallery />
               </div>
-
-              {/* Khung hình ảnh tư liệu thật bên phải (hoặc niên biểu tóm tắt) */}
-              <div className="lg:col-span-5">
-                {isAuthenticated && featuredLesson ? (
-                  <div className="w-full max-w-md mx-auto lg:max-w-none">
-                    <figure className="group rounded-md border border-line bg-card p-3 shadow-card transition-colors hover:border-bronze/60">
-                      <Link
-                        href={`/lessons/${featuredLesson.slug}`}
-                        className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal rounded-sm"
-                      >
-                        <div className="relative aspect-[16/10] overflow-hidden rounded-sm bg-paper border border-line">
-                          {featuredLesson.thumbnail ? (
-                            // eslint-disable-next-line @next/next/no-img-element
-                            <img
-                              src={optimizeCloudinaryUrl(featuredLesson.thumbnail, 800)}
-                              alt={featuredLesson.title}
-                              className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                            />
-                          ) : (
-                            <div className="absolute inset-0 flex flex-col items-center justify-center text-muted">
-                              <BookOpen size={40} className="text-muted/60 mb-2" aria-hidden="true" />
-                              <span className="font-serif text-sm">Tư liệu lịch sử</span>
-                            </div>
-                          )}
-                        </div>
-                        <figcaption className="mt-3 px-1">
-                          <p className="text-[11px] font-semibold uppercase tracking-wider text-bronze-ink">
-                            Bài học nổi bật
-                          </p>
-                          <p className="font-serif text-base font-semibold text-ink line-clamp-1 group-hover:text-seal transition-colors">
-                            {featuredLesson.title}
-                          </p>
-                          <p className="text-[13px] leading-5 text-muted line-clamp-2 mt-1 font-sans">
-                            {featuredLesson.summary || 'Khám phá trang sử hào hùng của dân tộc Việt Nam.'}
-                          </p>
-                        </figcaption>
-                      </Link>
-                    </figure>
-                  </div>
-                ) : (
-                  <div className="w-full max-w-md mx-auto lg:max-w-none rounded-md border border-line bg-card p-5 shadow-card">
-                    <p className="text-xs font-semibold uppercase tracking-wider text-bronze-ink mb-3">
-                      Tiến trình lịch sử
-                    </p>
-                    <ol className="relative ml-2 border-l border-line space-y-4">
-                      {periods.slice(0, 4).map((p) => (
-                        <li key={p.id} className="relative pl-5">
-                          <span
-                            className="absolute -left-[5px] top-1.5 h-2.5 w-2.5 rounded-full bg-seal"
-                            aria-hidden="true"
-                          />
-                          <p className="font-serif text-sm font-semibold text-seal">
-                            {formatPeriodYears(p.startYear, p.endYear)}
-                          </p>
-                          <p className="text-xs text-ink-soft">{p.name}</p>
-                        </li>
-                      ))}
-                    </ol>
-                  </div>
-                )}
+              <p className="px-6 pb-4 text-xs text-[#f5ebd8]">Họa tiết và tranh minh họa lịch sử · Bản thử nội bộ</p>
+            </section>
+            <section aria-labelledby="explore-title" className="space-y-5">
+              <h2 id="explore-title" className="font-serif text-3xl font-bold text-ink">Chọn cách khám phá của bạn</h2>
+              <div className="history-explore grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                {[
+                  {title:'Hành trình lịch sử',desc:'Học theo từng chặng và mở khóa thử thách.',href:'/campaigns',Icon:GraduationCap,art:'card-candidates/ngo-quyen-21322268cd6e-thumb.webp'},
+                  {title:'Thư viện bài học',desc:'Tìm hiểu kiến thức theo khối lớp.',href:'/lessons',Icon:BookOpen,art:'illustrations/chieu-doi-do-64c66ba6c971-thumb.webp'},
+                  {title:'Bộ sưu tập',desc:'Khám phá những thẻ lịch sử đã nhận.',href:'/collection',Icon:Layers,art:'card-candidates/tran-hung-dao-8a69ce2bfea2-thumb.webp'},
+                  {title:'Trợ lý AI',desc:'Đặt câu hỏi về nội dung lịch sử.',href:'/chat',Icon:BookOpen,art:'illustrations/trong-dong-dong-son-e14cde393a62-thumb.webp'},
+                ].map(({title,desc,href,Icon,art})=>(<Link key={href} href={isAuthenticated ? href : `/login?from=${encodeURIComponent(href)}`} className="history-feature group rounded-xl border border-line bg-card p-5 shadow-card transition-colors hover:border-bronze focus-visible:ring-2 focus-visible:ring-seal"><div className="history-feature-image" aria-hidden="true"><img src={`/history/${art}`} alt="" loading="lazy" /></div><Icon className="text-seal mb-4" size={26}/><h3 className="font-serif font-bold text-lg text-ink">{title}</h3><p className="mt-2 text-sm text-muted">{desc}</p><ArrowRight className="mt-4 text-seal" size={18}/></Link>))}
               </div>
             </section>
 
@@ -271,11 +183,11 @@ export default async function HomePage({
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                   {educationLevels.map((level) => (
-                    <Card key={level.id} className="p-5 shadow-card flex flex-col justify-between">
-                      <div>
-                        <div className="flex items-center gap-2 pb-3 mb-4 border-b border-line">
+                    <Card key={level.id} className="min-w-0 p-5 shadow-card flex flex-col justify-between">
+                      <div className="min-w-0">
+                        <div className="flex min-w-0 items-center gap-2 pb-3 mb-4 border-b border-line">
                           <GraduationCap size={20} className="text-seal shrink-0" aria-hidden="true" />
-                          <h3 className="font-serif text-lg font-bold text-ink">{level.name}</h3>
+                          <h3 className="min-w-0 [overflow-wrap:anywhere] font-serif text-lg font-bold text-ink">{level.name}</h3>
                         </div>
 
                         <div className="grid grid-cols-2 gap-2.5">
@@ -287,10 +199,10 @@ export default async function HomePage({
                                   ? `/lessons?grade=${grade.id}`
                                   : `/login?from=${encodeURIComponent(`/lessons?grade=${grade.id}`)}`
                               }
-                              className="p-3 text-center rounded-md border border-line bg-paper/60 hover:bg-card hover:border-bronze/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal"
+                              className="min-w-0 p-3 text-center rounded-md border border-line bg-paper/60 hover:bg-card hover:border-bronze/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal"
                               title={`Xem bài học ${grade.name}`}
                             >
-                              <span className="block font-medium text-sm text-ink">{grade.name}</span>
+                              <span className="block [overflow-wrap:anywhere] font-medium text-sm text-ink">{grade.name}</span>
                             </Link>
                           ))}
                         </div>
@@ -300,47 +212,15 @@ export default async function HomePage({
                 </div>
 
                 <p className="text-xs text-muted">
-                  Nội dung được phân bổ theo khung chương trình sách giáo khoa Lịch sử Việt Nam từ lớp 4 đến lớp 12.
+                  Khám phá nội dung lịch sử theo khối lớp từ lớp 4 đến lớp 12.
                 </p>
               </section>
             )}
 
-            {/* ─── 3. Dòng thời gian các giai đoạn (nếu có dữ liệu) ─── */}
-            {periods.length > 0 && (
-              <section aria-labelledby="periods-title" className="space-y-6">
-                <div>
-                  <div className="h-[5px] w-16 border-y border-bronze" aria-hidden="true" />
-                  <p className="mt-3 text-sm font-semibold uppercase tracking-wide text-bronze-ink">
-                    Tiến trình lịch sử
-                  </p>
-                  <h2 id="periods-title" className="mt-1 font-serif text-2xl md:text-[28px] text-ink">
-                    Các thời kỳ dựng nước và giữ nước
-                  </h2>
-                </div>
-
-                <div className="flex overflow-x-auto pb-3 gap-3 sm:grid sm:grid-cols-2 lg:grid-cols-4 sm:overflow-visible">
-                  {periods.map((p) => {
-                    const years = formatPeriodYears(p.startYear, p.endYear);
-                    return (
-                      <div
-                        key={p.id}
-                        className="min-w-[200px] sm:min-w-0 p-4 rounded-md border border-line bg-card shadow-card flex flex-col justify-between"
-                      >
-                        {years && (
-                          <span className="block font-serif text-xs font-semibold text-seal mb-1">
-                            {years}
-                          </span>
-                        )}
-                        <h3 className="font-serif font-bold text-ink text-base line-clamp-1">
-                          {p.name}
-                        </h3>
-                      </div>
-                    );
-                  })}
-                </div>
-              </section>
-            )}
-
+            <section aria-labelledby="periods-title" className="space-y-6">
+              <h2 id="periods-title" className="font-serif text-3xl font-bold text-ink">Dòng chảy lịch sử Việt Nam</h2>
+              <HistoricalTimeline />
+            </section>
             {/* ─── 4. Bài học mới: Chỉ hiển thị khi đã đăng nhập (ẩn khi chưa đăng nhập) ─── */}
             {isAuthenticated && latestLessons.length > 0 && (
               <section aria-labelledby="latest-lessons-title" className="space-y-6">
@@ -394,7 +274,7 @@ export default async function HomePage({
                   <div className="w-10 h-10 rounded-md bg-seal/10 text-seal flex items-center justify-center">
                     <BookOpen size={22} aria-hidden="true" />
                   </div>
-                  <h3 className="font-serif text-lg font-bold text-ink">Bài học đa phương tiện</h3>
+                  <h3 className="font-serif text-lg font-bold text-ink">Bài học lịch sử</h3>
                   <p className="text-sm text-muted leading-relaxed">
                     Nội dung bài đọc được biên soạn cẩn trọng bám sát SGK, tích hợp tranh ảnh tư liệu, lược đồ lịch
                     sử, âm thanh và video tài liệu trực quan giúp việc học lịch sử trở nên sinh động và sâu sắc.
@@ -426,7 +306,7 @@ export default async function HomePage({
               </p>
               <div className="pt-2 flex items-center justify-center gap-3 flex-wrap">
                 <Link
-                  href={isAuthenticated ? '/lessons' : '/register'}
+                  href={isAuthenticated ? '/campaigns' : '/register'}
                   className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal rounded-md"
                 >
                   <Button variant="primary" size="lg" className="gap-2">

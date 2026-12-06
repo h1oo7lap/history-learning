@@ -35,6 +35,7 @@ export function ChatInput({
   }, [value]);
 
   const handleKeyDown = (e: React.KeyboardEvent<HTMLTextAreaElement>) => {
+    if (e.nativeEvent.isComposing || e.keyCode === 229) return;
     if (e.key === 'Enter' && !e.shiftKey) {
       e.preventDefault();
       if (canSubmit) {
@@ -51,7 +52,7 @@ export function ChatInput({
             e.preventDefault();
             if (canSubmit) onSubmit();
           }}
-          className="relative flex items-end gap-2 p-1.5 sm:p-2 rounded-xl bg-paper border border-line focus-within:border-seal focus-within:ring-1 focus-within:ring-seal transition-all shadow-card"
+          className="relative flex items-end gap-2 p-1.5 sm:p-2 rounded-2xl bg-paper border border-line focus-within:border-seal focus-within:ring-1 focus-within:ring-seal transition-all shadow-card"
         >
           <textarea
             ref={textareaRef}
@@ -92,7 +93,7 @@ export function ChatInput({
               className="h-9 w-9 p-0 rounded-lg shrink-0 flex items-center justify-center cursor-pointer disabled:cursor-not-allowed"
             >
               {isPending ? (
-                <Loader2 size={16} className="animate-spin" aria-hidden="true" />
+                <Loader2 size={16} className="motion-safe:animate-spin" aria-hidden="true" />
               ) : (
                 <Send size={15} aria-hidden="true" />
               )}

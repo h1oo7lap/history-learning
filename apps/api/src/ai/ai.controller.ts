@@ -14,7 +14,7 @@ export class AiController {
   @HttpCode(HttpStatus.OK)
   @UseGuards(UserThrottlerGuard)
   @Throttle({
-    default: { limit: 10, ttl: 60000 },
+    global: { limit: 10, ttl: 60000 },
   })
   async chat(
     @Body(new ZodValidationPipe(AiChatSchema)) dto: AiChatDto,

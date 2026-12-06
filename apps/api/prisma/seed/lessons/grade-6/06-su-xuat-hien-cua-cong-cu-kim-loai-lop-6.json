@@ -1,0 +1,86 @@
+{
+  "title": "Sự xuất hiện của công cụ kim loại",
+  "slug": "06-su-xuat-hien-cua-cong-cu-kim-loai-lop-6",
+  "chapter": "Chủ đề 2. Nguồn gốc loài người",
+  "summary": "Tìm hiểu quá trình con người phát minh ra đồng đỏ, đồng thau và sắt, cùng tác động to lớn của công cụ kim loại đối với sản xuất.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "MEDIUM",
+  "estimatedTime": 12,
+  "displayOrder": 6,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_6",
+  "topics": [
+    "nguon-goc-loai-nguoi-va-nguyen-thuy"
+  ],
+  "periods": [
+    "thoi-ky-nguyen-thuy"
+  ],
+  "characters": [],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Sự xuất hiện của công cụ kim loại",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Sự xuất hiện của công cụ kim loại\" (Chủ đề 2. Nguồn gốc loài người).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Sự xuất hiện của công cụ kim loại",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Sự xuất hiện của công cụ kim loại\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Sự xuất hiện của công cụ kim loại",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Sự xuất hiện của công cụ kim loại\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Sự xuất hiện của công cụ kim loại",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Sự xuất hiện của công cụ kim loại\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được mốc thời gian con người phát hiện và chế tạo công cụ bằng đồng và sắt.\n- Giải thích được công cụ kim loại đã làm tăng năng suất lao động như thế nào.\n- Biết được những nền văn hóa kim khí tiêu biểu ở Việt Nam."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Từ đồng đến sắt\n- Khoảng **3500 TCN**, cư dân Tây Á và Ai Cập bắt đầu biết dùng **đồng đỏ**, sau đó pha chế **đồng thau** (đồng + thiếc) cứng hơn.\n- Khoảng **thế kỉ XV – X TCN**, con người biết luyện **sắt** – kim loại cứng, sắc bén và phổ biến hơn hẳn đồng.\n\n### 2. Tác động của công cụ kim loại\n- Nhờ rìu, cuốc, lưỡi cày bằng đồng và sắt, con người khai phá được nhiều vùng đất mới, phá rừng làm rẫy, đào kênh tưới tiêu.\n- Năng suất lao động tăng lên nhanh chóng, xuất hiện **sản phẩm dư thừa** thường xuyên.\n- Ở Việt Nam, nghề luyện kim phát triển rực rỡ qua các nền văn hóa Phùng Nguyên, Đồng Đậu, Gò Mun và đỉnh cao là **Văn hóa Đông Sơn**."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Sự xuất hiện của công cụ kim loại",
+      "caption": "Tư liệu minh họa: Sự xuất hiện của công cụ kim loại (Chủ đề 2. Nguồn gốc loài người) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Sự xuất hiện của công cụ kim loại — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Kim loại nào được con người sử dụng đầu tiên để làm công cụ? (Gợi ý: Đồng đỏ, sau đó đến đồng thau và sắt.)\n2. Vì sao công cụ bằng sắt tạo ra bước tiến lớn hơn công cụ bằng đồng? (Gợi ý: Sắt cứng hơn, sắc hơn và quặng sắt phổ biến hơn.)\n3. Sự dư thừa sản phẩm do công cụ kim loại mang lại đã dẫn tới hệ quả xã hội nào?"
+    }
+  ]
+}

@@ -1,7 +1,13 @@
+import { RelatedHistoryVideos } from '@/features/videos/VideoLibrary';
+import { ReadingProgress } from "@/components/lessons/ReadingProgress";
+import "@/components/ui/heritage-learning.css";
 import type { Metadata } from 'next';
 import { notFound, redirect } from 'next/navigation';
 import { cookies } from 'next/headers';
 import Link from 'next/link';
+import { PreviewLearningArt } from '@/components/lessons/PreviewLearningArt';
+import { lessonFullArt } from '@/lib/previewLearningArt';
+
 import {
   Clock,
   GraduationCap,
@@ -30,25 +36,28 @@ import type { PublicLessonDetail } from '@/features/lessons/api';
 async function fetchLesson(
   slug: string,
   token?: string,
-): Promise<{ data: PublicLessonDetail | null; restricted?: boolean; message?: string }> {
+  nodeId?: string,
+): Promise<{ data: PublicLessonDetail | null; restricted?: boolean; locked?: boolean; message?: string }> {
   try {
     const baseUrl = process.env.API_INTERNAL_URL ?? 'http://localhost:4000';
-    const res = await fetch(`${baseUrl}/api/lessons/${slug}`, {
+    const res = await fetch(`${baseUrl}/api/${nodeId ? `campaigns/nodes/${encodeURIComponent(nodeId)}/lesson` : `lessons/${encodeURIComponent(slug)}`}`, {
       headers: token ? { Cookie: `access_token=${token}`, Authorization: `Bearer ${token}` } : {},
       cache: 'no-store',
     });
     if (res.status === 403) {
       const body = await res.json().catch(() => null);
+      const isLocked = body?.error?.code === 'LESSON_LOCKED' || body?.code === 'LESSON_LOCKED';
       return {
         data: null,
         restricted: true,
-        message: body?.message || 'Bài học này thuộc lớp cao hơn lớp của bạn',
+        locked: isLocked,
+        message: body?.error?.message || body?.message || 'Bài học này thuộc lớp cao hơn lớp của bạn',
       };
     }
     if (res.status === 404) return { data: null };
     if (!res.ok) throw new Error(`Failed to fetch lesson: ${res.status}`);
     const body = await res.json();
-    return { data: body.success ? (body.data as PublicLessonDetail) : null };
+    return { data: body.success && (!nodeId || body.data?.slug === slug) ? (body.data as PublicLessonDetail) : null };
   } catch {
     return { data: null };
   }
@@ -58,13 +67,16 @@ async function fetchLesson(
 
 export async function generateMetadata({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{ campaignNodeId?: string; campaignId?: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
+  const { campaignNodeId } = await searchParams;
   const cookieStore = await cookies();
   const token = cookieStore.get('access_token')?.value;
-  const { data: lesson } = await fetchLesson(slug, token);
+  const { data: lesson } = await fetchLesson(slug, token, campaignNodeId);
   if (!lesson) return { title: 'Bài học Lịch sử' };
 
   return {
@@ -92,14 +104,18 @@ const difficultyBadgeVariant: Record<string, BadgeVariant> = {
 
 export default async function LessonPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{ campaignNodeId?: string; campaignId?: string }>;
 }) {
   const { slug } = await params;
+  const { campaignNodeId, campaignId } = await searchParams;
+  const campaignBack = typeof campaignId === 'string' && typeof campaignNodeId === 'string' && /^[a-zA-Z0-9_-]+$/.test(campaignId) && /^[a-zA-Z0-9_-]+$/.test(campaignNodeId) ? `/campaigns/${encodeURIComponent(campaignId)}?stage=${encodeURIComponent(campaignNodeId)}#stage-${encodeURIComponent(campaignNodeId)}` : null;
   const cookieStore = await cookies();
   const token = cookieStore.get('access_token')?.value;
 
-  const { data: lesson, restricted, message } = await fetchLesson(slug, token);
+  const { data: lesson, restricted, locked, message } = await fetchLesson(slug, token, campaignNodeId);
 
   if (restricted) {
     if (!token) {
@@ -115,7 +131,9 @@ export default async function LessonPage({
             {message || 'Bài học này thuộc lớp cao hơn lớp của bạn'}
           </h1>
           <p className="text-muted text-sm sm:text-base max-w-md mx-auto">
-            Nội dung bài học này nằm ngoài phạm vi khối lớp hiện tại của bạn. Bạn có thể quay lại danh sách để tiếp tục các bài học trong chương trình của mình.
+            {locked
+              ? 'Hãy hoàn thành bài học trước và đạt bài quiz liên quan (nếu có) để mở khóa bài học này.'
+              : 'Nội dung bài học này nằm ngoài phạm vi khối lớp hiện tại của bạn. Bạn có thể quay lại danh sách để tiếp tục các bài học trong chương trình của mình.'}
           </p>
         </div>
         <div className="pt-2">
@@ -149,11 +167,12 @@ export default async function LessonPage({
   const gradeLabel = grade ? formatGrade(grade) : null;
 
   return (
-    <div className="max-w-6xl mx-auto px-4 sm:px-6 py-6 md:py-10 space-y-8">
+    <div className="w-full min-w-0 max-w-6xl mx-auto [overflow-wrap:anywhere] px-4 sm:px-6 py-6 md:py-10 space-y-8">
+      {campaignBack && <Link href={campaignBack} className="ui14-back"><ArrowLeft size={16}/> Quay lại chiến dịch</Link>}
       {/* ─── Breadcrumb ─── */}
       <nav aria-label="Breadcrumb" className="text-sm text-muted">
         <ol className="flex items-center flex-wrap gap-1.5">
-          <li>
+          <li className="min-w-0 max-w-full">
             <Link
               href="/"
               className="text-muted hover:text-seal transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal rounded-sm"
@@ -164,7 +183,7 @@ export default async function LessonPage({
           <li aria-hidden="true" className="text-muted/60">
             <ChevronRight size={14} />
           </li>
-          <li>
+          <li className="min-w-0 max-w-full">
             <Link
               href="/lessons"
               className="text-muted hover:text-seal transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal rounded-sm"
@@ -177,7 +196,7 @@ export default async function LessonPage({
               <li aria-hidden="true" className="text-muted/60">
                 <ChevronRight size={14} />
               </li>
-              <li>
+              <li className="min-w-0 max-w-full">
                 <Link
                   href={`/lessons?grade=${grade.id}`}
                   className="text-muted hover:text-seal transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal rounded-sm"
@@ -201,31 +220,38 @@ export default async function LessonPage({
       </nav>
 
       {/* ─── Two-column layout: Reading Column + Sidebar ─── */}
-      <div className="flex flex-col lg:flex-row items-start justify-center gap-10 lg:gap-12">
+      <div className="flex min-w-0 flex-col lg:flex-row items-start justify-center gap-10 lg:gap-12">
         {/* ─── Main reading column (max-w-[68ch]) ─── */}
         <main id="lesson-content" className="w-full max-w-[68ch] mx-auto lg:mx-0 flex-1 min-w-0">
           {/* Header */}
-          <header className="mb-8 space-y-4">
+          <header className="hl-reading-header mb-8 space-y-4 rounded-[24px] border border-[#d9c7a6] bg-[#fffdf8] p-5 sm:p-8">
+            <p className="text-xs font-bold uppercase tracking-widest text-[#916a35]">Nhật ký khám phá · Bài học lịch sử</p>
             {/* Meta badges row */}
             <div className="flex items-center flex-wrap gap-2.5 sm:gap-3 text-xs sm:text-sm text-muted">
+              {lesson.displayOrder > 0 && (
+                <span className="text-xs font-semibold px-2 py-0.5 rounded bg-seal/10 text-seal">
+                  Bài {lesson.displayOrder}
+                </span>
+              )}
+
               <Badge variant={difficultyVariant}>{difficultyLabel}</Badge>
 
-              <span className="inline-flex items-center gap-1.5 font-medium">
+              <span className="inline-flex min-w-0 max-w-full items-center gap-1.5 font-medium">
                 <Clock size={15} className="text-muted/80 shrink-0" aria-hidden="true" />
                 <span>{lesson.estimatedTime} phút đọc</span>
               </span>
 
               {grade && gradeLabel && (
-                <span className="inline-flex items-center gap-1.5">
+                <span className="inline-flex min-w-0 max-w-full items-center gap-1.5">
                   <GraduationCap size={16} className="text-muted/80 shrink-0" aria-hidden="true" />
-                  <span>{gradeLabel}</span>
+                  <span className="min-w-0 [overflow-wrap:anywhere]">{gradeLabel}</span>
                 </span>
               )}
 
               {periods.length > 0 && (
-                <span className="inline-flex items-center gap-1.5">
+                <span className="inline-flex min-w-0 max-w-full items-center gap-1.5">
                   <Calendar size={15} className="text-muted/80 shrink-0" aria-hidden="true" />
-                  <span>{periods.map((p) => p.name).join(', ')}</span>
+                  <span className="min-w-0 [overflow-wrap:anywhere]">{periods.map((p) => p.name).join(', ')}</span>
                 </span>
               )}
             </div>
@@ -243,7 +269,8 @@ export default async function LessonPage({
             )}
 
             {/* Cover image (fixed aspect ratio, fallback placeholder, LCP priority) */}
-            {lesson.thumbnail && (
+            {['van-lang-au-lac-lop-4', 'van-minh-van-lang-au-lac-lop-10', 'thoi-dai-cac-vua-hung-dung-nuoc'].includes(lesson.slug) && <figure className="mb-4 overflow-hidden rounded-xl border border-line"><img src="/history/commons/long-doi-son.jpg" alt="Trống đồng Long Đọi Sơn" className="w-full max-h-80 object-contain bg-paper" loading="lazy" /><figcaption className="p-3 text-xs">Trống đồng Long Đọi Sơn · Gary Todd · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Long_Doi_Son_Bronze_Drum_a.jpg" target="_blank" rel="noreferrer" className="underline">Nguồn ảnh</a></figcaption></figure>}
+            {lessonFullArt[lesson.slug] ? <PreviewLearningArt key={lesson.slug} src={lessonFullArt[lesson.slug]!} className="h-72 rounded-xl sm:h-96" /> : lesson.thumbnail && (
               <div className="pt-2">
                 <LessonImage src={lesson.thumbnail} alt={lesson.title} />
               </div>
@@ -254,7 +281,8 @@ export default async function LessonPage({
           <TableOfContents headings={headings} className="lg:hidden" />
 
           {/* ─── Article content ─── */}
-          <article className="prose-history">
+          <ReadingProgress />
+          <article className="prose-history hl-article">
             {lesson.contentJson ? (
               <BlockRenderer contentJson={lesson.contentJson} />
             ) : (
@@ -263,14 +291,16 @@ export default async function LessonPage({
           </article>
 
           {/* ─── End of lesson actions ─── */}
+          <RelatedHistoryVideos lessonId={lesson.id} lessonSlug={lesson.slug} />
+
           <footer className="border-t border-line mt-12 pt-8 flex items-center justify-between flex-wrap gap-4">
             <Link
-              href="/lessons"
+              href={campaignBack ?? "/lessons"}
               className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal rounded-md"
             >
               <Button variant="secondary" size="md">
                 <ArrowLeft size={16} aria-hidden="true" />
-                <span>Quay lại danh sách bài học</span>
+                <span>{campaignBack ? "Quay lại chặng hiện tại" : "Quay lại danh sách bài học"}</span>
               </Button>
             </Link>
             <div className="flex items-center gap-3 flex-wrap">
@@ -284,8 +314,11 @@ export default async function LessonPage({
                 </Button>
               </Link>
               <LessonProgressControl
+                key={`${lesson.id}:${campaignNodeId ?? 'normal'}:${lesson.revisionId ?? 'current'}`}
                 lessonId={lesson.id}
+                revisionCompleted={lesson.revisionCompleted}
                 quiz={lesson.quiz}
+                gradeId={lesson.gradeId ?? grade?.id}
                 nextLesson={lesson.nextLesson}
               />
               {!token && lesson.nextLesson && (
@@ -303,13 +336,13 @@ export default async function LessonPage({
         {/* ─── Sidebar column (desktop sticky, mobile complementary cards) ─── */}
         <aside
           aria-label="Thông tin bài học bổ sung"
-          className="w-full lg:w-72 xl:w-80 shrink-0 space-y-6"
+          className="w-full min-w-0 max-w-full lg:w-72 xl:w-80 shrink-0 space-y-6"
         >
           {/* Desktop Table of Contents (sticky, hidden on mobile) */}
           <TableOfContents headings={headings} className="hidden lg:block" />
 
           {/* Lesson Information Card */}
-          <Card className="p-5 shadow-card">
+          <Card className="min-w-0 p-5 shadow-card">
             <div className="flex items-center gap-2 pb-3 mb-3 border-b border-line text-sm font-semibold text-ink">
               <Info size={18} className="text-seal shrink-0" aria-hidden="true" />
               <span>Thông tin bài học</span>
@@ -329,25 +362,25 @@ export default async function LessonPage({
               </div>
 
               {grade && gradeLabel && (
-                <div className="flex items-start justify-between gap-3">
+                <div className="flex min-w-0 items-start justify-between gap-3">
                   <dt className="text-muted shrink-0">Lớp học</dt>
-                  <dd className="font-medium text-ink text-right">{gradeLabel}</dd>
+                  <dd className="min-w-0 font-medium text-ink text-right [overflow-wrap:anywhere]">{gradeLabel}</dd>
                 </div>
               )}
 
               {periods.length > 0 && (
-                <div className="flex items-start justify-between gap-3">
+                <div className="flex min-w-0 items-start justify-between gap-3">
                   <dt className="text-muted shrink-0">Giai đoạn</dt>
-                  <dd className="font-medium text-ink text-right">
+                  <dd className="min-w-0 font-medium text-ink text-right [overflow-wrap:anywhere]">
                     {periods.map((p) => p.name).join(', ')}
                   </dd>
                 </div>
               )}
 
               {topics.length > 0 && (
-                <div className="flex items-start justify-between gap-3">
+                <div className="flex min-w-0 items-start justify-between gap-3">
                   <dt className="text-muted shrink-0">Chủ đề</dt>
-                  <dd className="font-medium text-ink text-right">
+                  <dd className="min-w-0 font-medium text-ink text-right [overflow-wrap:anywhere]">
                     {topics.map((t) => t.name).join(', ')}
                   </dd>
                 </div>
@@ -357,7 +390,7 @@ export default async function LessonPage({
 
           {/* Related Characters Card (only displayed when data exists) */}
           {lesson.characters && lesson.characters.length > 0 && (
-            <Card className="p-5 shadow-card">
+            <Card className="min-w-0 p-5 shadow-card">
               <div className="flex items-center gap-2 pb-3 mb-3 border-b border-line text-sm font-semibold text-ink">
                 <Users size={18} className="text-seal shrink-0" aria-hidden="true" />
                 <span>Nhân vật lịch sử</span>
@@ -381,7 +414,7 @@ export default async function LessonPage({
 
           {/* Related Events Card (only displayed when data exists) */}
           {lesson.events && lesson.events.length > 0 && (
-            <Card className="p-5 shadow-card">
+            <Card className="min-w-0 p-5 shadow-card">
               <div className="flex items-center gap-2 pb-3 mb-3 border-b border-line text-sm font-semibold text-ink">
                 <Bookmark size={18} className="text-seal shrink-0" aria-hidden="true" />
                 <span>Sự kiện liên quan</span>

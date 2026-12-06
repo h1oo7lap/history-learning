@@ -1,0 +1,86 @@
+{
+  "title": "Cách mạng tháng Mười Nga năm 1917",
+  "slug": "08-cach-mang-thang-muoi-nga-nam-1917-lop-11",
+  "chapter": "Chủ đề 2. Chủ nghĩa xã hội từ năm 1917 đến nay",
+  "summary": "Phân tích tình hình nước Nga năm 1917 từ Cách mạng tháng Hai đến thắng lợi của Cách mạng tháng Mười và ý nghĩa lịch sử đối với thế giới và Việt Nam.",
+  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "difficulty": "HARD",
+  "estimatedTime": 15,
+  "displayOrder": 8,
+  "status": "PUBLISHED",
+  "isFeatured": false,
+  "grade": "GRADE_11",
+  "topics": [
+    "lich-su-the-gioi-hien-dai"
+  ],
+  "periods": [
+    "the-gioi-hien-dai"
+  ],
+  "characters": [],
+  "events": [],
+  "media": [
+    {
+      "type": "IMAGE",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "title": "Tranh, ảnh tư liệu: Cách mạng tháng Mười Nga năm 1917",
+      "description": "Hình ảnh minh họa trọng tâm cho bài \"Cách mạng tháng Mười Nga năm 1917\" (Chủ đề 2. Chủ nghĩa xã hội từ năm 1917 đến nay).",
+      "displayOrder": 1
+    },
+    {
+      "type": "AUDIO",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Audio tóm tắt bài: Cách mạng tháng Mười Nga năm 1917",
+      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Cách mạng tháng Mười Nga năm 1917\".",
+      "displayOrder": 2
+    },
+    {
+      "type": "VIDEO",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "title": "Video bài giảng: Cách mạng tháng Mười Nga năm 1917",
+      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Cách mạng tháng Mười Nga năm 1917\".",
+      "displayOrder": 3
+    },
+    {
+      "type": "DOCUMENT",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
+      "title": "Phiếu học tập & tư liệu đọc thêm: Cách mạng tháng Mười Nga năm 1917",
+      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Cách mạng tháng Mười Nga năm 1917\".",
+      "displayOrder": 4
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "text",
+      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được bối cảnh nước Nga đầu năm 1917 và cục diện hai chính quyền song song sau Cách mạng tháng Hai.\n- Nêu được diễn biến thắng lợi của Cách mạng tháng Mười Nga (1917) và vai trò của V. I. Lê-nin.\n- Phân tích được ý nghĩa lịch sử to lớn của Cách mạng tháng Mười Nga đối với thế giới và Việt Nam."
+    },
+    {
+      "id": "blk-2",
+      "type": "text",
+      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Từ Cách mạng tháng Hai đến Cách mạng tháng Mười (1917)\n- Đầu 1917, Chiến tranh thế giới thứ nhất đẩy nước Nga vào khủng hoảng trầm trọng. Tháng 2/1917 (lịch Nga), cách mạng lật đổ Nga hoàng, tạo ra **hai chính quyền song song**: Chính phủ lâm thời tư sản và các Xô viết đại biểu công – nông – binh.\n- Tháng 4/1917, **V. I. Lê-nin** đề ra *Luận cương tháng Tư*, chỉ rõ con đường chuyển từ cách mạng dân chủ tư sản sang cách mạng xã hội chủ nghĩa.\n- Đêm 24–25/10 (tức **6–7/11/1917**), quân khởi nghĩa đánh chiếm Cung điện Mùa Đông, thành lập Chính quyền Xô viết.\n\n### 2. Ý nghĩa lịch sử\n- Lần đầu tiên trong lịch sử, giai cấp công nhân và nhân dân lao động lên nắm chính quyền; mở ra kỉ nguyên mới cho lịch sử nhân loại và soi sáng con đường giải phóng dân tộc cho Nguyễn Ái Quốc và cách mạng Việt Nam."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+      "alt": "Hình ảnh tư liệu minh họa bài học: Cách mạng tháng Mười Nga năm 1917",
+      "caption": "Tư liệu minh họa: Cách mạng tháng Mười Nga năm 1917 (Chủ đề 2. Chủ nghĩa xã hội từ năm 1917 đến nay) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+    },
+    {
+      "id": "blk-aud-1",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
+      "title": "Âm thanh thuyết minh: Cách mạng tháng Mười Nga năm 1917 — [Thay bằng file audio Cloudinary thực tế]"
+    },
+    {
+      "id": "blk-vid-1",
+      "type": "video",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    {
+      "id": "blk-3",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Sau Cách mạng tháng Hai năm 1917, cục diện chính trị ở nước Nga có điểm gì đặc biệt? (Gợi ý: Tồn tại song song hai chính quyền: Chính phủ lâm thời tư sản và Xô viết.)\n2. Vai trò của V. I. Lê-nin trong Cách mạng tháng Mười Nga 1917 là gì?\n3. Cách mạng tháng Mười Nga có ảnh hưởng như thế nào tới con đường cứu nước của Nguyễn Ái Quốc?"
+    }
+  ]
+}

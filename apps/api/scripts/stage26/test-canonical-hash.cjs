@@ -1,0 +1,18 @@
+const assert = require('node:assert/strict');
+const {hash,serialize}=require('./canonical-hash.cjs');
+const fixture={title:'Lịch sử',summary:null,content:'Nội dung',contentJson:{blocks:[{type:'text',text:'abc'}],meta:{z:1,a:2}},thumbnail:null,difficulty:'EASY',estimatedTime:10};
+const reordered={estimatedTime:10,difficulty:'EASY',thumbnail:null,contentJson:{meta:{a:2,z:1},blocks:[{text:'abc',type:'text'}]},content:'Nội dung',summary:null,title:'Lịch sử'};
+assert.equal(hash(fixture),hash(reordered),'Object key order must not matter');
+assert.equal(hash({...fixture,title:'Li\u0301ch sử'}),hash({...fixture,title:'Lích sử'}),'NFC must normalize');
+assert.notEqual(hash(fixture),hash({...fixture,content:'Khác'}));
+assert.notEqual(hash(fixture),hash({...fixture,contentJson:{...fixture.contentJson,blocks:[]}}));
+assert.notEqual(hash(fixture),hash({...fixture,contentJson:{blocks:[{type:'text',text:'abc'}],meta:{z:2,a:1}}}));
+assert.notEqual(hash(fixture),hash({...fixture,contentJson:{blocks:[{type:'text',text:'abc'}],meta:{z:1,a:2},extra:null}}));
+assert.notEqual(hash(fixture),hash({...fixture,contentJson:{blocks:[{type:'text',text:'abc'}],meta:{z:1,a:2}},summary:''}));
+assert.throws(()=>hash({...fixture,summary:undefined}));
+assert.throws(()=>hash({...fixture,estimatedTime:NaN}));
+assert.throws(()=>hash({...fixture,contentJson:{a:undefined}}));
+assert.equal(hash(fixture).length,64);
+console.log('PASS: Stage 26C canonical hash proposal offline deterministic tests (10 assertions)');
+console.log('Fixture SHA256:',hash(fixture));
+console.log('NOTE: proposal only; not authorized as production canonical hash.');
