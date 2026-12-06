@@ -1,6 +1,6 @@
 import { describe, it, expect, vi } from 'vitest';
-import { TimedActivityService } from './timed-activity.service';
-vi.mock('./activity-access',()=>({resolveActivityAccess:vi.fn(async()=>({progress:{id:'p',status:'IN_PROGRESS'},enrollment:{status:'IN_PROGRESS'},resolved:{configHash:'hash',config:{kind:'timed_interaction',payload:{targetCount:3,durationMs:2000}}}}))}));
+import { TimedActivityService } from '../timed-activity.service';
+vi.mock('../activity-access',()=>({resolveActivityAccess:vi.fn(async()=>({progress:{id:'p',status:'IN_PROGRESS'},enrollment:{status:'IN_PROGRESS'},resolved:{configHash:'hash',config:{kind:'timed_interaction',payload:{targetCount:3,durationMs:2000}}}}))}));
 const requestKey='123e4567-e89b-42d3-a456-426614174000';
 function fixture(status='ACTIVE') {
  const now=new Date('2026-01-01T00:00:01Z');

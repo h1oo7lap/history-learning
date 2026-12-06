@@ -1,6 +1,6 @@
 import { describe, it, expect, vi } from 'vitest';
-import { TimedActivityService } from './timed-activity.service';
-vi.mock('./activity-access',()=>({resolveActivityAccess:vi.fn(async()=>({progress:{id:'p'},resolved:{configHash:'hash',config:{kind:'timed_interaction',payload:{targetCount:3}}}}))}));
+import { TimedActivityService } from '../timed-activity.service';
+vi.mock('../activity-access',()=>({resolveActivityAccess:vi.fn(async()=>({progress:{id:'p'},resolved:{configHash:'hash',config:{kind:'timed_interaction',payload:{targetCount:3}}}}))}));
 function fixture(status='ACTIVE',missing=false,hash='hash') {
  const now=new Date('2026-01-01T00:00:01Z');
  const session={id:'s',status,configHash:hash,startedAt:new Date('2026-01-01T00:00:00Z'),expiresAt:new Date('2026-01-01T00:00:02Z'),attemptId:['COMPLETED','EXPIRED'].includes(status)?'attempt':null};

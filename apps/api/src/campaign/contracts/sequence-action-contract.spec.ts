@@ -1,8 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { BadRequestException } from '@nestjs/common';
-import { resolveActivityConfig, isPassingEvidence } from './activity-config';
-import { activityPublicConfig, parseActivitySubmission, sameActivitySubmission, gradeActivitySubmission } from './activity-submission';
-import { validateDraftRelease } from './campaign-release-validator';
+import { resolveActivityConfig, isPassingEvidence } from '../activity-config';
+import { activityPublicConfig, parseActivitySubmission, sameActivitySubmission, gradeActivitySubmission } from '../activity-submission';
+import { validateDraftRelease } from '../campaign-release-validator';
 const states = ['start','ready','done','failed'].map(id=>({id,label:id,description:id}));
 const actions = ['prepare','finish','skip','wait'].map(id=>({id,label:id}));
 const transitions = [

@@ -1,6 +1,6 @@
 import { describe,it,expect } from 'vitest';
 import { TimedInteractionConfigSchema } from '@history-learning/shared';
-import { replayTimedEvents,timedOutcome } from './timed-activity-evidence';
+import { replayTimedEvents,timedOutcome } from '../timed-activity-evidence';
 const config=TimedInteractionConfigSchema.parse({schemaVersion:1,kind:'timed_interaction',instructions:'Plant',payload:{durationMs:1000,targetCount:2,minActionIntervalMs:200,actions:[{id:'plant',label:'Plant'}]},validation:{acceptedActionIds:['plant'],explanation:'Done'}});
 const session={id:'s',startedAt:new Date(1000),expiresAt:new Date(2000)};
 const event=(ms:number,i=0)=>({id:String(i),sessionId:'s',requestKey:`123e4567-e89b-42d3-a456-42661417400${i}`,actionId:'plant',receivedAt:new Date(ms)});

@@ -1,8 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { BadRequestException } from '@nestjs/common';
-import { resolveActivityConfig, isPassingEvidence } from './activity-config';
-import { activityPublicConfig, parseActivitySubmission, sameActivitySubmission, gradeActivitySubmission } from './activity-submission';
-import { validateDraftRelease } from './campaign-release-validator';
+import { resolveActivityConfig, isPassingEvidence } from '../activity-config';
+import { activityPublicConfig, parseActivitySubmission, sameActivitySubmission, gradeActivitySubmission } from '../activity-submission';
+import { validateDraftRelease } from '../campaign-release-validator';
 const points = [{id:'p1',label:'A',description:'First'},{id:'p2',label:'B',description:'Second'}];
 const config = {schemaVersion:1,kind:'exploration',instructions:'Explore all',payload:{points},validation:{completionRule:'ALL_POINTS',explanation:'Done'}};
 const resolve = (c: unknown = config, type = 'EXPLORATION') => resolveActivityConfig({type,config:c});

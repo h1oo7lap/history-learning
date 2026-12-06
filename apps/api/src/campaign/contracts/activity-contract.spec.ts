@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { resolveActivityContract } from '@history-learning/shared';
-import { resolveActivityConfig } from './activity-config';
+import { resolveActivityConfig } from '../activity-config';
 const config = {"schemaVersion": 1, "kind": "decision", "instructions": "Choose", "payload": {"question": "Q", "options": [{"id": "a", "label": "A"}, {"id": "b", "label": "B"}]}, "validation": {"correctOptionId": "a", "explanation": "E"}};
 const key = '123e4567-e89b-42d3-a456-426614174000';
 describe('Versioned activity registry', () => {

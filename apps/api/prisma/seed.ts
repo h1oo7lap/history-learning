@@ -36,6 +36,10 @@ async function main() {
   const { seedAtlas } = await import('./seed/atlas.js');
   await seedAtlas(prisma);
 
+  // Seed sample Campaigns (published journeys with lessons, interactive activities, rewards)
+  const { seedCampaigns } = await import('./seed/campaigns.js');
+  await seedCampaigns(prisma);
+
   console.log('✅ Seed completed');
 }
 

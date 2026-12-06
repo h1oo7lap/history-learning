@@ -1,8 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { BadRequestException } from '@nestjs/common';
-import { resolveActivityConfig, isPassingEvidence } from './activity-config';
-import { activityPublicConfig, parseActivitySubmission, sameActivitySubmission, gradeActivitySubmission } from './activity-submission';
-import { validateDraftRelease } from './campaign-release-validator';
+import { resolveActivityConfig, isPassingEvidence } from '../activity-config';
+import { activityPublicConfig, parseActivitySubmission, sameActivitySubmission, gradeActivitySubmission } from '../activity-submission';
+import { validateDraftRelease } from '../campaign-release-validator';
 const items = [{id:'a',label:'A'},{id:'b',label:'B'},{id:'c',label:'C'}];
 const groups = [{id:'x',label:'X'},{id:'y',label:'Y'}];
 const assignments = [{itemId:'a',groupId:'x'},{itemId:'b',groupId:'x'},{itemId:'c',groupId:'y'}];

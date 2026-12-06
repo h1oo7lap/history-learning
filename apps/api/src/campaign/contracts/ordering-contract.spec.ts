@@ -1,9 +1,9 @@
 import { describe, it, expect } from 'vitest';
 import { BadRequestException } from '@nestjs/common';
 import { OrderingConfigSchema, OrderingSubmissionSchema, resolveActivityContract } from '@history-learning/shared';
-import { resolveActivityConfig, isPassingEvidence } from './activity-config';
-import { activityPublicConfig, parseActivitySubmission, sameActivitySubmission, gradeActivitySubmission } from './activity-submission';
-import { validateDraftRelease } from './campaign-release-validator';
+import { resolveActivityConfig, isPassingEvidence } from '../activity-config';
+import { activityPublicConfig, parseActivitySubmission, sameActivitySubmission, gradeActivitySubmission } from '../activity-submission';
+import { validateDraftRelease } from '../campaign-release-validator';
 const config = {schemaVersion:1,kind:'ordering',instructions:'Order',payload:{items:[{id:'c',label:'C'},{id:'a',label:'A'},{id:'b',label:'B'}]},validation:{correctOrder:['a','b','c'],explanation:'E'}};
 const resolved = resolveActivityConfig({type:'TIMELINE',config})!;
 const requestKey = '123e4567-e89b-42d3-a456-426614174000';

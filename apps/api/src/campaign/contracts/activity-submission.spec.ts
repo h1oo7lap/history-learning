@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { BadRequestException } from '@nestjs/common';
-import { resolveActivityConfig } from './activity-config';
-import { activityPublicConfig, parseActivitySubmission, sameActivitySubmission, gradeActivitySubmission } from './activity-submission';
+import { resolveActivityConfig } from '../activity-config';
+import { activityPublicConfig, parseActivitySubmission, sameActivitySubmission, gradeActivitySubmission } from '../activity-submission';
 const resolved = resolveActivityConfig({type:'MINIGAME',config:{schemaVersion:1,kind:'decision',instructions:'Choose',payload:{question:'Q',options:[{id:'a',label:'A'},{id:'b',label:'B'}]},validation:{correctOptionId:'a',explanation:'E'}}})!;
 const requestKey = '123e4567-e89b-42d3-a456-426614174000';
 const answer = {requestKey,optionId:'a'};

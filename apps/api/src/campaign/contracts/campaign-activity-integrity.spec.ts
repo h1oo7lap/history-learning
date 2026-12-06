@@ -1,8 +1,8 @@
 import { describe, it, expect, vi } from 'vitest';
-import { CampaignActivityService } from './campaign-activity.service';
-import { resolveActivityAccess } from './activity-access';
-import { resolveActivityConfig } from './activity-config';
-vi.mock('./activity-access',()=>({resolveActivityAccess:vi.fn()}));
+import { CampaignActivityService } from '../campaign-activity.service';
+import { resolveActivityAccess } from '../activity-access';
+import { resolveActivityConfig } from '../activity-config';
+vi.mock('../activity-access',()=>({resolveActivityAccess:vi.fn()}));
 const resolved=resolveActivityConfig({type:'MINIGAME',config:{schemaVersion:1,kind:'decision',instructions:'Choose',payload:{question:'Q',options:[{id:'a',label:'A'},{id:'b',label:'B'}]},validation:{correctOptionId:'a',explanation:'E'}}})!;
 const requestKey='123e4567-e89b-42d3-a456-426614174000';
 const answer={requestKey,optionId:'a'};

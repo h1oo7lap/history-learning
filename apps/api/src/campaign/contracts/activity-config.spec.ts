@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { resolveActivityConfig, isPassingEvidence } from './activity-config';
+import { resolveActivityConfig, isPassingEvidence } from '../activity-config';
 const config = {schemaVersion: 1, kind: 'decision', instructions: 'Choose', payload: {question: 'Q', options: [{id:'a',label:'A'},{id:'b',label:'B'}]}, validation: {correctOptionId:'a',explanation:'E'}};
 const resolved = resolveActivityConfig({type:'REFLECTION',config})!;
 const requestKey = '123e4567-e89b-42d3-a456-426614174000';

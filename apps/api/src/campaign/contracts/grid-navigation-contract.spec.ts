@@ -1,8 +1,8 @@
 import { describe,it,expect } from 'vitest';
 import { BadRequestException } from '@nestjs/common';
-import { resolveActivityConfig,isPassingEvidence } from './activity-config';
-import { activityPublicConfig,gradeActivitySubmission,parseActivitySubmission,sameActivitySubmission } from './activity-submission';
-import { validateDraftRelease } from './campaign-release-validator';
+import { resolveActivityConfig,isPassingEvidence } from '../activity-config';
+import { activityPublicConfig,gradeActivitySubmission,parseActivitySubmission,sameActivitySubmission } from '../activity-submission';
+import { validateDraftRelease } from '../campaign-release-validator';
 const payload={width:3,height:3,start:{x:0,y:0},goal:{x:2,y:2},obstacles:[{x:1,y:1}],collectibles:[{id:'c',label:'Item',x:2,y:0}],maxMoves:8};
 const config={schemaVersion:1,kind:'grid_navigation',instructions:'Navigate',payload,validation:{completionRule:'GOAL_AND_ALL_COLLECTIBLES',explanation:'Done'}};
 const resolve=(c:unknown=config,type='MINIGAME')=>resolveActivityConfig({type,config:c});

@@ -1,9 +1,9 @@
 import { describe, it, expect } from 'vitest';
 import { BadRequestException } from '@nestjs/common';
 import { MatchingConfigSchema, MatchingSubmissionSchema, resolveActivityContract } from '@history-learning/shared';
-import { resolveActivityConfig, isPassingEvidence } from './activity-config';
-import { activityPublicConfig, parseActivitySubmission, sameActivitySubmission, gradeActivitySubmission } from './activity-submission';
-import { validateDraftRelease } from './campaign-release-validator';
+import { resolveActivityConfig, isPassingEvidence } from '../activity-config';
+import { activityPublicConfig, parseActivitySubmission, sameActivitySubmission, gradeActivitySubmission } from '../activity-submission';
+import { validateDraftRelease } from '../campaign-release-validator';
 const config = {schemaVersion:1,kind:'matching',instructions:'Match',payload:{leftItems:[{id:'l1',label:'A'},{id:'l2',label:'B'}],rightItems:[{id:'r1',label:'X'},{id:'r2',label:'Y'}]},validation:{correctPairs:[{leftId:'l1',rightId:'r2'},{leftId:'l2',rightId:'r1'}],explanation:'E'}};
 const resolved = resolveActivityConfig({type:'MATCHING',config})!;
 const requestKey = '123e4567-e89b-42d3-a456-426614174000';
