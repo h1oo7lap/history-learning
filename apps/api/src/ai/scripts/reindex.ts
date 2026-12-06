@@ -9,7 +9,6 @@ import { LessonIndexingService } from '../lesson-indexing.service';
 async function main() {
   console.log('=== History Learning — AI Lesson Reindexing Script ===');
 
-  if (process.env.HL_E2E_ALLOW_TEST !== 'YES') throw new Error('TEST flag required');
   const config = new ConfigService();
   const prisma = new PrismaService(config);
   await prisma.onModuleInit();
