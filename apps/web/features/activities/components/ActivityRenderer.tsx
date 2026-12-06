@@ -113,6 +113,7 @@ function ActivitySession<T extends KeyedSubmission, A>({ activity, userId, nodeI
   const [busy, setBusy] = useState(false);
   const [syncing, setSyncing] = useState(false);
   const [synced, setSynced] = useState(false);
+  const [hasPending, setHasPending] = useState(false);
   const submit = useSubmitActivity(userId, nodeId, activity.activityId, contract.submissionSchema);
   const sync = useSyncActivityNode(nodeId);
   const review = useActivityAttempt(userId, activity.reviewAttemptId ?? '');
@@ -122,6 +123,7 @@ function ActivitySession<T extends KeyedSubmission, A>({ activity, userId, nodeI
     try {
       const pending = loadTypedPending(window.sessionStorage, storageKey, contract.submissionSchema);
       guard.current = new GenericSubmissionGuard(contract.submissionSchema, contract.buildSubmission, undefined, pending);
+      setHasPending(!!guard.current.pendingSubmission);
       setChoice(contract.restoreAnswer(pending));
       setReady(true);
     } catch { setStorageError('Không thể khôi phục lượt nộp. Hãy kiểm tra lưu trữ trình duyệt.'); }
@@ -141,18 +143,19 @@ function ActivitySession<T extends KeyedSubmission, A>({ activity, userId, nodeI
   async function send() {
     if (!ready || storageError || !activity.canSubmit || activity.completed || guard.current.isBusy || guard.current.isCompleted || !canSubmit(choice)) return;
     let body;
-    try { body = guard.current.begin(choice); } catch (e) { setError(e instanceof Error ? e.message : 'Không thể nộp bài'); return; }
+    try { body = guard.current.begin(choice); setHasPending(!!guard.current.pendingSubmission); } catch (e) { setError(e instanceof Error ? e.message : 'Không thể nộp bài'); return; }
     try { saveTypedPending(window.sessionStorage, storageKey, body, contract.submissionSchema); }
-    catch { guard.current.uncertain(); setStorageError('Không thể lưu lượt nộp an toàn. Chưa gửi đáp án.'); return; }
+    catch { guard.current.uncertain(); setHasPending(!!guard.current.pendingSubmission); setStorageError('Không thể lưu lượt nộp an toàn. Chưa gửi đáp án.'); return; }
     setBusy(true); setError('');
     try {
       const response = await submit.mutateAsync(body);
-      guard.current.confirm(response.passed); setResult(response);
+      guard.current.confirm(response.passed); setHasPending(!!guard.current.pendingSubmission); setResult(response);
       try { saveTypedPending(window.sessionStorage, storageKey, null, contract.submissionSchema); }
       catch { setStorageError('Không thể xóa lượt nộp đã xác nhận. Hãy kiểm tra lưu trữ trình duyệt.'); }
       if (response.passed) await syncNode();
     } catch (e) {
       guard.current.uncertain();
+      setHasPending(!!guard.current.pendingSubmission);
       setError(e instanceof ApiClientError && e.status >= 400 && e.status < 500
         ? `Máy chủ từ chối yêu cầu (${e.status}): ${e.message}. Tải lại trang để kiểm tra trạng thái trước khi thử lại.`
         : e instanceof Error && e.message === 'OFFLINE' ? 'Không có kết nối mạng. Hãy kết nối lại rồi thử lại lượt nộp.' : 'Chưa xác định kết quả. Hãy thử lại cùng lựa chọn.');
@@ -168,10 +171,10 @@ function ActivitySession<T extends KeyedSubmission, A>({ activity, userId, nodeI
       <p role="status">{nodeCompleted === true ? 'Chặng đã hoàn thành.' : nodeCompleted === undefined ? 'Đang kiểm tra tiến độ chặng. Nếu chưa tải được, hãy tải lại trang.' : synced ? 'Đã đồng bộ tiến độ chặng.' : 'Kết quả đã lưu. Có thể đồng bộ tiến độ chặng.'}</p>
       {nodeCompleted === false && !synced && <button className={button} disabled={syncing || busy} onClick={() => void syncNode()}>{syncing ? 'Đang đồng bộ...' : 'Đồng bộ tiến độ'}</button>}
     </div> : activity.canSubmit ? <>
-      {renderAnswer(choice, !ready || !!storageError || busy || !!guard.current.pendingSubmission, answer => {setChoice(answer); setResult(null);})}
+      {renderAnswer(choice, !ready || !!storageError || busy || hasPending, answer => {setChoice(answer); setResult(null);})}
       {storageError && <p role="alert">{storageError}</p>}
       {error && <p role="alert" className="text-red-700">{error}. Nếu chưa xác định kết quả, hãy thử lại cùng lựa chọn.</p>}
-      <button className={button} disabled={!ready || !!storageError || busy || !canSubmit(choice)} onClick={() => void send()}>{busy ? 'Đang xử lý...' : guard.current.pendingSubmission ? 'Thử lại lượt nộp' : 'Nộp đáp án'}</button>
+      <button className={button} disabled={!ready || !!storageError || busy || !canSubmit(choice)} onClick={() => void send()}>{busy ? 'Đang xử lý...' : hasPending ? 'Thử lại lượt nộp' : 'Nộp đáp án'}</button>
     </> : <p>Hoạt động không thể tiếp tục.</p>}
   </div>;
 }

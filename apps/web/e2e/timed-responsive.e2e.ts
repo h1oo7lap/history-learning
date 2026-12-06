@@ -11,7 +11,7 @@ for (const width of [360,1024]) test(`G3E ${width} timed recovery`,async({contex
  const user=await setup(context);
  const api=`/api/campaigns/nodes/${id('node')}/activities/${id('timed_interaction')}/timed`;
  const href=`/campaigns/${id('campaign')}/nodes/${id('node')}/activities/${id('timed_interaction')}`;
- const snapshot=async(s:string)=>readApiData<any>(await context.request.get(`${api}/${s}`),200);
+ const snapshot=async(s:string)=>readApiData<{status:string}>(await context.request.get(`${api}/${s}`),200);
  const btn=(name:string)=>page.getByRole('button',{name,exact:true});
  const start=()=>btn('Bắt đầu nhiệm vụ');const retry=()=>btn('Thử lại yêu cầu đang chờ');const refresh=()=>btn('Kiểm tra lại phiên');
  const component=page.locator('section').filter({has:page.getByRole('heading',{name:'E2E timed_interaction',level:2,exact:true})});const alert=component.getByRole('alert');const key='history.activity.timed.v1:'+JSON.stringify([user.id,id('node'),id('timed_interaction')]);
@@ -155,7 +155,7 @@ for (const width of [360,1024]) test(`G3E ${width} timed recovery`,async({contex
  await page.route(active,route=>route.fulfill({status:200,contentType:'application/json',body}));await page.reload();await expect(alert).toBeVisible();await expect(refresh()).toBeEnabled();await expect(start()).toBeDisabled();await page.unroute(active);await refresh().click();await expect(start()).toBeEnabled();await log(r);
  }
  // R03: forward to real backend, verify committed session, then drop response.
- let committed:any;let original:any;
+ let committed!:{sessionId:string};let original!:Record<string,unknown>;
  await page.route(startUrl,async route=>{original=route.request().postDataJSON();const response=await route.fetch();expect(response.ok()).toBe(true);committed=(await response.json()).data;await route.abort('failed');});
  await start().click();await expect(retry()).toBeEnabled();await expect(alert).toBeVisible();await page.unroute(startUrl);
  expect(committed.sessionId).toBeTruthy();expect((await snapshot(committed.sessionId)).status).toBe('ACTIVE');expect((await stored()).pending.body).toEqual(original);await log('R03-commit');

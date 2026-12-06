@@ -14,12 +14,13 @@ test('Timed lifecycle and persisted evidence',async({context,page,browserName})=
  await readApiData(await context.request.post(`/api/campaigns/nodes/${id('node')}/start`,{headers}),201);
  const api=`/api/campaigns/nodes/${id('node')}/activities/${id('timed_interaction')}/timed`;
  const href=`/campaigns/${id('campaign')}/nodes/${id('node')}/activities/${id('timed_interaction')}`;
- const post=async(path:string,data?:object)=>{const r=await context.request.post(api+path,{headers,data});expect(r.ok()).toBe(true);return readApiData<any>(r,r.status());};
- const snapshot=async(s:string)=>readApiData<any>(await context.request.get(`${api}/${s}`),200);
+ type TimedResponse={sessionId:string;status:string;attemptId:string|null;duplicate?:boolean;acceptedCount:number};
+ const post=async(path:string,data?:object)=>{const r=await context.request.post(api+path,{headers,data});expect(r.ok()).toBe(true);return readApiData<TimedResponse>(r,r.status());};
+ const snapshot=async(s:string)=>readApiData<TimedResponse>(await context.request.get(`${api}/${s}`),200);
  const button=(name:string)=>page.getByRole('button',{name,exact:true});
  async function clickPost(name:string,path:string){const p=page.waitForResponse(r=>new URL(r.url()).pathname===api+path&&r.request().method()==='POST');await button(name).click();const r=await p;expect(r.ok()).toBe(true);const body=await r.json();expect(body.success).toBe(true);return {data:body.data,request:r.request().postDataJSON()};}
  await page.goto(href);await expect(button('Bắt đầu nhiệm vụ')).toBeEnabled();
- expect(await readApiData<any>(await context.request.get(`${api}/active`),200)).toBeNull();
+ expect(await readApiData<TimedResponse|null>(await context.request.get(`${api}/active`),200)).toBeNull();
  const first=await clickPost('Bắt đầu nhiệm vụ','/start');const a=first.data.sessionId;expect(first.data.status).toBe('ACTIVE');
  expect((await post('/start',first.request)).sessionId).toBe(a);
  const alias={requestKey:randomUUID()};expect((await post('/start',alias)).sessionId).toBe(a);

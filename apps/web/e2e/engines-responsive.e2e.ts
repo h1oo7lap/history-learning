@@ -29,7 +29,7 @@ for(const width of [360,1024]) test(`G3CD ${width} nine engines`,async({context,
  for(const kind of kinds)await test.step(kind,async()=>{
  const api=`/api/campaigns/nodes/${id('node')}/activities/${id(kind)}`;
  const href=`/campaigns/${id('campaign')}/nodes/${id('node')}/activities/${id(kind)}`;
- const state=await readApiData<any>(await context.request.get(api),200);expect(state.config.kind).toBe(kind);expect(state.config).not.toHaveProperty('validation');
+ const state=await readApiData<{config:{kind:string}&Record<string,unknown>}>(await context.request.get(api),200);expect(state.config.kind).toBe(kind);expect(state.config).not.toHaveProperty('validation');
  await page.goto(href);await expect(page.getByRole('heading',{name:`E2E ${kind}`,exact:true})).toBeVisible();
  await check(`${kind} initial`);
  const submit=page.getByRole('button',{name:'Nộp đáp án',exact:true});
@@ -42,7 +42,7 @@ for(const width of [360,1024]) test(`G3CD ${width} nine engines`,async({context,
  const body=await response.json();expect(body.success).toBe(true);expect(body.data.passed).toBe(good);expect(body.data.score).toBe(good?100:0);
  await expect(page.getByText(`Điểm: ${good?100:0}/100`,{exact:true})).toBeVisible();
  }
- await expect.poll(async()=> (await readApiData<any>(await context.request.get(api),200)).completed).toBe(true);
+ await expect.poll(async()=> (await readApiData<{completed:boolean}>(await context.request.get(api),200)).completed).toBe(true);
  await page.reload();await expect(page.getByText('Điểm: 100/100',{exact:true})).toBeVisible();await expect(submit).toHaveCount(0);
  await check(`${kind} review`);
  console.log('ENGINE PASS',browserName,width,kind,user.id);
