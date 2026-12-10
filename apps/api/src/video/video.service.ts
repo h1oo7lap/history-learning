@@ -7,6 +7,7 @@ import {
 } from '@nestjs/common';
 import { randomUUID } from 'node:crypto';
 import {
+  isLocalExpansionVideoUrl,
   videoSegments,
   type VideoContext,
   type VideoHeartbeat,
@@ -210,6 +211,14 @@ export class VideoService {
     };
   }
 
+  private async requireTestForLocalMedia(tx: Prisma.TransactionClient, ...sources: string[]) {
+    if (!sources.some(isLocalExpansionVideoUrl)) return;
+    const [target] = await tx.$queryRaw<{ name: string }[]>`SELECT current_database() AS name`;
+    if (target?.name !== 'history_learning_main_custom') {
+      throw new BadRequestException('Nguồn phát cục bộ chỉ dùng trên MAIN CUSTOM');
+    }
+  }
+
   async save(input: VideoInput, slug?: string) {
     const { lessonIds, eventIds, characterIds, ...fields } = input;
     const playbackKey = normalizePlayback(fields.provider, fields.playbackKey);
@@ -225,6 +234,7 @@ export class VideoService {
     }
     try {
       return await this.db.$transaction(async (tx) => {
+        await this.requireTestForLocalMedia(tx, playbackKey, fields.sourceUrl);
         await tx.$executeRaw`LOCK TABLE historical_videos IN SHARE ROW EXCLUSIVE MODE`;
         if (slug)
           await tx.$queryRaw`SELECT id FROM historical_videos WHERE slug = ${slug} FOR UPDATE`;
@@ -363,6 +373,7 @@ export class VideoService {
 
   async saveTranscript(slug: string, dto: VideoTranscriptInput) {
     return this.db.$transaction(async (tx) => {
+      await this.requireTestForLocalMedia(tx, dto.sourceUrl);
       await tx.$queryRaw`SELECT id FROM historical_videos WHERE slug = ${slug} FOR UPDATE`;
       const video = await tx.historicalVideo.findUnique({ where: { slug } });
       if (!video) throw new NotFoundException('Không tìm thấy video');

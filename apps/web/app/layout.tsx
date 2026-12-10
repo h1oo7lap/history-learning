@@ -22,8 +22,8 @@ const sans = Be_Vietnam_Pro({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Học Lịch Sử - Nền tảng học lịch sử Việt Nam',
-    template: '%s | Học Lịch Sử',
+    default: 'Sử Việt - Nền tảng học lịch sử Việt Nam',
+    template: '%s | Sử Việt',
   },
   description:
     'Nền tảng học lịch sử Việt Nam cho học sinh từ lớp 4 đến lớp 12. Học bài, làm bài kiểm tra và thu thập thẻ lịch sử.',

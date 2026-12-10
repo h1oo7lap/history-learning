@@ -305,7 +305,7 @@ export default async function LessonPage({
             </Link>
             <div className="flex items-center gap-3 flex-wrap">
               <Link
-                href={`/chat?lessonId=${lesson.id}`}
+                href={`/chat?${new URLSearchParams({ lessonId: lesson.id, lessonSlug: slug, lessonTitle: lesson.title, ...(campaignBack && campaignId && campaignNodeId ? { campaignId, campaignNodeId } : {}) }).toString()}`}
                 className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal rounded-md"
               >
                 <Button variant="secondary" size="md">

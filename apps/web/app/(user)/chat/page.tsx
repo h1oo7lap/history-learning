@@ -4,7 +4,7 @@ import { ChatPageClient } from './ChatPageClient';
 import { Loader2 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Hỏi đáp Lịch sử | Học Lịch Sử',
+  title: 'Hỏi đáp Lịch sử | Sử Việt',
   description: 'Trợ lý học tập AI giải đáp thắc mắc và cung cấp tư liệu lịch sử Việt Nam đáng tin cậy.',
 };
 

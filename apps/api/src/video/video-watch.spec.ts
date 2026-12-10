@@ -12,6 +12,15 @@ function state(position = 0, coverage: Interval[] = [], playing = true) {
 }
 
 describe('video provider inputs', () => {
+  it('accepts only scoped local expansion MP4 URLs', () => {
+    for (const port of [3000, 3002]) {
+      const url = `http://localhost:${port}/hl-test-media/hl-expansion01-g05-van-mieu-va-viec-hoc.mp4`;
+      expect(normalizePlayback('MP4', url)).toBe(url);
+      expect(normalizePlayback('YOUTUBE', url)).toBeNull();
+      expect(normalizePlayback('MP4', url + '?x=1')).toBeNull();
+    }
+    expect(normalizePlayback('MP4', 'http://localhost:3000/other.mp4')).toBeNull();
+  });
   it('normalizes trusted YouTube URL variants', () => {
     const id = 'N0BIcOTSD9k';
     for (const url of [

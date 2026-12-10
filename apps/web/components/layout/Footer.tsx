@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { History, ArrowUp, ArrowUpRight } from 'lucide-react';
+import { ArrowUp, ArrowUpRight } from 'lucide-react';
 import styles from './Footer.module.css';
 
 const groups = [
@@ -25,11 +25,11 @@ export function Footer() {
           <div>
             <p className={styles.eyebrow}>KHÁM PHÁ QUÁ KHỨ · KIẾN TẠO TƯƠNG LAI</p>
             <Link href="/" onClick={(e) => handleLinkClick(e, '/')} className={styles.brand}>
-              <span className={styles.logo}><History size={23} aria-hidden="true" /></span>
-              <span>Học Lịch Sử</span>
+              <span className={styles.logo}><img src="/brand/logo-sv.webp" alt="" width={44} height={44} className="h-11 w-11 shrink-0 object-contain" /></span>
+              <span>Sử Việt</span>
             </Link>
             <p className={styles.description}>Nền tảng học và ôn tập lịch sử Việt Nam dành cho học sinh từ lớp 4 đến lớp 12.</p>
-            <p className={styles.motto}>Mỗi trang sử, một hành trình khám phá.</p>
+            <p className={styles.motto}>Dòng chảy thời gian – Dòng chảy tri thức</p>
           </div>
           {groups.map(group => (
             <nav key={group.title} aria-label={group.title} className={styles.nav}>
@@ -43,7 +43,7 @@ export function Footer() {
           ))}
         </div>
         <div className={styles.bottom}>
-          <p>© {new Date().getFullYear()} Học Lịch Sử. Bản quyền tư liệu thuộc về các tác giả và nguồn lưu trữ lịch sử.</p>
+          <p>© {new Date().getFullYear()} Sử Việt. Bản quyền tư liệu thuộc về các tác giả và nguồn lưu trữ lịch sử.</p>
           <button type="button" onClick={scrollToTop} className={styles.top}>Lên đầu trang <ArrowUp size={16} aria-hidden="true" /></button>
         </div>
       </div>
