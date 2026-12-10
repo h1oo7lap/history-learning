@@ -193,7 +193,7 @@ export default function PracticeWrongQuestionsPage({
             </CardTitle>
           </CardHeader>
 
-          <CardContent className="pt-6 pb-6 space-y-4">
+          <CardContent className="pt-5 md:pt-6 pb-6 space-y-4">
             <div className="flex flex-col sm:flex-row items-center justify-between p-4 rounded-md bg-paper border border-line gap-4">
               <div className="space-y-1 text-center sm:text-left">
                 <div className="text-xs text-muted font-medium">Số câu sửa đúng</div>
@@ -209,7 +209,7 @@ export default function PracticeWrongQuestionsPage({
             </div>
           </CardContent>
 
-          <CardFooter className="pt-4 border-t border-line/60 flex flex-wrap items-center justify-between gap-3 bg-paper/30">
+          <CardFooter className="pt-5 md:pt-6 pb-5 md:pb-6 mt-0 border-t border-line/60 flex flex-wrap items-center justify-between gap-3 bg-paper/30">
             <Button asChild variant="ghost" size="md">
               <Link href={`/quiz/attempts/${attemptId}`}>
                 <ArrowLeft size={16} aria-hidden="true" />
@@ -217,7 +217,7 @@ export default function PracticeWrongQuestionsPage({
               </Link>
             </Button>
 
-            <div className="flex items-center gap-2 flex-wrap">
+            <div className="flex items-center gap-3 flex-wrap">
               {!isAllCorrect && (
                 <Button
                   variant="secondary"
@@ -279,7 +279,7 @@ export default function PracticeWrongQuestionsPage({
                   </div>
                 </CardHeader>
 
-                <CardContent className="pt-4 pb-4 space-y-3">
+                <CardContent className="pt-5 md:pt-6 pb-4 space-y-3">
                   <div className="space-y-2">
                     {q.answers.map((ans, aIdx) => {
                       const letter = String.fromCharCode(65 + aIdx);
@@ -390,7 +390,7 @@ export default function PracticeWrongQuestionsPage({
           </CardTitle>
         </CardHeader>
 
-        <CardContent className="pt-6 pb-6 space-y-3">
+        <CardContent className="pt-5 md:pt-6 pb-6 space-y-3">
           <div className="space-y-2.5">
             {currentQ.answers.map((ans, aIdx) => {
               const letter = String.fromCharCode(65 + aIdx);
@@ -423,7 +423,7 @@ export default function PracticeWrongQuestionsPage({
           </div>
         </CardContent>
 
-        <CardFooter className="pt-4 border-t border-line/60 flex items-center justify-between gap-3 bg-paper/30">
+        <CardFooter className="pt-5 md:pt-6 pb-5 md:pb-6 mt-0 border-t border-line/60 flex items-center justify-between gap-3 bg-paper/30">
           <Button
             variant="ghost"
             size="sm"

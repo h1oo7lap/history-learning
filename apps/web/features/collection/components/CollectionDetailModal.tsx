@@ -10,6 +10,7 @@ import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { formatDate, optimizeCloudinaryUrl } from '@/lib/format';
 import { formatLifeSpan } from './CharacterCard';
+import { AtlasBiographyCard } from './AtlasBiographyCard';
 import { formatEventDateRange } from './EventCard';
 
 export type SelectedCollectionItem =
@@ -152,28 +153,10 @@ export function CollectionDetailModal({
           </div>
         </div>
 
+        {char && <AtlasBiographyCard key={char.id} name={char.name} avatar={char.avatar} birthYear={char.birthYear} deathYear={char.deathYear} biography={char.biography} description={char.shortDescription} />}
+
         {/* Nội dung chi tiết */}
         <div className="space-y-3 pt-3 border-t border-line/60">
-          {isCharacter && (
-            <>
-              {char!.shortDescription && (
-                <div className="text-sm font-serif italic text-ink-soft border-l-2 border-bronze/60 pl-3 py-0.5">
-                  {char!.shortDescription}
-                </div>
-              )}
-
-              {char!.biography ? (
-                <div className="text-sm text-ink-soft leading-relaxed font-serif whitespace-pre-line">
-                  {char!.biography}
-                </div>
-              ) : !char!.shortDescription ? (
-                <p className="text-sm text-muted italic font-serif">
-                  Chưa có thông tin chi tiết cho nhân vật này.
-                </p>
-              ) : null}
-            </>
-          )}
-
           {!isCharacter && (
             <>
               {evt!.description ? (

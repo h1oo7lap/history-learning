@@ -31,7 +31,7 @@ export default function DevUiPage() {
       {/* ─── Page Header ─── */}
       <PageHeader
         title="Bảng Linh Kiện Giao Diện (UI Showcase)"
-        description="Đặc tả các thành phần giao diện theo hệ thiết kế 'trang sách sử' của History Learning. Dùng để kiểm thử hiển thị, biến thể và độ tương thích responsive."
+        description="Đặc tả các thành phần giao diện theo hệ thiết kế 'trang sách sử' của Sử Việt. Dùng để kiểm thử hiển thị, biến thể và độ tương thích responsive."
         breadcrumbs={[
           { label: 'Trang chủ', href: '/' },
           { label: 'Phát triển' },

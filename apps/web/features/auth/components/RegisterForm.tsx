@@ -77,6 +77,7 @@ export function RegisterForm() {
 
   return (
     <AuthShell
+      compact
       title="Tạo tài khoản mới"
       description="Bắt đầu hành trình học lịch sử theo chương trình của bạn"
     >

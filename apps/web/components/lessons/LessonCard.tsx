@@ -62,7 +62,7 @@ export function LessonCard({ lesson, className }: LessonCardProps) {
           <div className="absolute inset-0 bg-[url(/history/landscape.svg)] bg-cover bg-center" aria-hidden="true" />
           <div className="absolute inset-0 bg-black/45" aria-hidden="true" />
           <BookOpen size={36} className="relative" aria-hidden="true" />
-          <span className="relative text-xs font-serif mt-1.5 text-white">Học Lịch Sử</span>
+          <span className="relative text-xs font-serif mt-1.5 text-white">Sử Việt</span>
         </div>
 
         {lessonArt[lesson.slug] && <PreviewLearningArt key={lesson.slug} src={lessonArt[lesson.slug]!} className="absolute inset-0" />}

@@ -10,12 +10,12 @@ export default function AdminIndexPage() {
   return (
     <div className="a15-dashboard">
       <section className="mb-6 rounded-2xl bg-[#173b33] p-6 md:p-8 text-[#fff8e7] border-b-4 border-[#c6a15b]">
-      <p className="text-xs uppercase tracking-widest text-[#e6c58b] font-semibold mb-2">Trung tâm quản trị · Học Lịch Sử</p>
+      <p className="text-xs uppercase tracking-widest text-[#e6c58b] font-semibold mb-2">Trung tâm quản trị · Sử Việt</p>
       <h1 style={{ fontSize: '1.75rem', fontWeight: 800, marginBottom: '0.5rem' }}>
         Bảng điều khiển quản trị
       </h1>
       <p style={{ color: '#fff8e7', marginBottom: 0 }}>
-        Quản lý nội dung và người dùng của nền tảng Học Lịch Sử.
+        Quản lý nội dung và người dùng của nền tảng Sử Việt.
       </p>
       </section>
       <AdminStats />
