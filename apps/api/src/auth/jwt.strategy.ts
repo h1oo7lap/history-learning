@@ -13,9 +13,11 @@ export class JwtStrategy extends PassportStrategy(Strategy) {
     private readonly prisma: PrismaService,
     config: ConfigService,
   ) {
+    const cookieName = config.get<string>('COOKIE_NAME') ?? COOKIE_NAME;
+
     super({
       jwtFromRequest: ExtractJwt.fromExtractors([
-        (req: Request) => req?.cookies?.[COOKIE_NAME] as string | null,
+        (req: Request) => req?.cookies?.[cookieName] as string | null,
         ExtractJwt.fromAuthHeaderAsBearerToken(),
       ]),
       secretOrKey: config.getOrThrow<string>('JWT_SECRET'),

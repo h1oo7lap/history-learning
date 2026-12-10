@@ -107,6 +107,7 @@ describe('QuizzesService', () => {
       expect(prisma.quiz.findMany).toHaveBeenCalledWith(
         expect.objectContaining({
           where: {
+            AND: [{}],
             gradeId: 'grade-4',
           },
         }),
@@ -121,6 +122,7 @@ describe('QuizzesService', () => {
       expect(prisma.quiz.findMany).toHaveBeenCalledWith(
         expect.objectContaining({
           where: {
+            AND: [{}],
             status: 'PUBLISHED',
             title: { contains: 'Bach Dang', mode: 'insensitive' },
           },

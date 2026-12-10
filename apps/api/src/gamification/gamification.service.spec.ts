@@ -58,6 +58,7 @@ function createMockPrisma() {
       findUnique: vi.fn(),
       findFirst: vi.fn(),
     },
+    userCard: { findMany: vi.fn().mockResolvedValue([]) },
     level: {
       findMany: vi.fn().mockResolvedValue(levels),
     },
@@ -295,6 +296,20 @@ describe('GamificationService', () => {
   // Collection
   // =========================================================================
   describe('getUserCollection', () => {
+    it('returns owned HistoryCards without changing legacy collection counts', async () => {
+      const obtainedAt = new Date();
+      const card = { id: 'card-1', name: 'Thẻ lịch sử', status: 'ACTIVE', rarity: 'RARE' };
+      mockPrisma.userCharacter.findMany.mockResolvedValue([]);
+      mockPrisma.userEvent.findMany.mockResolvedValue([]);
+      mockPrisma.userCard.findMany.mockResolvedValue([{ card, obtainedAt }]);
+      const result = await service.getUserCollection(userId);
+      expect(mockPrisma.userCard.findMany).toHaveBeenCalledWith(expect.objectContaining({ where: { userId } }));
+      expect(result.historyCards).toEqual([{ ...card, obtainedAt }]);
+      expect(result.totalHistoryCards).toBe(1);
+      expect(result.totalCards).toBe(0);
+      expect(result.totalCollectionItems).toBe(1);
+    });
+
     it('returns unlocked Character Cards and Event Cards with full details and count', async () => {
       const now = new Date();
       mockPrisma.userCharacter.findMany.mockResolvedValue([
@@ -336,6 +351,9 @@ describe('GamificationService', () => {
       expect(collection.totalCharacters).toBe(1);
       expect(collection.totalEvents).toBe(1);
       expect(collection.totalCards).toBe(2);
+      expect(collection.historyCards).toEqual([]);
+      expect(collection.totalHistoryCards).toBe(0);
+      expect(collection.totalCollectionItems).toBe(2);
       expect(collection.characters[0]).toMatchObject({
         id: 'char-1',
         name: 'Ngô Quyền',

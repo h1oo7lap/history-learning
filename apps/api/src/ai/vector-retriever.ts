@@ -25,12 +25,14 @@ interface RawChunkRow {
   gradeId: string;
   score: number;
   rn: bigint | number;
+  lexicalScore?: number;
 }
 
 @Injectable()
 export class VectorRetriever implements Retriever {
   private readonly threshold: number;
   private readonly topK = 4;
+  private readonly scopedTopK = 8;
 
   constructor(
     private readonly prisma: PrismaService,
@@ -79,7 +81,7 @@ export class VectorRetriever implements Retriever {
     const vectorStr = `[${queryVector.join(',')}]`;
 
     // 4. Query pgvector
-    const rows = await this.queryChunks(vectorStr, {
+    const rows = await this.queryChunks(vectorStr, effectiveQuery, {
       gradeId: lessonId ? undefined : gradeId,
       lessonId,
       maxGradeRank: lessonId ? undefined : maxGradeRank,
@@ -87,13 +89,18 @@ export class VectorRetriever implements Retriever {
     });
 
     // 5. Filter by threshold and relative score margin from top score
-    const topScore = rows[0]?.score ?? 0;
+    const topScore = Math.max(0, ...rows.map(r => r.score));
     const minRelativeScore = topScore - AI.RELATIVE_SCORE_MARGIN;
 
     const acceptedRows = rows.filter(
       (r) => r.score >= this.threshold && r.score >= minRelativeScore - 1e-9,
     );
-    const accepted = acceptedRows.length > 0;
+    // A relevant anchor permits additional evidence from the same explicitly selected lesson.
+    // Never expand a rejected query or cross lesson boundaries.
+    const evidenceRows = lessonId && acceptedRows.length > 0
+      ? rows.filter(r => r.lessonId === lessonId).slice(0, this.scopedTopK)
+      : acceptedRows;
+    const accepted = evidenceRows.length > 0;
 
     if (!accepted) {
       return {
@@ -104,7 +111,7 @@ export class VectorRetriever implements Retriever {
       };
     }
 
-    const segments: RetrievedSegment[] = acceptedRows.map((r) => ({
+    const segments: RetrievedSegment[] = evidenceRows.map((r) => ({
       lessonId: r.lessonId,
       slug: r.slug,
       title: r.title,
@@ -138,6 +145,7 @@ export class VectorRetriever implements Retriever {
 
   private async queryChunks(
     vectorStr: string,
+    effectiveQuery: string,
     filters: {
       gradeId?: string;
       lessonId?: string;
@@ -147,38 +155,60 @@ export class VectorRetriever implements Retriever {
   ): Promise<RawChunkRow[]> {
     const { gradeId, lessonId, maxGradeRank, isFeatured } = filters;
 
-    // Use parameterized query with row_number partitioning to limit max 2 chunks per lesson
+    // Rank with lexical evidence as a bounded bonus; retain cosine as the acceptance gate.
     const result = await this.prisma.$queryRaw<RawChunkRow[]>`
-      WITH ranked AS (
+      WITH eligible_chunks AS (
+        SELECT lc.id, lc."lessonId", lc."chunkIndex", lc.heading, lc.content,
+               lc.embedding, lc."embeddingModel", l.title
+        FROM lesson_chunks lc JOIN lessons l ON l.id = lc."lessonId"
+        WHERE l."currentRevisionId" IS NULL
+        UNION ALL
+        SELECT rc.id, r."lessonId", rc."chunkIndex", rc.heading, rc.content,
+               rc.embedding, rc."embeddingModel", r.title
+        FROM lesson_revision_chunks rc
+        JOIN lesson_revisions r ON r.id = rc."lessonRevisionId"
+        JOIN lessons l ON l.id = r."lessonId" AND l."currentRevisionId" = r.id
+        WHERE r.status = 'PUBLISHED'
+      ), scored AS (
         SELECT
           lc.id AS "chunkId",
           lc."lessonId",
           lc."chunkIndex",
           lc.heading,
           lc.content,
-          l.title,
+          lc.title,
           l.slug,
           l."gradeId",
           (1 - (lc.embedding <=> ${vectorStr}::vector)) AS score,
-          ROW_NUMBER() OVER (
-            PARTITION BY lc."lessonId"
-            ORDER BY lc.embedding <=> ${vectorStr}::vector ASC
-          ) AS rn
-        FROM lesson_chunks lc
+          ts_rank_cd(
+            to_tsvector('simple', coalesce(lc.title, '') || ' ' || coalesce(lc.heading, '') || ' ' || lc.content),
+            COALESCE((SELECT string_agg(quote_literal(term), ' | ')::tsquery
+              FROM unnest(tsvector_to_array(to_tsvector('simple', ${effectiveQuery}))) AS terms(term)
+              WHERE char_length(term) >= 3 OR term ~ '^[0-9]+$'), ''::tsquery), 32
+          ) AS "lexicalScore"
+        FROM eligible_chunks lc
         JOIN lessons l ON lc."lessonId" = l.id
         JOIN grades g ON l."gradeId" = g.id
         LEFT JOIN education_levels e ON g."educationLevelId" = e.id
         WHERE l.status = 'PUBLISHED'
+          AND lc.embedding IS NOT NULL
+          AND lc."embeddingModel" = ${this.embeddingProvider.modelIdentifier}
           AND (${lessonId ?? null}::text IS NULL OR lc."lessonId" = ${lessonId})
           AND (${gradeId ?? null}::text IS NULL OR l."gradeId" = ${gradeId})
           AND (${maxGradeRank ?? null}::int IS NULL OR (COALESCE(e."displayOrder", 1) * 100 + g."displayOrder") <= ${maxGradeRank})
           AND (${isFeatured ?? null}::boolean IS NULL OR l."isFeatured" = ${isFeatured})
+      ), ranked AS (
+        SELECT *, ROW_NUMBER() OVER (
+          PARTITION BY "lessonId"
+          ORDER BY (score + 0.10 * "lexicalScore") DESC, "chunkId"
+        ) AS rn
+        FROM scored
       )
       SELECT *
       FROM ranked
-      WHERE rn <= 2
-      ORDER BY score DESC
-      LIMIT ${this.topK}
+      WHERE rn <= ${lessonId ? this.scopedTopK : 2}
+      ORDER BY (score + 0.10 * "lexicalScore") DESC, "chunkId"
+      LIMIT ${lessonId ? this.scopedTopK : this.topK}
     `;
 
     return result.map((r) => ({

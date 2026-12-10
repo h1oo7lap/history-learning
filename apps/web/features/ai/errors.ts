@@ -11,7 +11,7 @@ export function getAiErrorMessage(error: unknown): string {
       error.errorCode === 'AI_RATE_LIMITED' ||
       error.errorCode === 'RATE_LIMITED'
     ) {
-      return 'Bạn đang đặt câu hỏi quá nhanh. Vui lòng chờ một lúc rồi thử lại nhé.';
+      return 'Dịch vụ AI đang giới hạn số lượt yêu cầu. Vui lòng chờ một lúc rồi thử lại, không cần gửi liên tục.';
     }
 
     if (error.errorCode === 'AI_BUSY') {

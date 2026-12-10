@@ -1,0 +1,1596 @@
+{
+  "status": "PROPOSED_NOT_APPROVED",
+  "items": [
+    {
+      "key": "CARD_RONG_TIEN",
+      "decision": "CREATE",
+      "slug": "legacy-card-rong-tien",
+      "existingId": null,
+      "name": "Lạc Long Quân & Âu Cơ",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_RONG_TIEN",
+          "name": "Lạc Long Quân & Âu Cơ",
+          "rarity": "Legendary",
+          "era": "Huyền sử",
+          "historical_fact": "Tổ tiên của người Việt, đã sinh ra bọc trăm trứng nở thành trăm người con[cite: 9].",
+          "image_url": "/assets/cards/card_rong_tien.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_HUNG_VUONG",
+      "decision": "REUSE",
+      "slug": "hung-vuong",
+      "existingId": "cmuxxa33a001ngwiyihypc0qe",
+      "name": "Hùng Vương",
+      "type": "CHARACTER",
+      "rarity": "RARE",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_VUA_HUNG",
+          "name": "Các Vua Hùng",
+          "rarity": "Epic",
+          "era": "Văn Lang",
+          "historical_fact": "Đứng đầu nhà nước Văn Lang, lập ra đất nước đầu tiên của người Việt[cite: 9].",
+          "image_url": "/assets/cards/card_vua_hung.jpg"
+        },
+        {
+          "_id": "CARD_HUNG_VUONG",
+          "name": "Hùng Vương",
+          "rarity": "Epic",
+          "era": "Văn Lang",
+          "stats": {
+            "leadership": 85,
+            "intelligence": 70,
+            "combat": 60
+          },
+          "historical_fact": "Đứng đầu liên minh 15 bộ, tương truyền trải qua 18 đời, cha truyền con nối, mở ra thời kì dựng nước đầu tiên của dân tộc[cite: 3].",
+          "image_url": "/assets/cards/card_hung_vuong.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_SON_TINH",
+      "decision": "CREATE",
+      "slug": "legacy-card-son-tinh",
+      "existingId": null,
+      "name": "Sơn Tinh",
+      "type": "CHARACTER",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_SON_TINH",
+          "name": "Sơn Tinh",
+          "rarity": "Epic",
+          "era": "Huyền sử",
+          "historical_fact": "Thần núi Ba Vì, biểu tượng cho sức mạnh chinh phục thiên tai bão lụt của người Việt[cite: 9].",
+          "image_url": "/assets/cards/card_son_tinh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_THANH_GIONG",
+      "decision": "CREATE",
+      "slug": "legacy-card-thanh-giong",
+      "existingId": null,
+      "name": "Thánh Gióng",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_THANH_GIONG",
+          "name": "Thánh Gióng",
+          "rarity": "Legendary",
+          "era": "Văn Lang",
+          "historical_fact": "Người anh hùng làng Phù Đổng vươn vai thành người khổng lồ đánh đuổi giặc Ân[cite: 9].",
+          "image_url": "/assets/cards/card_thanh_giong.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_AN_DUONG_VUONG",
+      "decision": "CREATE",
+      "slug": "legacy-card-an-duong-vuong",
+      "existingId": null,
+      "name": "An Dương Vương",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_AN_DUONG_VUONG",
+          "name": "An Dương Vương",
+          "rarity": "Legendary",
+          "era": "Âu Lạc",
+          "historical_fact": "Vua lập ra nước Âu Lạc, xây thành Cổ Loa kiên cố xoáy hình trôn ốc[cite: 9].",
+          "image_url": "/assets/cards/card_an_duong_vuong.jpg"
+        },
+        {
+          "_id": "CARD_AN_DUONG_VUONG",
+          "name": "An Dương Vương (Thục Phán)",
+          "rarity": "Legendary",
+          "era": "Âu Lạc",
+          "stats": {
+            "leadership": 90,
+            "intelligence": 80,
+            "combat": 85
+          },
+          "historical_fact": "Lãnh đạo nhân dân đánh bại quân Tần, dời đô về Cổ Loa và tổ chức quân đội mạnh, vũ khí tốt[cite: 3].",
+          "image_url": "/assets/cards/card_an_duong_vuong.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_HAI_BA_TRUNG",
+      "decision": "REUSE",
+      "slug": "hai-ba-trung",
+      "existingId": "cmuxxa35f001wgwiyusxs0d54",
+      "name": "Hai Bà Trưng",
+      "type": "CHARACTER",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_HAI_BA_TRUNG",
+          "name": "Hai Bà Trưng",
+          "rarity": "Legendary",
+          "era": "Bắc thuộc",
+          "historical_fact": "Hai nữ anh hùng cưỡi voi phất cờ khởi nghĩa đánh đuổi thái thú Tô Định[cite: 9].",
+          "image_url": "/assets/cards/card_hai_ba_trung.jpg"
+        },
+        {
+          "_id": "CARD_HAI_BA_TRUNG",
+          "name": "Hai Bà Trưng",
+          "rarity": "Legendary",
+          "era": "Bắc thuộc",
+          "stats": {
+            "leadership": 95,
+            "intelligence": 75,
+            "combat": 90
+          },
+          "historical_fact": "Hai bà Trưng Trắc và Trưng Nhị đã phất cờ tại Hát Môn, đánh đuổi thái thú Tô Định[cite: 2].",
+          "image_url": "/assets/cards/card_hai_ba_trung.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_BA_TRIEU",
+      "decision": "CREATE",
+      "slug": "legacy-card-ba-trieu",
+      "existingId": null,
+      "name": "Bà Triệu",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_BA_TRIEU",
+          "name": "Bà Triệu",
+          "rarity": "Legendary",
+          "era": "Bắc thuộc",
+          "historical_fact": "Nữ chiến binh lẫm liệt với câu nói 'Cưỡi cơn gió mạnh, đạp luồng sóng dữ'[cite: 9].",
+          "image_url": "/assets/cards/card_ba_trieu.jpg"
+        },
+        {
+          "_id": "CARD_BA_TRIEU",
+          "name": "Bà Triệu (Triệu Thị Trinh)",
+          "rarity": "Legendary",
+          "era": "Bắc thuộc",
+          "stats": {
+            "leadership": 92,
+            "intelligence": 75,
+            "combat": 95
+          },
+          "historical_fact": "Năm 248, Bà Triệu cưỡi voi trắng lãnh đạo khởi nghĩa tại Cửu Chân, làm chấn động toàn thể Giao Châu với câu nói: 'Tôi muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ... chứ không chịu khom lưng làm tì thiếp cho người'[cite: 2].",
+          "image_url": "/assets/cards/card_ba_trieu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_LY_BI",
+      "decision": "CREATE",
+      "slug": "legacy-card-ly-bi",
+      "existingId": null,
+      "name": "Lý Bí",
+      "type": "CHARACTER",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_LY_BI",
+          "name": "Lý Bí",
+          "rarity": "Epic",
+          "era": "Bắc thuộc",
+          "historical_fact": "Lập nên nước Vạn Xuân năm 542 với khát vọng độc lập lâu dài[cite: 9].",
+          "image_url": "/assets/cards/card_ly_bi.jpg"
+        },
+        {
+          "_id": "CARD_LY_BI",
+          "name": "Lý Bí (Lý Nam Đế)",
+          "rarity": "Epic",
+          "era": "Bắc thuộc",
+          "stats": {
+            "leadership": 88,
+            "intelligence": 85,
+            "combat": 80
+          },
+          "historical_fact": "Năm 544, Lý Bí lật đổ chính quyền đô hộ nhà Lương, xưng là Lý Nam Đế, lập ra nước Vạn Xuân và dựng chùa Khai Quốc[cite: 2].",
+          "image_url": "/assets/cards/card_ly_bi.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_NGO_QUYEN",
+      "decision": "CREATE",
+      "slug": "legacy-card-ngo-quyen",
+      "existingId": null,
+      "name": "Ngô Quyền",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_NGO_QUYEN",
+          "name": "Ngô Quyền",
+          "rarity": "Legendary",
+          "era": "Bắc thuộc",
+          "historical_fact": "Vị tướng tài ba dùng cọc nhọn đâm thủng thuyền giặc trên sông Bạch Đằng năm 938[cite: 9].",
+          "image_url": "/assets/cards/card_ngo_quyen.jpg"
+        },
+        {
+          "_id": "CARD_NGO_QUYEN",
+          "name": "Ngô Quyền",
+          "rarity": "Legendary",
+          "era": "Bắc thuộc",
+          "stats": {
+            "leadership": 98,
+            "intelligence": 95,
+            "combat": 92
+          },
+          "historical_fact": "Người anh hùng dân tộc với trận Bạch Đằng lịch sử, kết thúc nghìn năm Bắc thuộc[cite: 2].",
+          "image_url": "/assets/cards/card_ngo_quyen.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_DINH_BO_LINH",
+      "decision": "REUSE",
+      "slug": "dinh-bo-linh",
+      "existingId": "cmuxxa33n001pgwiyyx0sw26n",
+      "name": "Đinh Bộ Lĩnh",
+      "type": "CHARACTER",
+      "rarity": "RARE",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_DINH_BO_LINH",
+          "name": "Đinh Bộ Lĩnh",
+          "rarity": "Epic",
+          "era": "Đại Cồ Việt",
+          "historical_fact": "Cậu bé cờ lau tập trận lớn lên dẹp loạn 12 sứ quân, lập ra nhà nước tự chủ[cite: 9].",
+          "image_url": "/assets/cards/card_dinh_bo_linh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_LY_THUONG_KIET",
+      "decision": "REUSE",
+      "slug": "ly-thuong-kiet",
+      "existingId": "cmuxxa330001mgwiy1i9t5q3a",
+      "name": "Lý Thường Kiệt",
+      "type": "CHARACTER",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_LY_THUONG_KIET",
+          "name": "Lý Thường Kiệt",
+          "rarity": "Legendary",
+          "era": "Thời Lý",
+          "historical_fact": "Đọc bài thơ thần Nam Quốc Sơn Hà đánh đuổi giặc Tống[cite: 9].",
+          "image_url": "/assets/cards/card_ly_thuong_kiet.jpg"
+        },
+        {
+          "_id": "CARD_LY_THUONG_KIET",
+          "name": "Lý Thường Kiệt",
+          "rarity": "Legendary",
+          "era": "Thời Lý",
+          "stats": {
+            "leadership": 95,
+            "intelligence": 99,
+            "combat": 90
+          },
+          "historical_fact": "Vị tướng tài ba với kế sách 'Tiến công trước để tự vệ' và tác giả của bài thơ thần 'Nam quốc sơn hà' trên phòng tuyến Như Nguyệt.",
+          "image_url": "/assets/cards/card_ly_thuong_kiet.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_TRAN_QUOC_TOAN",
+      "decision": "CREATE",
+      "slug": "legacy-card-tran-quoc-toan",
+      "existingId": null,
+      "name": "Trần Quốc Toản",
+      "type": "CHARACTER",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_TRAN_QUOC_TOAN",
+          "name": "Trần Quốc Toản",
+          "rarity": "Epic",
+          "era": "Thời Trần",
+          "historical_fact": "Anh hùng nhỏ tuổi thêu cờ sáu chữ vàng 'Phá cường địch, báo hoàng ân'[cite: 9].",
+          "image_url": "/assets/cards/card_tran_quoc_toan.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_YET_KIEU",
+      "decision": "CREATE",
+      "slug": "legacy-card-yet-kieu",
+      "existingId": null,
+      "name": "Yết Kiêu",
+      "type": "CHARACTER",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_YET_KIEU",
+          "name": "Yết Kiêu",
+          "rarity": "Epic",
+          "era": "Thời Trần",
+          "historical_fact": "Tướng quân có biệt tài bơi lặn đục thủng thuyền giặc dưới đáy sông[cite: 9].",
+          "image_url": "/assets/cards/card_yet_kieu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_LE_LOI",
+      "decision": "CREATE",
+      "slug": "legacy-card-le-loi",
+      "existingId": null,
+      "name": "Vua Lê Lợi",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_LE_LOI",
+          "name": "Vua Lê Lợi",
+          "rarity": "Legendary",
+          "era": "Hậu Lê",
+          "historical_fact": "Dùng gươm thần Thuận Thiên lãnh đạo khởi nghĩa Lam Sơn giải phóng đất nước[cite: 9].",
+          "image_url": "/assets/cards/card_le_loi.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_GUOM_THAN",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-guom-than",
+      "existingId": null,
+      "name": "Gươm Thần Thuận Thiên",
+      "type": "ARTIFACT",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_GUOM_THAN",
+          "name": "Gươm Thần Thuận Thiên",
+          "type": "Weapon",
+          "rarity": "Legendary",
+          "era": "Hậu Lê",
+          "description": "Gươm do Rùa Vàng cho mượn giúp đánh tan giặc Minh[cite: 9].",
+          "image_url": "/assets/cards/card_guom_than.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_QUANG_TRUNG",
+      "decision": "REUSE",
+      "slug": "nguyen-hue",
+      "existingId": "cmuxxa355001vgwiyhzpomnc6",
+      "name": "Vua Quang Trung",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_QUANG_TRUNG",
+          "name": "Vua Quang Trung",
+          "rarity": "Legendary",
+          "era": "Tây Sơn",
+          "historical_fact": "Tướng tài hành quân thần tốc đánh tan 29 vạn quân Thanh vào đúng dịp Tết[cite: 9].",
+          "image_url": "/assets/cards/card_quang_trung.jpg"
+        },
+        {
+          "_id": "CARD_QUANG_TRUNG",
+          "name": "Quang Trung (Nguyễn Huệ)",
+          "rarity": "Legendary",
+          "era": "Tây Sơn",
+          "stats": {
+            "leadership": 98,
+            "intelligence": 95,
+            "combat": 100
+          },
+          "historical_fact": "Vị anh hùng áo vải bách chiến bách thắng, người chỉ huy đánh tan quân Xiêm và đại phá quân Thanh bằng nghệ thuật hành quân thần tốc[cite: 3].",
+          "image_url": "/assets/cards/card_quang_trung.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_KIM_DONG",
+      "decision": "CREATE",
+      "slug": "legacy-card-kim-dong",
+      "existingId": null,
+      "name": "Kim Đồng",
+      "type": "CHARACTER",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_KIM_DONG",
+          "name": "Kim Đồng",
+          "rarity": "Epic",
+          "era": "Kháng chiến chống Pháp",
+          "historical_fact": "Đội trưởng đầu tiên của Đội Thiếu niên Tiền phong, thông minh dũng cảm[cite: 9].",
+          "image_url": "/assets/cards/card_kim_dong.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_VU_A_DINH",
+      "decision": "CREATE",
+      "slug": "legacy-card-vu-a-dinh",
+      "existingId": null,
+      "name": "Vừ A Dính",
+      "type": "CHARACTER",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_VU_A_DINH",
+          "name": "Vừ A Dính",
+          "rarity": "Epic",
+          "era": "Kháng chiến chống Pháp",
+          "historical_fact": "Cậu bé người Mông lừa giặc đi lạc vào rừng sâu bảo vệ bộ đội[cite: 9].",
+          "image_url": "/assets/cards/card_vu_a_dinh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_VO_THI_SAU",
+      "decision": "CREATE",
+      "slug": "legacy-card-vo-thi-sau",
+      "existingId": null,
+      "name": "Võ Thị Sáu",
+      "type": "CHARACTER",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_VO_THI_SAU",
+          "name": "Võ Thị Sáu",
+          "rarity": "Epic",
+          "era": "Kháng chiến chống Pháp",
+          "historical_fact": "Nữ anh hùng Đất Đỏ hiên ngang hát vang bài ca yêu nước trước quân thù[cite: 9].",
+          "image_url": "/assets/cards/card_vo_thi_sau.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_GOM_LUY_LAU",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-gom-luy-lau",
+      "existingId": null,
+      "name": "Gốm men Luy Lâu",
+      "type": "ARTIFACT",
+      "rarity": "RARE",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_GOM_LUY_LAU",
+          "name": "Gốm men Luy Lâu",
+          "type": "Artifact",
+          "rarity": "Rare",
+          "model_url": "/models/gom_luy_lau.glb",
+          "historical_fact": "Thành cổ Luy Lâu (Bắc Ninh) từ thời Hán là trị sở của chính quyền đô hộ, đồng thời là một trung tâm kinh tế, văn hoá quan trọng. Nhiều mảnh gốm men và đất nung đã được tìm thấy tại di tích này[cite: 2].",
+          "image_url": "/assets/cards/card_gom_luy_lau.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_LY_THAI_TO",
+      "decision": "CREATE",
+      "slug": "legacy-card-ly-thai-to",
+      "existingId": null,
+      "name": "Lý Thái Tổ",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_LY_THAI_TO",
+          "name": "Lý Thái Tổ",
+          "rarity": "Legendary",
+          "era": "Thời Lý",
+          "stats": {
+            "leadership": 95,
+            "intelligence": 95,
+            "combat": 70
+          },
+          "historical_fact": "Vị vua sáng lập vương triều Lý, người có tầm nhìn chiến lược vĩ đại khi dời đô về Thăng Long năm 1010.",
+          "image_url": "/assets/cards/card_ly_thai_to.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_TRAN_HUNG_DAO",
+      "decision": "REUSE",
+      "slug": "tran-hung-dao",
+      "existingId": "cmuxxa32q001lgwiyyejni9kt",
+      "name": "Trần Hưng Đạo",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_TRAN_HUNG_DAO",
+          "name": "Trần Hưng Đạo",
+          "rarity": "Legendary",
+          "era": "Thời Trần",
+          "stats": {
+            "leadership": 100,
+            "intelligence": 98,
+            "combat": 95
+          },
+          "historical_fact": "Tổng chỉ huy ba lần kháng chiến chống quân Mông - Nguyên, tác giả của 'Hịch tướng sĩ' khơi dậy hào khí Đông A.",
+          "image_url": "/assets/cards/card_tran_hung_dao.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_HO_QUY_LY",
+      "decision": "CREATE",
+      "slug": "legacy-card-ho-quy-ly",
+      "existingId": null,
+      "name": "Hồ Quý Ly",
+      "type": "CHARACTER",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_HO_QUY_LY",
+          "name": "Hồ Quý Ly",
+          "rarity": "Epic",
+          "era": "Thời Hồ",
+          "stats": {
+            "leadership": 85,
+            "intelligence": 95,
+            "combat": 80
+          },
+          "historical_fact": "Nhà cải cách táo bạo, thực hiện nhiều chính sách cải cách kinh tế, chính trị, quân sự nhưng không đủ sức ngăn chặn quân Minh xâm lược[cite: 4].",
+          "image_url": "/assets/cards/card_ho_quy_ly.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_LUY_THAY",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-luy-thay",
+      "existingId": null,
+      "name": "Lũy Thầy",
+      "type": "LOCATION",
+      "rarity": "RARE",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_LUY_THAY",
+          "name": "Lũy Thầy",
+          "type": "Artifact",
+          "rarity": "Rare",
+          "era": "Thời Trịnh - Nguyễn",
+          "description": "Thành lũy kiên cố ở Quảng Bình do Đào Duy Từ chỉ huy xây dựng, là hàng rào phòng thủ vững chắc của chúa Nguyễn chống lại chúa Trịnh[cite: 3].",
+          "image_url": "/assets/cards/card_luy_thay.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_NGUYEN_HOANG",
+      "decision": "CREATE",
+      "slug": "legacy-card-nguyen-hoang",
+      "existingId": null,
+      "name": "Chúa Nguyễn Hoàng",
+      "type": "CHARACTER",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_NGUYEN_HOANG",
+          "name": "Chúa Nguyễn Hoàng",
+          "rarity": "Epic",
+          "era": "Thời Trịnh - Nguyễn",
+          "stats": {
+            "leadership": 92,
+            "intelligence": 90,
+            "combat": 75
+          },
+          "historical_fact": "Vào trấn thủ Thuận Hóa năm 1558, là người đặt nền móng cho công cuộc mở mang bờ cõi về phương Nam[cite: 3].",
+          "image_url": "/assets/cards/card_nguyen_hoang.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_HO_CHI_MINH",
+      "decision": "CREATE",
+      "slug": "legacy-card-ho-chi-minh",
+      "existingId": null,
+      "name": "Chủ tịch Hồ Chí Minh",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_NGUYEN_AI_QUOC",
+          "name": "Nguyễn Ái Quốc (Hồ Chí Minh)",
+          "rarity": "Legendary",
+          "era": "Kỷ nguyên Hồ Chí Minh",
+          "stats": {
+            "leadership": 100,
+            "intelligence": 100,
+            "combat": 90
+          },
+          "historical_fact": "Lãnh tụ thiên tài của cách mạng Việt Nam, người sáng lập Đảng Cộng sản Việt Nam và khai sinh ra nước Việt Nam Dân chủ Cộng hòa[cite: 4].",
+          "image_url": "/assets/cards/card_nguyen_ai_quoc.jpg"
+        },
+        {
+          "_id": "CARD_HO_CHI_MINH",
+          "name": "Chủ tịch Hồ Chí Minh",
+          "rarity": "Mythic",
+          "type": "Character",
+          "era": "Thời đại Hồ Chí Minh",
+          "stats": {
+            "vision": 100,
+            "influence": 100,
+            "diplomacy": 100
+          },
+          "historical_fact": "Anh hùng giải phóng dân tộc, Danh nhân văn hóa thế giới. Người đã tìm ra con đường cứu nước, sáng lập Đảng Cộng sản Việt Nam và dẫn dắt dân tộc qua hai cuộc kháng chiến vĩ đại[cite: 9].",
+          "image_url": "/assets/cards/card_ho_chi_minh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_TUYEN_NGON_DOC_LAP",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-tuyen-ngon-doc-lap",
+      "existingId": null,
+      "name": "Tuyên ngôn Độc lập (1945)",
+      "type": "ARTIFACT",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_TUYEN_NGON",
+          "name": "Tuyên ngôn Độc lập",
+          "type": "Artifact",
+          "rarity": "Legendary",
+          "era": "Cách mạng tháng Tám",
+          "description": "Bản Tuyên ngôn do Chủ tịch Hồ Chí Minh soạn thảo và đọc tại Quảng trường Ba Đình ngày 2/9/1945, khẳng định quyền tự do, độc lập của dân tộc Việt Nam trước toàn thế giới[cite: 4].",
+          "image_url": "/assets/cards/card_tuyen_ngon.jpg"
+        },
+        {
+          "_id": "ARTIFACT_TUYEN_NGON_DOC_LAP",
+          "name": "Tuyên ngôn Độc lập (1945)",
+          "rarity": "Mythic",
+          "type": "Document",
+          "era": "Cách mạng tháng Tám",
+          "historical_fact": "Do Chủ tịch Hồ Chí Minh soạn thảo và tuyên đọc ngày 2-9-1945 tại Quảng trường Ba Đình, chấm dứt hơn 80 năm đô hộ của thực dân Pháp và hàng ngàn năm phong kiến, khai sinh nước Việt Nam Dân chủ Cộng hòa[cite: 9].",
+          "image_url": "/assets/cards/card_tuyen_ngon_doc_lap.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_VO_NGUYEN_GIAP",
+      "decision": "CREATE",
+      "slug": "legacy-card-vo-nguyen-giap",
+      "existingId": null,
+      "name": "Đại tướng Võ Nguyên Giáp",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_VO_NGUYEN_GIAP",
+          "name": "Đại tướng Võ Nguyên Giáp",
+          "rarity": "Legendary",
+          "era": "Kỷ nguyên Hồ Chí Minh",
+          "stats": {
+            "leadership": 95,
+            "intelligence": 98,
+            "combat": 100
+          },
+          "historical_fact": "Bí thư Đảng ủy kiêm Tư lệnh Mặt trận Điện Biên Phủ, người đã quyết định chuyển phương châm tác chiến sang 'đánh chắc, tiến chắc', dẫn đến chiến thắng lừng lẫy năm châu[cite: 4].",
+          "image_url": "/assets/cards/card_vo_nguyen_giap.jpg"
+        },
+        {
+          "_id": "CARD_VO_NGUYEN_GIAP",
+          "name": "Đại tướng Võ Nguyên Giáp",
+          "rarity": "Mythic",
+          "type": "Character",
+          "era": "Kháng chiến chống Pháp & Mỹ",
+          "stats": {
+            "tactics": 100,
+            "leadership": 99,
+            "resolve": 98
+          },
+          "historical_fact": "Vị Tổng tư lệnh tối cao, người chỉ huy trực tiếp làm nên Chiến thắng Điện Biên Phủ (1954) chấn động địa cầu và là kiến trúc sư trưởng cho các chiến dịch mang tính quyết định trong kháng chiến chống Mỹ[cite: 9].",
+          "image_url": "/assets/cards/card_vo_nguyen_giap.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_MANH_B52",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-manh-b52",
+      "existingId": null,
+      "name": "Xác máy bay B52",
+      "type": "ARTIFACT",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_MANH_B52",
+          "name": "Xác máy bay B52",
+          "type": "Artifact",
+          "rarity": "Epic",
+          "era": "Kháng chiến chống Mỹ",
+          "description": "Minh chứng cho sức mạnh phòng không nhân dân và ý chí kiên cường của quân dân miền Bắc trong trận chiến 'Điện Biên Phủ trên không' cuối năm 1972[cite: 4].",
+          "image_url": "/assets/cards/card_manh_b52.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_THAI_SU_TE",
+      "decision": "CREATE",
+      "slug": "legacy-card-thai-su-te",
+      "existingId": null,
+      "name": "Thái sử nước Tề",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_THAI_SU_TE",
+          "name": "Thái sử nước Tề",
+          "rarity": "Legendary",
+          "type": "Character",
+          "stats": {
+            "integrity": 100,
+            "courage": 95,
+            "intelligence": 80
+          },
+          "historical_fact": "Đại diện biểu tượng cho ngòi bút sử học chân chính thời Xuân Thu. Sự kiện những viên Thái sử thà chịu chết chứ không chịu bẻ cong ngòi bút là bài học kinh điển về việc bảo vệ nguyên tắc trung thực và khách quan tuyệt đối của khoa học lịch sử[cite: 3].",
+          "image_url": "/assets/cards/card_thai_su_te.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_NGO_SY_LIEN",
+      "decision": "CREATE",
+      "slug": "legacy-card-ngo-sy-lien",
+      "existingId": null,
+      "name": "Sử gia Ngô Sỹ Liên",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_NGO_SY_LIEN",
+          "name": "Sử gia Ngô Sỹ Liên",
+          "rarity": "Legendary",
+          "type": "Character",
+          "stats": {
+            "integrity": 95,
+            "intelligence": 98,
+            "dedication": 90
+          },
+          "historical_fact": "Nhà sử học lỗi lạc thời Lê Sơ, tác giả chính của bộ 'Đại Việt sử ký toàn thư'. Ông là người đưa ra nguyên lý sâu sắc: 'Sử để ghi việc, mà việc hay hoặc dở đều dùng làm gương răn cho đời sau'[cite: 3].",
+          "image_url": "/assets/cards/card_ngo_sy_lien.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_C14_DATING",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-c14-dating",
+      "existingId": null,
+      "name": "Máy đo đồng vị Cacbon-14",
+      "type": "ARTIFACT",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_C14_DATING",
+          "name": "Máy đo đồng vị Cacbon-14",
+          "rarity": "Epic",
+          "type": "Science_Tool",
+          "description": "Minh chứng cho tính liên ngành của Sử học, thiết bị này sử dụng các nguyên lý Vật lý - Hóa học để xác định niên đại tuyệt đối của các di vật khảo cổ như trống đồng Đông Sơn[cite: 3].",
+          "image_url": "/assets/cards/card_c14_dating.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_HOANG_THANH_THANG_LONG",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-hoang-thanh-thang-long",
+      "existingId": null,
+      "name": "Hoàng thành Thăng Long",
+      "type": "LOCATION",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_HOANG_THANH_THANG_LONG",
+          "name": "Hoàng thành Thăng Long",
+          "rarity": "Legendary",
+          "type": "Heritage",
+          "description": "Di sản văn hóa thế giới, điểm thu hút khách du lịch hàng đầu tại Hà Nội. Đây là minh chứng rõ nét cho việc bảo tồn di sản mang lại lợi ích kép: vừa gìn giữ lịch sử, vừa phát triển du lịch văn hóa bền vững[cite: 3].",
+          "image_url": "/assets/cards/card_hoang_thanh_thang_long.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_ROSETTA_STONE",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-rosetta-stone",
+      "existingId": null,
+      "name": "Bia đá Rô-sét-ta",
+      "type": "ARTIFACT",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_ROSETTA_STONE",
+          "name": "Bia đá Rô-sét-ta",
+          "rarity": "Legendary",
+          "type": "Artifact",
+          "era": "Ai Cập cổ đại",
+          "historical_fact": "Được phát hiện ở Mem-phít (niên đại 196 TCN). Nhờ tấm bia này, năm 1822 nhà ngôn ngữ học Săm-pô-li-ông đã giải mã thành công hệ thống chữ tượng hình của Ai Cập cổ đại, mở ra cánh cửa nghiên cứu nền văn minh này[cite: 3].",
+          "image_url": "/assets/cards/card_rosetta_stone.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_LEONARDO_DA_VINCI",
+      "decision": "CREATE",
+      "slug": "legacy-card-leonardo-da-vinci",
+      "existingId": null,
+      "name": "Lê-ô-na đờ Vanh-xi",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_LEONARDO_DA_VINCI",
+          "name": "Lê-ô-na đờ Vanh-xi",
+          "rarity": "Legendary",
+          "type": "Character",
+          "era": "Phục Hưng (Tây Âu)",
+          "stats": {
+            "creativity": 100,
+            "logic": 95,
+            "influence": 100
+          },
+          "historical_fact": "Thiên tài toàn năng thời Phục hưng. Đóng góp khổng lồ trên nghệ thuật hội họa (Bữa tiệc cuối cùng, Nàng Mô-na Li-sa) và khoa học, thể hiện mạnh mẽ tinh thần đề cao giá trị con người và quyền tự do cá nhân chống lại Giáo hội Cơ Đốc[cite: 3].",
+          "image_url": "/assets/cards/card_leonardo_da_vinci.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_JAMES_WATT",
+      "decision": "CREATE",
+      "slug": "legacy-card-james-watt",
+      "existingId": null,
+      "name": "Giêm Oát (James Watt)",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_JAMES_WATT",
+          "name": "Giêm Oát (James Watt)",
+          "rarity": "Legendary",
+          "type": "Character",
+          "era": "Cách mạng Công nghiệp lần 1",
+          "stats": {
+            "innovation": 98,
+            "engineering": 100,
+            "influence": 95
+          },
+          "historical_fact": "Năm 1784, ông phát minh ra động cơ hơi nước hoàn chỉnh. Đây là nguồn động lực mới vĩ đại, giải phóng sức lao động cơ bắp của con người, khởi đầu cho quá trình cơ giới hóa và công nghiệp hóa toàn cầu[cite: 3].",
+          "image_url": "/assets/cards/card_james_watt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_ENIAC_COMPUTER",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-eniac-computer",
+      "existingId": null,
+      "name": "Siêu máy tính ENIAC",
+      "type": "ARTIFACT",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_ENIAC_COMPUTER",
+          "name": "Siêu máy tính ENIAC",
+          "rarity": "Epic",
+          "type": "Artifact",
+          "era": "Cách mạng Công nghiệp lần 3",
+          "historical_fact": "Ra đời năm 1946 tại Mỹ, ENIAC là chiếc máy tính điện tử đầu tiên trên thế giới. Dù có kích thước khổng lồ bằng một căn phòng, nó đã đặt nền móng cho kỷ nguyên tin học và số hóa của nhân loại[cite: 3].",
+          "image_url": "/assets/cards/card_eniac_computer.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_DONG_SON_DRUM",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-dong-son-drum",
+      "existingId": null,
+      "name": "Trống đồng Ngọc Lũ",
+      "type": "ARTIFACT",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_DONG_SON_DRUM",
+          "name": "Trống đồng Ngọc Lũ",
+          "rarity": "Legendary",
+          "type": "Artifact",
+          "era": "Văn Lang - Âu Lạc",
+          "historical_fact": "Biểu tượng đỉnh cao của nền văn minh nông nghiệp lúa nước và nghệ thuật luyện kim Đông Sơn. Hoa văn trên mặt trống phản ánh đời sống vật chất, tinh thần và tín ngưỡng phồn thực của người Việt cổ[cite: 3].",
+          "image_url": "/assets/cards/card_dong_son_drum.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_ANGKOR_WAT",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-angkor-wat",
+      "existingId": null,
+      "name": "Đền Ăng-co Vát",
+      "type": "LOCATION",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_ANGKOR_WAT",
+          "name": "Đền Ăng-co Vát",
+          "rarity": "Epic",
+          "type": "Heritage",
+          "era": "Văn minh Đông Nam Á",
+          "historical_fact": "Tuyệt tác kiến trúc Hin-đu giáo và Phật giáo của Cam-pu-chia, minh chứng cho sự tiếp thu sáng tạo văn minh Ấn Độ trên nền tảng bản sắc văn hóa địa phương[cite: 3].",
+          "image_url": "/assets/cards/card_angkor_wat.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_OC_EO_COIN",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-oc-eo-coin",
+      "existingId": null,
+      "name": "Tiền đồng La Mã ở Óc Eo",
+      "type": "ARTIFACT",
+      "rarity": "RARE",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_OC_EO_COIN",
+          "name": "Tiền đồng La Mã ở Óc Eo",
+          "rarity": "Rare",
+          "type": "Artifact",
+          "era": "Văn minh Phù Nam",
+          "historical_fact": "Tiền đồng La Mã được phát hiện tại di chỉ Óc Eo (An Giang) là minh chứng lịch sử về việc Phù Nam từng là một trung tâm thương mại hướng biển kết nối mạng lưới giao thương toàn cầu[cite: 3].",
+          "image_url": "/assets/cards/card_oc_eo_coin.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_QUOC_TRIEU_HINH_LUAT",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-quoc-trieu-hinh-luat",
+      "existingId": null,
+      "name": "Quốc triều hình luật (Luật Hồng Đức)",
+      "type": "ARTIFACT",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_QUOC_TRIEU_HINH_LUAT",
+          "name": "Quốc triều hình luật (Luật Hồng Đức)",
+          "rarity": "Legendary",
+          "type": "Artifact",
+          "era": "Đại Việt (Lê sơ)",
+          "historical_fact": "Được ban hành thời Lê Sơ. Bên cạnh việc bảo vệ quyền lợi của giai cấp thống trị, bộ luật có những điểm tiến bộ vượt thời đại như bảo vệ quyền lợi của phụ nữ (chia tài sản, thừa kế hương hỏa) và người yếu thế[cite: 3].",
+          "image_url": "/assets/cards/card_quoc_trieu_hinh_luat.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_RUONG_BAC_THANG",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-ruong-bac-thang",
+      "existingId": null,
+      "name": "Ruộng bậc thang",
+      "type": "LOCATION",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_RUONG_BAC_THANG",
+          "name": "Ruộng bậc thang",
+          "rarity": "Epic",
+          "type": "Heritage",
+          "era": "Văn hóa bản địa",
+          "historical_fact": "Biểu tượng cho trí tuệ sáng tạo và khả năng thích ứng tuyệt vời với tự nhiên của đồng bào các dân tộc thiểu số vùng núi cao trong việc canh tác nông nghiệp lúa nước[cite: 3].",
+          "image_url": "/assets/cards/card_ruong_bac_thang.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_MAT_TRAN_DAN_TOC",
+      "decision": "REVIEW",
+      "slug": "legacy-card-mat-tran-dan-toc",
+      "existingId": null,
+      "name": "Mặt trận Dân tộc Thống nhất",
+      "type": null,
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_MAT_TRAN_DAN_TOC",
+          "name": "Mặt trận Dân tộc Thống nhất",
+          "rarity": "Legendary",
+          "type": "Organization",
+          "era": "Hiện đại",
+          "historical_fact": "Là biểu tượng đỉnh cao của khối đại đoàn kết 54 dân tộc anh em. Dưới sự lãnh đạo của Đảng, Mặt trận đã tập hợp sức mạnh toàn dân, trở thành nhân tố quyết định mọi thắng lợi của cách mạng Việt Nam[cite: 3].",
+          "image_url": "/assets/cards/card_mat_tran_dan_toc.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_THONG_SU",
+      "decision": "CREATE",
+      "slug": "legacy-card-thong-su",
+      "existingId": null,
+      "name": "Bộ Đại Việt sử ký toàn thư",
+      "type": "ARTIFACT",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_THONG_SU",
+          "name": "Bộ Đại Việt sử ký toàn thư",
+          "rarity": "Epic",
+          "type": "Historical_Book",
+          "era": "Lê sơ",
+          "historical_fact": "Do Ngô Sỹ Liên và các sử thần nhà Lê biên soạn. Đây là bộ 'thông sử' dân tộc tiêu biểu, ghi chép toàn diện lịch sử nước ta trên các lĩnh vực chính trị, kinh tế, xã hội qua nhiều thời kỳ[cite: 1].",
+          "image_url": "/assets/cards/card_thong_su.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_NHA_NHAC_CUNG_DINH",
+      "decision": "REVIEW",
+      "slug": "legacy-artifact-nha-nhac-cung-dinh",
+      "existingId": null,
+      "name": "Nhã nhạc cung đình Huế",
+      "type": null,
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_NHA_NHAC_CUNG_DINH",
+          "name": "Nhã nhạc cung đình Huế",
+          "rarity": "Legendary",
+          "type": "Intangible_Heritage",
+          "era": "Nhà Nguyễn",
+          "historical_fact": "Một di sản văn hóa phi vật thể đại diện của nhân loại. Việc bảo tồn Nhã nhạc không chỉ là giữ gìn nghệ thuật diễn xướng mà còn là bảo vệ linh hồn văn hóa cung đình truyền thống của dân tộc[cite: 1].",
+          "image_url": "/assets/cards/card_nha_nhac_cung_dinh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_HIEN_PHAP_1946",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-hien-phap-1946",
+      "existingId": null,
+      "name": "Bản thảo Hiến pháp 1946",
+      "type": "ARTIFACT",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_HIEN_PHAP_1946",
+          "name": "Bản thảo Hiến pháp 1946",
+          "rarity": "Legendary",
+          "type": "Document",
+          "era": "Hiện đại",
+          "historical_fact": "Bản hiến pháp đầu tiên của nước Việt Nam độc lập, khẳng định mạnh mẽ chủ quyền quốc gia và các quyền tự do, dân chủ cốt lõi của công dân. Ngày 9/11 hàng năm (ngày thông qua Hiến pháp 1946) đã được chọn làm Ngày Pháp luật Việt Nam[cite: 1].",
+          "image_url": "/assets/cards/card_hien_phap_1946.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_PHILOSOPHES",
+      "decision": "CREATE",
+      "slug": "legacy-card-philosophes",
+      "existingId": null,
+      "name": "Các nhà Khai sáng Pháp",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_PHILOSOPHES",
+          "name": "Các nhà Khai sáng Pháp",
+          "rarity": "Legendary",
+          "type": "Character",
+          "era": "Thế kỷ Ánh sáng",
+          "stats": {
+            "intellect": 100,
+            "influence": 98,
+            "revolution": 95
+          },
+          "historical_fact": "Mông-te-xki-ơ, Vôn-te, Rút-xô là những đại diện tiêu biểu của Triết học Ánh sáng. Họ đã dùng ngòi bút để dọn đường cho Cách mạng tư sản Pháp, cung cấp nền tảng tư tưởng dân chủ tư sản chống lại phong kiến chuyên chế[cite: 5].",
+          "image_url": "/assets/cards/card_philosophers.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_MONOPOLY_CARTOON",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-monopoly-cartoon",
+      "existingId": null,
+      "name": "Bức biếm họa 'Con bạch tuộc' Standard Oil",
+      "type": "ARTIFACT",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_MONOPOLY_CARTOON",
+          "name": "Bức biếm họa 'Con bạch tuộc' Standard Oil",
+          "rarity": "Epic",
+          "type": "Artifact",
+          "era": "Chủ nghĩa Tư bản Độc quyền",
+          "historical_fact": "Bức tranh biếm họa năm 1904 miêu tả công ty độc quyền dầu mỏ của Rốc-cơ-pheo-lơ như một con bạch tuộc khổng lồ, dùng vòi quấn lấy Nhà Trắng, Quốc hội và nền kinh tế, thể hiện sự chi phối của tư bản độc quyền đối với nhà nước tư sản[cite: 5, 6].",
+          "image_url": "/assets/cards/card_monopoly_cartoon.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_USSR_EMBLEM",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-ussr-emblem",
+      "existingId": null,
+      "name": "Quốc huy Liên Xô (1923)",
+      "type": "ARTIFACT",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_USSR_EMBLEM",
+          "name": "Quốc huy Liên Xô (1923)",
+          "rarity": "Legendary",
+          "type": "Artifact",
+          "era": "Hệ thống Xã hội Chủ nghĩa",
+          "historical_fact": "Bao gồm hình ảnh búa liềm trên quả địa cầu dưới những tia nắng Mặt Trời, xung quanh là bông lúa mì, với dòng chữ 'Giai cấp vô sản thế giới đoàn kết lại'. Đây là biểu tượng của Nhà nước Xô viết và sức mạnh liên minh công - nông[cite: 5].",
+          "image_url": "/assets/cards/card_ussr_emblem.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_PHLO_DO_MA",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-phlo-do-ma",
+      "existingId": null,
+      "name": "Mô hình tàu Phlo đơ Ma",
+      "type": "ARTIFACT",
+      "rarity": "RARE",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_PHLO_DO_MA",
+          "name": "Mô hình tàu Phlo đơ Ma",
+          "rarity": "Rare",
+          "type": "Artifact",
+          "era": "Thực dân phương Tây",
+          "historical_fact": "Một trong những con tàu thuộc hạm đội Bồ Đào Nha tấn công xâm lược Ma-lắc-ca năm 1511. Sự kiện này mở đầu cho sự xâm lược và thống trị kéo dài nhiều thế kỷ của phương Tây ở Đông Nam Á[cite: 5].",
+          "image_url": "/assets/cards/card_phlo_do_ma.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_RAMA_V",
+      "decision": "CREATE",
+      "slug": "legacy-card-rama-v",
+      "existingId": null,
+      "name": "Vua Ra-ma V (Chu-la-long-kon)",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_RAMA_V",
+          "name": "Vua Ra-ma V (Chu-la-long-kon)",
+          "rarity": "Legendary",
+          "type": "Character",
+          "era": "Cận đại",
+          "stats": {
+            "diplomacy": 100,
+            "leadership": 95,
+            "reform": 98
+          },
+          "historical_fact": "Vị vua vĩ đại của Xiêm (Thái Lan) trị vì từ 1868-1910. Ông đã bãi bỏ chế độ nô lệ, cải cách hành chính, giáo dục theo mô hình phương Tây và thực hiện ngoại giao 'cây tre', giữ vững nền độc lập cho Thái Lan[cite: 5, 6].",
+          "image_url": "/assets/cards/card_rama_v.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_HICH_TUONG_SI",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-hich-tuong-si",
+      "existingId": null,
+      "name": "Hịch Tướng Sĩ",
+      "type": "ARTIFACT",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_HICH_TUONG_SI",
+          "name": "Hịch Tướng Sĩ",
+          "rarity": "Legendary",
+          "type": "Document",
+          "era": "Nhà Trần",
+          "historical_fact": "Tác phẩm bất hủ của Trần Quốc Tuấn viết trước cuộc kháng chiến chống Mông - Nguyên lần 2 (1285). Tác phẩm đã khơi dậy lòng yêu nước, tinh thần đoàn kết, góp phần tạo nên khối đại đoàn kết toàn dân vững chắc[cite: 5].",
+          "image_url": "/assets/cards/card_hich_tuong_si.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_MINH_MANG",
+      "decision": "CREATE",
+      "slug": "legacy-card-minh-mang",
+      "existingId": null,
+      "name": "Hoàng đế Minh Mạng",
+      "type": "CHARACTER",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_MINH_MANG",
+          "name": "Hoàng đế Minh Mạng",
+          "rarity": "Legendary",
+          "type": "Character",
+          "era": "Nhà Nguyễn",
+          "stats": {
+            "administration": 100,
+            "vision": 95,
+            "sovereignty": 98
+          },
+          "historical_fact": "Vị hoàng đế năng động của triều Nguyễn. Ông đã chia cả nước thành 30 tỉnh và đặc biệt chú trọng việc cắm mốc, vẽ bản đồ, thực thi chủ quyền liên tục tại quần đảo Hoàng Sa và Trường Sa[cite: 5].",
+          "image_url": "/assets/cards/card_minh_mang.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_BIEN_DONG_MAP",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-bien-dong-map",
+      "existingId": null,
+      "name": "Bản đồ hàng hải Biển Đông",
+      "type": "ARTIFACT",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_BIEN_DONG_MAP",
+          "name": "Bản đồ hàng hải Biển Đông",
+          "rarity": "Epic",
+          "type": "Artifact",
+          "era": "Hiện đại",
+          "historical_fact": "Biển Đông là tuyến đường vận tải biển trọng yếu của thế giới, kết nối kinh tế giữa Thái Bình Dương và Ấn Độ Dương, lưu thông phần lớn lượng dầu mỏ và hàng hóa toàn cầu[cite: 5].",
+          "image_url": "/assets/cards/card_bien_dong_map.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_DAI_NAM_MAP",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-dai-nam-map",
+      "existingId": null,
+      "name": "Đại Nam nhất thống toàn đồ (1838)",
+      "type": "ARTIFACT",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_DAI_NAM_MAP",
+          "name": "Đại Nam nhất thống toàn đồ (1838)",
+          "rarity": "Legendary",
+          "type": "Document",
+          "era": "Nhà Nguyễn",
+          "historical_fact": "Bản đồ chính thức của nhà nước Đại Nam dưới triều Minh Mạng, thể hiện rõ ràng và chính xác 'Hoàng Sa' và 'Vạn lý Trường Sa' là một phần lãnh thổ không thể tách rời của Việt Nam[cite: 5].",
+          "image_url": "/assets/cards/card_dai_nam_map.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_UN_CHARTER",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-un-charter",
+      "existingId": null,
+      "name": "Hiến chương Liên hợp quốc",
+      "type": "ARTIFACT",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_UN_CHARTER",
+          "name": "Hiến chương Liên hợp quốc",
+          "rarity": "Legendary",
+          "type": "Document",
+          "era": "Hậu Thế chiến II",
+          "historical_fact": "Được thông qua tại Hội nghị Xan Phran-xi-xcô (Mỹ) năm 1945. Đây là văn kiện nền tảng quy định mục tiêu và nguyên tắc hoạt động của tổ chức toàn cầu lớn nhất hành tinh, với mục tiêu hàng đầu là duy trì hoà bình và an ninh quốc tế[cite: 9].",
+          "image_url": "/assets/cards/card_un_charter.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_ASEAN_DECLARATION",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-asean-declaration",
+      "existingId": null,
+      "name": "Tuyên bố Băng Cốc (1967)",
+      "type": "ARTIFACT",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_ASEAN_DECLARATION",
+          "name": "Tuyên bố Băng Cốc (1967)",
+          "rarity": "Epic",
+          "type": "Document",
+          "era": "Chiến tranh Lạnh",
+          "historical_fact": "Văn kiện chính thức khai sinh ra Hiệp hội các quốc gia Đông Nam Á (ASEAN) với 5 thành viên sáng lập, mở ra kỷ nguyên hợp tác khu vực vì hòa bình, ổn định và thịnh vượng[cite: 9].",
+          "image_url": "/assets/cards/card_asean_declaration.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_DIEN_BIEN_PHU",
+      "decision": "REUSE",
+      "slug": "tran-dien-bien-phu",
+      "existingId": "cmuxxa342001rgwiyntde2u3k",
+      "name": "Chiến dịch Điện Biên Phủ (1954)",
+      "type": "EVENT",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_DIEN_BIEN_PHU",
+          "name": "Chiến dịch Điện Biên Phủ (1954)",
+          "rarity": "Epic",
+          "type": "Artifact",
+          "era": "Kháng chiến chống Pháp",
+          "historical_fact": "Chiến dịch Điện Biên Phủ diễn ra từ ngày 13-3 đến 7-5-1954, đập tan Kế hoạch Na-va, tạo cơ sở cho việc đàm phán và ký kết Hiệp định Giơ-ne-vơ về chấm dứt chiến tranh, lập lại hoà bình ở Đông Dương ngày 21-7-1954[cite: 9].",
+          "image_url": "/assets/cards/card_dien_bien_phu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_LUAT_BIEN",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-luat-bien",
+      "existingId": null,
+      "name": "Luật Biển Việt Nam (2012)",
+      "type": "ARTIFACT",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_LUAT_BIEN",
+          "name": "Luật Biển Việt Nam (2012)",
+          "rarity": "Epic",
+          "type": "Document",
+          "era": "Hiện đại",
+          "historical_fact": "Đạo luật quan trọng được Quốc hội thông qua năm 2012, tạo cơ sở pháp lý vững chắc để bảo vệ chủ quyền biển đảo, phát triển kinh tế biển và khẳng định chủ quyền đối với quần đảo Hoàng Sa, Trường Sa[cite: 9].",
+          "image_url": "/assets/cards/card_luat_bien.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_DOI_MOI_1986",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-doi-moi-1986",
+      "existingId": null,
+      "name": "Đổi mới (1986)",
+      "type": "EVENT",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_DOI_MOI_1986",
+          "name": "Đổi mới (1986)",
+          "rarity": "Epic",
+          "type": "Artifact",
+          "era": "Thời kỳ Đổi mới",
+          "historical_fact": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (12-1986) đề ra đường lối đổi mới toàn diện, đồng bộ, trong đó trọng tâm là đổi mới về kinh tế; đồng thời từng bước hình thành cơ chế thị trường có sự quản lý của Nhà nước[cite: 9].",
+          "image_url": "/assets/cards/card_doi_moi_1986.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_NGOAI_GIAO",
+      "decision": "REVIEW",
+      "slug": "legacy-card-ngoai-giao",
+      "existingId": null,
+      "name": "Nghệ thuật Ngoại giao Việt Nam",
+      "type": "ARTIFACT",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_NGOAI_GIAO",
+          "name": "Nghệ thuật Ngoại giao Việt Nam",
+          "rarity": "Epic",
+          "type": "Document",
+          "era": "Lịch sử Việt Nam hiện đại",
+          "historical_fact": "Trong hai cuộc kháng chiến chống Pháp và Mỹ, nghệ thuật ngoại giao kết hợp chặt chẽ giữa 'vừa đánh, vừa đàm', tiêu biểu là Hiệp định Giơ-ne-vơ (1954) và Hiệp định Pa-ri (1973). Thời kỳ Đổi mới, Việt Nam phá thế bao vây cấm vận, bình thường hóa quan hệ với Trung Quốc (1991), với Mỹ (1995) và gia nhập ASEAN (1995)[cite: 9].",
+          "image_url": "/assets/cards/card_ngoai_giao.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_MAU_TAM_PHU",
+      "decision": "REVIEW",
+      "slug": "legacy-artifact-mau-tam-phu",
+      "existingId": null,
+      "name": "Di sản Thực hành Tín ngưỡng Thờ Mẫu",
+      "type": "ARTIFACT",
+      "rarity": "LEGENDARY",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_MAU_TAM_PHU",
+          "name": "Di sản Thực hành Tín ngưỡng Thờ Mẫu",
+          "rarity": "Legendary",
+          "type": "Artifact",
+          "era": "Truyền thống",
+          "historical_fact": "Được UNESCO ghi danh năm 2016 là Di sản văn hoá phi vật thể đại diện của nhân loại, tôn vinh hình tượng người Mẹ, thể hiện khát vọng bình yên và bản sắc văn hóa độc đáo của người Việt[cite: 8].",
+          "image_url": "/assets/cards/card_mau_tam_phu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "CARD_IKEDA_HAYATO",
+      "decision": "CREATE",
+      "slug": "legacy-card-ikeda-hayato",
+      "existingId": null,
+      "name": "Thủ tướng Ikeda Hayato",
+      "type": "CHARACTER",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "CARD_IKEDA_HAYATO",
+          "name": "Thủ tướng Ikeda Hayato",
+          "rarity": "Epic",
+          "type": "Character",
+          "era": "Chiến tranh Lạnh",
+          "stats": {
+            "vision": 95,
+            "economy": 100,
+            "leadership": 90
+          },
+          "historical_fact": "Người được mệnh danh là 'kiến trúc sư của sự phát triển thần kì'. Ông đề ra Kế hoạch Tăng gấp đôi thu nhập quốc dân (1960-1970), giúp Nhật Bản trỗi dậy mạnh mẽ[cite: 8].",
+          "image_url": "/assets/cards/card_ikeda_hayato.jpg"
+        }
+      ]
+    },
+    {
+      "key": "ARTIFACT_WTO_MEMBERSHIP",
+      "decision": "CREATE",
+      "slug": "legacy-artifact-wto-membership",
+      "existingId": null,
+      "name": "Hiệp định Gia nhập WTO (2007)",
+      "type": "ARTIFACT",
+      "rarity": "EPIC",
+      "image": null,
+      "periodId": null,
+      "sourceVariants": [
+        {
+          "_id": "ARTIFACT_WTO_MEMBERSHIP",
+          "name": "Hiệp định Gia nhập WTO (2007)",
+          "rarity": "Epic",
+          "type": "Document",
+          "era": "Toàn cầu hóa",
+          "historical_fact": "Sau hơn 11 năm đàm phán, năm 2007 Việt Nam chính thức trở thành thành viên thứ 150 của WTO, đánh dấu bước hội nhập sâu rộng nhất vào nền kinh tế toàn cầu[cite: 8].",
+          "image_url": "/assets/cards/card_wto_membership.jpg"
+        }
+      ]
+    }
+  ]
+}

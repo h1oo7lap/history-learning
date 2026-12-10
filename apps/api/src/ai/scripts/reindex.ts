@@ -11,7 +11,7 @@ async function main() {
 
   const config = new ConfigService();
   const prisma = new PrismaService(config);
-  await prisma.$connect();
+  await prisma.onModuleInit();
 
   try {
     const embeddingProvider = new GeminiEmbeddingProvider(config);
@@ -23,12 +23,14 @@ async function main() {
     const stats = await indexingService.reindexAll();
     const durationSec = ((Date.now() - startTime) / 1000).toFixed(2);
 
-    const actualActiveChunks = await prisma.lessonChunk.count();
+    const legacyChunks = await prisma.lessonChunk.count();
+    const revisionChunks = await prisma.lessonRevisionChunk.count();
 
     console.log('\n--- Reindex Summary ---');
     console.log(`Total lessons in DB:      ${stats.totalLessons}`);
     console.log(`PUBLISHED lessons:        ${stats.publishedLessons}`);
-    console.log(`Total active chunks:      ${actualActiveChunks}`);
+    console.log(`Stored legacy chunks:     ${legacyChunks}`);
+    console.log(`Stored revision chunks:   ${revisionChunks}`);
     console.log(`New / updated chunks:     ${stats.newChunks}`);
     console.log(`Skipped (unchanged):      ${stats.skippedChunks}`);
     console.log(`Errors encountered:       ${stats.errors}`);
@@ -41,6 +43,7 @@ async function main() {
         console.log(`- [${f.slug}] "${f.title}": ${f.error}`);
       }
     }
+    if (stats.errors > 0) process.exitCode = 1;
   } finally {
     await prisma.$disconnect();
   }

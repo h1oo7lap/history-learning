@@ -77,6 +77,17 @@ export class QuizzesController {
     return this.quizzesService.submitQuiz(user.id, id, dto);
   }
 
+  @Get('attempts/:attemptId/recovery')
+  async recoverAttempt(
+    @CurrentUser() user: User,
+    @Param(new ZodValidationPipe(AttemptIdParamSchema)) { attemptId }: AttemptIdParamDto,
+    @Query('quizId') quizId: string,
+    @Query('nodeId') nodeId?: string,
+  ) {
+    if (typeof quizId !== 'string' || !quizId || (nodeId !== undefined && typeof nodeId !== 'string')) return null;
+    return this.quizzesService.recoverAttempt(user.id, user.role, attemptId, quizId, nodeId);
+  }
+
   @Get('attempts/:attemptId')
   @ApiOperation({
     summary: 'Get attempt review with explanations',

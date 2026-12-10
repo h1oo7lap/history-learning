@@ -1,3 +1,4 @@
+import "@/components/ui/heritage-learning.css";
 import React from 'react';
 import Link from 'next/link';
 import {
@@ -35,7 +36,7 @@ export function QuizCard({ quiz }: QuizCardProps) {
   const firstLessonSlug = primaryLesson?.slug;
 
   return (
-    <Card className="flex flex-col h-full transition-shadow duration-150 hover:shadow-pop">
+    <Card className="hl-card hl-quiz-card flex flex-col h-full rounded-2xl overflow-hidden border-t-4 border-t-[#b49a63] motion-safe:transition-all motion-safe:hover:-translate-y-1 hover:shadow-pop">
       <CardHeader className="gap-2">
         <div className="flex items-center justify-between gap-2 flex-wrap">
           <div className="flex items-center gap-1.5">

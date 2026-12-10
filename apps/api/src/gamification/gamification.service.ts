@@ -341,7 +341,7 @@ export class GamificationService {
    * Get unlocked Character Cards and Event Cards for a user.
    */
   async getUserCollection(userId: string) {
-    const [characters, events] = await Promise.all([
+    const [characters, events, historyCards] = await Promise.all([
       this.prisma.userCharacter.findMany({
         where: { userId },
         orderBy: { unlockedAt: 'desc' },
@@ -378,6 +378,19 @@ export class GamificationService {
           },
         },
       }),
+      this.prisma.userCard.findMany({
+        where: { userId },
+        orderBy: [{ obtainedAt: 'desc' }, { id: 'asc' }],
+        include: {
+          card: {
+            select: {
+              id: true, name: true, slug: true, type: true, rarity: true,
+              image: true, shortDescription: true, description: true,
+              periodId: true, status: true,
+            },
+          },
+        },
+      }),
     ]);
 
     return {
@@ -392,6 +405,12 @@ export class GamificationService {
       totalCharacters: characters.length,
       totalEvents: events.length,
       totalCards: characters.length + events.length,
+      historyCards: historyCards.map((uc) => ({
+        ...uc.card,
+        obtainedAt: uc.obtainedAt,
+      })),
+      totalHistoryCards: historyCards.length,
+      totalCollectionItems: characters.length + events.length + historyCards.length,
     };
   }
 

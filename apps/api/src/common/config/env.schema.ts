@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { AI } from '@history-learning/shared';
+import { jwtDurationToMs } from './jwt-duration';
 
 export const envSchema = z.object({
   NODE_ENV: z.enum(['development', 'production', 'test']).default('development'),
@@ -8,7 +9,20 @@ export const envSchema = z.object({
   DATABASE_URL: z.string().url(),
   TEST_DATABASE_URL: z.string().url().optional(),
   JWT_SECRET: z.string().min(16),
-  JWT_EXPIRES_IN: z.string().default('7d'),
+  JWT_EXPIRES_IN: z
+  .string()
+  .default('7d')
+  .refine(
+    (value) => {
+      try {
+        jwtDurationToMs(value);
+        return true;
+      } catch {
+        return false;
+      }
+    },
+    { message: 'JWT_EXPIRES_IN must be a valid positive duration (s, m, h, d)' },
+  ),
   COOKIE_NAME: z.string().default('access_token'),
   COOKIE_DOMAIN: z.string().optional(),
   SMTP_HOST: z.string().default('localhost'),
@@ -20,6 +34,7 @@ export const envSchema = z.object({
   CLOUDINARY_CLOUD_NAME: z.string().optional(),
   CLOUDINARY_API_KEY: z.string().optional(),
   CLOUDINARY_API_SECRET: z.string().optional(),
+  AI_WEB_SEARCH_ENABLED: z.enum(['true', 'false']).default('false'),
   AI_API_KEY: z.string().optional(),
   AI_MODEL: z.string().optional(),
   AI_EMBEDDING_MODEL: z.string().optional(),

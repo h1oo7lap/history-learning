@@ -29,6 +29,7 @@ export const AiChatSchema = z.object({
     .optional()
     .default([]),
   lessonId: z.string().optional(),
+  allowWebSearch: z.boolean().optional(),
 });
 export type AiChatDto = z.infer<typeof AiChatSchema>;
 
@@ -45,5 +46,7 @@ export type AiSource = z.infer<typeof AiSourceSchema>;
 export const AiChatResponseSchema = z.object({
   answer: z.string(),
   sources: z.array(AiSourceSchema),
+  answerMode: z.literal('WEB').optional(),
+  webSources: z.array(z.object({ title: z.string(), uri: z.string().url(), index: z.number().int().nonnegative() })).optional(),
 });
 export type AiChatResponseDto = z.infer<typeof AiChatResponseSchema>;

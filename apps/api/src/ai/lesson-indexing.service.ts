@@ -76,6 +76,10 @@ export class LessonIndexingService {
       return { chunkCount: 0, newCount: 0, skippedCount: 0 };
     }
 
+    if (lesson.currentRevisionId) {
+      return this.reindexRevision(lessonId, lesson.currentRevisionId);
+    }
+
     const chunkInput: LessonChunkInput = {
       id: lesson.id,
       title: lesson.title,
@@ -319,6 +323,48 @@ export class LessonIndexingService {
       errors,
       failedLessons,
     };
+  }
+
+  private async reindexRevision(lessonId: string, revisionId: string) {
+    const revision = await this.prisma.lessonRevision.findUnique({
+      where: { id: revisionId },
+      include: { lesson: true, characters: { include: { character: true } }, events: { include: { event: true } } },
+    });
+    if (!revision || revision.lessonId !== lessonId || revision.status !== 'PUBLISHED') {
+      throw new Error('Invalid published lesson revision');
+    }
+    const chunks = chunkLesson({
+      id: lessonId, title: revision.title, slug: revision.lesson.slug,
+      content: revision.content, contentJson: revision.contentJson,
+      characters: revision.characters.map(c => ({ name: c.character.name, role: c.role, slug: c.character.slug })),
+      events: revision.events.map(e => ({ name: e.event.name, slug: e.event.slug })),
+    });
+    const model = this.embeddingProvider.modelIdentifier;
+    const existing = await this.prisma.$queryRaw<Array<{ chunkIndex: number; contentHash: string; embeddingModel: string; hasEmbedding: boolean }>>`
+      SELECT "chunkIndex", "contentHash", "embeddingModel", (embedding IS NOT NULL) AS "hasEmbedding"
+      FROM lesson_revision_chunks WHERE "lessonRevisionId" = ${revisionId}
+    `;
+    const pending = chunks.filter(c => !existing.some(e => e.chunkIndex === c.chunkIndex && e.contentHash === c.contentHash && e.embeddingModel === model && e.hasEmbedding));
+    const vectors = pending.length ? await this.embedWithBackoff(pending.map(c => c.embedText)) : [];
+    if (vectors.length !== pending.length || vectors.some(v => !Array.isArray(v) || v.length !== 768 || v.some(x => !Number.isFinite(x)) || !v.some(x => x !== 0))) {
+      throw new Error('Invalid revision embeddings');
+    }
+    await this.prisma.$transaction(async tx => {
+      await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtextextended(${`lesson-revision:${lessonId}`}, 0))`;
+      const current = await tx.lesson.findUnique({ where: { id: lessonId }, select: { currentRevisionId: true, status: true } });
+      if (current?.currentRevisionId !== revisionId || current.status !== 'PUBLISHED') throw new Error('Revision changed during indexing; retry');
+      for (const [i, c] of pending.entries()) {
+        const vector = `[${vectors[i]!.join(',')}]`;
+        await tx.$executeRaw`
+          INSERT INTO lesson_revision_chunks (id, "lessonRevisionId", "chunkIndex", heading, content, "contentHash", embedding, "embeddingModel", "createdAt")
+          VALUES (${crypto.randomUUID()}, ${revisionId}, ${c.chunkIndex}, ${c.heading ?? null}, ${c.content}, ${c.contentHash}, ${vector}::vector, ${model}, NOW())
+          ON CONFLICT ("lessonRevisionId", "chunkIndex") DO UPDATE SET
+          heading = EXCLUDED.heading, content = EXCLUDED.content, "contentHash" = EXCLUDED."contentHash", embedding = EXCLUDED.embedding, "embeddingModel" = EXCLUDED."embeddingModel"
+        `;
+      }
+      await tx.$executeRaw`DELETE FROM lesson_revision_chunks WHERE "lessonRevisionId" = ${revisionId} AND "chunkIndex" >= ${chunks.length}`;
+    }, { maxWait: 5000, timeout: 15000 });
+    return { chunkCount: chunks.length, newCount: pending.length, skippedCount: chunks.length - pending.length };
   }
 
   private async embedWithBackoff(texts: string[]): Promise<number[][]> {

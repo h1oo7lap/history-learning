@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
 import { useMe } from '@/features/auth/hooks';
+import { ApiClientError } from '@/lib/api-client';
 import { authApi } from '@/features/auth/api';
 import { Loader2 } from 'lucide-react';
 
@@ -19,13 +20,14 @@ import { Loader2 } from 'lucide-react';
  */
 export function AuthGate({ children }: { children: React.ReactNode }) {
   const router = useRouter();
-  const { data: user, isLoading, isError } = useMe();
+  const { data: user, isLoading, isError, error, refetch } = useMe();
   const clearingRef = useRef(false);
 
   useEffect(() => {
     if (isLoading) return;
 
     if (isError) {
+      if (!(error instanceof ApiClientError) || error.status !== 401) return;
       // JWT is invalid/expired — clear the cookie via logout endpoint so
       // middleware won't bounce us back to /dashboard.
       if (clearingRef.current) return;
@@ -41,7 +43,7 @@ export function AuthGate({ children }: { children: React.ReactNode }) {
     if (!user) {
       router.replace('/login');
     }
-  }, [isLoading, isError, user, router]);
+  }, [isLoading, isError, error, user, router]);
 
   if (isLoading) {
     return (
@@ -54,7 +56,13 @@ export function AuthGate({ children }: { children: React.ReactNode }) {
     );
   }
 
-  if (!user) return null;
+  if (isError && !(error instanceof ApiClientError && error.status === 401) && !user) {
+    return <div className="min-h-screen flex flex-col items-center justify-center gap-3">
+      <p role="alert">Không thể tải thông tin tài khoản. Kiểm tra kết nối và thử lại.</p>
+      <button onClick={() => void refetch()}>Thử lại</button>
+    </div>;
+  }
+  if (!user || (isError && error instanceof ApiClientError && error.status === 401)) return null;
 
   return (
     <div className="min-h-screen flex flex-col bg-paper text-ink">

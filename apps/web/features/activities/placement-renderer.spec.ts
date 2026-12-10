@@ -1,0 +1,28 @@
+import { describe, it, expect } from 'vitest';
+import { resolveRenderer, placementContract, placeItem, removePlacement, type PlacementConfig } from './renderer-registry';
+import { GenericSubmissionGuard } from './submission';
+const config: PlacementConfig = {schemaVersion:1,kind:'placement',instructions:'Place',payload:{items:[{id:'a',label:'A'},{id:'b',label:'B'}],slots:[{id:'s1',label:'One',x:0,y:0},{id:'s2',label:'Two',x:100,y:100}]}};
+const c=placementContract(config);
+const key='91e60eda-f803-4ecc-af4d-a99e9a5492bf';
+const a={itemId:'a',slotId:'s1'}, b={itemId:'b',slotId:'s2'};
+describe('Placement renderer',()=>{
+  it('resolves public config',()=>expect(resolveRenderer(config)?.kind).toBe('placement'));
+  it('rejects private config',()=>expect(resolveRenderer({...config,validation:{}})).toBeNull());
+  it('rejects unknown version',()=>expect(resolveRenderer({...config,schemaVersion:2})).toBeNull());
+  it('starts empty',()=>expect(c.initialAnswer).toEqual([]));
+  it('blocks partial',()=>expect(c.canSubmit([a])).toBe(false));
+  it('blocks duplicate items',()=>expect(c.canSubmit([a,{...b,itemId:'a'}])).toBe(false));
+  it('blocks duplicate slots',()=>expect(c.canSubmit([a,{...b,slotId:'s1'}])).toBe(false));
+  it('blocks unknown items',()=>expect(c.canSubmit([a,{...b,itemId:'x'}])).toBe(false));
+  it('blocks unknown slots',()=>expect(c.canSubmit([a,{...b,slotId:'x'}])).toBe(false));
+  it('allows complete',()=>expect(c.canSubmit([a,b])).toBe(true));
+  it('places item',()=>expect(placeItem(config,[],'a','s1')).toEqual([a]));
+  it('moves item',()=>expect(placeItem(config,[a],'a','s2')).toEqual([{itemId:'a',slotId:'s2'}]));
+  it('replaces occupied slot',()=>expect(placeItem(config,[a,b],'a','s2')).toEqual([{itemId:'a',slotId:'s2'}]));
+  it('ignores unknown item',()=>expect(placeItem(config,[a],'x','s2')).toEqual([a]));
+  it('ignores unknown slot',()=>expect(placeItem(config,[a],'b','x')).toEqual([a]));
+  it('removes placement',()=>expect(removePlacement([a,b],'s1')).toEqual([b]));
+  it('restores detached answer',()=>{const body={requestKey:key,placements:[a,b]};const restored=c.restoreAnswer(body);expect(restored).toEqual(body.placements);expect(restored[0]).not.toBe(a);});
+  it('retries canonical order',()=>{const g=new GenericSubmissionGuard(c.submissionSchema,c.buildSubmission,()=>key);const first=g.begin([a,b]);g.uncertain();expect(g.begin([b,a])).toEqual(first);});
+  it('rejects changed pending',()=>{const g=new GenericSubmissionGuard(c.submissionSchema,c.buildSubmission,()=>key);g.begin([a,b]);g.uncertain();expect(()=>g.begin([{itemId:'a',slotId:'s2'},{itemId:'b',slotId:'s1'}])).toThrow();});
+});

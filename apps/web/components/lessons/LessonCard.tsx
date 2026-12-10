@@ -1,7 +1,10 @@
 'use client';
 
+import "@/components/ui/heritage-learning.css";
 import React, { useState } from 'react';
 import Link from 'next/link';
+import { PreviewLearningArt } from '@/components/lessons/PreviewLearningArt';
+import { lessonArt } from '@/lib/previewLearningArt';
 import { BookOpen, Clock, Lock, CheckCircle2 } from 'lucide-react';
 import type { PublicLessonSummary } from '@/features/lessons/api';
 import { Card } from '@/components/ui/Card';
@@ -55,12 +58,15 @@ export function LessonCard({ lesson, className }: LessonCardProps) {
       {/* Khung ảnh tỷ lệ cố định 16:10 */}
       <div className="relative aspect-[16/10] w-full bg-paper overflow-hidden border-b border-line shrink-0">
         {/* Lớp nền giấy dự phòng với biểu tượng sách */}
-        <div className="absolute inset-0 flex flex-col items-center justify-center bg-paper text-muted/60 p-4 select-none">
-          <BookOpen size={36} aria-hidden="true" />
-          <span className="text-xs font-serif mt-1.5 text-muted">Học Lịch Sử</span>
+        <div className="hl-cover absolute inset-0 flex flex-col items-center justify-center bg-paper text-white p-4 select-none">
+          <div className="absolute inset-0 bg-[url(/history/landscape.svg)] bg-cover bg-center" aria-hidden="true" />
+          <div className="absolute inset-0 bg-black/45" aria-hidden="true" />
+          <BookOpen size={36} className="relative" aria-hidden="true" />
+          <span className="relative text-xs font-serif mt-1.5 text-white">Học Lịch Sử</span>
         </div>
 
-        {thumbnailUrl && !imageError && (
+        {lessonArt[lesson.slug] && <PreviewLearningArt key={lesson.slug} src={lessonArt[lesson.slug]!} className="absolute inset-0" />}
+        {!lessonArt[lesson.slug] && thumbnailUrl && !imageError && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
             alt={lesson.title}

@@ -1,0 +1,53 @@
+{
+  "schema_sha256": "0479f12b80fdbbf803cc4abe2ef940ba66e52b40cfba58327431ad9a529cf88c",
+  "baseline_migrations": [
+    {
+      "name": "20260930073103_init",
+      "sha256": "34af2cb711cfe640468b8896ed93991bcc28d9effa2aaae80c6c2f829277d678"
+    },
+    {
+      "name": "20260930073116_search_extensions",
+      "sha256": "3ec2ba74784fd3331407157eeb27d2eebc8865319488bbcebcb140de2cb972d4"
+    },
+    {
+      "name": "20261012085017_lesson_content_json",
+      "sha256": "6782ec752d366f8aca1bb6ce48703a9eb72abc44097f18f6687e455b15c67dba"
+    },
+    {
+      "name": "20261021155500_lesson_single_grade",
+      "sha256": "79f75bbb9b2b3303996b62e765e24ecc3714110c4a56a1e3b0967d6cae2733e7"
+    },
+    {
+      "name": "20261022184000_lesson_chunks",
+      "sha256": "888f8d57e7ef3874d7180a24ffd7c08df34e929199a7b69dcb695970c32cea41"
+    },
+    {
+      "name": "20261029010446_add_lesson_is_featured",
+      "sha256": "701e4bb1a4ab0cfebb6792c41ef8a455d703f9b270c635b602a6972a8bc03eae"
+    },
+    {
+      "name": "20261101031948_add_user_name_parts",
+      "sha256": "5257a4c572a959b87e5f27510cf73f3f6a5682c6c871ccfa59ab6f984dab07e7"
+    },
+    {
+      "name": "20261101103000_add_user_characters_and_events",
+      "sha256": "55d25da0d2ca2580c6fb689c7571c6bf959a779477d663f6f146359500ec9f30"
+    }
+  ],
+  "checks": {
+    "Lesson.currentRevisionId nullable": true,
+    "Quiz.currentRevisionId nullable": true,
+    "QuizAttempt.quizRevisionId nullable": true,
+    "LessonRevision.contentHash": true,
+    "LessonRevision.version": true,
+    "QuizRevision.version": true,
+    "RevisionQuestion exists": true,
+    "RevisionAnswer exists": true
+  },
+  "observations": [
+    "Legacy Lesson.content/contentJson and Quiz.questions/answers are distinct from revision tables.",
+    "Existing quiz_attempt_answers refer to legacy questions/answers; no automatic historical remap is established.",
+    "Nullable revision pointers permit staged rollout but do not populate themselves.",
+    "No live DB inspected; row counts, migration drift and backfill feasibility remain unknown."
+  ]
+}

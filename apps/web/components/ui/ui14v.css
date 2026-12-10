@@ -1,0 +1,185 @@
+/* UI14V: decorative layers, scoped to learning routes */
+body[data-heritage-scene]{--hv-x:0px;--hv-y:0px;--hv-scroll:0px;background-color:#f7f1e2;background-image:linear-gradient(110deg,#f7f1e2e8,#f7f1e2b8 50%,#f7f1e2e8),var(--hv-art);background-size:cover,cover;background-attachment:fixed;}
+body[data-heritage-scene]::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 10% 25%,#bba15a35,transparent 40%),radial-gradient(ellipse at 90% 75%,#72977a40,transparent 45%);transform:translate(var(--hv-x),var(--hv-y));animation:hv-ambient 12s ease-in-out infinite alternate;}
+body[data-heritage-scene] .ui14-page::before{background:none;animation:none}
+
+
+body[data-heritage-scene] .heritage-card,body[data-heritage-scene] .hl-card{transition:transform .35s,box-shadow .35s;transform-origin:center;}
+@media(hover:hover) and (pointer:fine){body[data-heritage-scene] .heritage-card:hover,body[data-heritage-scene] .hl-card:hover{transform:perspective(900px) rotateX(2deg) rotateY(-3deg) translateY(-7px);box-shadow:0 18px 35px #173b3330;}body[data-heritage-cursor]{cursor:url('/history/ui14v/cursor.svg') 2 2,auto;}body[data-heritage-cursor] :is(a,button,[role=button],summary){cursor:url('/history/ui14v/pointer.svg') 8 2,pointer;}body[data-heritage-cursor] :is(input,textarea,[contenteditable=true]){cursor:text;}body[data-heritage-cursor] :disabled{cursor:not-allowed;}}
+.hv-click{position:fixed;z-index:9999;width:18px;height:18px;border:2px solid #c69b43;border-radius:50%;pointer-events:none;animation:hv-ring .6s ease-out forwards;}
+body[data-heritage-scene] .heritage-map svg path[stroke-dasharray]{animation:hv-path 2s linear infinite;}
+@keyframes hv-path{to{stroke-dashoffset:-24}}@keyframes hv-ring{from{transform:translate(-50%,-50%) scale(.5);opacity:1}to{transform:translate(-50%,-50%) scale(4);opacity:0}}@keyframes hv-ambient{from{opacity:.35}to{opacity:.95}}@keyframes hv-arrive{from{opacity:.65;transform:translateY(8px)}to{opacity:1;transform:none}}@keyframes hv-sweep{0%,20%{transform:translateX(-100%)}70%,100%{transform:translateX(100%)}}
+@media(max-width:640px){body[data-heritage-scene]{background-attachment:scroll}}
+@media(prefers-reduced-motion:reduce){body[data-heritage-scene]::before,body[data-heritage-scene] .ui14-hero,body[data-heritage-scene] .ui14-hero::after,body[data-heritage-scene] .heritage-map svg path{animation:none!important;transform:none!important}body[data-heritage-scene] .heritage-card,body[data-heritage-scene] .hl-card{transition:none!important;transform:none!important}.hv-click{display:none}}
+body[data-heritage-scene="journey"]{--hv-art:url(/history/ui14v/journey.webp)}
+body[data-heritage-scene="library"]{--hv-art:url(/history/ui14v/library.webp)}
+body[data-heritage-scene="collection"]{--hv-art:url(/history/ui14v/collection.webp)}
+body[data-heritage-scene="quiz"]{--hv-art:url(/history/ui14v/quiz.webp)}
+body[data-heritage-scene="dashboard"]{--hv-art:url(/history/ui14v/dashboard.webp)}
+body[data-heritage-scene="profile"]{--hv-art:url(/history/ui14v/profile.webp)}
+body[data-heritage-scene="ai"]{--hv-art:url(/history/ui14v/ai.webp)}
+
+body[data-heritage-scene]{background-position:center,center calc(50% - var(--hv-scroll));}
+
+/* V2: independent decorative layers; never intercept input */
+.hv-glow{position:fixed;left:0;top:0;width:100px;height:100px;border-radius:50%;background:radial-gradient(circle,#f6c65b55 0%,#e8ad3425 35%,transparent 70%);pointer-events:none;z-index:9998;opacity:0;will-change:transform;}
+.hv-atmosphere{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0;}
+.hv-landscape{position:absolute;inset:-100px -40px;background-image:linear-gradient(#f7f1e2a8,#f7f1e2d9),var(--hv-art);background-size:cover;background-position:center;transform:translate3d(var(--hv-x),calc(var(--hv-y) - var(--hv-scroll)),0);opacity:.65;}
+.hv-mist{position:absolute;inset:-20%;background:radial-gradient(ellipse at 20% 35%,#e4b85b55,transparent 38%),radial-gradient(ellipse at 80% 65%,#72977a55,transparent 40%);animation:hv-mist 14s ease-in-out infinite alternate;}
+
+
+
+
+@keyframes hv-mist{from{transform:translate(-4%,2%)}to{transform:translate(5%,-4%)}}
+
+@media(max-width:640px){.hv-landscape{inset:-40px -20px}}
+@media(prefers-reduced-motion:reduce){.hv-glow{display:none!important}.hv-landscape,.hv-mist{transform:none!important;animation:none!important}}
+@media(pointer:coarse){.hv-glow{display:none!important}}
+body[data-heritage-scene]{isolation:isolate}.hv-atmosphere{z-index:-1}
+
+/* V2A: interactive card descendants must inherit the custom pointer. */
+@media (hover:hover) and (pointer:fine) {
+  body[data-heritage-cursor] :is(a[href],button,[role="button"],summary,.cursor-pointer),
+  body[data-heritage-cursor] :is(a[href],button,[role="button"],summary,.cursor-pointer) * {
+    cursor: url('/history/ui14v/pointer.svg') 8 2, pointer !important;
+  }
+  body[data-heritage-cursor] :is(input:not([type="button"]):not([type="submit"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]),textarea,[contenteditable="true"]) {
+    cursor: text !important;
+  }
+  body[data-heritage-cursor] :is(:disabled,[aria-disabled="true"]),
+  body[data-heritage-cursor] :is(:disabled,[aria-disabled="true"]) * {
+    cursor: not-allowed !important;
+  }
+}
+
+
+
+.ui14-hero > .hv-natural-particles { position:absolute; inset:0; overflow:hidden; border-radius:inherit; pointer-events:none; z-index:0; container-type:size; }
+.hv-natural-particles > i { position:absolute; left:var(--x); bottom:0; width:var(--s); height:var(--s); border-radius:50%; background:#fff0b3; box-shadow:0 0 5px 2px #e8b84c88,0 0 12px #e8b84c66; opacity:0; animation:hv-natural-rise var(--t) linear var(--delay) infinite; }
+@keyframes hv-natural-rise { 0% {transform:translate(0,8px);opacity:0} 15% {opacity:var(--o)} 40% {transform:translate(var(--dx),-40cqh);opacity:calc(var(--o) * .55)} 70% {transform:translate(var(--dx2),-72cqh);opacity:var(--o)} 100% {transform:translate(var(--dx),calc(-100cqh - 10px));opacity:0} }
+@media(max-width:640px){.hv-natural-particles > i:nth-child(n+13){display:none}}
+@media(prefers-reduced-motion:reduce){.hv-natural-particles{display:none!important}.hv-natural-particles > i{animation:none!important}}
+
+
+/* V3A: independent page scenery; no particles outside banners. */
+body[data-heritage-scene]{background:#f5ecd9;isolation:isolate}
+body[data-heritage-scene] .min-h-screen.bg-paper:has(> main.flex-1){background:transparent!important}
+body[data-heritage-scene]::before{display:none}
+.hv-atmosphere{background:linear-gradient(135deg,#f5e6ca,#f9f4e7 48%,#e2eadb);z-index:-1;overflow:hidden}
+.hv-landscape{inset:0;background:none;opacity:1;transform:none}
+.hv-landscape::before,.hv-landscape::after{content:"";position:absolute;pointer-events:none;background-repeat:no-repeat;background-size:contain;width:clamp(260px,36vw,600px);height:clamp(320px,68vh,700px);opacity:.43;will-change:transform;}
+.hv-landscape::before{left:-3%;top:9%;background-image:var(--hv-left);background-position:left center;animation:hv-scene-drift 24s ease-in-out infinite alternate}
+.hv-landscape::after{right:-3%;bottom:2%;background-image:var(--hv-right);background-position:right center;animation:hv-scene-float 19s ease-in-out infinite alternate}
+.hv-mist{inset:-25%;background:radial-gradient(ellipse at 15% 30%,#fff8dc88,transparent 32%),radial-gradient(ellipse at 85% 75%,#b8cdb45c,transparent 35%);animation:hv-mist 23s ease-in-out infinite alternate;opacity:.65}
+@keyframes hv-scene-drift{from{transform:translate3d(-12px,8px,0)}to{transform:translate3d(20px,-15px,0)}}
+@keyframes hv-scene-float{from{transform:translate3d(0,12px,0) rotate(-2deg)}to{transform:translate3d(-12px,-18px,0) rotate(2deg)}}
+@keyframes hv-scene-sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes hv-scene-breathe{from{opacity:.30;transform:scale(.98)}to{opacity:.55;transform:scale(1.025)}}
+@keyframes hv-scene-rise{from{transform:translateY(18px)}to{transform:translateY(-20px)}}
+body[data-heritage-scene="library"] .hv-landscape::after,body[data-heritage-scene="ai"] .hv-landscape::after{animation:hv-scene-sway 12s ease-in-out infinite alternate;transform-origin:bottom right}
+body[data-heritage-scene="dashboard"] .hv-landscape::before,body[data-heritage-scene="quiz"] .hv-landscape::before{animation:hv-scene-breathe 18s ease-in-out infinite alternate}
+body[data-heritage-scene="collection"] .hv-landscape::before,body[data-heritage-scene="profile"] .hv-landscape::after{animation:hv-scene-rise 15s ease-in-out infinite alternate}
+/* Fixed outer geometry, independent of image and content. Long content scrolls inside. */
+body[data-heritage-scene] :is(.ui14-hero,.hv-campaign-hero){--hv-banner-height:220px;box-sizing:border-box!important;width:min(1088px,calc(100vw - 64px))!important;max-width:100%!important;height:var(--hv-banner-height)!important;min-height:var(--hv-banner-height)!important;max-height:var(--hv-banner-height)!important;margin-inline:auto!important;border-radius:28px!important;padding:18px 28px!important;display:flex!important;flex-direction:column!important;justify-content:center!important;gap:0!important;position:relative!important;isolation:isolate;overflow:hidden!important;background:#173b33!important;animation:none!important;transform:none!important;}
+body[data-heritage-scene] :is(.ui14-hero,.hv-campaign-hero)::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(90deg,#102e28 0%,#173b33ef 34%,#173b3388 65%,#173b3322 100%),var(--hv-banner-art,var(--hv-art));background-size:cover,cover;background-position:center,right center;background-repeat:no-repeat;transform-origin:75% 50%;animation:hv-slow-zoom 32s ease-in-out infinite alternate}
+@keyframes hv-slow-zoom{from{transform:scale(1)}to{transform:scale(1.05)}}
+body[data-heritage-scene] .ui14-hero::after{animation:hv-sweep 14s ease-in-out infinite;pointer-events:none}
+body[data-heritage-scene] :is(.ui14-hero,.hv-campaign-hero) > :not([aria-hidden=true]){position:relative;z-index:1;min-width:0;flex-shrink:0}
+body[data-heritage-scene] :is(.ui14-hero,.hv-campaign-hero) > [aria-hidden=true]:not(.hv-natural-particles){position:absolute;pointer-events:none}
+body[data-heritage-scene] :is(.ui14-hero,.hv-campaign-hero) h1{font-size:clamp(1.35rem,3vw,2rem)!important;line-height:1.15!important;margin:4px 0!important;overflow-wrap:anywhere}
+body[data-heritage-scene] :is(.ui14-hero,.hv-campaign-hero) p{margin-block:5px!important;line-height:1.35!important}
+body[data-heritage-scene] .ui14-hero a,body[data-heritage-scene] .hv-campaign-hero button{margin-top:8px!important;padding-block:7px!important}
+body[data-heritage-scene] .ui14-collection > .grid{margin-top:8px!important;gap:6px!important}
+body[data-heritage-scene] .ui14-collection > .grid > div{padding:5px 8px!important}
+body[data-heritage-scene] .ui14-collection > .grid > div p{margin:0!important}
+body[data-heritage-scene] .hv-campaign-hero > .relative{max-height:100%;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;flex-shrink:1!important}
+body[data-heritage-scene] .hv-campaign-hero > .relative > div{margin-block:4px!important;padding-block:5px!important}
+body[data-heritage-scene] .ui14-hero > .relative:not([aria-hidden=true]){max-height:100%;overflow:auto;scrollbar-width:thin;flex-shrink:1!important}
+.history-cinematic > .hv-natural-particles,.hv-campaign-hero > .hv-natural-particles{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:0;container-type:size}
+.history-cinematic > .grid,.history-cinematic > p{position:relative;z-index:1}
+@media(max-width:1023px){body[data-heritage-scene] :is(.ui14-hero,.hv-campaign-hero){--hv-banner-height:200px;padding:14px 20px!important}}
+@media(max-width:640px){body[data-heritage-scene] :is(.ui14-hero,.hv-campaign-hero){--hv-banner-height:180px;width:min(1088px,calc(100vw - 32px))!important;padding:10px 14px!important;border-radius:20px!important}body[data-heritage-scene] .ui14-hero p{font-size:.78rem!important}.hv-landscape::before,.hv-landscape::after{width:65vw;opacity:.27}.hv-mist{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.hv-landscape::before,.hv-landscape::after,.hv-mist,body[data-heritage-scene] :is(.ui14-hero,.hv-campaign-hero)::before,body[data-heritage-scene] .ui14-hero::after{animation:none!important;transform:none!important}}
+
+body[data-heritage-scene="journey"]{--hv-left:url(/history/ui14v/atmosphere/journey-left.svg);--hv-right:url(/history/ui14v/atmosphere/journey-right.svg)}
+body[data-heritage-scene="library"]{--hv-left:url(/history/ui14v/atmosphere/library-left.svg);--hv-right:url(/history/ui14v/atmosphere/library-right.svg)}
+body[data-heritage-scene="collection"]{--hv-left:url(/history/ui14v/atmosphere/collection-left.svg);--hv-right:url(/history/ui14v/atmosphere/collection-right.svg)}
+body[data-heritage-scene="quiz"]{--hv-left:url(/history/ui14v/atmosphere/quiz-left.svg);--hv-right:url(/history/ui14v/atmosphere/quiz-right.svg)}
+body[data-heritage-scene="dashboard"]{--hv-left:url(/history/ui14v/atmosphere/dashboard-left.svg);--hv-right:url(/history/ui14v/atmosphere/dashboard-right.svg)}
+body[data-heritage-scene="profile"]{--hv-left:url(/history/ui14v/atmosphere/profile-left.svg);--hv-right:url(/history/ui14v/atmosphere/profile-right.svg)}
+body[data-heritage-scene="ai"]{--hv-left:url(/history/ui14v/atmosphere/ai-left.svg);--hv-right:url(/history/ui14v/atmosphere/ai-right.svg)}
+/* V3B: readable parchment and content-driven detail banners. */
+body[data-heritage-scene] .hv-landscape::before,
+body[data-heritage-scene] .hv-landscape::after {
+  opacity: .22;
+  mask-image: linear-gradient(to right, #000 0%, #000 25%, transparent 95%);
+}
+body[data-heritage-scene] .hv-landscape::after {
+  mask-image: linear-gradient(to left, #000 0%, #000 25%, transparent 95%);
+}
+body[data-heritage-scene="library"]:has(#lesson-content) .hv-landscape::before,
+body[data-heritage-scene="library"]:has(#lesson-content) .hv-landscape::after {
+  opacity: .12;
+}
+/* Keep list heroes uniform when content fits; allow accessible growth instead of scrolling. */
+body[data-heritage-scene] :is(.ui14-hero,.hv-campaign-hero) {
+  height: auto !important;
+  max-height: none !important;
+}
+body[data-heritage-scene] :is(.ui14-hero,.hv-campaign-hero) > .relative:not([aria-hidden=true]) {
+  max-height: none !important;
+  overflow: visible !important;
+  flex-shrink: 0 !important;
+}
+body[data-heritage-scene] .hv-campaign-hero {
+  --hv-banner-height: 280px;
+  padding: 28px 32px !important;
+}
+body[data-heritage-scene] .hv-campaign-hero > .relative > div {
+  margin-block: 10px !important;
+  padding-block: 10px !important;
+}
+@media(max-width:1023px) {
+  body[data-heritage-scene] .hv-campaign-hero { --hv-banner-height: 260px; padding: 24px !important; }
+}
+@media(max-width:640px) {
+  body[data-heritage-scene] .hv-campaign-hero { --hv-banner-height: 240px; padding: 18px !important; }
+  body[data-heritage-scene] .hv-landscape::before, body[data-heritage-scene] .hv-landscape::after { opacity: .12; }
+}
+/* Prevent breathing animation from overriding the softer opacity. */
+@keyframes hv-scene-breathe { from {transform:scale(.98)} to {transform:scale(1.025)} }
+
+/* UI15AB3: visible, independent ambient motion. Video rules follow base rules. */
+/* UI15AB2: film archive atmosphere, scoped to video routes only. */
+body[data-heritage-scene="video"] { background: #f4eddb; }
+body[data-heritage-scene="video"] .hv-atmosphere { background: linear-gradient(125deg,#eddfbd,#f8f3e6 48%,#dce7d7); background-size: 160% 160%; animation: v15-paper 32s ease-in-out infinite alternate; }
+body[data-heritage-scene="video"] .hv-landscape::before { background-image: url('/history/ui15/film-projector.svg'); width: clamp(240px,32vw,520px); height: 76vh; top: 10%; left: -2%; opacity: .34; animation: v15-film-float 21s ease-in-out infinite alternate; }
+body[data-heritage-scene="video"] .hv-landscape::after { background-image: url('/history/ui15/film-reel.svg'); width: clamp(240px,32vw,520px); height: 76vh; right: -2%; bottom: 0; opacity: .32; animation: v15-film-sway 26s ease-in-out infinite alternate; }
+body[data-heritage-scene="video"]:has(.v15-screen) .hv-landscape::before, body[data-heritage-scene="video"]:has(.v15-screen) .hv-landscape::after { opacity: .20; }
+body[data-heritage-scene="video"] .hv-mist { background: radial-gradient(ellipse at 12% 35%,#e9bd6666,transparent 33%),radial-gradient(ellipse at 90% 65%,#7fa48a55,transparent 35%); animation: v15-light 24s ease-in-out infinite alternate; }
+body[data-heritage-scene="video"] .min-h-screen.bg-paper:has(> main.flex-1), body[data-heritage-scene="video"] main.flex-1:has(.v15-library,.v15-screen) { background: transparent !important; }
+@keyframes v15-paper { from {background-position:0% 25%} to {background-position:100% 75%} }
+@keyframes v15-film-float { from {transform:translate3d(-8px,8px,0) rotate(-3deg)} to {transform:translate3d(14px,-24px,0) rotate(2deg)} }
+@keyframes v15-film-sway { from {transform:translate3d(12px,18px,0) rotate(4deg)} to {transform:translate3d(-12px,-18px,0) rotate(-3deg)} }
+@keyframes v15-light { from {transform:translate3d(-4%,2%,0) scale(.98)} to {transform:translate3d(4%,-3%,0) scale(1.06)} }
+@media(max-width:640px) { body[data-heritage-scene="video"] .hv-landscape::before,body[data-heritage-scene="video"] .hv-landscape::after {width:58vw;opacity:.14} body[data-heritage-scene="video"]:has(.v15-screen) .hv-landscape::before,body[data-heritage-scene="video"]:has(.v15-screen) .hv-landscape::after {opacity:.10} }
+@media(prefers-reduced-motion:reduce) { body[data-heritage-scene="video"] .hv-atmosphere,body[data-heritage-scene="video"] .hv-landscape::before,body[data-heritage-scene="video"] .hv-landscape::after,body[data-heritage-scene="video"] .hv-mist {animation:none!important;transform:none!important} }
+
+@media (prefers-reduced-motion: no-preference) {
+ body[data-heritage-scene] .hv-landscape::before { animation: hv15-glide 11s ease-in-out infinite alternate; }
+ body[data-heritage-scene] .hv-landscape::after { animation: hv15-sway 14s ease-in-out -5s infinite alternate; }
+ body[data-heritage-scene="journey"] .hv-landscape::after { animation: hv15-glide 13s ease-in-out -4s infinite alternate-reverse; }
+ body[data-heritage-scene="library"] .hv-landscape::before { animation: hv15-rise 12s ease-in-out infinite alternate; }
+ body[data-heritage-scene="collection"] .hv-landscape::before, body[data-heritage-scene="profile"] .hv-landscape::after { animation: hv15-rise 10s ease-in-out -3s infinite alternate; }
+ body[data-heritage-scene="dashboard"] .hv-landscape::before, body[data-heritage-scene="quiz"] .hv-landscape::before { animation: hv15-breathe 13s ease-in-out infinite alternate; }
+ body[data-heritage-scene="ai"] .hv-landscape::after { animation: hv15-sway 9s ease-in-out -2s infinite alternate; }
+ body[data-heritage-scene="video"] .hv-landscape::before { animation: hv15-sway 11s ease-in-out infinite alternate; }
+ body[data-heritage-scene="video"] .hv-landscape::after { animation: hv15-film 14s ease-in-out -5s infinite alternate; }
+ body[data-heritage-scene] .hv-mist { animation: hv15-light 16s ease-in-out infinite alternate; }
+}
+@keyframes hv15-glide { from {transform:translate3d(-18px,20px,0) rotate(-3deg)} to {transform:translate3d(42px,-32px,0) rotate(3deg)} }
+@keyframes hv15-sway { from {transform:translate3d(12px,24px,0) rotate(-7deg)} to {transform:translate3d(-28px,-30px,0) rotate(7deg)} }
+@keyframes hv15-rise { from {transform:translate3d(-8px,30px,0) scale(.98)} to {transform:translate3d(14px,-34px,0) scale(1.06)} }
+@keyframes hv15-breathe { from {transform:translate3d(-12px,16px,0) scale(.96)} to {transform:translate3d(22px,-24px,0) scale(1.10)} }
+@keyframes hv15-film { from {transform:translate3d(15px,24px,0) rotate(-10deg)} to {transform:translate3d(-24px,-28px,0) rotate(10deg)} }
+@keyframes hv15-light { from {transform:translate3d(-7%,3%,0) scale(.98)} to {transform:translate3d(7%,-5%,0) scale(1.08)} }

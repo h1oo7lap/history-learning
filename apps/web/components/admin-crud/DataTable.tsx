@@ -301,7 +301,7 @@ export function DataTable<T extends { id: string }>({
             )}
           </div>
         ) : (
-          <div style={{ overflowX: 'auto' }}>
+          <div tabIndex={0} aria-label="Bảng dữ liệu, cuộn ngang để xem thêm" style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.875rem' }}>
               <thead>
                 <tr
@@ -323,7 +323,7 @@ export function DataTable<T extends { id: string }>({
                       {col.header}
                     </th>
                   ))}
-                  {renderActions && <th style={{ ...thStyle, textAlign: 'right' }}>Thao tác</th>}
+                  {renderActions && <th style={{ ...thStyle, color: '#173b33', position: 'sticky', right: 0, background: 'var(--surface-2)', textAlign: 'right' }}>Thao tác</th>}
                 </tr>
               </thead>
               <tbody>
@@ -377,7 +377,7 @@ export function DataTable<T extends { id: string }>({
                       );
                     })}
                     {renderActions && (
-                      <td style={{ ...tdStyle, textAlign: 'right' }}>
+                      <td style={{ ...tdStyle, position: 'sticky', right: 0, background: 'var(--card, #fffdf7)', textAlign: 'right' }}>
                         <div
                           style={{ display: 'flex', gap: '0.25rem', justifyContent: 'flex-end' }}
                         >
@@ -475,7 +475,7 @@ export function DataTable<T extends { id: string }>({
                       <span style={{ padding: '0 0.25rem', color: 'var(--muted)' }}>…</span>
                     )}
                     <button
-                      className={`btn btn-sm${p === page ? 'btn-primary' : 'btn-ghost'}`}
+                      className={`btn btn-sm ${p === page ? 'btn-primary' : 'btn-ghost'}`}
                       onClick={() => onPageChange(p)}
                     >
                       {p}

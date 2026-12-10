@@ -107,12 +107,30 @@ export const UserCollectionEventSchema = z.object({
 });
 export type UserCollectionEventDto = z.infer<typeof UserCollectionEventSchema>;
 
+export const UserCollectionHistoryCardSchema = z.object({
+  id: z.string(),
+  name: z.string(),
+  slug: z.string(),
+  type: z.nativeEnum(CardType),
+  rarity: z.nativeEnum(CardRarity),
+  image: z.string().nullable(),
+  shortDescription: z.string().nullable(),
+  description: z.string().nullable(),
+  periodId: z.string().nullable(),
+  status: z.nativeEnum(ActiveStatus),
+  obtainedAt: z.union([z.string(), z.date()]),
+});
+export type UserCollectionHistoryCardDto = z.infer<typeof UserCollectionHistoryCardSchema>;
+
 export const UserCollectionResponseSchema = z.object({
   characters: z.array(UserCollectionCharacterSchema),
   events: z.array(UserCollectionEventSchema),
   totalCharacters: z.number(),
   totalEvents: z.number(),
   totalCards: z.number(),
+  historyCards: z.array(UserCollectionHistoryCardSchema).optional(),
+  totalHistoryCards: z.number().optional(),
+  totalCollectionItems: z.number().optional(),
 });
 export type UserCollectionResponseDto = z.infer<typeof UserCollectionResponseSchema>;
 

@@ -39,6 +39,8 @@ export interface PublicLessonSummary {
 }
 
 export interface PublicLessonDetail extends PublicLessonSummary {
+  revisionId?: string;
+  revisionCompleted?: boolean;
   content: string;
   contentJson: ContentJsonDto | null;
   characters: {

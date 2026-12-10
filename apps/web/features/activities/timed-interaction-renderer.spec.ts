@@ -1,0 +1,26 @@
+import {describe,it,expect} from 'vitest';
+import {resolveRenderer} from './renderer-registry';
+import {snapshotSchema,eventSchema,pendingSchema,remaining,needsFinalize,timedStorageKey,storedSchema} from './timed-session';
+const config={schemaVersion:1,kind:'timed_interaction',instructions:'Plant',payload:{durationMs:15000,targetCount:10,minActionIntervalMs:300,actions:[{id:'plant',label:'Plant'}]}};
+const s={sessionId:'s',status:'ACTIVE' as const,startedAt:'2026-11-27T10:00:00.000Z',expiresAt:'2026-11-27T10:00:15.000Z',serverNow:'2026-11-27T10:00:03.000Z',acceptedCount:4,targetCount:10,attemptId:null};
+const key='91e60eda-f803-4ecc-af4d-a99e9a5492bf';
+describe('Timed renderer',()=>{
+ it('resolves public config',()=>expect(resolveRenderer(config)?.kind).toBe('timed_interaction'));
+ it('rejects private config',()=>expect(resolveRenderer({...config,validation:{}})).toBeNull());
+ it('accepts snapshot',()=>expect(snapshotSchema.parse(s)).toEqual(s));
+ it('rejects excess count',()=>expect(snapshotSchema.safeParse({...s,acceptedCount:11}).success).toBe(false));
+ it('rejects active attempt',()=>expect(snapshotSchema.safeParse({...s,attemptId:'a'}).success).toBe(false));
+ it('rejects incomplete completed',()=>expect(snapshotSchema.safeParse({...s,status:'COMPLETED',attemptId:'a'}).success).toBe(false));
+ it('accepts duplicate event',()=>expect(eventSchema.safeParse({...s,eventResult:'ACCEPTED',duplicate:true}).success).toBe(true));
+ it('rejects injected score',()=>expect(eventSchema.safeParse({...s,eventResult:'ACCEPTED',duplicate:false,score:100}).success).toBe(false));
+ it('server remaining',()=>expect(remaining(s,0)).toBe(12000));
+ it('elapsed remaining',()=>expect(remaining(s,2000)).toBe(10000));
+ it('clamps deadline',()=>expect(remaining(s,13000)).toBe(0));
+ it('finalize deadline',()=>expect(needsFinalize(s,0)).toBe(true));
+ it('finalize target',()=>expect(needsFinalize({...s,acceptedCount:10},5000)).toBe(true));
+ it('no early finalize',()=>expect(needsFinalize(s,5000)).toBe(false));
+ it('no terminal finalize',()=>expect(needsFinalize({...s,status:'CANCELLED'},0)).toBe(false));
+ it('restores exact event',()=>{const p={kind:'event',sessionId:'s',body:{requestKey:key,actionId:'plant'}};expect(storedSchema.parse(JSON.parse(JSON.stringify({sessionId:'s',pending:p}))).pending).toEqual(p);});
+ it('rejects client clock',()=>expect(pendingSchema.safeParse({kind:'event',sessionId:'s',body:{requestKey:key,actionId:'plant',receivedAt:0}}).success).toBe(false));
+ it('isolates users',()=>expect(timedStorageKey('u','n','a')).not.toBe(timedStorageKey('v','n','a')));
+});
