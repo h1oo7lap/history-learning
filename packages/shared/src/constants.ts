@@ -45,6 +45,9 @@ export const AI = {
   RELATIVE_SCORE_MARGIN: 0.1,
   NO_CONTEXT_REFUSAL_MESSAGE: 'Mình chưa tìm thấy thông tin phù hợp trong các bài học hiện có.',
   MODEL_REFUSAL_MESSAGE: 'Mình chưa tìm thấy đủ thông tin trong các bài học hiện có.',
+  CHAT_GREETING_MESSAGE: 'Xin chào! Mình là trợ lý AI về Lịch sử của Sử Việt. Mình sẽ giúp bạn giải thích nội dung và chỉ dẫn học theo các bài học phù hợp với lớp của bạn. Bạn có thể hỏi trực tiếp về nội dung bài học hoặc chọn một bài học trước để hỏi trong phạm vi bài đó.',
+  CHAT_IDENTITY_MESSAGE: 'Mình là trợ lý AI hỗ trợ học Lịch sử trong ứng dụng History Learning. Mình có thể giúp giải thích nội dung và chỉ dẫn học theo các bài học phù hợp với lớp của bạn.',
+  CHAT_USAGE_MESSAGE: 'Bạn có thể hỏi trực tiếp về nội dung bài học hoặc chọn một bài học trước để hỏi trong phạm vi bài đó.',
   /** @deprecated Dùng NO_CONTEXT_REFUSAL_MESSAGE */
   DEFAULT_REFUSAL_MESSAGE: 'Mình chưa tìm thấy thông tin phù hợp trong các bài học hiện có.',
   /** @deprecated Dùng MODEL_REFUSAL_MESSAGE */

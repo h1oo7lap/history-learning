@@ -1,6 +1,7 @@
 import {
   BadRequestException,
   ConflictException,
+  ForbiddenException,
   Inject,
   Injectable,
   NotFoundException,
@@ -540,12 +541,47 @@ export class VideoService {
     return updated;
   }
 
-  async ask(slug: string, question: string) {
+  async ask(slug: string, question: string, user?: User) {
     const video = await this.db.historicalVideo.findFirst({
       where: { slug, status: 'PUBLISHED' },
-      select: { transcript: true, grade: { select: { name: true } } },
+      select: {
+        featured: true,
+        transcript: true,
+        grade: {
+          select: {
+            name: true,
+            displayOrder: true,
+            educationLevel: { select: { displayOrder: true } },
+          },
+        },
+      },
     });
     if (!video) throw new NotFoundException('Không tìm thấy video');
+
+    if (user?.role !== 'ADMIN') {
+      if (user?.gradeId) {
+        const userGrade = await this.db.grade.findUnique({
+          where: { id: user.gradeId },
+          include: { educationLevel: true },
+        });
+        if (!userGrade) {
+          throw new ForbiddenException('Không xác định được khối lớp của người dùng');
+        }
+        const userLevel = userGrade.educationLevel?.displayOrder ?? 1;
+        const userGradeRank = userGrade.displayOrder;
+        const videoLevel = video.grade.educationLevel?.displayOrder ?? 1;
+        const videoGradeRank = video.grade.displayOrder;
+        const isHigherLevel =
+          videoLevel > userLevel ||
+          (videoLevel === userLevel && videoGradeRank > userGradeRank);
+        if (isHigherLevel) {
+          throw new ForbiddenException('Video thuộc lớp cao hơn lớp của bạn');
+        }
+      } else if (!video.featured) {
+        throw new ForbiddenException('Video này không thuộc nội dung tiêu biểu');
+      }
+    }
+
     const transcript = video.transcript;
     const segments = videoSegments.safeParse(transcript?.segments);
     if (!transcript?.verifiedAt || !segments.success)

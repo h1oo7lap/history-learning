@@ -89,10 +89,11 @@ export class VideoController {
   @UseGuards(VideoThrottlerGuard)
   @Throttle({ global: { limit: 10, ttl: 60000 } })
   ask(
+    @CurrentUser() user: User,
     @Param('slug') slug: string,
     @Body(new ZodValidationPipe(videoQuestion)) body: { question: string },
   ) {
-    return this.videos.ask(slug, body.question);
+    return this.videos.ask(slug, body.question, user);
   }
 }
 

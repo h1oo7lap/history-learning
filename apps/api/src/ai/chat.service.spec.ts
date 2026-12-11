@@ -31,6 +31,42 @@ describe('ChatService (Unit)', () => {
     chatService = new ChatService(mockRetriever, fakeAi, mockPrisma);
   });
 
+  it('answers greetings without calling retrieval or the AI model', async () => {
+    const chatSpy = vi.spyOn(fakeAi, 'chat');
+
+    const result = await chatService.chat({
+      question: 'Xin chào',
+      history: [],
+    });
+
+    expect(result.answer).toContain(AI.CHAT_GREETING_MESSAGE);
+    expect(result.sources).toEqual([]);
+    expect(mockRetriever.retrieve).not.toHaveBeenCalled();
+    expect(chatSpy).not.toHaveBeenCalled();
+  });
+
+  it('introduces itself and explains what it can help with', async () => {
+    const result = await chatService.chat({
+      question: 'Bạn là ai?',
+      history: [],
+    });
+
+    expect(result.answer).toBe(AI.CHAT_IDENTITY_MESSAGE);
+    expect(result.sources).toEqual([]);
+    expect(mockRetriever.retrieve).not.toHaveBeenCalled();
+  });
+
+  it('provides app usage guidance', async () => {
+    const result = await chatService.chat({
+      question: 'Hướng dẫn mình sử dụng ứng dụng',
+      history: [],
+    });
+
+    expect(result.answer).toBe(AI.CHAT_USAGE_MESSAGE);
+    expect(result.sources).toEqual([]);
+    expect(mockRetriever.retrieve).not.toHaveBeenCalled();
+  });
+
   it('I2: under threshold returns refusal and DOES NOT call chat model', async () => {
     const chatSpy = vi.spyOn(fakeAi, 'chat');
 

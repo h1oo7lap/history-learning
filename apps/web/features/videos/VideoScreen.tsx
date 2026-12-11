@@ -157,6 +157,7 @@ export function VideoScreen({
                 className="space-y-2"
                 onSubmit={(event) => {
                   event.preventDefault();
+                  ask.reset();
                   ask.mutate();
                 }}
               >
@@ -169,7 +170,10 @@ export function VideoScreen({
                     maxLength={500}
                     rows={3}
                     value={question}
-                    onChange={(event) => setQuestion(event.target.value)}
+                    onChange={(event) => {
+                      setQuestion(event.target.value);
+                      ask.reset();
+                    }}
                     placeholder="Nhập câu hỏi của bạn về nội dung video..."
                     className="border-line bg-card min-h-[96px] w-full min-w-0 flex-1 resize-y rounded-xl border p-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#48785f]"
                     required

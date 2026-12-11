@@ -300,12 +300,12 @@ export function ChatContainer({
 
       {/* ─── Input bar ─── */}
       <div className="shrink-0">
-        {eligible && (
+        {/* {eligible && (
           <label className="flex items-start gap-2 px-4 py-2 text-xs text-ink border-t border-line">
             <input type="checkbox" checked={allowWebSearch} disabled={chatMutation.isPending} onChange={(e) => setAllowWebSearch(e.target.checked)} />
             <span>Cho phép tìm kiếm Internet khi thiếu kiến thức bài học. Câu hỏi có thể được gửi tới Google; tính năng phụ thuộc cấu hình máy chủ.</span>
           </label>
-        )}
+        )} */}
         <ChatInput
           value={inputValue}
           onChange={setInputValue}

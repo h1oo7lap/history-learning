@@ -4,6 +4,7 @@ import {
   tokenizeAndFilter,
   extractBigrams,
   retrieveContext,
+  resolveEffectiveQuery,
   LessonDoc,
 } from './retrieval';
 import { ErrorCodes } from '../common/errors/error-codes';
@@ -142,6 +143,20 @@ Do có địa thế trung tâm trời đất, thuận lợi sông núi, đất n
 
   // 9. câu nối tiếp ghép câu trước tìm đúng bài
   describe('Follow-up Question Stitching', () => {
+    it('includes the previous model answer for ordinal follow-ups', () => {
+      const history = [
+        { role: 'user' as const, content: 'Lịch sử là gì?' },
+        {
+          role: 'model' as const,
+          content: 'Lịch sử là ngành khoa học nghiên cứu và phục dựng quá khứ.',
+        },
+      ];
+
+      expect(resolveEffectiveQuery('Giải thích nghĩa thứ 2', history)).toBe(
+        'Lịch sử là gì? Lịch sử là ngành khoa học nghiên cứu và phục dựng quá khứ. Giải thích nghĩa thứ 2',
+      );
+    });
+
     it('stitches previous user question for follow-up and finds correct lesson', () => {
       const history = [
         { role: 'user' as const, content: 'Chiến thắng Bạch Đằng năm 938' },
