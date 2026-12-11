@@ -1,8 +1,8 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Bot, User, BookOpen, AlertCircle, RotateCcw } from 'lucide-react';
+import { Bot, User, BookOpen, AlertCircle, RotateCcw, Copy, Pencil, Check } from 'lucide-react';
 import type { AiSource, AiChatResponseDto } from '../api';
 import { safeWebUrl } from '../web-search';
 import { Button } from '@/components/ui/Button';
@@ -22,24 +22,67 @@ export interface ChatMessageItem {
 interface ChatMessageBubbleProps {
   message: ChatMessageItem;
   onRetry?: () => void;
+  onEdit?: (value: string) => void;
   isRetrying?: boolean;
 }
 
 export function ChatMessageBubble({
   message,
   onRetry,
+  onEdit,
   isRetrying = false,
 }: ChatMessageBubbleProps) {
   const isUser = message.role === 'user';
+  const [editing, setEditing] = useState(false);
+  const [draft, setDraft] = useState(message.content);
+  const [copyStatus, setCopyStatus] = useState<'idle' | 'ok' | 'error'>('idle');
+  useEffect(() => {
+    if (copyStatus === 'idle') return;
+
+    const timer = window.setTimeout(() => {
+      setCopyStatus('idle');
+    }, 1500);
+
+    return () => window.clearTimeout(timer);
+  }, [copyStatus]);
+
+  const copyMessage = async () => {
+    try {
+      await navigator.clipboard.writeText(message.content);
+      setCopyStatus('ok');
+    } catch {
+      setCopyStatus('error');
+    }
+  };
+  const actionClass = 'inline-flex items-center gap-1 rounded-md px-2 py-1.5 text-xs text-ink-soft hover:bg-bronze/10 hover:text-seal focus-visible:outline focus-visible:outline-2 focus-visible:outline-seal disabled:opacity-50';
+  const copyAction = (
+    <button type="button" className={actionClass} onClick={copyMessage} title="Sao chép nội dung" aria-label="Sao chép nội dung">
+      {copyStatus === 'ok' ? <Check size={14} aria-hidden="true" /> : <Copy size={14} aria-hidden="true" />}
+      <span aria-live="polite">{copyStatus === 'ok' ? 'Đã sao chép' : copyStatus === 'error' ? 'Thử sao chép lại' : 'Sao chép'}</span>
+    </button>
+  );
 
   if (isUser) {
     return (
       <div className="heritage-chat-message flex justify-end gap-3 max-w-3xl ml-auto">
         <div className="flex flex-col items-end max-w-[85%] sm:max-w-[75%]">
-          <div className="bg-[#192d29] border border-[#c6a15b]/40 text-[#fffdf7] whitespace-pre-wrap rounded-2xl rounded-tr-sm px-4 py-3 shadow-card text-[15px] leading-relaxed break-words">
+          {editing ? (
+            <div className="w-full min-w-0 rounded-xl border border-line bg-card p-3 space-y-2">
+              <textarea autoFocus aria-label="Chỉnh sửa câu hỏi" value={draft} maxLength={500} rows={3} onChange={(e) => setDraft(e.target.value)} className="w-full rounded-lg border border-line bg-paper p-2 text-sm text-ink resize-y" />
+              <p className="text-xs text-muted">{draft.length}/500 · Các câu trả lời và tin nhắn sau câu hỏi này sẽ được thay thế.</p>
+              <div className="flex flex-wrap justify-end gap-2">
+                <Button type="button" variant="secondary" size="sm" onClick={() => setEditing(false)}>Hủy</Button>
+                <Button type="button" size="sm" disabled={isRetrying || !draft.trim() || draft.trim() === message.content || draft.length > 500} onClick={() => { if (isRetrying || !onEdit) return; onEdit(draft); setEditing(false); setCopyStatus('idle'); }}>Lưu và gửi lại</Button>
+              </div>
+            </div>
+          ) : <div className="bg-[#192d29] border border-[#c6a15b]/40 text-[#fffdf7] whitespace-pre-wrap rounded-2xl rounded-tr-sm px-4 py-3 shadow-card text-[15px] leading-relaxed break-words">
             {message.content}
+          </div>}
+          <div className="flex flex-wrap items-center justify-end gap-1 mt-1">
+            {!editing && copyAction}
+            {!editing && onEdit && <button type="button" className={actionClass} disabled={isRetrying} title="Sửa câu hỏi" onClick={() => { setDraft(message.content); setEditing(true); }}><Pencil size={14} aria-hidden="true" /> Sửa</button>}
+            <span className="text-[11px] text-muted px-1">Bạn</span>
           </div>
-          <span className="text-[11px] text-muted mt-1 px-1">Bạn</span>
         </div>
         <div className="w-8 h-8 rounded-full bg-paper border border-line flex items-center justify-center text-ink-soft shrink-0 mt-0.5">
           <User size={16} aria-hidden="true" />
@@ -138,7 +181,10 @@ export function ChatMessageBubble({
           )}
         </div>
 
-        <span className="text-[11px] text-muted mt-1 px-1">Sử Quan AI</span>
+        <div className="flex flex-wrap items-center gap-1 mt-1">
+          {!message.isError && copyAction}
+          <span className="text-[11px] text-muted px-1">Sử Quan AI</span>
+        </div>
       </div>
     </div>
   );

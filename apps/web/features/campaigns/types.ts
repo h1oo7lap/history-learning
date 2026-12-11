@@ -2,6 +2,7 @@ export interface CampaignRewardPreview {
   expAmount: number;
   card: {
     id: string;
+    slug?: string;
     name: string;
     type: string;
     rarity: string;

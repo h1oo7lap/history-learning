@@ -172,11 +172,11 @@ function TextBlockRenderer({ block }: { block: TextBlock }) {
 
 function ImageBlockRenderer({ block }: { block: ImageBlock }) {
   const [hasError, setHasError] = useState(false);
-  const optimizedUrl = optimizeCloudinaryUrl(block.url, 1200);
+  const optimizedUrl = block.url.startsWith('/history/') ? block.url : optimizeCloudinaryUrl(block.url, 1200);
 
   return (
     <figure className="my-8 rounded-md overflow-hidden border border-line bg-card shadow-card">
-      <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] bg-paper overflow-hidden">
+      <div className="relative w-full min-h-[160px] bg-paper overflow-hidden">
         {/* Placeholder fallback */}
         <div className="absolute inset-0 flex flex-col items-center justify-center p-4 text-muted/60 select-none">
           <BookOpen size={36} className="text-muted/50 mb-1.5" aria-hidden="true" />
@@ -198,7 +198,7 @@ function ImageBlockRenderer({ block }: { block: ImageBlock }) {
               }
             }}
             onError={() => setHasError(true)}
-            className="absolute inset-0 w-full h-full object-cover"
+            className="relative mx-auto block w-auto max-w-full max-h-[560px] object-contain"
           />
         )}
       </div>
@@ -281,7 +281,7 @@ export function BlockRenderer({ contentJson, className }: BlockRendererProps) {
   return (
     <div className={cn('space-y-4', className)}>
       {contentJson.blocks.map((block) => (
-        <BlockItem key={block.id} block={block} />
+        <BlockItem key={block.type === 'image' ? `${block.id}:${block.url}` : block.id} block={block} />
       ))}
     </div>
   );

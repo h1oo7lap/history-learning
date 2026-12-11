@@ -3,7 +3,7 @@
 import './chat-heritage.css';
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import Link from 'next/link';
-import { RotateCcw, Bot, BookMarked, X, Loader2 } from 'lucide-react';
+import { ArrowLeft, RotateCcw, Bot, BookMarked, X, Loader2 } from 'lucide-react';
 import { ChatMessageBubble, type ChatMessageItem } from './ChatMessageBubble';
 import { ChatEmptyState } from './ChatEmptyState';
 import { ChatInput } from './ChatInput';
@@ -14,11 +14,15 @@ import { Button } from '@/components/ui/Button';
 
 interface ChatContainerProps {
   lessonId?: string;
+  lessonHref?: string;
+  lessonTitle?: string;
   onClearLessonScope?: () => void;
 }
 
 export function ChatContainer({
   lessonId,
+  lessonHref,
+  lessonTitle,
   onClearLessonScope,
 }: ChatContainerProps) {
   const { isAuthenticated, isLoading } = useIsAuthenticated();
@@ -97,6 +101,19 @@ export function ChatContainer({
     });
   };
 
+  const handleEditMessage = (id: string, value: string) => {
+    const question = value.trim();
+    if (!question || question.length > 500 || chatMutation.isPending) return;
+    const index = messages.findIndex((m) => m.id === id && m.role === 'user');
+    if (index < 0) return;
+    const prior = messages.slice(0, index);
+    const history = sliceChatHistory(prior.filter((m) => !m.isError), 4);
+    setMessages([...prior, { ...messages[index], content: question }]);
+    setLiveAnnouncement(`Đang gửi lại câu hỏi: ${question}`);
+    lastSearchPermission.current = eligible && allowWebSearch;
+    chatMutation.mutate({ question, history, lessonId, allowWebSearch: lastSearchPermission.current });
+  };
+
   const handleResetChat = () => {
     setAllowWebSearch(false);
     lastSearchPermission.current = false;
@@ -162,7 +179,7 @@ export function ChatContainer({
               size="sm"
               onClick={handleResetChat}
               disabled={chatMutation.isPending}
-              className="text-xs h-8 px-2.5 gap-1.5"
+              className="text-xs h-8 px-2.5 gap-1.5 !text-[#fff8e8] !border-[#c6a15b]/60 !bg-transparent hover:!bg-[#ffffff15]"
             >
               <RotateCcw size={13} aria-hidden="true" />
               <span className="hidden sm:inline">Cuộc trò chuyện mới</span><span className="sm:hidden">Mới</span>
@@ -171,6 +188,18 @@ export function ChatContainer({
         </div>
       </header>
 
+      {/* Return to the originating lesson, outside the message scroll area. */}
+      {lessonHref && (
+        <div className="flex flex-wrap items-center gap-3 px-4 sm:px-6 py-3 bg-[#eee5d2] border-b border-[#d9c9ad] shrink-0">
+          <Link href={lessonHref} className="inline-flex items-center gap-2 rounded-lg bg-[#173b32] px-3 py-2 text-sm font-semibold text-[#fff2d0] hover:bg-[#285044] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#962e32]">
+            <ArrowLeft size={16} aria-hidden="true" /> Quay lại bài học
+          </Link>
+          <div className="min-w-0 flex-1">
+            <p className="text-xs text-[#80602c]">{lessonId ? 'Đang hỏi về bài học' : 'Bài học trước đó'}</p>
+            {lessonTitle && <p className="truncate text-sm font-semibold text-[#173b32]" title={lessonTitle}>{lessonTitle}</p>}
+          </div>
+        </div>
+      )}
       {/* ─── Scoped lesson banner ─── */}
       {lessonId && (
         <div
@@ -232,6 +261,7 @@ export function ChatContainer({
                       ? handleRetryLastMessage
                       : undefined
                   }
+                  onEdit={msg.role === 'user' ? (value) => handleEditMessage(msg.id, value) : undefined}
                   isRetrying={chatMutation.isPending}
                 />
               );

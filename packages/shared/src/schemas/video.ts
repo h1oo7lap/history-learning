@@ -25,6 +25,15 @@ const https = z
       return false;
     }
   }, 'Cần URL HTTPS hợp lệ');
+export function isLocalExpansionVideoUrl(value: string): boolean {
+  return /^http:\/\/localhost:(?:3000|3002)\/hl-test-media\/hl-expansion01-g(?:05|08|12)-[a-z0-9-]+\.mp4$/.test(value);
+}
+
+const videoSourceUrl = z.union([
+  https,
+  z.string().max(1500).refine(isLocalExpansionVideoUrl),
+]);
+
 const ids = z.array(id).max(50).default([]);
 const text = (max: number) => z.string().trim().min(1).max(max);
 
@@ -41,7 +50,7 @@ export const videoInput = z
     provider: z.enum(['YOUTUBE', 'MP4', 'CLOUDINARY']).default('YOUTUBE'),
     playbackKey: text(1500),
     sourceName: text(200),
-    sourceUrl: https,
+    sourceUrl: videoSourceUrl,
     publisher: text(200).nullable().default(null),
     rightsNote: text(1500).nullable().default(null),
     durationSeconds: z.number().int().positive().max(14400).nullable().default(null),
@@ -103,7 +112,7 @@ export const videoSegments = z
   .min(1)
   .max(250);
 export const videoTranscript = z
-  .object({ sourceUrl: https, verified: z.boolean(), segments: videoSegments })
+  .object({ sourceUrl: videoSourceUrl, verified: z.boolean(), segments: videoSegments })
   .strict();
 export const videoQuestion = z.object({ question: text(500) }).strict();
 

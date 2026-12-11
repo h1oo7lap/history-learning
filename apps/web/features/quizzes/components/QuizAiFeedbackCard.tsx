@@ -64,7 +64,7 @@ export function QuizAiFeedbackCard({
             </Badge>
           </div>
         </CardHeader>
-        <CardContent className="pt-4 pb-5 space-y-2">
+        <CardContent className="pt-5 md:pt-6 pb-5 space-y-2">
           <div className="flex items-start gap-3 p-3.5 rounded-md bg-paper border border-line">
             <CheckCircle2 size={18} className="text-success shrink-0 mt-0.5" aria-hidden="true" />
             <p className="text-sm md:text-base text-ink leading-relaxed">
@@ -89,7 +89,7 @@ export function QuizAiFeedbackCard({
             </CardTitle>
           </div>
         </CardHeader>
-        <CardContent className="pt-5 pb-6 space-y-4">
+        <CardContent className="pt-5 md:pt-6 pb-6 space-y-4">
           <p className="text-sm text-muted">
             Trợ lý AI đang đối chiếu các câu làm sai với kiến thức bài học để đưa ra định hướng ôn tập cho em...
           </p>
@@ -132,7 +132,7 @@ export function QuizAiFeedbackCard({
           </div>
         </CardHeader>
 
-        <CardContent className="pt-5 pb-6 space-y-5">
+        <CardContent className="pt-5 md:pt-6 pb-6 space-y-5">
           {/* Điểm mạnh */}
           <div className="p-3.5 rounded-md bg-paper border border-line space-y-1.5">
             <div className="flex items-center gap-2 text-success font-medium text-sm">
@@ -275,12 +275,12 @@ export function QuizAiFeedbackCard({
   // 5. Trạng thái chưa yêu cầu: Hiển thị lời dẫn và nút bấm "Nhận xét bài làm bằng AI"
   return (
     <Card className="border-line shadow-card overflow-hidden bg-card">
-      <CardContent className="p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-        <div className="flex items-start gap-3">
-          <div className="p-2 rounded-md bg-bronze/10 text-bronze-ink shrink-0 mt-0.5 border border-bronze/20">
+      <CardContent className="p-5 pt-5 pb-5 md:p-6 md:pt-6 md:pb-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div className="flex flex-1 min-w-0 items-center gap-4">
+          <div className="p-3 rounded-md bg-bronze/10 text-bronze-ink shrink-0 border border-bronze/20">
             <Sparkles size={20} aria-hidden="true" />
           </div>
-          <div className="space-y-1">
+          <div className="space-y-2 min-w-0">
             <h3 className="font-serif font-bold text-base md:text-lg text-ink">
               Nhận xét bài làm bằng AI
             </h3>
@@ -294,7 +294,7 @@ export function QuizAiFeedbackCard({
           variant="primary"
           size="md"
           onClick={() => getAiFeedback()}
-          className="shrink-0 gap-2 self-start sm:self-center"
+          className="shrink-0 gap-2 w-full lg:w-auto self-stretch lg:self-center"
         >
           <Sparkles size={16} aria-hidden="true" />
           <span>Nhận xét bài làm bằng AI</span>
