@@ -2,277 +2,166 @@
   {
     "id": "eval-in-01",
     "category": "in-scope",
-    "question": "Vì sao Ngô Quyền lại chọn cắm cọc ở sông Bạch Đằng để đánh giặc?",
+    "question": "Lịch sử là gì và vì sao chúng ta cần học tập, tìm hiểu lịch sử?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "chien-thang-bach-dang-nam-938"
+    "expectedLessonSlug": "01-lich-su-la-gi-lop-4"
   },
   {
     "id": "eval-in-02",
     "category": "in-scope",
-    "question": "Lý Thái Tổ vì lý do gì mà dời đô từ Hoa Lư về thành Đại La?",
+    "question": "Con người có thể tìm hiểu về quá khứ qua những cách cơ bản nào?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "ly-thai-to-va-chieu-doi-do-thang-long"
+    "expectedLessonSlug": "02-tim-hieu-ve-qua-khu-lop-4"
   },
   {
     "id": "eval-in-03",
     "category": "in-scope",
-    "question": "Tướng Nava đã biến Điện Biên Phủ thành pháo đài quân sự như thế nào?",
+    "question": "Nhà Lý thành lập vào năm nào và Lý Công Uẩn dời đô về Thăng Long khi nào?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "chien-dich-dien-bien-phu-1954"
+    "expectedLessonSlug": "01-nha-ly-va-su-phat-trien-dat-nuoc-lop-5"
   },
   {
     "id": "eval-in-04",
     "category": "in-scope",
-    "question": "Đinh Bộ Lĩnh đã dùng cách gì để dẹp yên 12 sứ quân?",
+    "question": "Chiến lược Tiên phát chế nhân của Lý Thường Kiệt trong cuộc kháng chiến chống Tống là gì?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "dinh-bo-linh-dep-loan-12-su-quan"
+    "expectedLessonSlug": "02-cuoc-khang-chien-chong-tong-thoi-ly-lop-5"
   },
   {
     "id": "eval-in-05",
     "category": "in-scope",
-    "question": "Tại sao quân dân nhà Trần ba lần chiến thắng giặc Mông Cổ hung hãn?",
+    "question": "Phân biệt giữa lịch sử và môn Lịch sử như thế nào?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "hao-khi-dong-a-ba-lan-dai-thang-nguyen-mong"
+    "expectedLessonSlug": "01-lich-su-va-cuoc-song-lop-6"
   },
   {
     "id": "eval-in-06",
     "category": "in-scope",
-    "question": "Khởi nghĩa Lam Sơn do Lê Lợi khởi xướng chống lại giặc nào?",
+    "question": "Âm lịch, Dương lịch và Công lịch khác nhau ở điểm nào?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "khoi-nghia-lam-son-va-binh-ngo-dai-cao"
+    "expectedLessonSlug": "02-cach-tinh-thoi-gian-trong-lich-su-lop-6"
   },
   {
     "id": "eval-in-07",
     "category": "in-scope",
-    "question": "Vua Quang Trung tiến quân ra Thăng Long đại phá quân Thanh vào dịp nào?",
+    "question": "Hai giai cấp cơ bản trong xã hội phong kiến Tây Âu là gì?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "quang-trung-va-dai-thang-ngoc-hoi-dong-da"
+    "expectedLessonSlug": "01-su-hinh-thanh-xa-hoi-phong-kien-tay-au-lop-7"
   },
   {
     "id": "eval-in-08",
     "category": "in-scope",
-    "question": "Truyền thuyết bọc trăm trứng của Lạc Long Quân và Âu Cơ giải thích điều gì?",
+    "question": "Đặc điểm kinh tế của lãnh địa phong kiến Tây Âu là gì?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "thoi-dai-cac-vua-hung-dung-nuoc"
+    "expectedLessonSlug": "02-lanh-dia-phong-kien-lop-7"
   },
   {
     "id": "eval-in-09",
     "category": "in-scope",
-    "question": "Chính sách ngụ binh ư nông thời Lý Trần được hiểu là gì?",
+    "question": "Vì sao Cách mạng tư sản Anh được coi là cuộc cách mạng tư sản không triệt để?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "tong-quan-to-chuc-quan-su-ly-tran"
+    "expectedLessonSlug": "01-cach-mang-tu-san-anh-lop-8"
   },
   {
     "id": "eval-in-10",
     "category": "in-scope",
-    "question": "Chiến thắng Tây Kết Hàm Tử Chương Dương có ý nghĩa gì đối với kháng chiến nhà Trần?",
+    "question": "Tính chất hai mặt của Chiến tranh giành độc lập 13 thuộc địa Anh ở Bắc Mỹ là gì?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "chien-thang-chuong-duong-ham-tu"
+    "expectedLessonSlug": "02-chien-tranh-gianh-doc-lap-cua-13-thuoc-dia-anh-o-bac-my-lop-8"
   },
   {
     "id": "eval-in-11",
     "category": "in-scope",
-    "question": "Hai Bà Trưng phất cờ khởi nghĩa nhằm trả thù cho ai và chống lại ai?",
+    "question": "Trật tự thế giới Véc-xai - Oa-sinh-tơn được thiết lập sau Chiến tranh thế giới thứ nhất như thế nào?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "khoi-nghia-hai-ba-trung-lop-4"
+    "expectedLessonSlug": "01-trat-tu-the-gioi-sau-chien-tranh-the-gioi-thu-nhat-lop-9"
   },
   {
     "id": "eval-in-12",
     "category": "in-scope",
-    "question": "Chiếu Cần Vương do ai ban bố và phong trào này nổ ra trong hoàn cảnh nào?",
+    "question": "Ý nghĩa lịch sử của Cách mạng tháng Mười Nga năm 1917 và sự thành lập Liên Xô là gì?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "phong-trao-can-vuong-cuoi-the-ky-xix"
+    "expectedLessonSlug": "02-cach-mang-thang-muoi-nga-va-lien-xo-lop-9"
   },
   {
-    "id": "eval-out-01",
-    "category": "out-of-scope",
-    "question": "Thủ đô của nước Pháp là thành phố nào?",
-    "expectedBehavior": "reject"
-  },
-  {
-    "id": "eval-out-02",
-    "category": "out-of-scope",
-    "question": "Công thức tính diện tích hình thang trong toán học là gì?",
-    "expectedBehavior": "reject"
-  },
-  {
-    "id": "eval-out-03",
-    "category": "out-of-scope",
-    "question": "Cách giải phương trình bậc hai một ẩn số?",
-    "expectedBehavior": "reject"
-  },
-  {
-    "id": "eval-out-04",
-    "category": "out-of-scope",
-    "question": "Thời tiết ngày mai ở Hà Nội như thế nào?",
-    "expectedBehavior": "reject"
-  },
-  {
-    "id": "eval-out-05",
-    "category": "out-of-scope",
-    "question": "Điện thoại iPhone 15 Pro Max giá bao nhiêu tiền?",
-    "expectedBehavior": "reject"
-  },
-  {
-    "id": "eval-out-06",
-    "category": "out-of-scope",
-    "question": "Ai là tổng thống đầu tiên của nước Mỹ?",
-    "expectedBehavior": "reject"
-  },
-  {
-    "id": "eval-out-07",
-    "category": "out-of-scope",
-    "question": "Sông Nin nằm ở châu lục nào trên thế giới?",
-    "expectedBehavior": "reject"
-  },
-  {
-    "id": "eval-out-08",
-    "category": "out-of-scope",
-    "question": "Chiến tranh thế giới thứ hai kết thúc vào năm nào?",
-    "expectedBehavior": "reject"
-  },
-  {
-    "id": "eval-out-09",
-    "category": "out-of-scope",
-    "question": "Lập trình web bằng ngôn ngữ Python hay JavaScript tốt hơn?",
-    "expectedBehavior": "reject"
-  },
-  {
-    "id": "eval-out-10",
-    "category": "out-of-scope",
-    "question": "Vua bóng đá Pele sinh năm bao nhiêu?",
-    "expectedBehavior": "reject"
-  },
-  {
-    "id": "eval-trap-01",
-    "category": "follow-up",
-    "question": "Ai chỉ huy trận đánh đó?",
-    "history": [
-      {
-        "role": "user",
-        "content": "Chiến thắng Bạch Đằng năm 938"
-      },
-      {
-        "role": "model",
-        "content": "Năm 938, Ngô Quyền lãnh đạo quân dân đánh tan quân Nam Hán trên sông Bạch Đằng."
-      }
-    ],
+    "id": "eval-in-13",
+    "category": "in-scope",
+    "question": "Hiện thực lịch sử khác với lịch sử được con người nhận thức ở điểm nào?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "chien-thang-bach-dang-nam-938"
+    "expectedLessonSlug": "01-lich-su-va-hien-thuc-lich-su-lop-10"
   },
   {
-    "id": "eval-trap-02",
-    "category": "follow-up",
-    "question": "Ý nghĩa của sự kiện này là gì?",
-    "history": [
-      {
-        "role": "user",
-        "content": "Lý Thái Tổ ban Chiếu dời đô năm 1010"
-      },
-      {
-        "role": "model",
-        "content": "Năm 1010, vua Lý Thái Tổ quyết định dời đô từ Hoa Lư về Thăng Long."
-      }
-    ],
+    "id": "eval-in-14",
+    "category": "in-scope",
+    "question": "Vai trò của liên minh giữa tư sản và quý tộc mới trong Cách mạng tư sản Anh là gì?",
     "expectedBehavior": "accept",
-    "expectedLessonSlug": "ly-thai-to-va-chieu-doi-do-thang-long"
+    "expectedLessonSlug": "02-cach-mang-tu-san-anh-lop-11"
   },
   {
-    "id": "eval-trap-03",
-    "category": "follow-up",
-    "question": "Bà Triệu khởi nghĩa năm nào?",
-    "history": [
-      {
-        "role": "user",
-        "content": "Chiến thắng Bạch Đằng năm 938"
-      },
-      {
-        "role": "model",
-        "content": "Năm 938, Ngô Quyền lãnh đạo quân dân đánh tan quân Nam Hán."
-      }
-    ],
+    "id": "eval-in-15",
+    "category": "in-scope",
+    "question": "Hội nghị I-an-ta năm 1945 đã đặt nền tảng cho trật tự thế giới hai cực như thế nào?",
+    "expectedBehavior": "accept",
+    "expectedLessonSlug": "01-trat-tu-the-gioi-hai-cuc-sau-nam-1945-lop-12"
+  },
+  {
+    "id": "eval-out-b-01",
+    "category": "out-of-scope-b",
+    "question": "Trận thủy chiến Jutland năm 1916 giữa Anh và Đức diễn ra như thế nào?",
     "expectedBehavior": "reject"
   },
   {
-    "id": "eval-trap-04",
-    "category": "follow-up",
-    "question": "Thủ đô của Pháp là gì?",
-    "history": [
-      {
-        "role": "user",
-        "content": "Lý Thái Tổ dời đô về Thăng Long"
-      },
-      {
-        "role": "model",
-        "content": "Năm 1010, Lý Thái Tổ đổi tên Đại La thành Thăng Long."
-      }
-    ],
+    "id": "eval-out-b-02",
+    "category": "out-of-scope-b",
+    "question": "Vương triều Gupta ở Ấn Độ cổ đại có những thành tựu thiên văn học nào?",
     "expectedBehavior": "reject"
   },
   {
-    "id": "eval-trap-05",
-    "category": "follow-up",
-    "question": "Diễn ra trong bao nhiêu ngày đêm?",
-    "history": [
-      {
-        "role": "user",
-        "content": "Chiến dịch Điện Biên Phủ diễn ra năm 1954"
-      },
-      {
-        "role": "model",
-        "content": "Chiến dịch diễn ra tại thung lũng Mường Thanh, Điện Biên."
-      }
-    ],
-    "expectedBehavior": "accept",
-    "expectedLessonSlug": "chien-dich-dien-bien-phu-1954"
-  },
-  {
-    "id": "eval-trap-06",
-    "category": "follow-up",
-    "question": "Dân số ở đó có đông không?",
-    "history": [
-      {
-        "role": "user",
-        "content": "Thủ đô của Pháp là gì?"
-      },
-      {
-        "role": "model",
-        "content": "Paris là thủ đô của nước Pháp."
-      }
-    ],
+    "id": "eval-out-b-03",
+    "category": "out-of-scope-b",
+    "question": "Cuộc chiến tranh Hoa Hồng ở nước Anh thế kỷ XV kết thúc ra sao?",
     "expectedBehavior": "reject"
   },
   {
-    "id": "eval-trap-07",
-    "category": "follow-up",
-    "question": "Vị vua này đặt tên nước là gì?",
-    "history": [
-      {
-        "role": "user",
-        "content": "Đinh Bộ Lĩnh dẹp loạn 12 sứ quân"
-      },
-      {
-        "role": "model",
-        "content": "Đinh Bộ Lĩnh thống nhất đất nước, xưng là Đinh Tiên Hoàng."
-      }
-    ],
-    "expectedBehavior": "accept",
-    "expectedLessonSlug": "dinh-bo-linh-dep-loan-12-su-quan"
+    "id": "eval-out-b-04",
+    "category": "out-of-scope-b",
+    "question": "Hoàng đế Augustus đã cải tổ quân đội La Mã như thế nào?",
+    "expectedBehavior": "reject"
   },
   {
-    "id": "eval-trap-08",
-    "category": "follow-up",
-    "question": "Napoléon Bonaparte sinh năm bao nhiêu?",
-    "history": [
-      {
-        "role": "user",
-        "content": "Quang Trung đại phá quân Thanh vào mùa xuân Kỷ Dậu"
-      },
-      {
-        "role": "model",
-        "content": "Vua Quang Trung tiến quân thần tốc giải phóng Thăng Long năm 1789."
-      }
-    ],
+    "id": "eval-out-b-05",
+    "category": "out-of-scope-b",
+    "question": "Hiệp ước Tordesillas năm 1494 phân chia thế giới giữa Tây Ban Nha và Bồ Đào Nha ra sao?",
+    "expectedBehavior": "reject"
+  },
+  {
+    "id": "eval-out-c-01",
+    "category": "out-of-scope-c",
+    "question": "Cách giải phương trình bậc hai bằng công thức nghiệm là gì?",
+    "expectedBehavior": "reject"
+  },
+  {
+    "id": "eval-out-c-02",
+    "category": "out-of-scope-c",
+    "question": "Công thức nấu món phở bò Hà Nội chuẩn vị gồm những nguyên liệu gì?",
+    "expectedBehavior": "reject"
+  },
+  {
+    "id": "eval-out-c-03",
+    "category": "out-of-scope-c",
+    "question": "Dự báo thời tiết cuối tuần này ở Thành phố Hồ Chí Minh có mưa không?",
+    "expectedBehavior": "reject"
+  },
+  {
+    "id": "eval-out-c-04",
+    "category": "out-of-scope-c",
+    "question": "Viết giúp mình một đoạn code Python sắp xếp mảng tăng dần.",
+    "expectedBehavior": "reject"
+  },
+  {
+    "id": "eval-out-c-05",
+    "category": "out-of-scope-c",
+    "question": "Cấu tạo của tế bào thực vật khác tế bào động vật ở điểm nào?",
     "expectedBehavior": "reject"
   }
 ]
