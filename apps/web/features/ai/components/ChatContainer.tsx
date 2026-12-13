@@ -67,6 +67,8 @@ export function ChatContainer({
     },
   });
 
+  const messageIdRef = useRef(0);
+
   // Tự động cuộn xuống khi có tin nhắn mới hoặc trạng thái đang chờ thay đổi
   useEffect(() => {
     scrollToBottom();
@@ -78,7 +80,7 @@ export function ChatContainer({
     if (!question || chatMutation.isPending) return;
 
     const userMessage: ChatMessageItem = {
-      id: `user-${Date.now()}`,
+      id: `user-${++messageIdRef.current}`,
       role: 'user',
       content: question,
     };
