@@ -20,7 +20,7 @@ import { optimizeCloudinaryUrl } from '@/lib/format';
 import type { PublicLessonSummary } from '@/features/lessons/api';
 
 export const metadata: Metadata = {
-  title: 'Học Lịch Sử - Nền tảng học lịch sử Việt Nam',
+  title: 'Sử Việt - Nền tảng học lịch sử Việt Nam',
   description:
     'Học lịch sử Việt Nam qua các bài học đa phương tiện, niên biểu các thời kỳ và hệ thống câu hỏi củng cố dành cho học sinh từ lớp 4 đến lớp 12.',
 };
@@ -141,9 +141,9 @@ export default async function HomePage({
               <BannerParticles />
               <div className="grid lg:grid-cols-5 gap-8 p-6 sm:p-12 lg:p-16 items-center min-h-[480px]">
                 <div className="lg:col-span-3 history-hero-copy space-y-6">
-                  <p className="text-xs font-semibold tracking-widest uppercase text-[#e6c480]">Học lịch sử · Khám phá · Sưu tập</p>
-                  <h1 id="hero-title" className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">Mỗi trang sử,<br/>một hành trình.</h1>
-                  <p className="max-w-xl text-base sm:text-lg leading-relaxed text-[#f5ebd8]">Khám phá lịch sử Việt Nam qua các thời đại, chinh phục thử thách và xây dựng bộ sưu tập của riêng bạn.</p>
+                  <p className="text-sm sm:text-base font-bold tracking-widest uppercase text-[#C5A059]">SỬ VIỆT · KHÁM PHÁ LỊCH SỬ</p>
+                  <h1 id="hero-title" className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">Dòng chảy thời gian –<br/>Dòng chảy tri thức</h1>
+                  <p className="max-w-xl text-base sm:text-lg leading-relaxed text-[#f5ebd8]">Khám phá lịch sử qua những hành trình sống động, thử thách tương tác và kho tàng tri thức. Sử Việt đưa quá khứ đến gần hơn với thế hệ hôm nay, biến mỗi bài học thành một chuyến phiêu lưu xuyên thời gian.</p>
                   <div className="flex flex-wrap gap-3">
                     <Link href={isAuthenticated ? '/campaigns' : '/register'} className="inline-flex items-center gap-2 rounded-lg bg-[#e6c480] px-5 py-3 font-semibold text-[#193c35] hover:bg-[#f5db9e] focus-visible:ring-2 focus-visible:ring-white">Bắt đầu học <ArrowRight size={18}/></Link>
                     <Link href={isAuthenticated ? '/lessons' : '/login?from=/lessons'} className="rounded-lg border border-[#e6c480] px-5 py-3 font-semibold hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Xem bài học</Link>

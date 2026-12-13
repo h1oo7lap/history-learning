@@ -1,12 +1,14 @@
 import {
   BadRequestException,
   ConflictException,
+  ForbiddenException,
   Inject,
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
 import { randomUUID } from 'node:crypto';
 import {
+  isLocalExpansionVideoUrl,
   videoSegments,
   type VideoContext,
   type VideoHeartbeat,
@@ -210,6 +212,14 @@ export class VideoService {
     };
   }
 
+  private async requireTestForLocalMedia(tx: Prisma.TransactionClient, ...sources: string[]) {
+    if (!sources.some(isLocalExpansionVideoUrl)) return;
+    const [target] = await tx.$queryRaw<{ name: string }[]>`SELECT current_database() AS name`;
+    if (target?.name !== 'history_learning_main_custom') {
+      throw new BadRequestException('Nguồn phát cục bộ chỉ dùng trên MAIN CUSTOM');
+    }
+  }
+
   async save(input: VideoInput, slug?: string) {
     const { lessonIds, eventIds, characterIds, ...fields } = input;
     const playbackKey = normalizePlayback(fields.provider, fields.playbackKey);
@@ -225,6 +235,7 @@ export class VideoService {
     }
     try {
       return await this.db.$transaction(async (tx) => {
+        await this.requireTestForLocalMedia(tx, playbackKey, fields.sourceUrl);
         await tx.$executeRaw`LOCK TABLE historical_videos IN SHARE ROW EXCLUSIVE MODE`;
         if (slug)
           await tx.$queryRaw`SELECT id FROM historical_videos WHERE slug = ${slug} FOR UPDATE`;
@@ -363,6 +374,7 @@ export class VideoService {
 
   async saveTranscript(slug: string, dto: VideoTranscriptInput) {
     return this.db.$transaction(async (tx) => {
+      await this.requireTestForLocalMedia(tx, dto.sourceUrl);
       await tx.$queryRaw`SELECT id FROM historical_videos WHERE slug = ${slug} FOR UPDATE`;
       const video = await tx.historicalVideo.findUnique({ where: { slug } });
       if (!video) throw new NotFoundException('Không tìm thấy video');
@@ -529,12 +541,47 @@ export class VideoService {
     return updated;
   }
 
-  async ask(slug: string, question: string) {
+  async ask(slug: string, question: string, user?: User) {
     const video = await this.db.historicalVideo.findFirst({
       where: { slug, status: 'PUBLISHED' },
-      select: { transcript: true, grade: { select: { name: true } } },
+      select: {
+        featured: true,
+        transcript: true,
+        grade: {
+          select: {
+            name: true,
+            displayOrder: true,
+            educationLevel: { select: { displayOrder: true } },
+          },
+        },
+      },
     });
     if (!video) throw new NotFoundException('Không tìm thấy video');
+
+    if (user?.role !== 'ADMIN') {
+      if (user?.gradeId) {
+        const userGrade = await this.db.grade.findUnique({
+          where: { id: user.gradeId },
+          include: { educationLevel: true },
+        });
+        if (!userGrade) {
+          throw new ForbiddenException('Không xác định được khối lớp của người dùng');
+        }
+        const userLevel = userGrade.educationLevel?.displayOrder ?? 1;
+        const userGradeRank = userGrade.displayOrder;
+        const videoLevel = video.grade.educationLevel?.displayOrder ?? 1;
+        const videoGradeRank = video.grade.displayOrder;
+        const isHigherLevel =
+          videoLevel > userLevel ||
+          (videoLevel === userLevel && videoGradeRank > userGradeRank);
+        if (isHigherLevel) {
+          throw new ForbiddenException('Video thuộc lớp cao hơn lớp của bạn');
+        }
+      } else if (!video.featured) {
+        throw new ForbiddenException('Video này không thuộc nội dung tiêu biểu');
+      }
+    }
+
     const transcript = video.transcript;
     const segments = videoSegments.safeParse(transcript?.segments);
     if (!transcript?.verifiedAt || !segments.success)

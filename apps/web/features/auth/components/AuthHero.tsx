@@ -1,6 +1,6 @@
 'use client';
 
-import { GraduationCap } from 'lucide-react';
+
 
 // Bộ sinh số giả ngẫu nhiên có hạt giống: cùng seed thì cùng kết quả,
 // nên server và trình duyệt tạo ra đúng cùng một bộ sao (hết lỗi hydration).
@@ -32,7 +32,7 @@ export function AuthHeroContent() {
     <div className="history-auth-content relative z-10 w-full max-w-xl px-8 py-12 text-center">
       <div aria-hidden="true" className="history-auth-medallion mx-auto mb-8 flex h-36 w-36 items-center justify-center rounded-full border border-[#d7b778] bg-[#173b33]/80 shadow-lg">
         <div className="flex h-28 w-28 items-center justify-center rounded-full border-2 border-dashed border-[#d7b778]">
-          <GraduationCap size={54} color="#efd29b" strokeWidth={1.4} />
+          <img src="/brand/logo-sv.webp" alt="" width={104} height={104} className="h-26 w-26 object-contain" />
         </div>
       </div>
       <p className="mb-4 text-xs font-bold uppercase tracking-[0.22em] text-[#efd29b]">Dấu ấn nghìn năm</p>

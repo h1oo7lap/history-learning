@@ -128,6 +128,7 @@ export function extractBigrams(tokens: string[]): string[] {
  * 1) Current question is short (<= 3 words), OR
  * 2) Has <= 2 distinctive keywords, OR
  * 3) Contains a demonstrative pronoun (đại từ chỉ định).
+ * For ordinal references, also include the previous MODEL answer.
  * Otherwise, search with current question only.
  */
 export function resolveEffectiveQuery(
@@ -154,8 +155,19 @@ export function resolveEffectiveQuery(
   const isShort = words.length <= 3;
   const isFewKeywords = filteredKeywords.length <= 2;
   const hasDemonstrative = DEMONSTRATIVE_REGEX.test(question);
+  const hasOrdinalReference =
+    /\b(thứ|nghĩa số|ý số|mục số|phần số|điểm số)\s*(nhất|[1-9]|một|hai|ba|bốn|năm|sáu|bảy|tám|chín|mười)\b/i.test(question);
 
-  if (isShort || isFewKeywords || hasDemonstrative) {
+  if (isShort || isFewKeywords || hasDemonstrative || hasOrdinalReference) {
+    if (hasOrdinalReference) {
+      const prevModelMessage = history
+        .slice()
+        .reverse()
+        .find((m) => m.role === 'model')?.content?.trim();
+      if (prevModelMessage) {
+        return `${prevUserMessage} ${prevModelMessage} ${question}`;
+      }
+    }
     return `${prevUserMessage} ${question}`;
   }
 

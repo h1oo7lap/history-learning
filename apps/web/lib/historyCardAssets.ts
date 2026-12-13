@@ -12,3 +12,8 @@ export const cardCandidates: Readonly<Record<string,string | undefined>> = {
 export function validCardImage(value?: string | null): string | undefined {
   return value && (/^https?:\/\//i.test(value) || /^\/history\/[a-z0-9/_-]+\.(webp|png|jpe?g|svg)$/i.test(value)) ? value : undefined;
 }
+
+// Exact slug only. Stored image takes precedence; no fuzzy matching.
+export function cardImageOptions(image?: string | null, slug?: string, preview?: string): string[] {
+  return [...new Set([validCardImage(image), slug ? cardCandidates[slug] : undefined, validCardImage(preview)].filter((v): v is string => Boolean(v)))];
+}

@@ -75,12 +75,11 @@ const cloudinaryUrlSchema = z
   );
 
 /** Image URL validation — accepts Cloudinary and external https/http URLs */
-const imageUrlSchema = z
-  .string()
-  .url()
-  .refine((u) => u.startsWith('https://'), {
-    message: 'URL must use https',
-  });
+export const imageUrlSchema = z.string().refine((u) => {
+  if (/^\/history\/(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_-]+\.(?:webp|png|jpe?g|avif)$/i.test(u)) return true;
+  try { return u.startsWith('https://') && new URL(u).protocol === 'https:'; }
+  catch { return false; }
+}, { message: 'Use HTTPS or a local /history/ image path' });
 
 const blockIdSchema = z.string().min(1).max(64);
 

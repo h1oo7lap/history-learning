@@ -1,4 +1,4 @@
-import type { VideoHeartbeat } from '@history-learning/shared';
+import { isLocalExpansionVideoUrl, type VideoHeartbeat } from '@history-learning/shared';
 
 const youtubeId = /^[A-Za-z0-9_-]{11}$/;
 export function normalizePlayback(
@@ -6,6 +6,7 @@ export function normalizePlayback(
   value: string,
 ): string | null {
   if (provider === 'YOUTUBE' && youtubeId.test(value)) return value;
+  if (provider === 'MP4' && isLocalExpansionVideoUrl(value)) return value;
   let url: URL;
   try {
     url = new URL(value);

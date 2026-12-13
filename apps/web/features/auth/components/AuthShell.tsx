@@ -1,7 +1,7 @@
 'use client';
 
 import type { CSSProperties, ReactNode } from 'react';
-import { History, ArrowLeft } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
 import { AuthHeroContent } from './AuthHero';
 
@@ -10,6 +10,7 @@ export interface AuthShellProps {
   title?: string;
   description?: string;
   cardStyle?: CSSProperties;
+  compact?: boolean;
 }
 
 export function AuthLogo({ center = false }: { center?: boolean }) {
@@ -24,39 +25,25 @@ export function AuthLogo({ center = false }: { center?: boolean }) {
         marginBottom: center ? '2rem' : '1.5rem',
       }}
     >
-      <div
-        className="w-10 h-10 rounded-lg bg-seal text-paper flex items-center justify-center shadow-card"
-        style={{
-          width: 40,
-          height: 40,
-          borderRadius: 8,
-          background: 'var(--color-seal, #9B2C2C)',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          color: 'var(--color-paper, #FAF6EE)',
-        }}
-      >
-        <History size={22} color="currentColor" />
-      </div>
+      <img src="/brand/logo-sv.webp" alt="" width={44} height={44} className="h-11 w-11 shrink-0 object-contain" />
       <span
-        className="font-serif font-bold text-lg text-ink"
+        className="font-serif font-bold text-2xl text-[#C5A059]"
         style={{
           fontFamily: 'var(--font-serif), Georgia, serif',
           fontWeight: 700,
-          fontSize: '1.125rem',
-          color: 'var(--color-ink, #1F1B16)',
+          fontSize: '1.5rem',
+          color: '#C5A059',
         }}
       >
-        Học Lịch Sử
+        Sử Việt
       </span>
     </div>
   );
 }
 
-export function AuthShell({ children, title, description, cardStyle }: AuthShellProps) {
+export function AuthShell({ children, title, description, cardStyle, compact = false }: AuthShellProps) {
   return (
-    <div className="auth-layout auth-heritage">
+    <div className={`auth-layout auth-heritage${compact ? ' auth-compact' : ''}`}>
       {/* Hero panel */}
       <div className="auth-hero">
         <div className="history-auth-drum" aria-hidden="true" />
@@ -70,7 +57,6 @@ export function AuthShell({ children, title, description, cardStyle }: AuthShell
           <Link href="/" className="mb-6 inline-flex items-center gap-2 text-sm font-semibold text-[#285e50] hover:underline"><ArrowLeft size={16} /> Về trang chủ</Link>
           {title ? (
             <div style={{ marginBottom: '2rem' }}>
-              <AuthLogo />
               <h1
                 style={{
                   fontSize: '1.75rem',
@@ -100,6 +86,10 @@ export function AuthShell({ children, title, description, cardStyle }: AuthShell
         .auth-heritage .input { min-width: 0; max-width: 100%; }
         .auth-heritage input:focus-visible, .auth-heritage button:focus-visible, .auth-heritage a:focus-visible { outline: 2px solid #327260; outline-offset: 3px; }
         @media (max-width: 480px) { .auth-heritage .auth-form-panel { padding: 12px; } .auth-heritage .auth-form-card { padding: 16px; } }
+        .auth-heritage.auth-compact .auth-form-panel { padding-block: 12px; }
+        @media (min-width: 1024px) and (max-height: 900px) {
+          .auth-heritage.auth-compact .history-auth-content { padding-block: 16px; }
+        }
         @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
       `}</style>
     </div>

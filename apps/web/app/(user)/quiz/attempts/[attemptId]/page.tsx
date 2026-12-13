@@ -121,7 +121,7 @@ export default function QuizAttemptReviewPage({
           </CardTitle>
         </CardHeader>
 
-        <CardContent className="pt-6 space-y-6">
+        <CardContent className="pt-5 md:pt-6 space-y-6">
           {reward && (
             <RewardSummary
               type="quiz"
@@ -159,7 +159,7 @@ export default function QuizAttemptReviewPage({
           </div>
         </CardContent>
 
-        <CardFooter className="pt-4 border-t border-line/60 flex flex-wrap items-center justify-between gap-3 bg-paper/30">
+        <CardFooter className="pt-5 md:pt-6 pb-5 md:pb-6 mt-0 border-t border-line/60 flex flex-wrap items-center justify-between gap-3 bg-paper/30">
           <Button asChild variant="ghost" size="md">
             <Link href="/quiz">
               <ArrowLeft size={16} aria-hidden="true" />
@@ -167,7 +167,7 @@ export default function QuizAttemptReviewPage({
             </Link>
           </Button>
 
-          <div className="flex items-center gap-2 flex-wrap">
+          <div className="flex items-center gap-3 flex-wrap">
             {hasWrongQuestions && (
               <Button asChild variant="secondary" size="md" className="gap-2 border-seal/30 text-seal hover:bg-seal/10">
                 <Link href={`/quiz/attempts/${attempt.id}/practice`}>
@@ -227,7 +227,7 @@ export default function QuizAttemptReviewPage({
           <Link href="/quiz">Về danh sách bài quiz</Link>
         </Button>
 
-        <div className="flex items-center gap-2 flex-wrap">
+        <div className="flex items-center gap-3 flex-wrap">
           {hasWrongQuestions && (
             <Button asChild variant="secondary" size="md" className="gap-2 border-seal/30 text-seal hover:bg-seal/10">
               <Link href={`/quiz/attempts/${attempt.id}/practice`}>

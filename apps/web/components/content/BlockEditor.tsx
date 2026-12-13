@@ -2,7 +2,7 @@
 
 import { useState, useRef, useCallback, useEffect } from 'react';
 import { api } from '@/lib/api-client';
-import { extractYoutubeId } from '@history-learning/shared';
+import { extractYoutubeId, ImageBlockSchema } from '@history-learning/shared';
 
 // ─── Types ─────────────────────────────────────────────────────────────────
 
@@ -204,8 +204,8 @@ function ImageBlockEditor({
       setError('Vui lòng nhập đường dẫn URL ảnh');
       return;
     }
-    if (!val.startsWith('https://') && !val.startsWith('http://')) {
-      setError('URL ảnh phải bắt đầu bằng https:// hoặc http://');
+    if (!ImageBlockSchema.shape.url.safeParse(val).success) {
+      setError('Dùng URL HTTPS hoặc đường dẫn ảnh nội bộ /history/');
       return;
     }
     setError(null);
@@ -375,7 +375,7 @@ function ImageBlockEditor({
               <div style={{ display: 'flex', gap: '0.4rem' }}>
                 <input
                   className="input"
-                  type="url"
+                  type="text"
                   placeholder="https://example.com/hinh-anh.jpg hoặc https://res.cloudinary.com/..."
                   value={urlInput}
                   onChange={(e) => {
@@ -400,7 +400,7 @@ function ImageBlockEditor({
                 </button>
               </div>
               <p style={{ fontSize: '0.72rem', color: 'var(--muted)', marginTop: '0.25rem' }}>
-                Hỗ trợ đường dẫn ảnh HTTPS trực tiếp hoặc ảnh từ Cloudinary
+                Hỗ trợ HTTPS, Cloudinary hoặc ảnh nội bộ /history/
               </p>
             </div>
           )}

@@ -165,16 +165,28 @@ async function main() {
     return vec;
   }
 
-  // 2. Nạp các bài học từ apps/api/prisma/seed/lessons/*.json (chỉ status === 'PUBLISHED')
+  // 2. Nạp các bài học từ apps/api/prisma/seed/lessons/**/*.json (chỉ status === 'PUBLISHED')
   const lessonsDir = path.resolve(__dirname, '../../../prisma/seed/lessons');
-  const lessonFiles = fs.readdirSync(lessonsDir).filter((f) => f.endsWith('.json'));
+  const collectLessonFiles = (dir: string): string[] => {
+    const entries = fs.readdirSync(dir, { withFileTypes: true });
+    const files: string[] = [];
+    for (const entry of entries) {
+      const fullPath = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        files.push(...collectLessonFiles(fullPath));
+      } else if (entry.isFile() && entry.name.endsWith('.json')) {
+        files.push(fullPath);
+      }
+    }
+    return files.sort();
+  };
+  const lessonFiles = collectLessonFiles(lessonsDir);
 
   const publishedLessons: Array<{ slug: string; title: string; chunks: LessonChunkResult[] }> = [];
   const publishedSlugs = new Set<string>();
 
   console.log(`[Seed Catalog] Quét thư mục: ${lessonsDir}`);
-  for (const file of lessonFiles) {
-    const filePath = path.join(lessonsDir, file);
+  for (const filePath of lessonFiles) {
     const content = fs.readFileSync(filePath, 'utf-8');
     const lessonData: SeedLessonJson = JSON.parse(content);
 

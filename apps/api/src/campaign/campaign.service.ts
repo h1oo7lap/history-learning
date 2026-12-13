@@ -158,7 +158,7 @@ export class CampaignService {
       where: { releaseId: enrollment.releaseId },
       select: {
         scope: true, nodeId: true, expAmount: true,
-        card: { select: { id: true, name: true, type: true, rarity: true, image: true, status: true } },
+        card: { select: { id: true, slug: true, name: true, type: true, rarity: true, image: true, status: true } },
       },
     });
     const preview = (policy: (typeof policies)[number] | undefined) =>

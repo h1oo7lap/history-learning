@@ -31,6 +31,42 @@ describe('ChatService (Unit)', () => {
     chatService = new ChatService(mockRetriever, fakeAi, mockPrisma);
   });
 
+  it('answers greetings without calling retrieval or the AI model', async () => {
+    const chatSpy = vi.spyOn(fakeAi, 'chat');
+
+    const result = await chatService.chat({
+      question: 'Xin chào',
+      history: [],
+    });
+
+    expect(result.answer).toContain(AI.CHAT_GREETING_MESSAGE);
+    expect(result.sources).toEqual([]);
+    expect(mockRetriever.retrieve).not.toHaveBeenCalled();
+    expect(chatSpy).not.toHaveBeenCalled();
+  });
+
+  it('introduces itself and explains what it can help with', async () => {
+    const result = await chatService.chat({
+      question: 'Bạn là ai?',
+      history: [],
+    });
+
+    expect(result.answer).toBe(AI.CHAT_IDENTITY_MESSAGE);
+    expect(result.sources).toEqual([]);
+    expect(mockRetriever.retrieve).not.toHaveBeenCalled();
+  });
+
+  it('provides app usage guidance', async () => {
+    const result = await chatService.chat({
+      question: 'Hướng dẫn mình sử dụng ứng dụng',
+      history: [],
+    });
+
+    expect(result.answer).toBe(AI.CHAT_USAGE_MESSAGE);
+    expect(result.sources).toEqual([]);
+    expect(mockRetriever.retrieve).not.toHaveBeenCalled();
+  });
+
   it('I2: under threshold returns refusal and DOES NOT call chat model', async () => {
     const chatSpy = vi.spyOn(fakeAi, 'chat');
 
@@ -419,17 +455,15 @@ describe('ChatService (Unit)', () => {
     const result = await chatService.chat({ question: 'Bạch Đằng?', history: [] },
       { gradeId: 'g4', role: 'USER' });
     expect(result).toEqual({ answer: AI.MODEL_REFUSAL_MESSAGE, sources: [] });
-    expect(fakeAi.lastChatParams?.systemPrompt).toContain('học sinh lớp 4');
+    expect(fakeAi.lastChatParams?.systemPrompt).toContain('khối lớp của học sinh');
     expect(mockRetriever.retrieve).toHaveBeenCalledWith(expect.objectContaining({ maxGradeRank: 101 }));
   });
 
   describe('buildChatSystemPrompt', () => {
-    it('instructs model to answer concisely, use simple format (- and **), and omit greetings', () => {
+    it('instructs model to follow principles, omit greetings, and include context', () => {
       const prompt = buildChatSystemPrompt('Ngữ cảnh mẫu');
-      expect(prompt).toContain('ngắn gọn');
-      expect(prompt).toContain('KHÔNG mở đầu bằng lời chào');
-      expect(prompt).toContain('**đậm**');
-      expect(prompt).toContain(AI.MODEL_REFUSAL_MESSAGE);
+      expect(prompt).toContain('Trả lời rõ ràng, dễ hiểu');
+      expect(prompt).toContain('Không mở đầu bằng lời chào');
       expect(prompt).toContain('NGỮ CẢNH BÀI HỌC:\nNgữ cảnh mẫu');
     });
   });

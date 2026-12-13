@@ -66,11 +66,11 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
       {/* Admin sidebar */}
       <aside className="a15-sidebar w-full lg:w-64 shrink-0 bg-[#173b33] text-[#fff8e7] border-b lg:border-r border-[#c6a15b] py-2 lg:py-3 lg:sticky lg:top-0 lg:h-screen overflow-y-auto">
         <div className="px-5 pb-3 border-b border-[#c6a15b]/40 mb-3">
-          <Link href="/admin" className="block text-[#fff8e7] hover:text-[#e6c58b] transition-colors">
+          <Link href="/admin" className="flex items-center gap-3 text-[#fff8e7] hover:text-[#e6c58b] transition-colors"> <img src="/brand/logo-sv.webp" alt="" width={44} height={44} className="h-11 w-11 shrink-0 object-contain" /><div className="min-w-0">
             <span className="font-serif font-bold text-lg tracking-tight block">
               Quản trị hệ thống
             </span>
-            <span className="text-xs text-[#e6c58b]">History Learning CMS</span>
+            <span className="font-serif font-bold text-lg text-[#C5A059]">Sử Việt CMS</span></div>
           </Link>
         </div>
 
@@ -114,7 +114,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
 
       {/* Main content */}
       <main className="a15-main flex-1 min-w-0 p-3 md:p-8 overflow-x-auto bg-paper">
-        <div className="a15-top"><span>HISTORY LEARNING / CMS</span><strong>{ADMIN_GROUPS.flatMap(group => group.links).find(link => link.href === pathname)?.label ?? "Quản trị hệ thống"}</strong><span className="a15-role">Quản trị viên</span></div><ScopedContent>{children}</ScopedContent>
+        <div className="a15-top"><span>SỬ VIỆT / CMS</span><strong>{ADMIN_GROUPS.flatMap(group => group.links).find(link => link.href === pathname)?.label ?? "Quản trị hệ thống"}</strong><span className="a15-role">Quản trị viên</span></div><ScopedContent>{children}</ScopedContent>
       </main>
     </div></AdminScopeProvider>
   );

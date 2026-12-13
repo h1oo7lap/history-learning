@@ -3,7 +3,7 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { History, User, Settings, LogOut, ChevronDown, Award, Menu, X, LayoutDashboard, Bookmark, Trophy } from 'lucide-react';
+import { User, Settings, LogOut, ChevronDown, Award, Menu, X, LayoutDashboard, Bookmark, Trophy } from 'lucide-react';
 import { useMe, useLogout } from '@/features/auth/hooks';
 import { Button, buttonStyles } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
@@ -185,11 +185,9 @@ export function Navbar() {
             id="nav-logo"
             className="flex items-center gap-2.5 text-[#fff9e9] hover:text-[#f2d08d] transition-colors shrink-0 select-none group"
           >
-            <div className="w-8 h-8 rounded-md bg-seal text-[#f5d694] border border-[#c6a15b] flex items-center justify-center shadow-card group-hover:bg-seal-dark transition-colors">
-              <History size={18} aria-hidden="true" />
-            </div>
-            <span className="font-serif font-bold text-lg tracking-tight text-[#fff9e9]">
-              Học Lịch Sử
+            <img src="/brand/logo-sv.webp" alt="" width={44} height={44} className="h-11 w-11 shrink-0 object-contain" />
+            <span className="font-serif font-bold text-2xl tracking-tight text-[#C5A059]">
+              Sử Việt
             </span>
           </Link>
 
@@ -471,7 +469,7 @@ export function Navbar() {
             <div>
               {/* Header drawer */}
               <div className="flex items-center justify-between pb-4 border-b border-line mb-4">
-                <span className="font-serif font-bold text-lg text-ink">Học Lịch Sử</span>
+                <span className="flex items-center gap-2 font-serif font-bold text-2xl text-[#C5A059]"> <img src="/brand/logo-sv.webp" alt="" width={44} height={44} className="h-11 w-11 shrink-0 object-contain" /> Sử Việt</span>
                 <button
                   type="button"
                   onClick={closeMobileMenu}

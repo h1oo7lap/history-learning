@@ -241,7 +241,7 @@ export function VideoPlayer({ video, context }: { video: Video; context?: VideoC
         <video
           key={boot.sessionId}
           ref={native}
-          src={video.playbackKey}
+          src={video.provider === 'MP4' && /^http:\/\/localhost:(?:3000|3002)\/hl-test-media\/hl-expansion01-g(?:05|08|12)-[a-z0-9-]+\.mp4$/.test(video.playbackKey) ? new URL(video.playbackKey).pathname : video.playbackKey}
           controls
           playsInline
           preload="metadata"
