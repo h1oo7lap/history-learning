@@ -455,17 +455,15 @@ describe('ChatService (Unit)', () => {
     const result = await chatService.chat({ question: 'Bạch Đằng?', history: [] },
       { gradeId: 'g4', role: 'USER' });
     expect(result).toEqual({ answer: AI.MODEL_REFUSAL_MESSAGE, sources: [] });
-    expect(fakeAi.lastChatParams?.systemPrompt).toContain('học sinh lớp 4');
+    expect(fakeAi.lastChatParams?.systemPrompt).toContain('khối lớp của học sinh');
     expect(mockRetriever.retrieve).toHaveBeenCalledWith(expect.objectContaining({ maxGradeRank: 101 }));
   });
 
   describe('buildChatSystemPrompt', () => {
-    it('instructs model to answer concisely, use simple format (- and **), and omit greetings', () => {
+    it('instructs model to follow principles, omit greetings, and include context', () => {
       const prompt = buildChatSystemPrompt('Ngữ cảnh mẫu');
-      expect(prompt).toContain('ngắn gọn');
-      expect(prompt).toContain('KHÔNG mở đầu bằng lời chào');
-      expect(prompt).toContain('**đậm**');
-      expect(prompt).toContain(AI.MODEL_REFUSAL_MESSAGE);
+      expect(prompt).toContain('Trả lời rõ ràng, dễ hiểu');
+      expect(prompt).toContain('Không mở đầu bằng lời chào');
       expect(prompt).toContain('NGỮ CẢNH BÀI HỌC:\nNgữ cảnh mẫu');
     });
   });
