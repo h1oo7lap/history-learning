@@ -2,13 +2,14 @@
 
 import React, { useState } from 'react';
 import { Volume2, Video, BookOpen } from 'lucide-react';
-import type {
-  Block,
-  TextBlock,
-  ImageBlock,
-  AudioBlock,
-  VideoBlock,
-  ContentJsonDto,
+import {
+  extractYoutubeId,
+  type Block,
+  type TextBlock,
+  type ImageBlock,
+  type AudioBlock,
+  type VideoBlock,
+  type ContentJsonDto,
 } from '@history-learning/shared';
 import { optimizeCloudinaryUrl } from '@/lib/format';
 import { sanitizeHtml } from '@/lib/sanitize';
@@ -176,16 +177,15 @@ function ImageBlockRenderer({ block }: { block: ImageBlock }) {
 
   return (
     <figure className="my-8 rounded-md overflow-hidden border border-line bg-card shadow-card">
-      <div className="relative w-full min-h-[160px] bg-paper overflow-hidden">
-        {/* Placeholder fallback */}
-        <div className="absolute inset-0 flex flex-col items-center justify-center p-4 text-muted/60 select-none">
-          <BookOpen size={36} className="text-muted/50 mb-1.5" aria-hidden="true" />
-          <span className="text-[13px] font-serif text-muted">
-            {block.alt || 'Hình ảnh tư liệu'}
-          </span>
-        </div>
-
-        {!hasError && (
+      <div className="relative w-full flex items-center justify-center bg-paper/60 p-3 sm:p-4 overflow-hidden">
+        {hasError ? (
+          <div className="flex min-h-[160px] flex-col items-center justify-center p-4 text-muted/60 select-none">
+            <BookOpen size={36} className="text-muted/50 mb-1.5" aria-hidden="true" />
+            <span className="text-[13px] font-serif text-muted text-center">
+              {block.alt || 'Hình ảnh tư liệu'}
+            </span>
+          </div>
+        ) : (
           // eslint-disable-next-line @next/next/no-img-element
           <img
             src={optimizedUrl}
@@ -198,7 +198,7 @@ function ImageBlockRenderer({ block }: { block: ImageBlock }) {
               }
             }}
             onError={() => setHasError(true)}
-            className="relative mx-auto block w-auto max-w-full max-h-[560px] object-contain"
+            className="mx-auto block w-auto max-w-full max-h-[560px] rounded object-contain"
           />
         )}
       </div>
@@ -231,24 +231,40 @@ function AudioBlockRenderer({ block }: { block: AudioBlock }) {
 // ─── Video Block Renderer ───────────────────────────────────────
 
 function VideoBlockRenderer({ block }: { block: VideoBlock }) {
-  const src = `https://www.youtube-nocookie.com/embed/${block.youtubeId}?rel=0&modestbranding=1`;
+  const resolvedYoutubeId =
+    block.youtubeId || (block.url ? extractYoutubeId(block.url) : null);
+  const youtubeSrc = resolvedYoutubeId
+    ? `https://www.youtube-nocookie.com/embed/${resolvedYoutubeId}?rel=0&modestbranding=1`
+    : null;
   return (
     <div className="my-6 p-4 rounded-md border border-line bg-card shadow-card">
       <div className="flex items-center gap-2 mb-2 text-sm font-semibold text-ink-soft">
         <Video size={18} className="text-seal shrink-0" aria-hidden="true" />
-        <span>Tư liệu video</span>
+        <span>{block.title || 'Tư liệu video'}</span>
       </div>
       <div className="relative aspect-video w-full rounded-md border border-line overflow-hidden bg-ink/5 mt-2">
-        <iframe
-          src={src}
-          title="YouTube video tư liệu lịch sử"
-          className="absolute inset-0 w-full h-full border-0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowFullScreen
-          loading="lazy"
-          referrerPolicy="strict-origin-when-cross-origin"
-        />
+        {youtubeSrc ? (
+          <iframe
+            src={youtubeSrc}
+            title={block.title || 'YouTube video tư liệu lịch sử'}
+            className="absolute inset-0 w-full h-full border-0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
+          />
+        ) : block.url ? (
+          <video
+            src={block.url}
+            controls
+            preload="metadata"
+            className="w-full h-full object-contain bg-black"
+          />
+        ) : null}
       </div>
+      {block.description && (
+        <p className="mt-2 text-xs text-muted leading-relaxed">{block.description}</p>
+      )}
     </div>
   );
 }

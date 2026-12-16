@@ -118,7 +118,17 @@ export const VideoBlockSchema = z.object({
   /** 11-character YouTube video ID (NOT a full URL) */
   youtubeId: z
     .string()
-    .regex(YOUTUBE_ID_RE, 'youtubeId must be exactly 11 alphanumeric/dash/underscore characters'),
+    .regex(YOUTUBE_ID_RE, 'youtubeId must be exactly 11 alphanumeric/dash/underscore characters')
+    .optional(),
+  /** Direct HTTPS video URL (YouTube URL, Cloudinary MP4, or external HTTPS video) */
+  url: z
+    .string()
+    .trim()
+    .url('Invalid video URL')
+    .refine((u) => u.startsWith('https://'), 'Video URL must use HTTPS')
+    .optional(),
+  title: z.string().max(300).optional(),
+  description: z.string().max(1000).optional(),
 });
 export type VideoBlock = z.infer<typeof VideoBlockSchema>;
 

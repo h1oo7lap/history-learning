@@ -2,8 +2,8 @@
   "title": "Các nguồn tư liệu lịch sử",
   "slug": "03-cac-nguon-tu-lieu-lich-su-lop-4",
   "chapter": "Chủ đề 1. Làm quen với lịch sử",
-  "summary": "Phân biệt ba nguồn tư liệu lịch sử cơ bản: tư liệu truyền miệng, tư liệu hiện vật và tư liệu chữ viết.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "summary": "Nhận biết và phân biệt ba nguồn tư liệu lịch sử cơ bản: tư liệu truyền miệng, tư liệu hiện vật và tư liệu chữ viết qua những ví dụ gần gũi.",
+  "thumbnail": "https://cdn.luatminhkhue.vn/lmk/articles/103/516101/nghi-luan-xa-hoi-ban-ve-gia-tri-cua-lich-su-516101.jpg",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 3,
@@ -16,69 +16,50 @@
   "periods": [],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Các nguồn tư liệu lịch sử",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Các nguồn tư liệu lịch sử\" (Chủ đề 1. Làm quen với lịch sử).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Các nguồn tư liệu lịch sử",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Các nguồn tư liệu lịch sử\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Các nguồn tư liệu lịch sử",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Các nguồn tư liệu lịch sử\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Các nguồn tư liệu lịch sử",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Các nguồn tư liệu lịch sử\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Kể tên được các nguồn tư liệu lịch sử phổ biến: truyền miệng, hiện vật, chữ viết.\n- Nêu được ví dụ minh họa cho từng loại tư liệu lịch sử.\n- Hiểu ý nghĩa của việc kết hợp nhiều nguồn tư liệu khi tìm hiểu lịch sử."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Kể tên ba nguồn tư liệu lịch sử cơ bản.\n- Phân biệt tư liệu truyền miệng, tư liệu hiện vật và tư liệu chữ viết.\n- Nêu được ví dụ cho từng loại tư liệu.\n- Hiểu được vai trò của các nguồn tư liệu trong việc tìm hiểu quá khứ."
+    },
+    {
+      "id": "blk-audio-01",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/dshyrky7d/video/upload/v1797414543/history-learning/lessons/audio/ueeb1hzxrmlscyl6anmp.mp3",
+      "title": "Audio bài học: Các nguồn tư liệu lịch sử"
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Tư liệu truyền miệng\n- Gồm những câu chuyện dân gian, truyền thuyết, cổ tích, ca dao, tục ngữ được truyền từ đời này sang đời khác bằng lời nói.\n- *Ví dụ*: Truyền thuyết *Con Rồng cháu Tiên*, *Thánh Gióng*, *Sơn Tinh – Thủy Tinh*.\n\n### 2. Tư liệu hiện vật\n- Là những đồ vật, công trình kiến trúc của người xưa còn lưu giữ lại đến ngày nay.\n- *Ví dụ*: Trống đồng Đông Sơn, rìu đá, thành Cổ Loa, Hoàng thành Thăng Long.\n\n### 3. Tư liệu chữ viết\n- Là các bản ghi chép, sách sử, bia đá, sắc phong, nhật kí, báo chí… ghi lại sự kiện bằng chữ viết.\n- *Ví dụ*: Bia Tiến sĩ ở Văn Miếu – Quốc Tử Giám, bộ *Đại Việt sử kí toàn thư*."
+      "text": "## 2. Kiến thức trọng tâm\n\nTư liệu lịch sử là những thông tin và dấu tích được lưu giữ lại, giúp chúng ta tìm hiểu về quá khứ. Có ba nguồn tư liệu cơ bản:\n\n### 2.1. Tư liệu truyền miệng\n\nTư liệu truyền miệng là những câu chuyện được kể và truyền từ thế hệ này sang thế hệ khác bằng lời nói.\n\nVí dụ:\n\n- Truyền thuyết Thánh Gióng.\n- Truyền thuyết Con Rồng cháu Tiên.\n- Những câu chuyện ông bà kể về cuộc sống ngày xưa.\n\nTư liệu truyền miệng giúp chúng ta biết thêm về phong tục, đời sống và những câu chuyện được lưu truyền từ lâu đời.\n\n### 2.2. Tư liệu hiện vật\n\nTư liệu hiện vật là những đồ vật, công trình và dấu tích vật chất do con người trong quá khứ để lại.\n\nVí dụ:\n\n- Trống đồng Đông Sơn.\n- Rìu đá và đồ gốm cổ.\n- Thành Cổ Loa.\n- Hoàng thành Thăng Long.\n\nQua việc quan sát hiện vật và di tích, chúng ta có thể tìm hiểu cách người xưa lao động, sinh hoạt và xây dựng cuộc sống.\n\n### 2.3. Tư liệu chữ viết\n\nTư liệu chữ viết là những thông tin về quá khứ được ghi lại bằng chữ viết trên giấy, đá hoặc các vật liệu khác.\n\nVí dụ:\n\n- Sách lịch sử.\n- Nhật ký và thư từ cũ.\n- Bia Tiến sĩ ở Văn Miếu – Quốc Tử Giám.\n- Các văn bản và bản ghi chép từ thời xưa.\n\nTư liệu chữ viết giúp chúng ta biết thêm về sự kiện, nhân vật và những hoạt động của con người trong quá khứ.\n\n### 2.4. Vì sao cần kết hợp nhiều nguồn tư liệu?\n\nMỗi loại tư liệu cung cấp những thông tin khác nhau. Khi kết hợp nhiều nguồn tư liệu, chúng ta có thể hiểu sự việc đầy đủ hơn và kiểm tra thông tin chính xác hơn.\n\nVí dụ, khi tìm hiểu về cuộc sống của người Việt cổ, chúng ta có thể nghe các câu chuyện được lưu truyền, quan sát trống đồng và đọc những tài liệu lịch sử liên quan."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Các nguồn tư liệu lịch sử",
-      "caption": "Tư liệu minh họa: Các nguồn tư liệu lịch sử (Chủ đề 1. Làm quen với lịch sử) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Các nguồn tư liệu lịch sử — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://danviet.ex-cdn.com/files/f1/296231569849192448/2024/12/17/grab23953minhquanlethanht16-1734414132979-173441413304940165744.jpg",
+      "alt": "Bia Tiến sĩ tại Văn Miếu – Quốc Tử Giám",
+      "caption": "Bia Tiến sĩ là ví dụ dễ nhận biết về tư liệu lịch sử: phần bia đá là tư liệu hiện vật, nội dung chữ khắc trên bia là tư liệu chữ viết. Nguồn: Dân Việt."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Có những nguồn tư liệu lịch sử cơ bản nào? (Gợi ý: Tư liệu truyền miệng, tư liệu hiện vật, tư liệu chữ viết.)\n2. Trống đồng Đông Sơn thuộc loại tư liệu nào? Truyền thuyết Thánh Gióng thuộc loại tư liệu nào? (Gợi ý: Hiện vật và truyền miệng.)\n3. Vì sao nhà sử học cần đối chiếu nhiều nguồn tư liệu khác nhau khi nghiên cứu một sự kiện?"
+      "text": "## 3. Video: Các nguồn tư liệu lịch sử\n\nVideo giới thiệu những nguồn tư liệu thường được sử dụng để tìm hiểu và phục dựng lại lịch sử.\n\nSau khi xem, hãy thử phân loại các ví dụ thành tư liệu truyền miệng, hiện vật hoặc chữ viết."
+    },
+    {
+      "id": "blk-video-01",
+      "type": "video",
+      "youtubeId": "FvqLwOoFDpw"
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Câu hỏi ôn tập\n\n**Câu 1.** Có ba nguồn tư liệu lịch sử cơ bản nào?\n\nGợi ý: Tư liệu truyền miệng, tư liệu hiện vật và tư liệu chữ viết.\n\n**Câu 2.** Truyền thuyết Thánh Gióng thuộc loại tư liệu nào?\n\nGợi ý: Tư liệu truyền miệng.\n\n**Câu 3.** Trống đồng Đông Sơn thuộc loại tư liệu nào?\n\nGợi ý: Tư liệu hiện vật.\n\n**Câu 4.** Sách sử và nhật ký cũ thuộc loại tư liệu nào?\n\nGợi ý: Tư liệu chữ viết.\n\n**Câu 5.** Vì sao chúng ta nên kết hợp nhiều nguồn tư liệu khi tìm hiểu lịch sử?\n\nGợi ý: Vì mỗi nguồn cung cấp thông tin khác nhau, giúp hiểu sự việc đầy đủ và chính xác hơn."
+    },
+    {
+      "id": "blk-5",
+      "type": "text",
+      "text": "## 5. Ghi nhớ\n\n- Tư liệu truyền miệng gồm những câu chuyện được lưu truyền bằng lời nói.\n- Tư liệu hiện vật gồm đồ vật, công trình và dấu tích vật chất từ quá khứ.\n- Tư liệu chữ viết gồm sách, văn bản, nhật ký và những nội dung được ghi chép.\n- Kết hợp nhiều nguồn tư liệu giúp chúng ta tìm hiểu quá khứ đầy đủ và chính xác hơn."
     }
   ]
 }

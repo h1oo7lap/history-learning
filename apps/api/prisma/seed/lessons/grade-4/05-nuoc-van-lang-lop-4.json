@@ -2,8 +2,8 @@
   "title": "Nước Văn Lang",
   "slug": "05-nuoc-van-lang-lop-4",
   "chapter": "Chủ đề 2. Buổi đầu dựng nước",
-  "summary": "Tìm hiểu sự ra đời của nhà nước Văn Lang – nhà nước đầu tiên của dân tộc Việt Nam dưới thời các Vua Hùng.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "summary": "Tìm hiểu sự ra đời, địa bàn, kinh đô và tổ chức nhà nước Văn Lang dưới thời các Vua Hùng – nhà nước sơ khai đầu tiên trong lịch sử Việt Nam.",
+  "thumbnail": "https://e.khoahoc.tv/photos/image/2016/04/16/gio-to-hung-vuong-1.jpg",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 5,
@@ -18,69 +18,57 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Nước Văn Lang",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Nước Văn Lang\" (Chủ đề 2. Buổi đầu dựng nước).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Nước Văn Lang",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Nước Văn Lang\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Nước Văn Lang",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Nước Văn Lang\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Nước Văn Lang",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Nước Văn Lang\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được thời gian ra đời, địa bàn và người đứng đầu nhà nước Văn Lang.\n- Mô tả sơ lược bộ máy tổ chức nhà nước Văn Lang.\n- Hiểu ý nghĩa của nhà nước Văn Lang đối với lịch sử dựng nước của dân tộc."
+      "text": "## 1. Mục tiêu bài học\n\n- Biết được thời gian ra đời, địa bàn và kinh đô của nước Văn Lang.\n- Nhận biết Hùng Vương là người đứng đầu nhà nước.\n- Mô tả sơ lược tổ chức nhà nước Văn Lang.\n- Hiểu ý nghĩa của sự ra đời nhà nước Văn Lang đối với lịch sử dựng nước của dân tộc."
+    },
+    {
+      "id": "blk-audio-01",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/dshyrky7d/video/upload/v1797415077/history-learning/lessons/audio/mmpdf7anrt0wooffcdox.mp3",
+      "title": "Audio bài học: Nước Văn Lang"
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### Sự ra đời của nhà nước Văn Lang\n- Khoảng thế kỉ VII TCN (cách ngày nay hơn 2.700 năm), trên lưu vực sông Hồng, sông Mã, sông Cả (Bắc Bộ và Bắc Trung Bộ ngày nay), các bộ lạc Lạc Việt đã hợp nhất lập nên **nước Văn Lang**.\n- Đây là **nhà nước đầu tiên** trong lịch sử Việt Nam. Kinh đô đặt tại **Phong Châu** (Phú Thọ ngày nay).\n\n### Tổ chức bộ máy nhà nước\n- Đứng đầu nhà nước là **Hùng Vương** (cha truyền con nối qua 18 đời).\n- Giúp việc cho vua Hùng có các **Lạc hầu** (quan văn) và **Lạc tướng** (quan võ).\n- Cả nước chia làm 15 bộ do Lạc tướng cai quản; dưới bộ là các **chiềng, chạ** (làng bản) do **Bồ chính** đứng đầu."
+      "text": "## 2. Kiến thức trọng tâm\n\n### Sự ra đời của nước Văn Lang\n\nKhoảng thế kỉ VII TCN, trên lưu vực các dòng sông lớn ở Bắc Bộ và Bắc Trung Bộ ngày nay, nhà nước Văn Lang ra đời. Đây được xem là nhà nước sơ khai đầu tiên trong lịch sử Việt Nam.\n\nSự phát triển của sản xuất nông nghiệp, nhu cầu làm thủy lợi và bảo vệ cuộc sống đã thúc đẩy các cộng đồng người Việt cổ liên kết với nhau.\n\n- **Thời gian:** Khoảng thế kỉ VII TCN.\n- **Địa bàn:** Chủ yếu ở khu vực Bắc Bộ và Bắc Trung Bộ ngày nay, gắn với lưu vực các dòng sông lớn như sông Hồng, sông Mã và sông Cả.\n- **Kinh đô:** Phong Châu, thuộc tỉnh Phú Thọ ngày nay.\n\n### Tổ chức nhà nước Văn Lang\n\nTheo các ghi chép lịch sử, tổ chức nhà nước Văn Lang được mô tả gồm các cấp:\n\n- **Đứng đầu nhà nước:** Hùng Vương, tương truyền có 18 đời vua nối tiếp nhau.\n- **Giúp việc cho vua:** Các Lạc hầu.\n- **Ở địa phương:** Cả nước được chia thành 15 bộ, đứng đầu mỗi bộ là Lạc tướng.\n- **Ở các làng, bản:** Các chiềng, chạ do Bồ chính đứng đầu.\n\nĐây là bộ máy tổ chức còn đơn giản, sơ khai, chưa hoàn chỉnh như nhà nước ngày nay.\n\n### Ý nghĩa của nhà nước Văn Lang\n\nSự ra đời của nhà nước Văn Lang đánh dấu bước phát triển quan trọng trong quá trình hình thành cộng đồng và tổ chức xã hội của người Việt cổ. Đây là dấu mốc mở đầu cho thời kì dựng nước trong lịch sử dân tộc."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Nước Văn Lang",
-      "caption": "Tư liệu minh họa: Nước Văn Lang (Chủ đề 2. Buổi đầu dựng nước) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dong_Son_bronze_drum.JPG",
+      "alt": "Trống đồng Đông Sơn được trưng bày tại Bảo tàng Lịch sử Quốc gia Việt Nam",
+      "caption": "Trống đồng Đông Sơn – hiện vật tiêu biểu gắn với văn hóa của cư dân Việt cổ thời dựng nước. Ảnh: Gary Todd, giấy phép CC0."
     },
     {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Nước Văn Lang — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "id": "blk-img-2",
+      "type": "image",
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuaNIdzdo01mp5d0_AMkTsj_AdQ9rd1824QcHXzd2lK5Qsame3BkSIh_M&s=10",
+      "alt": "Bản đồ nước Văn Lang thời Hùng Vương",
+      "caption": "Bản đồ minh họa phạm vi nước Văn Lang theo cách tái hiện của tác giả. Ảnh: Newone, giấy phép Creative Commons Attribution 3.0."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Nhà nước Văn Lang ra đời vào khoảng thời gian nào và ở đâu? (Gợi ý: Khoảng thế kỉ VII TCN ở Bắc Bộ và Bắc Trung Bộ.)\n2. Kinh đô nước Văn Lang đặt ở đâu? Ai đứng đầu nhà nước? (Gợi ý: Phong Châu; Hùng Vương.)\n3. Hãy vẽ hoặc kể lại sơ đồ tổ chức nhà nước thời Hùng Vương."
+      "text": "## 3. Sơ đồ tổ chức nhà nước Văn Lang\n\n**Trung ương:** Hùng Vương, có Lạc hầu giúp việc.\n\n**Các bộ:** Lạc tướng đứng đầu, theo ghi chép gồm 15 bộ.\n\n**Chiềng, chạ:** Bồ chính đứng đầu.\n\nCó thể ghi nhớ theo thứ tự: Hùng Vương → Lạc hầu → Lạc tướng → Bồ chính. Trong đó, Lạc tướng cai quản các bộ, còn Bồ chính đứng đầu các chiềng, chạ."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Câu hỏi ôn tập\n\n1. Nhà nước Văn Lang ra đời vào khoảng thời gian nào?\n2. Kinh đô của nước Văn Lang đặt ở đâu?\n3. Ai là người đứng đầu nhà nước Văn Lang?\n4. Người đứng đầu các bộ và các chiềng, chạ được gọi là gì?\n5. Vì sao sự ra đời của nhà nước Văn Lang có ý nghĩa quan trọng trong lịch sử dân tộc?\n\n**Gợi ý trả lời:**\n- Khoảng thế kỉ VII TCN.\n- Kinh đô đặt tại Phong Châu, thuộc Phú Thọ ngày nay.\n- Hùng Vương đứng đầu nhà nước.\n- Lạc tướng đứng đầu các bộ; Bồ chính đứng đầu chiềng, chạ.\n- Đánh dấu bước đầu hình thành nhà nước và mở ra thời kì dựng nước của dân tộc."
+    },
+    {
+      "id": "blk-video-01",
+      "type": "video",
+      "youtubeId": "LlhIro5UHvk"
+    },
+    {
+      "id": "blk-5",
+      "type": "text",
+      "text": "## 5. Ghi nhớ\n\n- Nước Văn Lang ra đời khoảng thế kỉ VII TCN, trên địa bàn chủ yếu thuộc Bắc Bộ và Bắc Trung Bộ ngày nay.\n- Kinh đô đặt tại Phong Châu.\n- Hùng Vương là người đứng đầu nhà nước.\n- Bộ máy tổ chức gồm Hùng Vương, Lạc hầu, Lạc tướng và Bồ chính.\n- Nhà nước Văn Lang là nhà nước sơ khai đầu tiên, đánh dấu bước mở đầu của thời kì dựng nước trong lịch sử Việt Nam."
     }
   ]
 }

@@ -2,8 +2,8 @@
   "title": "Tìm hiểu về quá khứ",
   "slug": "02-tim-hieu-ve-qua-khu-lop-4",
   "chapter": "Chủ đề 1. Làm quen với lịch sử",
-  "summary": "Giới thiệu các cách thức giúp chúng ta tìm hiểu, tái hiện lại quá khứ thông qua lời kể, sách vở và di tích lịch sử.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "summary": "Tìm hiểu những nguồn tư liệu giúp con người khám phá quá khứ như lời kể, hình ảnh, sách, tài liệu, hiện vật và di tích lịch sử.",
+  "thumbnail": "https://en-cdn.nhandan.vn/images/23e44cb0304d465d87982ab4e7c5ac7a56b4828732977c69dc40cde33cc0209be71fc59a9fe1423568e9fe89accee58731acc010c031a498bd9da38e77ee5b85/bacgiang3-5208.jpg",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 2,
@@ -16,69 +16,50 @@
   "periods": [],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Tìm hiểu về quá khứ",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Tìm hiểu về quá khứ\" (Chủ đề 1. Làm quen với lịch sử).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Tìm hiểu về quá khứ",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Tìm hiểu về quá khứ\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Tìm hiểu về quá khứ",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Tìm hiểu về quá khứ\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Tìm hiểu về quá khứ",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Tìm hiểu về quá khứ\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Biết được những cách cơ bản để tìm hiểu về quá khứ.\n- Nhận biết vai trò của người lớn tuổi, bảo tàng, di tích và sách báo trong việc tìm hiểu lịch sử.\n- Rèn kĩ năng quan sát, đặt câu hỏi khi tìm hiểu một sự kiện quá khứ."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Kể tên được một số nguồn tư liệu giúp tìm hiểu về quá khứ.\n- Nhận biết được vai trò của lời kể, hình ảnh, sách, tài liệu, hiện vật và di tích lịch sử.\n- Biết quan sát, đặt câu hỏi và tìm kiếm thông tin khi tìm hiểu một câu chuyện trong quá khứ.\n- Có ý thức tôn trọng sự thật lịch sử và giữ gìn các di tích, hiện vật."
+    },
+    {
+      "id": "blk-audio-01",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/dshyrky7d/video/upload/v1797414297/gsj1pm5cgkr8vcmjbho8.mp3",
+      "title": "Audio bài học: Tìm hiểu về quá khứ"
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### Con người tìm hiểu quá khứ bằng cách nào?\n- **Nghe kể lại**: Lắng nghe ông bà, cha mẹ, thầy cô hoặc những nhân chứng lịch sử kể về những sự kiện, đời sống trước đây.\n- **Quan sát hiện vật và di tích**: Tham quan bảo tàng, đền, chùa, đình làng, chiến trường xưa để nhìn tận mắt các đồ vật và công trình cổ.\n- **Đọc sách, xem tư liệu**: Tìm hiểu qua sách giáo khoa, truyện lịch sử, tranh ảnh, phim tài liệu và các trang thông tin chính thống.\n\n### Thái độ khi tìm hiểu quá khứ\n- Cần tôn trọng sự thật lịch sử, biết lắng nghe và kiểm chứng thông tin từ nhiều nguồn đáng tin cậy.\n- Biết giữ gìn, bảo vệ các di tích, hiện vật lịch sử tại địa phương."
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Vì sao cần có tư liệu để tìm hiểu quá khứ?\n\nNhững sự việc trong quá khứ đã diễn ra và không thể quay lại để chúng ta trực tiếp quan sát. Vì vậy, muốn biết con người ngày xưa đã sống như thế nào, những sự kiện nào đã xảy ra, chúng ta cần dựa vào các thông tin và dấu tích còn được lưu giữ đến ngày nay.\n\nNhững thông tin, hình ảnh, đồ vật và dấu tích đó được gọi chung là tư liệu lịch sử.\n\n### 2.2. Một số nguồn tư liệu giúp tìm hiểu quá khứ\n\n**Thứ nhất, tư liệu truyền miệng.**\n\nĐây là những câu chuyện được kể lại qua lời nói của ông bà, cha mẹ, những người từng chứng kiến hoặc biết về một sự việc. Ví dụ, ông bà kể về cuộc sống của gia đình khi còn nhỏ hoặc những thay đổi của quê hương qua nhiều năm.\n\n**Thứ hai, tư liệu chữ viết.**\n\nĐây là những thông tin được ghi lại bằng chữ viết trong sách, thư từ, nhật ký, văn bản và các tài liệu khác. Những tư liệu này giúp chúng ta tìm hiểu về con người, sự kiện và cuộc sống trong quá khứ.\n\n**Thứ ba, tư liệu hình ảnh.**\n\nTranh vẽ, ảnh chụp và phim tư liệu giúp chúng ta quan sát được hình dáng con người, cảnh vật, nhà cửa và những hoạt động đã diễn ra trước đây.\n\n**Thứ tư, tư liệu hiện vật và di tích.**\n\nHiện vật là những đồ vật còn được lưu giữ từ quá khứ, chẳng hạn như công cụ lao động, đồ dùng sinh hoạt và trang phục cổ. Di tích là những công trình, địa điểm có giá trị lịch sử, văn hóa được lưu giữ đến ngày nay.\n\nKhi tham quan bảo tàng hoặc di tích lịch sử, chúng ta có thể quan sát những hiện vật và dấu tích này để hiểu thêm về cuộc sống của người xưa.\n\n### 2.3. Làm thế nào để tìm hiểu tư liệu lịch sử?\n\nKhi tìm hiểu một tư liệu, em có thể thực hiện theo các bước đơn giản:\n\n- **Quan sát hoặc lắng nghe:** Chú ý đến hình ảnh, đồ vật, câu chuyện hoặc nội dung tài liệu.\n- **Đặt câu hỏi:** Tư liệu nói về ai, sự việc gì, ở đâu và vào thời gian nào?\n- **Tìm hiểu nguồn gốc:** Tư liệu được lưu giữ ở đâu, do ai cung cấp hoặc tạo ra?\n- **Đối chiếu thông tin:** So sánh với những nguồn tư liệu khác để hiểu sự việc đầy đủ và chính xác hơn.\n\nMỗi nguồn tư liệu có thể cung cấp những thông tin khác nhau. Vì vậy, chúng ta cần tìm hiểu cẩn thận, không vội kết luận khi chỉ dựa vào một nguồn thông tin."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Tìm hiểu về quá khứ",
-      "caption": "Tư liệu minh họa: Tìm hiểu về quá khứ (Chủ đề 1. Làm quen với lịch sử) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Tìm hiểu về quá khứ — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://imgchinhsachcuocsong.vnanet.vn/MediaUpload/Org/2025/09/14/193748-img_4634.jpg",
+      "alt": "Khách tham quan quan sát hình ảnh và hiện vật tại một không gian trưng bày lịch sử",
+      "caption": "Quan sát hình ảnh và hiện vật được trưng bày tại triển lãm là một cách tìm hiểu về quá khứ. Nguồn: TTXVN."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Em có thể tìm hiểu về quá khứ của quê hương qua những cách nào? (Gợi ý: Hỏi ông bà, tham quan di tích/bảo tàng, đọc sách báo.)\n2. Khi tham quan một di tích lịch sử, em cần có thái độ như thế nào? (Gợi ý: Trang nghiêm, giữ gìn vệ sinh, không vẽ bậy hay làm hư hại hiện vật.)\n3. Vì sao lời kể của các nhân chứng lịch sử lại có giá trị?"
+      "text": "## 3. Video: Khám phá bảo tàng lịch sử\n\nBảo tàng là nơi lưu giữ và trưng bày nhiều hiện vật, hình ảnh và tài liệu có giá trị. Qua video tham quan bảo tàng, em có thể quan sát cách các tư liệu lịch sử được giới thiệu và bảo quản.\n\nSau khi xem, hãy suy nghĩ:\n\n- Trong bảo tàng có thể tìm thấy những loại tư liệu nào?\n- Vì sao chúng ta cần bảo vệ và giữ gìn các hiện vật lịch sử?"
+    },
+    {
+      "id": "blk-video-01",
+      "type": "video",
+      "youtubeId": "bHLQzFS5J5M"
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Câu hỏi ôn tập\n\n**Câu 1.** Vì sao chúng ta cần sử dụng tư liệu khi tìm hiểu về quá khứ?\n\nGợi ý: Vì những sự việc trong quá khứ đã diễn ra và chúng ta không thể quay lại để trực tiếp quan sát.\n\n**Câu 2.** Hãy kể tên bốn loại tư liệu có thể giúp chúng ta tìm hiểu lịch sử.\n\nGợi ý: Tư liệu truyền miệng, chữ viết, hình ảnh, hiện vật và di tích.\n\n**Câu 3.** Những câu chuyện do ông bà kể về cuộc sống ngày xưa thuộc loại tư liệu nào?\n\nGợi ý: Tư liệu truyền miệng.\n\n**Câu 4.** Khi tham quan bảo tàng, em có thể tìm hiểu quá khứ thông qua những gì?\n\nGợi ý: Hiện vật, tranh ảnh, tài liệu và phần thuyết minh được giới thiệu tại bảo tàng.\n\n**Câu 5.** Vì sao khi tìm hiểu một sự kiện, chúng ta nên đối chiếu nhiều nguồn tư liệu?\n\nGợi ý: Để có thêm thông tin, kiểm tra độ chính xác và hiểu sự việc đầy đủ hơn."
+    },
+    {
+      "id": "blk-5",
+      "type": "text",
+      "text": "## 5. Ghi nhớ\n\n- Muốn tìm hiểu quá khứ, chúng ta cần dựa vào các tư liệu lịch sử được lưu giữ đến ngày nay.\n- Tư liệu lịch sử có thể là lời kể, chữ viết, hình ảnh, hiện vật và di tích.\n- Mỗi loại tư liệu cung cấp những thông tin khác nhau về quá khứ.\n- Cần tìm hiểu nguồn gốc, đối chiếu thông tin và tôn trọng sự thật lịch sử.\n- Chúng ta cần có ý thức bảo vệ, giữ gìn các di tích và hiện vật lịch sử."
     }
   ]
 }

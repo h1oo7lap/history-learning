@@ -336,7 +336,7 @@ export default async function LessonPage({
         {/* ─── Sidebar column (desktop sticky, mobile complementary cards) ─── */}
         <aside
           aria-label="Thông tin bài học bổ sung"
-          className="w-full min-w-0 max-w-full lg:w-72 xl:w-80 shrink-0 space-y-6"
+          className="w-full min-w-0 max-w-full lg:w-72 xl:w-80 shrink-0 space-y-6 lg:sticky lg:top-24"
         >
           {/* Desktop Table of Contents (sticky, hidden on mobile) */}
           <TableOfContents headings={headings} className="hidden lg:block" />

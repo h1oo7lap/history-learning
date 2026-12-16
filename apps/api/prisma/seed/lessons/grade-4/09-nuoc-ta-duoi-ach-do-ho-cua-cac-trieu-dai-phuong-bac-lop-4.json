@@ -2,8 +2,8 @@
   "title": "Nước ta dưới ách đô hộ của các triều đại phương Bắc",
   "slug": "09-nuoc-ta-duoi-ach-do-ho-cua-cac-trieu-dai-phuong-bac-lop-4",
   "chapter": "Chủ đề 3. Việt Nam trong thời kì Bắc thuộc",
-  "summary": "Tìm hiểu thời kì Bắc thuộc kéo dài hơn 1.000 năm cùng các chính sách bóc lột và đồng hóa tàn bạo của phong kiến phương Bắc.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "summary": "Tìm hiểu thời kì Bắc thuộc, những chính sách cai trị và bóc lột của các triều đại phương Bắc, cùng nỗ lực gìn giữ bản sắc dân tộc của nhân dân ta.",
+  "thumbnail": "https://i0.wp.com/nghiencuulichsu.com/wp-content/uploads/2015/01/ban-do-viet-nam-tu-co-den-kim-0081.jpg?fit=1200%2C1122&ssl=1",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 9,
@@ -18,69 +18,59 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Nước ta dưới ách đô hộ của các triều đại phương Bắc",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Nước ta dưới ách đô hộ của các triều đại phương Bắc\" (Chủ đề 3. Việt Nam trong thời kì Bắc thuộc).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Nước ta dưới ách đô hộ của các triều đại phương Bắc",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Nước ta dưới ách đô hộ của các triều đại phương Bắc\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Nước ta dưới ách đô hộ của các triều đại phương Bắc",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Nước ta dưới ách đô hộ của các triều đại phương Bắc\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Nước ta dưới ách đô hộ của các triều đại phương Bắc",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Nước ta dưới ách đô hộ của các triều đại phương Bắc\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được mốc thời gian bắt đầu và kết thúc của thời kì Bắc thuộc.\n- Trình bày được các chính sách cai trị, bóc lột và đồng hóa của các triều đại phong kiến phương Bắc.\n- Hiểu được tinh thần bất khuất của nhân dân ta trong thời kì bị đô hộ."
+      "text": "## 1. Mục tiêu bài học\n\n- Biết được thời kì Bắc thuộc kéo dài trong nhiều thế kỉ.\n- Nêu được một số chính sách cai trị, bóc lột của các triều đại phương Bắc.\n- Hiểu được nỗ lực gìn giữ tiếng nói, phong tục và bản sắc của người Việt."
+    },
+    {
+      "id": "blk-audio-01",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/dshyrky7d/video/upload/v1797417260/history-learning/lessons/audio/u1vy1gbjouc01fctbfsi.mp3",
+      "title": "Audio bài học: Nước ta dưới ách đô hộ của các triều đại phương Bắc"
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### Thời kì Bắc thuộc (179 TCN – 938)\n- Từ năm 179 TCN, sau khi Triệu Đà chiếm được Âu Lạc, các triều đại phong kiến phương Bắc (Triệu, Hán, Ngô, Tấn, Tùy, Đường…) liên tiếp đô hộ nước ta trong hơn 1.000 năm.\n\n### Chính sách cai trị tàn bạo\n- **Chia cắt đất nước**: Xóa tên nước ta, chia thành các quận, huyện và sáp nhập vào lãnh thổ Trung Quốc (như Giao Chỉ, Cửu Chân, Nhật Nam, Giao Châu, An Nam Đô hộ phủ).\n- **Bóc lột kinh tế**: Bắt nhân dân nộp nhiều thứ thuế nặng nề (thuế muối, thuế sắt…) và cống nạp sản vật quý (ngà voi, sừng tê, ngọc trai, trầm hương).\n- **Chính sách đồng hóa**: Đưa người Hán sang ở lẫn với người Việt, bắt học chữ Hán, theo phong tục tập quán của người Hán nhằm làm dân ta quên đi cội nguồn."
+      "text": "## 2. Kiến thức trọng tâm\n\n### Thời kì Bắc thuộc\n\nSau khi nước Âu Lạc bị Triệu Đà thôn tính vào năm 179 trước Công nguyên, nước ta trải qua thời kì dài chịu sự cai trị của các triều đại phong kiến phương Bắc. Thời kì này thường được gọi là thời Bắc thuộc.\n\nTrong hơn một nghìn năm, các triều đại thay nhau kiểm soát vùng đất của người Việt. Năm 938, chiến thắng Bạch Đằng do Ngô Quyền lãnh đạo đã tạo bước ngoặt quan trọng, mở đường cho nền độc lập lâu dài của dân tộc.\n\n### Chính sách cai trị của các triều đại phương Bắc\n\n**Tổ chức bộ máy cai trị:** Các triều đại phương Bắc chia vùng đất của người Việt thành những đơn vị hành chính như quận, huyện, châu và đặt quan lại cai quản. Tên gọi và cách tổ chức thay đổi qua từng thời kì.\n\n**Bóc lột kinh tế:** Nhân dân phải chịu nhiều loại thuế và nghĩa vụ nặng nề. Một số sản vật địa phương cũng bị yêu cầu cống nạp. Điều đó khiến cuộc sống của người dân gặp nhiều khó khăn.\n\n**Đồng hóa văn hóa:** Chính quyền đô hộ tìm cách truyền bá chữ viết, phong tục và lối sống từ phương Bắc. Tuy nhiên, người Việt vẫn gìn giữ tiếng nói, phong tục và những truyền thống riêng của dân tộc.\n\n### Người Việt giữ gìn bản sắc dân tộc\n\nDù sống dưới ách đô hộ, người Việt vẫn duy trì nhiều phong tục truyền thống, tiếng nói và nếp sống của cộng đồng. Nhân dân cũng nhiều lần đứng lên đấu tranh để chống lại sự cai trị của các thế lực phương Bắc.\n\nTinh thần đoàn kết và ý thức gìn giữ bản sắc dân tộc đã góp phần quan trọng giúp người Việt bảo tồn nền văn hóa riêng qua nhiều thế kỉ."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Nước ta dưới ách đô hộ của các triều đại phương Bắc",
-      "caption": "Tư liệu minh họa: Nước ta dưới ách đô hộ của các triều đại phương Bắc (Chủ đề 3. Việt Nam trong thời kì Bắc thuộc) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Nước ta dưới ách đô hộ của các triều đại phương Bắc — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://i0.wp.com/nghiencuulichsu.com/wp-content/uploads/2015/01/ban-do-viet-nam-tu-co-den-kim-0081.jpg?fit=1200%2C1122&ssl=1",
+      "alt": "Bản đồ Giao Châu thời thuộc nhà Hán",
+      "caption": "Bản đồ Giao Châu thời thuộc Hán, thể hiện một số đơn vị hành chính như Giao Chỉ, Cửu Chân và Nhật Nam. Bản đồ minh họa cách tổ chức cai trị trong một giai đoạn của thời Bắc thuộc."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Thời kì Bắc thuộc kéo dài từ năm nào đến năm nào? (Gợi ý: Từ năm 179 TCN đến năm 938.)\n2. Các triều đại phong kiến phương Bắc đã thực hiện những chính sách cai trị nào đối với nhân dân ta? (Gợi ý: Chia cắt lãnh thổ, bóc lột thuế khóa/cống nạp, thực hiện đồng hóa.)\n3. Mục đích của chính sách đồng hóa là gì? (Gợi ý: Xóa bỏ bản sắc, tiếng nói, phong tục của người Việt để dễ bề cai trị lâu dài.)"
+      "text": "### Di tích lịch sử gắn với tinh thần đấu tranh\n\nĐền Hai Bà Trưng ở Mê Linh, Hà Nội là một di tích tưởng niệm Hai Bà Trưng. Cuộc khởi nghĩa của Hai Bà Trưng vào năm 40 là một dấu mốc tiêu biểu cho tinh thần đấu tranh chống ách đô hộ và ý chí giành quyền tự chủ của người Việt."
+    },
+    {
+      "id": "blk-img-2",
+      "type": "image",
+      "url": "https://vov2.vov.vn/sites/default/files/2022-01/den%20hai%20ba%20trung%20me%20linh.jpg",
+      "alt": "Đền Hai Bà Trưng tại Mê Linh, Hà Nội",
+      "caption": "Đền Hai Bà Trưng tại Mê Linh, nơi tưởng niệm hai vị nữ anh hùng gắn với cuộc khởi nghĩa năm 40."
+    },
+    {
+      "id": "blk-img-3",
+      "type": "image",
+      "url": "https://cdn-i.vtcnews.vn/resize/th/upload/2022/02/17/den-hai-ba-trung-21364525.jpg",
+      "alt": "Toàn cảnh khu di tích đền Hai Bà Trưng",
+      "caption": "Một góc nhìn từ trên cao về khu di tích đền Hai Bà Trưng."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Thời kì Bắc thuộc là thời kì nước ta chịu sự cai trị của những thế lực nào?\n2. Các triều đại phương Bắc đã thực hiện những chính sách cai trị và bóc lột nào?\n3. Chính quyền đô hộ tìm cách đồng hóa người Việt nhằm mục đích gì?\n4. Người Việt đã làm gì để gìn giữ bản sắc dân tộc trong thời kì Bắc thuộc?"
+    },
+    {
+      "id": "blk-5",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Thời Bắc thuộc là giai đoạn dài trong lịch sử khi người Việt phải chịu sự cai trị của các triều đại phương Bắc.\n- Chính quyền đô hộ áp dụng nhiều chính sách cai trị, bóc lột và tìm cách đồng hóa người Việt.\n- Nhân dân ta vẫn gìn giữ tiếng nói, phong tục và truyền thống dân tộc.\n- Tinh thần đoàn kết và ý chí đấu tranh đã góp phần bảo vệ bản sắc và mở đường cho nền độc lập."
     }
   ]
 }
