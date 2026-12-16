@@ -2,8 +2,8 @@
   "title": "Đời sống của người Việt thời Bắc thuộc",
   "slug": "10-doi-song-cua-nguoi-viet-thoi-bac-thuoc-lop-4",
   "chapter": "Chủ đề 3. Việt Nam trong thời kì Bắc thuộc",
-  "summary": "Tìm hiểu cuộc sống vất vả nhưng kiên cường giữ gìn bản sắc dân tộc và tiếp thu chọn lọc văn hóa của người Việt thời Bắc thuộc.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "summary": "Tìm hiểu đời sống lao động, sinh hoạt và tinh thần gìn giữ bản sắc văn hóa của người Việt trong thời Bắc thuộc.",
+  "thumbnail": "https://baotanglichsu.vn/DataFiles/Uploaded/image/DATA%20HUONG/TIN%20NAM%202014/TIN%20THANG%207/Van%20hoa%20Dong%20Son%20o%20VN%20-%2090%20nam%20phat%20hien%20va%20nghien%20cuu/7.jpg",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 10,
@@ -18,69 +18,64 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Đời sống của người Việt thời Bắc thuộc",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Đời sống của người Việt thời Bắc thuộc\" (Chủ đề 3. Việt Nam trong thời kì Bắc thuộc).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Đời sống của người Việt thời Bắc thuộc",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Đời sống của người Việt thời Bắc thuộc\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Đời sống của người Việt thời Bắc thuộc",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Đời sống của người Việt thời Bắc thuộc\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Đời sống của người Việt thời Bắc thuộc",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Đời sống của người Việt thời Bắc thuộc\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Mô tả được đời sống lao động của người Việt dưới ách đô hộ phương Bắc.\n- Giải thích được vì sao người Việt không bị đồng hóa suốt hơn 1.000 năm Bắc thuộc.\n- Biết ơn tổ tiên đã giữ gìn tiếng nói và phong tục truyền thống cho thế hệ hôm nay."
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được một số nét chính về đời sống lao động và sinh hoạt của người Việt thời Bắc thuộc.\n- Biết được người Việt đã gìn giữ tiếng nói và phong tục truyền thống như thế nào.\n- Hiểu được ý nghĩa của việc bảo tồn bản sắc văn hóa dân tộc."
+    },
+    {
+      "id": "blk-audio-01",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/dshyrky7d/video/upload/v1797417451/history-learning/lessons/audio/tc934qevxcy5h9ikmfz2.mp3",
+      "title": "Audio bài học: Đời sống của người Việt thời Bắc thuộc"
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### Đời sống lao động và sinh hoạt\n- Dù bị bóc lột nặng nề, nhân dân ta vẫn cần cù khai phá đất đai, đắp đê phòng lụt, trồng lúa hai vụ, phát triển nghề rèn sắt, làm gốm, dệt lụa.\n\n### Bảo tồn bản sắc dân tộc\n- Trong suốt hơn 1.000 năm Bắc thuộc, người Việt kiên quyết **không bị đồng hóa**:\n  - Vẫn nói **tiếng Việt**, giữ gìn phong tục tập quán truyền thống như ăn trầu, nhuộm răng, gói bánh chưng, bánh giầy, thờ cúng tổ tiên và các anh hùng dân tộc.\n  - Đồng thời, nhân dân ta tiếp thu có chọn lọc kĩ thuật làm giấy, làm đồ gốm men, chữ Hán… để làm giàu thêm văn hóa dân tộc.\n  - Chính tinh thần ấy là sức mạnh để nhân dân liên tiếp nổi dậy đấu tranh giành độc lập."
+      "text": "## 2. Kiến thức trọng tâm\n\n### Đời sống lao động và sản xuất\n\nTrong thời Bắc thuộc, dù phải chịu nhiều chính sách bóc lột, người Việt vẫn chăm chỉ lao động và duy trì các hoạt động sản xuất truyền thống.\n\n- **Nông nghiệp:** Trồng lúa nước, làm vườn, chăn nuôi và đánh bắt cá vẫn là những hoạt động quan trọng.\n- **Nghề thủ công:** Các nghề làm gốm, dệt vải, đan lát và chế tác công cụ tiếp tục được duy trì, phát triển.\n- **Sinh hoạt:** Người dân sống trong các cộng đồng làng xóm, gắn bó với ruộng đồng, sông ngòi và những phong tục lâu đời.\n\n### Gìn giữ bản sắc văn hóa dân tộc\n\nCác triều đại phương Bắc tìm cách truyền bá phong tục và lối sống của họ. Tuy nhiên, người Việt vẫn duy trì nhiều nét văn hóa riêng:\n\n- Tiếp tục sử dụng tiếng nói của cộng đồng người Việt trong đời sống hằng ngày.\n- Gìn giữ phong tục ăn trầu, thờ cúng tổ tiên và những tập quán truyền thống.\n- Duy trì nếp sống làng xóm và các sinh hoạt văn hóa của cộng đồng.\n\n### Tiếp thu có chọn lọc văn hóa bên ngoài\n\nTrong quá trình giao lưu, người Việt tiếp xúc với một số yếu tố văn hóa và kỹ thuật từ phương Bắc, chẳng hạn chữ Hán và một số kỹ thuật sản xuất.\n\nNgười Việt tiếp nhận những điều phù hợp, đồng thời vẫn duy trì tiếng nói, phong tục và bản sắc riêng. Nhờ vậy, văn hóa dân tộc tiếp tục được bảo tồn và phát triển qua nhiều thế hệ.\n\n### Ý nghĩa\n\nViệc gìn giữ tiếng nói, phong tục và nếp sống truyền thống thể hiện sức sống bền bỉ của văn hóa Việt Nam. Đây cũng là nền tảng tinh thần quan trọng giúp nhân dân ta duy trì ý thức cộng đồng và tinh thần đấu tranh giành quyền tự chủ."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Đời sống của người Việt thời Bắc thuộc",
-      "caption": "Tư liệu minh họa: Đời sống của người Việt thời Bắc thuộc (Chủ đề 3. Việt Nam trong thời kì Bắc thuộc) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Đời sống của người Việt thời Bắc thuộc — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://baotanglichsu.vn/DataFiles/Uploaded/image/DATA%20HUONG/TIN%20NAM%202014/TIN%20THANG%207/Van%20hoa%20Dong%20Son%20o%20VN%20-%2090%20nam%20phat%20hien%20va%20nghien%20cuu/7.jpg",
+      "alt": "Dấu tích nhà sàn và cọc gỗ được khai quật tại di tích Đông Sơn",
+      "caption": "Dấu tích nhà sàn và cọc gỗ khai quật tại di tích Đông Sơn, Thanh Hóa. Tư liệu khảo cổ giúp tìm hiểu cách cư trú của cư dân Việt cổ."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Vì sao hơn 1.000 năm bị đô hộ nhưng người Việt vẫn không bị đồng hóa? (Gợi ý: Vì nhân dân kiên trì giữ gìn tiếng nói, phong tục tập quán và lòng yêu nước.)\n2. Người Việt đã tiếp thu những tiến bộ nào trong thời Bắc thuộc? (Gợi ý: Kĩ thuật làm giấy, làm gốm, đắp đê, một số từ ngữ và chữ viết...) \n3. Em cần làm gì để giữ gìn bản sắc văn hóa dân tộc Việt Nam hiện nay?"
+      "text": "### Nghề làm gốm trong đời sống\n\nĐồ gốm được sử dụng rộng rãi trong sinh hoạt, phục vụ việc đựng, nấu và bảo quản thực phẩm. Nghề làm gốm có truyền thống lâu đời và tiếp tục được duy trì qua nhiều giai đoạn lịch sử."
+    },
+    {
+      "id": "blk-img-2",
+      "type": "image",
+      "url": "https://baotanglichsu.vn/DataFiles/Uploaded/image/DATA%20HUONG/TIN%20NAM%202014/TIN%20THANG%207/Van%20hoa%20Dong%20Son%20o%20VN%20-%2090%20nam%20phat%20hien%20va%20nghien%20cuu/14.jpg",
+      "alt": "Đồ gốm được phát hiện tại di chỉ Đình Tràng",
+      "caption": "Đồ gốm tại di chỉ Đình Tràng, minh họa cho nghề thủ công và vật dụng sinh hoạt của cư dân Việt cổ."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "### Nghề dệt và sản phẩm từ vải\n\nDệt vải là một trong những nghề thủ công truyền thống. Những dấu tích vải được phát hiện trong các cuộc khai quật khảo cổ cho thấy cư dân Việt cổ đã biết tạo ra vật liệu phục vụ trang phục và sinh hoạt."
+    },
+    {
+      "id": "blk-img-3",
+      "type": "image",
+      "url": "https://baotanglichsu.vn/DataFiles/Uploaded/image/DATA%20HUONG/TIN%20NAM%202014/TIN%20THANG%207/Van%20hoa%20Dong%20Son%20o%20VN%20-%2090%20nam%20phat%20hien%20va%20nghien%20cuu/23.jpg",
+      "alt": "Mảnh vải được phát hiện tại di chỉ Động Xá, Hưng Yên",
+      "caption": "Dấu tích vải tại di chỉ Động Xá, Hưng Yên, là tư liệu khảo cổ về nghề dệt của cư dân Việt cổ."
+    },
+    {
+      "id": "blk-5",
+      "type": "text",
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Những hoạt động sản xuất nào tiếp tục được người Việt duy trì trong thời Bắc thuộc?\n2. Người Việt đã gìn giữ những nét văn hóa truyền thống nào?\n3. Người Việt tiếp thu văn hóa bên ngoài theo cách nào?\n4. Vì sao việc gìn giữ tiếng nói và phong tục truyền thống có ý nghĩa quan trọng đối với dân tộc?"
+    },
+    {
+      "id": "blk-6",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Người Việt tiếp tục trồng lúa nước, chăn nuôi, đánh bắt cá và duy trì các nghề thủ công.\n- Nhân dân vẫn gìn giữ tiếng nói, phong tục và nếp sống truyền thống.\n- Người Việt tiếp thu có chọn lọc những yếu tố văn hóa và kỹ thuật từ bên ngoài.\n- Bản sắc văn hóa dân tộc được bảo tồn qua nhiều thế hệ, góp phần tạo nên sức mạnh cộng đồng."
     }
   ]
 }

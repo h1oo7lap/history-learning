@@ -2,8 +2,8 @@
   "title": "Đời sống của cư dân Văn Lang",
   "slug": "06-doi-song-cua-cu-dan-van-lang-lop-4",
   "chapter": "Chủ đề 2. Buổi đầu dựng nước",
-  "summary": "Khám phá đời sống vật chất và tinh thần phong phú của cư dân Văn Lang thời đại Hùng Vương – Văn hóa Đông Sơn.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "summary": "Tìm hiểu đời sống vật chất, hoạt động sản xuất, phong tục và sinh hoạt tinh thần của cư dân Văn Lang qua những dấu tích văn hóa Đông Sơn.",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Dong_Son_bronze_drum.JPG",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 6,
@@ -18,69 +18,61 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Đời sống của cư dân Văn Lang",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Đời sống của cư dân Văn Lang\" (Chủ đề 2. Buổi đầu dựng nước).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Đời sống của cư dân Văn Lang",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Đời sống của cư dân Văn Lang\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Đời sống của cư dân Văn Lang",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Đời sống của cư dân Văn Lang\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Đời sống của cư dân Văn Lang",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Đời sống của cư dân Văn Lang\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được những nét chính về đời sống vật chất của cư dân Văn Lang (ăn, mặc, ở, đi lại, sản xuất).\n- Trình bày được đời sống tinh thần, phong tục tập quán của người Lạc Việt.\n- Biết trân trọng truyền thống văn hóa lâu đời của dân tộc."
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được những nét chính về hoạt động sản xuất và đời sống vật chất của cư dân Văn Lang.\n- Nhận biết một số phong tục, tập quán và sinh hoạt tinh thần của cư dân thời Văn Lang.\n- Biết trân trọng những thành tựu văn hóa của cha ông."
+    },
+    {
+      "id": "blk-audio-01",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/dshyrky7d/video/upload/v1797416379/history-learning/lessons/audio/ibxlfltf4mruhpsfyyjm.mp3",
+      "title": "Audio bài học: Đời sống của cư dân Văn Lang"
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### Đời sống vật chất\n- **Nghề chính**: Trồng lúa nước, chăn nuôi gia súc gia cầm, đánh bắt cá, làm đồ gốm, dệt vải và đặc biệt là nghề **đúc đồng** (nổi tiếng với trống đồng Đông Sơn).\n- **Ăn, mặc, ở**: Ăn cơm nếp, cơm tẻ, rau, cá; làm bánh chưng, bánh giầy. Nam đóng khố, mình trần; nữ mặc áo, váy. Ở **nhà sàn** để tránh thú dữ và ngập lụt.\n- **Đi lại**: Chủ yếu bằng thuyền trên sông ngòi.\n\n### Đời sống tinh thần\n- Cư dân có tục thờ cúng tổ tiên, thờ thần Mặt Trời, thần Sông, thần Núi.\n- Có phong tục nhuộm răng đen, ăn trầu, xăm mình và tổ chức các lễ hội mùa xuân, đua thuyền, đấu vật, nhảy múa theo tiếng trống đồng."
+      "text": "## 2. Kiến thức trọng tâm\n\n### Đời sống vật chất\n\n**Sản xuất:** Cư dân Văn Lang chủ yếu trồng lúa nước. Ngoài ra, họ còn chăn nuôi trâu, bò, lợn, gà; đánh bắt cá; làm gốm, dệt vải và chế tác đồ đồng.\n\n**Ăn uống:** Lương thực chính là gạo. Người dân còn sử dụng rau, củ, cá và các sản phẩm từ chăn nuôi.\n\n**Trang phục:** Qua hình ảnh trên các hiện vật Đông Sơn, có thể thấy cư dân xưa sử dụng nhiều kiểu trang phục và cách trang trí khác nhau. Nam giới thường đóng khố, nữ giới thường mặc váy.\n\n**Nhà ở:** Người dân thường sống trong những ngôi nhà sàn. Kiểu nhà này phù hợp với môi trường nhiều sông ngòi, đồng bằng và giúp hạn chế ảnh hưởng của nước lũ.\n\n**Đi lại:** Sông ngòi có vai trò quan trọng trong đời sống. Thuyền là phương tiện đi lại và vận chuyển quen thuộc.\n\n### Đời sống tinh thần\n\n- Cư dân có tục thờ cúng tổ tiên và thực hiện các nghi lễ cầu mong mùa màng thuận lợi.\n- Hoa văn trên trống đồng Đông Sơn thể hiện hình ảnh con người, chim muông, thuyền và các hoạt động sinh hoạt cộng đồng.\n- Lễ hội, âm nhạc, múa hát và tiếng trống đồng góp phần tạo nên đời sống văn hóa phong phú.\n- Một số phong tục như ăn trầu và gói bánh chưng, bánh giầy được nhắc đến trong truyền thống văn hóa dân gian Việt Nam."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Đời sống của cư dân Văn Lang",
-      "caption": "Tư liệu minh họa: Đời sống của cư dân Văn Lang (Chủ đề 2. Buổi đầu dựng nước) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Dong_Son_bronze_drum.JPG",
+      "alt": "Mặt trống đồng Đông Sơn với hoa văn hình ngôi sao và các họa tiết trang trí",
+      "caption": "Trống đồng Đông Sơn – hiện vật khảo cổ phản ánh kỹ thuật đúc đồng và nhiều hình ảnh sinh hoạt của cư dân cổ. Ảnh: Bình Giang, Wikimedia Commons, Public Domain."
     },
     {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Đời sống của cư dân Văn Lang — [Thay bằng file audio Cloudinary thực tế]"
+      "id": "blk-img-rice",
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Rice_fields_in_Vietnam.jpg",
+      "alt": "Cánh đồng lúa ở Việt Nam",
+      "caption": "Cánh đồng lúa ở Việt Nam – hình ảnh minh họa cho hoạt động trồng lúa nước, nghề sản xuất quan trọng của cư dân Văn Lang. Ảnh hiện đại, không phải tư liệu trực tiếp về thời Văn Lang. Nguồn: Wikimedia Commons, CC BY 2.0."
     },
     {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "id": "blk-img-plough",
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Bronze_plough-_Dong_Son_Culture.JPG",
+      "alt": "Lưỡi cày đồng thuộc văn hóa Đông Sơn",
+      "caption": "Lưỡi cày đồng có niên đại khoảng 500–0 TCN, thuộc văn hóa Đông Sơn, hiện được trưng bày tại Bảo tàng Lịch sử Việt Nam. Nguồn: Bình Giang, Wikimedia Commons, Public Domain."
+    },
+    {
+      "id": "blk-img-house",
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Traditional_stilt_house_of_the_Thai_ethnic_group_%28Taken_in_Mon_Son_Commune%2C_Con_Cuong_District%2C_Nghe_An_Province%2C_Vietnam%29.jpg",
+      "alt": "Nhà sàn truyền thống của người Thái ở Nghệ An",
+      "caption": "Nhà sàn truyền thống của người Thái ở Nghệ An – hình ảnh tham khảo giúp hình dung kiến trúc nhà sàn. Đây không phải di tích nhà ở thời Văn Lang. Nguồn: KoheiU, Wikimedia Commons, CC0."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Nghề sản xuất chính của cư dân Văn Lang là gì? (Gợi ý: Trồng lúa nước, ngoài ra có đúc đồng, làm gốm, dệt vải.)\n2. Vì sao người Văn Lang thường ở nhà sàn? (Gợi ý: Để tránh thú dữ, ẩm thấp và lũ lụt.)\n3. Những phong tục nào của người Văn Lang vẫn còn được lưu giữ đến ngày nay? (Gợi ý: Gói bánh chưng, bánh giầy, thờ cúng tổ tiên, ăn trầu, lễ hội đua thuyền...)"
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Hoạt động sản xuất chính của cư dân Văn Lang là gì?\n\n   Gợi ý: Trồng lúa nước, chăn nuôi, đánh bắt cá và làm nhiều nghề thủ công.\n\n2. Vì sao cư dân Văn Lang thường sống trong nhà sàn?\n\n   Gợi ý: Nhà sàn phù hợp với môi trường sông nước và giúp hạn chế ảnh hưởng của nước lũ.\n\n3. Trống đồng Đông Sơn phản ánh những hoạt động nào trong đời sống cư dân xưa?\n\n   Gợi ý: Lao động, đi lại bằng thuyền, sinh hoạt cộng đồng và các nghi lễ."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Trồng lúa nước là hoạt động sản xuất quan trọng của cư dân Văn Lang.\n- Cư dân biết chăn nuôi, đánh bắt cá và phát triển các nghề thủ công như làm gốm, dệt vải, đúc đồng.\n- Nhà sàn và thuyền phù hợp với điều kiện tự nhiên nhiều sông ngòi.\n- Trống đồng Đông Sơn là một thành tựu văn hóa tiêu biểu, phản ánh đời sống vật chất và tinh thần phong phú của cư dân thời bấy giờ."
     }
   ]
 }

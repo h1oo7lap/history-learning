@@ -6,7 +6,7 @@ function setup(enabled = true) {
   const retrieve = vi.fn().mockResolvedValue({ accepted: false, segments: [], sources: [] });
   const searchHistory = vi.fn().mockResolvedValue({ answer: 'Lịch sử', sources: [{ title: 'Nguồn', uri: 'https://example.org/history', index: 0 }], searchQueries: ['lịch sử'] });
   const chat = vi.fn();
-  const prisma = { grade: { findUnique: vi.fn().mockResolvedValue({ code: 'GRADE_7', displayOrder: 7, educationLevel: { displayOrder: 2 } }) }, lesson: { findUnique: vi.fn().mockResolvedValue({ status: 'PUBLISHED', grade: { displayOrder: 7, educationLevel: { displayOrder: 2 } } }) } };
+  const prisma = { grade: { findUnique: vi.fn().mockResolvedValue({ code: 'GRADE_7', displayOrder: 7, educationLevel: { displayOrder: 2 } }) }, lesson: { findUnique: vi.fn().mockResolvedValue({ status: 'PUBLISHED', grade: { displayOrder: 7, educationLevel: { displayOrder: 2 } } }), findMany: vi.fn().mockResolvedValue([]) } };
   const service = new ChatService({ retrieve }, { chat, searchHistory }, prisma as any, undefined, { get: () => enabled ? 'true' : 'false' } as any);
   const dto = { question: 'Lịch sử thời Trần', history: [], allowWebSearch: true };
   const user = { id: 'u', gradeId: 'g', role: 'USER' };

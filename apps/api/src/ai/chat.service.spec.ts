@@ -248,6 +248,7 @@ describe('ChatService (Unit)', () => {
       displayOrder: 1,
       educationLevel: { displayOrder: 1 },
     } as any);
+    (mockPrisma.lesson as any).findMany = vi.fn().mockResolvedValue([]);
 
     // Case 1: Student with gradeId -> maxGradeRank = 101
     await chatService.chat(

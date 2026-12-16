@@ -47,7 +47,7 @@ export class VectorRetriever implements Retriever {
   }
 
   async retrieve(params: RetrieveParams): Promise<RetrieverResult> {
-    const { question, history, lessonId, gradeId, maxGradeRank, isFeatured } = params;
+    const { question, history, lessonId, gradeId, maxGradeRank, isFeatured, excludeLessonIds } = params;
 
     // 1. Resolve follow-up effective query (reusing existing tested helper)
     const effectiveQuery = resolveEffectiveQuery(question, history);
@@ -86,6 +86,7 @@ export class VectorRetriever implements Retriever {
       lessonId,
       maxGradeRank: lessonId ? undefined : maxGradeRank,
       isFeatured: lessonId ? undefined : isFeatured,
+      excludeLessonIds: lessonId ? undefined : excludeLessonIds,
     });
 
     // 5. Filter by threshold and relative score margin from top score
@@ -151,9 +152,12 @@ export class VectorRetriever implements Retriever {
       lessonId?: string;
       maxGradeRank?: number;
       isFeatured?: boolean;
+      excludeLessonIds?: string[];
     },
   ): Promise<RawChunkRow[]> {
-    const { gradeId, lessonId, maxGradeRank, isFeatured } = filters;
+    const { gradeId, lessonId, maxGradeRank, isFeatured, excludeLessonIds } = filters;
+    const excludedIds =
+      excludeLessonIds && excludeLessonIds.length > 0 ? excludeLessonIds : null;
 
     // Rank with lexical evidence as a bounded bonus; retain cosine as the acceptance gate.
     const result = await this.prisma.$queryRaw<RawChunkRow[]>`
@@ -197,6 +201,7 @@ export class VectorRetriever implements Retriever {
           AND (${gradeId ?? null}::text IS NULL OR l."gradeId" = ${gradeId})
           AND (${maxGradeRank ?? null}::int IS NULL OR (COALESCE(e."displayOrder", 1) * 100 + g."displayOrder") <= ${maxGradeRank})
           AND (${isFeatured ?? null}::boolean IS NULL OR l."isFeatured" = ${isFeatured})
+          AND (${excludedIds}::text[] IS NULL OR NOT (lc."lessonId" = ANY(${excludedIds}::text[])))
       ), ranked AS (
         SELECT *, ROW_NUMBER() OVER (
           PARTITION BY "lessonId"

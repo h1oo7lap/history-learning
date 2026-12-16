@@ -2,8 +2,8 @@
   "title": "Lịch sử là gì?",
   "slug": "01-lich-su-la-gi-lop-4",
   "chapter": "Chủ đề 1. Làm quen với lịch sử",
-  "summary": "Giúp học sinh hiểu khái niệm lịch sử là những gì đã diễn ra trong quá khứ và sự cần thiết phải học tập, tìm hiểu lịch sử dân tộc.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "summary": "Tìm hiểu lịch sử là gì, vì sao chúng ta cần học lịch sử và cách tìm hiểu những câu chuyện về quá khứ của gia đình, quê hương và đất nước.",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Hano%C3%AF_-_Rue_des_Pavillons_Noirs.jpg",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 1,
@@ -16,69 +16,50 @@
   "periods": [],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Lịch sử là gì?",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Lịch sử là gì?\" (Chủ đề 1. Làm quen với lịch sử).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Lịch sử là gì?",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Lịch sử là gì?\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Lịch sử là gì?",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Lịch sử là gì?\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Lịch sử là gì?",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Lịch sử là gì?\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được khái niệm đơn giản về lịch sử là những sự việc đã xảy ra trong quá khứ.\n- Hiểu được vì sao cần phải học tập và tìm hiểu lịch sử.\n- Biết liên hệ lịch sử gia đình, địa phương với lịch sử đất nước."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Hiểu được lịch sử là những gì đã diễn ra trong quá khứ.\n- Biết môn Lịch sử giúp chúng ta tìm hiểu về quá khứ của con người và xã hội loài người.\n- Nêu được một số lý do cần học lịch sử.\n- Nhận biết được một số cách tìm hiểu lịch sử thông qua hình ảnh, câu chuyện, sách và di tích."
+    },
+    {
+      "id": "blk-audio-01",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/dshyrky7d/video/upload/v1797413549/vkgyxu0kun9b2gph9xgq.mp3",
+      "title": "Audio bài học: Lịch sử là gì?"
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### Khái niệm lịch sử\n- **Lịch sử** là tất cả những gì đã xảy ra trong quá khứ, bao gồm cả lịch sử tự nhiên và lịch sử loài người.\n- Khi nói đến **lịch sử dân tộc Việt Nam**, đó là quá trình ông cha ta dựng nước, giữ nước, lao động sản xuất và xây dựng văn hóa qua hàng nghìn năm.\n\n### Vì sao cần học lịch sử?\n- **Hiểu cội nguồn**: Giúp ta biết tổ tiên, ông cha đã sống, lao động và chiến đấu như thế nào để có cuộc sống hôm nay.\n- **Biết ơn và tự hào**: Bồi đắp lòng yêu nước, biết ơn các anh hùng dân tộc và trân trọng những giá trị truyền thống tốt đẹp.\n- **Rút ra bài học cho hiện tại và tương lai**: Hiểu quá khứ giúp ta ứng xử đúng đắn, biết giữ gìn và xây dựng quê hương đất nước ngày càng giàu đẹp."
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Lịch sử là gì?\n\nLịch sử là những gì đã diễn ra trong quá khứ. Mỗi người, mỗi gia đình, mỗi vùng đất và mỗi quốc gia đều có lịch sử riêng.\n\nVí dụ:\n\n- Khi ông bà còn nhỏ, cuộc sống và việc học tập có nhiều điểm khác với ngày nay.\n- Ngôi trường em đang học có thể đã được xây dựng từ nhiều năm trước và trải qua nhiều lần thay đổi.\n- Đất nước Việt Nam đã trải qua nhiều giai đoạn lịch sử để có được cuộc sống như ngày nay.\n\nMôn Lịch sử giúp chúng ta tìm hiểu về quá khứ, đặc biệt là quá trình hình thành và phát triển của xã hội loài người.\n\n### 2.2. Vì sao chúng ta cần học lịch sử?\n\n**Thứ nhất, để hiểu về cội nguồn.**\n\nHọc lịch sử giúp chúng ta biết tổ tiên, ông bà và các thế hệ đi trước đã sống, lao động và xây dựng gia đình, quê hương, đất nước như thế nào.\n\n**Thứ hai, để biết ơn và trân trọng quá khứ.**\n\nQua những câu chuyện lịch sử, chúng ta hiểu hơn về công lao của những người đi trước, từ đó biết trân trọng những giá trị tốt đẹp mà các thế hệ đã gìn giữ và xây dựng.\n\n**Thứ ba, để học hỏi những bài học từ quá khứ.**\n\nLịch sử giúp chúng ta hiểu được những việc làm đúng đắn cần phát huy và những sai lầm cần tránh. Từ đó, mỗi người có thể góp phần xây dựng cuộc sống tốt đẹp hơn.\n\n### 2.3. Làm thế nào để tìm hiểu lịch sử?\n\nChúng ta không thể quay ngược thời gian để trực tiếp nhìn thấy mọi chuyện đã xảy ra. Vì vậy, con người cần tìm hiểu quá khứ thông qua những nguồn thông tin được lưu giữ lại.\n\nMột số cách tìm hiểu lịch sử gần gũi gồm:\n\n- **Quan sát hình ảnh:** Ảnh chụp cũ giúp chúng ta biết con người, đường phố và cuộc sống ngày trước có những điểm gì khác hiện nay.\n- **Lắng nghe câu chuyện:** Ông bà, cha mẹ và những người từng chứng kiến sự việc có thể kể lại những câu chuyện về gia đình và quê hương.\n- **Đọc sách và tài liệu:** Sách lịch sử, văn bản và những ghi chép giúp chúng ta tìm hiểu các nhân vật, sự kiện trong quá khứ.\n- **Tham quan di tích và bảo tàng:** Những địa điểm và hiện vật được lưu giữ giúp chúng ta hiểu thêm về cuộc sống của người xưa.\n\nKhi tìm hiểu một sự kiện, chúng ta nên đối chiếu nhiều nguồn thông tin để hiểu sự việc chính xác hơn."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Lịch sử là gì?",
-      "caption": "Tư liệu minh họa: Lịch sử là gì? (Chủ đề 1. Làm quen với lịch sử) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Lịch sử là gì? — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://images.hcmcpv.org.vn/res/news/2021/09/02-09-2021-gia-tri-lich-su-cua-tuyen-ngon-doc-lap-va-quyet-tam-hien-thuc-khat-vong-am-no-hanh-phuc-cua-nhan-dan-3DFC59B3.jpg",
+      "alt": "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình",
+      "caption": "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập ngày 2/9/1945. Đây là một sự kiện quan trọng trong lịch sử Việt Nam. Nguồn: Thành ủy Thành phố Hồ Chí Minh."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Em hiểu lịch sử là gì? (Gợi ý: Là những sự việc, câu chuyện có thật đã diễn ra trong quá khứ.)\n2. Theo em, vì sao học sinh cần học môn Lịch sử? (Gợi ý: Để biết cội nguồn dân tộc, biết ơn thế hệ đi trước và rút ra bài học quý.)\n3. Hãy kể một câu chuyện hoặc kỉ niệm lịch sử của gia đình hay quê hương em mà em biết."
+      "text": "## 3. Video: Vì sao phải học lịch sử?\n\nVideo giúp em hiểu thêm về ý nghĩa của việc học lịch sử và những bài học mà quá khứ mang lại.\n\nSau khi xem, hãy suy nghĩ:\n\n- Học lịch sử giúp chúng ta hiểu thêm những điều gì?\n- Vì sao mỗi người cần biết về cội nguồn của mình?"
+    },
+    {
+      "id": "blk-video-01",
+      "type": "video",
+      "youtubeId": "NWSSw2r7c9Q"
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Câu hỏi ôn tập\n\n**Câu 1.** Lịch sử là gì?\n\nGợi ý: Lịch sử là những gì đã diễn ra trong quá khứ.\n\n**Câu 2.** Môn Lịch sử giúp chúng ta tìm hiểu về điều gì?\n\nGợi ý: Quá khứ của con người và xã hội loài người.\n\n**Câu 3.** Hãy nêu hai lý do chúng ta cần học lịch sử.\n\nGợi ý: Hiểu về cội nguồn, biết ơn thế hệ đi trước và học hỏi những bài học từ quá khứ.\n\n**Câu 4.** Em có thể tìm hiểu lịch sử gia đình bằng những cách nào?\n\nGợi ý: Hỏi chuyện ông bà, cha mẹ; xem ảnh cũ hoặc đọc lại những tài liệu gia đình được lưu giữ.\n\n**Câu 5.** Hãy kể một điều em biết về lịch sử của gia đình, trường học hoặc quê hương mình."
+    },
+    {
+      "id": "blk-5",
+      "type": "text",
+      "text": "## 5. Ghi nhớ\n\n- Lịch sử là những gì đã diễn ra trong quá khứ.\n- Môn Lịch sử giúp chúng ta tìm hiểu quá khứ của con người và xã hội loài người.\n- Học lịch sử giúp chúng ta hiểu về cội nguồn, biết ơn thế hệ đi trước và rút ra những bài học có ích cho hiện tại, tương lai.\n- Chúng ta có thể tìm hiểu lịch sử qua hình ảnh, câu chuyện, sách, tài liệu, di tích và hiện vật."
     }
   ]
 }
