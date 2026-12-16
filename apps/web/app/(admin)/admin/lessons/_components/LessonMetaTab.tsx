@@ -71,7 +71,7 @@ export function LessonMetaTab({
         {/* Display Order */}
         <div>
           <label className="label" htmlFor="lesson-order">
-            Thứ tự hiển thị
+            Bài
           </label>
           <input
             id="lesson-order"

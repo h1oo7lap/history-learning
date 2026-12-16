@@ -5,6 +5,7 @@ export interface RetrieveParams {
   gradeId?: string;
   maxGradeRank?: number;
   isFeatured?: boolean;
+  excludeLessonIds?: string[];
 }
 
 export interface RetrievedSegment {

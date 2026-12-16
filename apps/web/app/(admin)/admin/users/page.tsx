@@ -1,6 +1,6 @@
 'use client';
 
-import {useAdminScope} from '@/components/admin/AdminScopeProvider';
+import { useAdminScope } from '@/components/admin/AdminScopeProvider';
 import { useState, useRef, useEffect } from 'react';
 import { useAdminUsers, useUpdateAdminUser, useGradeOptions } from '@/features/admin/hooks';
 import { StatusBadge } from '@/components/admin/StatusBadge';
@@ -135,15 +135,15 @@ function UserModal({ open, user, onClose }: UserModalProps) {
           </div>
 
           <div>
-            <label className="label" htmlFor="user-role">Quyền (Role)</label>
+            <label className="label" htmlFor="user-role">Quyền</label>
             <select
               id="user-role"
               className="input"
               value={form.role}
               onChange={(e) => setForm((f) => ({ ...f, role: e.target.value as UserRole }))}
             >
-              <option value="USER">Người dùng (USER)</option>
-              <option value="ADMIN">Quản trị viên (ADMIN)</option>
+              <option value="USER">Người dùng</option>
+              <option value="ADMIN">Quản trị viên</option>
             </select>
           </div>
 
@@ -160,10 +160,10 @@ function UserModal({ open, user, onClose }: UserModalProps) {
               value={form.gradeId}
               onChange={(e) => setForm((f) => ({ ...f, gradeId: e.target.value }))}
             >
-              <option value="">-- Chưa gán lớp --</option>
+              <option value="">Chưa gán lớp</option>
               {gradeOptions.map((g) => (
                 <option key={g.id} value={g.id}>
-                  {g.name} ({g.code})
+                  {g.name}
                 </option>
               ))}
             </select>
@@ -178,8 +178,8 @@ function UserModal({ open, user, onClose }: UserModalProps) {
               onChange={(e) => setForm((f) => ({ ...f, status: e.target.value as UserStatus }))}
             >
               <option value="ACTIVE">Hoạt động</option>
-              <option value="INACTIVE">Vô hiệu hóa (INACTIVE)</option>
-              <option value="BANNED">Khóa tài khoản (BANNED)</option>
+              <option value="INACTIVE">Vô hiệu hóa</option>
+              <option value="BANNED">Khóa tài khoản</option>
             </select>
           </div>
 
@@ -260,8 +260,8 @@ export default function AdminUsersPage() {
   let filteredUsers = users || [];
   if (search) {
     const lowerSearch = search.toLowerCase();
-    filteredUsers = filteredUsers.filter(u => 
-      u.fullName.toLowerCase().includes(lowerSearch) || 
+    filteredUsers = filteredUsers.filter(u =>
+      u.fullName.toLowerCase().includes(lowerSearch) ||
       u.email.toLowerCase().includes(lowerSearch)
     );
   }
@@ -312,8 +312,8 @@ export default function AdminUsersPage() {
           style={{ maxWidth: 160, flex: '0 0 auto' }}
         >
           <option value="">Tất cả vai trò</option>
-          <option value="USER">Người dùng (USER)</option>
-          <option value="ADMIN">Quản trị (ADMIN)</option>
+          <option value="USER">Người dùng</option>
+          <option value="ADMIN">Quản trị</option>
         </select>
         <select
           className="input"

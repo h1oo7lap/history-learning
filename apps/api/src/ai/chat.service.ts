@@ -7,6 +7,10 @@ import { ErrorCodes } from '../common/errors/error-codes';
 import { AI_PROVIDER, type AiProvider } from './ai.provider';
 import { RETRIEVER, type Retriever } from './retriever.interface';
 import { AiQuotaService } from './ai-quota.service';
+import {
+  assertLessonUnlockedForUser,
+  computeGradeLessonUnlockMap,
+} from '../lessons/lesson-unlock.util';
 
 const REFUSAL_BOUNDARY_REGEX = /^["'«»“”„‘’`*_~\s()[\].,!?:;]+|["'«»“”„‘’`*_~\s()[\].,!?:;]+$/g;
 
@@ -153,6 +157,7 @@ export class ChatService {
           id: true,
           status: true,
           isFeatured: true,
+          gradeId: true,
           grade: {
             select: {
               displayOrder: true,
@@ -201,6 +206,11 @@ export class ChatService {
           }
         }
       }
+      await assertLessonUnlockedForUser(
+        this.prisma,
+        { id: lesson.id, gradeId: lesson.gradeId },
+        user,
+      );
     }
 
     // 2. Perform retrieval with access scoping:
@@ -220,6 +230,21 @@ export class ChatService {
       isFeatured = true;
     }
 
+    let excludeLessonIds: string[] | undefined;
+    if (!dto.lessonId && user?.id && user?.role !== 'ADMIN' && user?.gradeId) {
+      const unlockMap = await computeGradeLessonUnlockMap(
+        this.prisma,
+        user.id,
+        user.gradeId,
+      );
+      const lockedIds = Array.from(unlockMap.entries())
+        .filter(([, info]) => info.unlockStatus === 'LOCKED')
+        .map(([lessonId]) => lessonId);
+      if (lockedIds.length > 0) {
+        excludeLessonIds = lockedIds;
+      }
+    }
+
     let retrieval;
     try {
       retrieval = await this.retriever.retrieve({
@@ -228,6 +253,7 @@ export class ChatService {
         lessonId: dto.lessonId,
         maxGradeRank,
         isFeatured,
+        excludeLessonIds,
       });
     } catch (err: any) {
       if (err instanceof AppError) {
