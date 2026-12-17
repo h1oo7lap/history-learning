@@ -16,8 +16,15 @@
   "periods": [
     "the-gioi-can-dai"
   ],
-  "characters": [],
-  "events": [],
+  "characters": [
+    {
+      "slug": "mutsuhito-minh-tri",
+      "role": "Thiên hoàng cải cách"
+    }
+  ],
+  "events": [
+    "duy-tan-minh-tri"
+  ],
   "media": [],
   "blocks": [
     {

@@ -2,7 +2,8 @@
 
 import React, { useState } from 'react';
 import { FileCheck2 } from 'lucide-react';
-import { PageHeader } from '@/components/ui/PageHeader';
+import { BannerParticles } from '../../../components/ui/BannerParticles';
+import { GradeContextBanner } from '@/components/ui/GradeContextBanner';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { ErrorState } from '@/components/ui/ErrorState';
 import { useExams } from '@/features/exams/hooks';
@@ -28,34 +29,49 @@ export default function StudentExamsPage() {
   });
 
   return (
-    <div className="container mx-auto max-w-6xl px-4 py-8 md:py-10">
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 pb-4 border-b border-line">
-        <PageHeader
-          title="Luyện đề"
-          description="Các đề luyện thi tổng hợp luôn mở, giúp bạn tự kiểm tra kiến thức và làm lại không giới hạn."
-        />
-
-        {grades.length > 0 && (
-          <div className="flex items-center gap-2 shrink-0">
-            <label htmlFor="exam-grade-filter" className="text-sm text-muted whitespace-nowrap">
-              Khối lớp:
-            </label>
-            <select
-              id="exam-grade-filter"
-              value={effectiveGradeId}
-              onChange={(e) => setSelectedGradeId(e.target.value)}
-              className="h-9 rounded-md border border-line bg-surface px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-seal"
-            >
-              <option value="ALL">Tất cả khối lớp</option>
-              {grades.map((g) => (
-                <option key={g.id} value={g.id}>
-                  {g.name}
-                </option>
-              ))}
-            </select>
+    <div className="ui14-page container mx-auto max-w-6xl px-4 py-8 md:py-10">
+      <header className="ui14-hero ui14-quiz hl-hero mb-8 rounded-2xl bg-[#173b33] p-6 md:p-10 text-[#fff8e8]">
+        <BannerParticles />
+        <p className="mb-3 text-xs font-bold uppercase tracking-widest text-[#e7c47d]">Ôn tập tổng hợp</p>
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <h1 className="font-serif text-3xl md:text-4xl font-bold">Luyện đề</h1>
+            <p className="mt-3 text-[#f4ead4]">
+              Các đề luyện thi tổng hợp luôn mở, giúp bạn tự kiểm tra kiến thức và làm lại không giới hạn.
+            </p>
           </div>
-        )}
-      </div>
+
+          {grades.length > 0 && (
+            <div className="flex items-center gap-2 shrink-0">
+              <label htmlFor="exam-grade-filter" className="text-sm text-[#f4ead4] whitespace-nowrap">
+                Khối lớp:
+              </label>
+              <select
+                id="exam-grade-filter"
+                value={effectiveGradeId}
+                onChange={(e) => setSelectedGradeId(e.target.value)}
+                className="h-9 rounded-md border border-[#c6a15b]/50 bg-[#173b33] px-3 text-sm text-[#fff8e8] focus:outline-none focus:ring-2 focus:ring-[#e7c47d]"
+              >
+                <option value="ALL">Tất cả khối lớp</option>
+                {grades.map((g) => (
+                  <option key={g.id} value={g.id}>
+                    {g.name}
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
+        </div>
+      </header>
+
+      <GradeContextBanner
+        itemLabel="đề luyện thi"
+        userGradeId={user?.gradeId}
+        userGradeName={grades.find((g) => g.id === user?.gradeId)?.name}
+        activeGradeId={effectiveGradeId}
+        activeGradeName={grades.find((g) => g.id === effectiveGradeId)?.name}
+        onResetToUserGrade={() => setSelectedGradeId('')}
+      />
 
       {isLoading && (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">

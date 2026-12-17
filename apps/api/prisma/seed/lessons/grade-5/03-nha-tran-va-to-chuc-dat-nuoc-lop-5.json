@@ -16,7 +16,12 @@
   "periods": [
     "trieu-tran"
   ],
-  "characters": [],
+  "characters": [
+    {
+      "slug": "tran-hung-dao",
+      "role": "Danh tướng nhà Trần"
+    }
+  ],
   "events": [],
   "media": [],
   "blocks": [

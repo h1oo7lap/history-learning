@@ -16,7 +16,12 @@
   "periods": [
     "the-gioi-can-dai"
   ],
-  "characters": [],
+  "characters": [
+    {
+      "slug": "george-washington",
+      "role": "Tổng tư lệnh"
+    }
+  ],
   "events": [],
   "media": [],
   "blocks": [

@@ -16,8 +16,19 @@
   "periods": [
     "bac-thuoc-va-dau-tranh-gianh-doc-lap"
   ],
-  "characters": [],
-  "events": [],
+  "characters": [
+    {
+      "slug": "hai-ba-trung",
+      "role": "Lãnh đạo khởi nghĩa"
+    },
+    {
+      "slug": "ba-trieu",
+      "role": "Nữ anh hùng"
+    }
+  ],
+  "events": [
+    "khoi-nghia-hai-ba-trung"
+  ],
   "media": [],
   "blocks": [
     {

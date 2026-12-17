@@ -16,7 +16,12 @@
   "periods": [
     "the-gioi-hien-dai"
   ],
-  "characters": [],
+  "characters": [
+    {
+      "slug": "lenin",
+      "role": "Người sáng lập Liên Xô"
+    }
+  ],
   "events": [],
   "media": [],
   "blocks": [

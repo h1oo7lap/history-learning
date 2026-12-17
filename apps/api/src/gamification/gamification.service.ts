@@ -15,6 +15,7 @@ export interface LessonRewardResult {
   expGained: number;
   totalExp: number;
   leveledUp: boolean;
+  unlockedCards?: Array<{ id: string; name: string; slug: string }>;
   currentLevel: {
     id: string;
     name: string;
@@ -29,6 +30,7 @@ export interface QuizRewardResult {
   expGained: number;
   totalExp: number;
   leveledUp: boolean;
+  unlockedCards?: Array<{ id: string; name: string; slug: string }>;
   currentLevel: {
     id: string;
     name: string;
@@ -133,6 +135,8 @@ export class GamificationService {
       });
     }
 
+    const unlockedCards = await this.unlockCardsForRef(tx, userId, 'LESSON_COMPLETE', lessonId);
+
     // 3. Level check
     const { leveledUp, currentLevel } = await this.checkLevelUp(tx, oldExp, userTotalExp);
 
@@ -143,6 +147,7 @@ export class GamificationService {
       currentLevel,
       unlockedCharacters,
       unlockedEvents,
+      unlockedCards,
     };
   }
 
@@ -219,6 +224,10 @@ export class GamificationService {
       oldExp = userTotalExp;
     }
 
+    const unlockedCards = passed
+      ? await this.unlockCardsForRef(tx, userId, 'QUIZ_PASS', quizId)
+      : [];
+
     // 3. Level check
     const { leveledUp, currentLevel } = await this.checkLevelUp(tx, oldExp, userTotalExp);
 
@@ -227,7 +236,27 @@ export class GamificationService {
       totalExp: userTotalExp,
       leveledUp,
       currentLevel,
+      unlockedCards,
     };
+  }
+
+  private async unlockCardsForRef(
+    tx: TransactionClient,
+    userId: string,
+    unlockType: 'LESSON_COMPLETE' | 'QUIZ_PASS',
+    unlockRefId: string,
+  ): Promise<Array<{ id: string; name: string; slug: string }>> {
+    if (!tx.historyCard || !tx.userCard) return [];
+    const cards = await tx.historyCard.findMany({
+      where: { unlockType, unlockRefId, status: 'ACTIVE' },
+      select: { id: true, name: true, slug: true },
+    });
+    if (cards.length === 0) return [];
+    await tx.userCard.createMany({
+      data: cards.map((c) => ({ userId, cardId: c.id })),
+      skipDuplicates: true,
+    });
+    return cards;
   }
 
   /**

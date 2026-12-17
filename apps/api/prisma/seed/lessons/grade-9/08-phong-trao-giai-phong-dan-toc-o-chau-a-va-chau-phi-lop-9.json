@@ -14,8 +14,16 @@
     "van-hoa-nghe-thuat-truyen-thong"
   ],
   "periods": [],
-  "characters": [],
-  "events": [],
+  "characters": [
+    {
+      "slug": "ho-chi-minh",
+      "role": "Lãnh tụ giải phóng dân tộc"
+    }
+  ],
+  "events": [
+    "cach-mang-thang-tam-1945",
+    "chien-dich-dien-bien-phu"
+  ],
   "media": [],
   "blocks": [
     {

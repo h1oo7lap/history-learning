@@ -16,7 +16,16 @@
   "periods": [
     "trieu-le-so"
   ],
-  "characters": [],
+  "characters": [
+    {
+      "slug": "le-loi",
+      "role": "Người lập triều Hậu Lê"
+    },
+    {
+      "slug": "le-thanh-tong",
+      "role": "Vị vua anh minh"
+    }
+  ],
   "events": [],
   "media": [],
   "blocks": [

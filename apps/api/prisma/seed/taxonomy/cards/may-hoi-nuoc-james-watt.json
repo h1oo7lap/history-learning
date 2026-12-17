@@ -1,0 +1,9 @@
+{
+  "name": "Máy hơi nước James Watt",
+  "slug": "may-hoi-nuoc-james-watt",
+  "type": "ARTIFACT",
+  "rarity": "RARE",
+  "shortDescription": "Phát minh động lực thúc đẩy Cách mạng công nghiệp",
+  "unlockType": "LESSON_COMPLETE",
+  "unlockRefSlug": "04-cach-mang-cong-nghiep-lop-8"
+}

@@ -16,8 +16,15 @@
   "periods": [
     "dai-viet-the-ky-xvi-xviii"
   ],
-  "characters": [],
-  "events": [],
+  "characters": [
+    {
+      "slug": "quang-trung-nguyen-hue",
+      "role": "Người thống nhất đất nước"
+    }
+  ],
+  "events": [
+    "tran-ngoc-hoi-dong-da"
+  ],
   "media": [],
   "blocks": [
     {

@@ -16,8 +16,15 @@
   "periods": [
     "the-gioi-hien-dai"
   ],
-  "characters": [],
-  "events": [],
+  "characters": [
+    {
+      "slug": "lenin",
+      "role": "Lãnh tụ Cách mạng tháng Mười"
+    }
+  ],
+  "events": [
+    "cach-mang-thang-muoi-nga-1917"
+  ],
   "media": [],
   "blocks": [
     {

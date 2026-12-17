@@ -1,0 +1,9 @@
+{
+  "name": "Bình Ngô đại cáo",
+  "slug": "binh-ngo-dai-cao",
+  "type": "ARTIFACT",
+  "rarity": "EPIC",
+  "shortDescription": "Bản tuyên ngôn độc lập thứ hai của dân tộc Việt Nam",
+  "unlockType": "QUIZ_PASS",
+  "unlockRefSlug": "06-khoi-nghia-lam-son-lop-5"
+}

@@ -16,7 +16,12 @@
   "periods": [
     "thoi-ky-hung-vuong"
   ],
-  "characters": [],
+  "characters": [
+    {
+      "slug": "hung-vuong",
+      "role": "Vua Văn Lang"
+    }
+  ],
   "events": [],
   "media": [],
   "blocks": [

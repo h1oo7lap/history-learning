@@ -1,0 +1,9 @@
+{
+  "name": "Hùng Vương",
+  "slug": "hung-vuong",
+  "type": "CHARACTER",
+  "rarity": "RARE",
+  "shortDescription": "Các vị vua của nhà nước Văn Lang",
+  "unlockType": "QUIZ_PASS",
+  "unlockRefSlug": "05-nuoc-van-lang-lop-4"
+}

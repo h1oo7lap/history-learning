@@ -16,8 +16,15 @@
   "periods": [
     "the-gioi-trung-dai"
   ],
-  "characters": [],
-  "events": [],
+  "characters": [
+    {
+      "slug": "christopher-columbus",
+      "role": "Nhà thám hiểm"
+    }
+  ],
+  "events": [
+    "phat-kien-dia-li"
+  ],
   "media": [],
   "blocks": [
     {

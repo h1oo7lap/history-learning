@@ -1,0 +1,9 @@
+{
+  "name": "Bộ luật Hammurabi",
+  "slug": "bo-luat-hammurabi",
+  "type": "ARTIFACT",
+  "rarity": "RARE",
+  "shortDescription": "Bộ luật thành văn cổ nhất thế giới của Lưỡng Hà cổ đại",
+  "unlockType": "QUIZ_PASS",
+  "unlockRefSlug": "09-luong-ha-co-dai-lop-6"
+}

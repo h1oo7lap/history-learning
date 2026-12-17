@@ -18,7 +18,12 @@
   "periods": [
     "the-gioi-trung-dai"
   ],
-  "characters": [],
+  "characters": [
+    {
+      "slug": "martin-luther",
+      "role": "Nhà cải cách tôn giáo"
+    }
+  ],
   "events": [],
   "media": [],
   "blocks": [

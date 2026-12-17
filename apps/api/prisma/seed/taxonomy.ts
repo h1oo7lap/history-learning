@@ -36,6 +36,17 @@ interface EventJsonItem extends BaseTaxonomyItem {
   location?: string | null;
 }
 
+interface CardJsonItem extends BaseTaxonomyItem {
+  type: 'CHARACTER' | 'EVENT' | 'ARTIFACT' | 'LOCATION';
+  rarity?: 'COMMON' | 'RARE' | 'EPIC' | 'LEGENDARY';
+  image?: string | null;
+  shortDescription?: string | null;
+  description?: string | null;
+  periodSlug?: string | null;
+  unlockType?: 'NONE' | 'LESSON_COMPLETE' | 'QUIZ_PASS' | 'LEVEL_REACH' | 'MISSION_REWARD';
+  unlockRefSlug?: string | null;
+}
+
 const SLUG_RE = /^[a-z0-9-]+$/;
 
 function loadTaxonomyFolder<T extends BaseTaxonomyItem>(
@@ -162,7 +173,75 @@ export async function seedTaxonomy(prisma: PrismaClient) {
     });
   }
 
-  console.log(
-    `  ✓ Taxonomy seed done (${topics.length} topics, ${periods.length} periods, ${characters.length} characters, ${events.length} events)`,
+  console.log('  Seeding history cards...');
+  const cards = loadTaxonomyFolder<CardJsonItem>(taxonomyDir, 'cards');
+  const periodMap = new Map(
+    (await prisma.historicalPeriod.findMany({ select: { id: true, slug: true } })).map((p) => [
+      p.slug,
+      p.id,
+    ]),
   );
+  for (const card of cards) {
+    const periodId = card.periodSlug ? (periodMap.get(card.periodSlug) ?? null) : null;
+    const data = {
+      name: card.name.trim(),
+      type: card.type,
+      rarity: card.rarity ?? 'COMMON',
+      image: card.image?.trim() || null,
+      shortDescription: card.shortDescription?.trim() || null,
+      description: card.description?.trim() || null,
+      periodId,
+      unlockType: card.unlockType ?? 'NONE',
+    };
+    await prisma.historyCard.upsert({
+      where: { slug: card.slug },
+      update: data,
+      create: { ...data, slug: card.slug },
+    });
+  }
+
+  console.log(
+    `  ✓ Taxonomy seed done (${topics.length} topics, ${periods.length} periods, ${characters.length} characters, ${events.length} events, ${cards.length} cards)`,
+  );
+}
+
+export async function linkHistoryCardUnlocks(prisma: PrismaClient) {
+  const taxonomyDir = path.resolve(__dirname, 'taxonomy');
+  const cards = loadTaxonomyFolder<CardJsonItem>(taxonomyDir, 'cards');
+  const cardsWithRef = cards.filter(
+    (c) => c.unlockRefSlug && (c.unlockType === 'LESSON_COMPLETE' || c.unlockType === 'QUIZ_PASS'),
+  );
+  if (cardsWithRef.length === 0) return;
+
+  const lessons = await prisma.lesson.findMany({ select: { id: true, slug: true } });
+  const lessonMap = new Map(lessons.map((l) => [l.slug, l.id]));
+
+  const quizzes = await prisma.quiz.findMany({
+    select: { id: true, lessons: { select: { lesson: { select: { slug: true } } } } },
+  });
+  const quizByLessonSlug = new Map<string, string>();
+  for (const q of quizzes) {
+    for (const ql of q.lessons) {
+      if (!quizByLessonSlug.has(ql.lesson.slug)) {
+        quizByLessonSlug.set(ql.lesson.slug, q.id);
+      }
+    }
+  }
+
+  let linked = 0;
+  for (const card of cardsWithRef) {
+    const refSlug = card.unlockRefSlug!;
+    const unlockRefId =
+      card.unlockType === 'LESSON_COMPLETE'
+        ? (lessonMap.get(refSlug) ?? null)
+        : (quizByLessonSlug.get(refSlug) ?? null);
+    if (unlockRefId) {
+      await prisma.historyCard.update({
+        where: { slug: card.slug },
+        data: { unlockRefId },
+      });
+      linked++;
+    }
+  }
+  console.log(`  ✓ Linked ${linked} history card unlock references`);
 }

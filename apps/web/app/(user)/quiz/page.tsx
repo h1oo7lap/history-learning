@@ -1,6 +1,7 @@
 'use client';
 
 import { BannerParticles } from "../../../components/ui/BannerParticles";
+import { GradeContextBanner } from '@/components/ui/GradeContextBanner';
 import "@/components/ui/heritage-learning.css";
 import React, { useState } from 'react';
 import { BookOpen } from 'lucide-react';
@@ -62,6 +63,15 @@ export default function StudentQuizzesPage() {
           )}
         </div>
       </header>
+
+      <GradeContextBanner
+        itemLabel="bộ câu hỏi"
+        userGradeId={user?.gradeId}
+        userGradeName={grades.find((g) => g.id === user?.gradeId)?.name}
+        activeGradeId={effectiveGradeId}
+        activeGradeName={grades.find((g) => g.id === effectiveGradeId)?.name}
+        onResetToUserGrade={() => setSelectedGradeId('')}
+      />
 
       {isLoading && (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">

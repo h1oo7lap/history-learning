@@ -17,7 +17,12 @@
   "periods": [
     "the-gioi-can-dai"
   ],
-  "characters": [],
+  "characters": [
+    {
+      "slug": "james-watt",
+      "role": "Nhà phát minh máy hơi nước"
+    }
+  ],
   "events": [],
   "media": [],
   "blocks": [

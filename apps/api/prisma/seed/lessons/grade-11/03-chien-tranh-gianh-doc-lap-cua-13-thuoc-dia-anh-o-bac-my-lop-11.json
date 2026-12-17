@@ -16,7 +16,12 @@
   "periods": [
     "the-gioi-can-dai"
   ],
-  "characters": [],
+  "characters": [
+    {
+      "slug": "george-washington",
+      "role": "Tổng thống đầu tiên Hoa Kỳ"
+    }
+  ],
   "events": [],
   "media": [],
   "blocks": [

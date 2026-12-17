@@ -24,6 +24,9 @@ async function main() {
   const { seedQuizzes } = await import('./seed/quizzes.js');
   await seedQuizzes(prisma);
 
+  const { linkHistoryCardUnlocks } = await import('./seed/taxonomy.js');
+  await linkHistoryCardUnlocks(prisma);
+
   // Seed standalone exam practice quizzes ("Luyện đề")
   const { seedExams } = await import('./seed/exams.js');
   await seedExams(prisma);

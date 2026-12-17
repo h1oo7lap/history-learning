@@ -17,8 +17,15 @@
   "periods": [
     "the-gioi-trung-dai"
   ],
-  "characters": [],
-  "events": [],
+  "characters": [
+    {
+      "slug": "leonardo-da-vinci",
+      "role": "Danh họa Phục hưng"
+    }
+  ],
+  "events": [
+    "van-hoa-phuc-hung"
+  ],
   "media": [],
   "blocks": [
     {
