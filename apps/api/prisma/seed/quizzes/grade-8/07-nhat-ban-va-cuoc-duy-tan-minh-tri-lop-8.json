@@ -1,45 +1,161 @@
 {
   "title": "Kiểm tra: Nhật Bản và cuộc Duy tân Minh Trị",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Nhật Bản và cuộc Duy tân Minh Trị\" (Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Nhật Bản và cuộc Duy tân Minh Trị\"?",
+      "content": "Giữa thế kỉ XIX, Nhật Bản nằm dưới sự cai trị của chế độ phong kiến nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Nhật Bản và cuộc Duy tân Minh Trị\".",
+      "explanation": "Giữa thế kỉ XIX, Nhật Bản nằm dưới sự cai trị của chế độ phong kiến Mạc phủ Tô-ku-ga-oa, thực hiện chính sách \"đóng cửa\" bảo thủ.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Mạc phủ Tô-ku-ga-oa",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Triều đại Mãn Thanh",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Vương triều Xtiu-ớt",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Chế độ Cộng hòa",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Nhật Bản và cuộc Duy tân Minh Trị\" là Đúng hay Sai?",
+      "content": "Nước tư bản phương Tây nào đi đầu trong việc dùng vũ lực ép Nhật Bản phải mở cửa thông thương năm 1853?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1853, hạm đội của tướng Pe-ri (Mỹ) dùng vũ lực ép Nhật Bản phải mở cửa thông thương và kí các hiệp ước bất bình đẳng.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Mỹ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Anh",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Pháp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đức",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tháng 1/1868, sau khi chế độ Mạc phủ sụp đổ, ai là người tiến hành cuộc cải cách Duy tân ở Nhật Bản?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Quyền lực được trao lại cho Thiên hoàng Minh Trị (Mu-xu-hi-tô), người quyết định tiến hành cuộc cải cách toàn diện theo con đường tư bản chủ nghĩa.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Thiên hoàng Minh Trị (Mu-xu-hi-tô)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tướng quân Tô-ku-ga-oa",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tôn Trung Sơn",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vua Ra-ma V",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Về chính trị, Hiến pháp năm 1889 của Nhật Bản xác lập thể chế nhà nước nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhật Bản ban hành Hiến pháp năm 1889, xác lập chế độ quân chủ lập hiến.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Quân chủ lập hiến",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Cộng hòa tổng thống",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Quân chủ chuyên chế",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Độc tài quân sự",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Về kinh tế, cuộc Duy tân Minh Trị (1868) đã thực hiện biện pháp nào sau đây?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Về kinh tế, Nhật Bản thống nhất tiền tệ, thống nhất thị trường, cho phép mua bán ruộng đất, phát triển công nghiệp và khuyến khích tư bản tư nhân.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Thống nhất tiền tệ, thị trường và cho phép mua bán ruộng đất",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tiếp tục duy trì độc quyền ruộng đất phong kiến",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cấm tư bản tư nhân đầu tư vào công nghiệp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thực hiện chính sách \"đóng cửa\" không buôn bán với bên ngoài",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong lĩnh vực quân sự, cuộc Duy tân Minh Trị thực hiện chế độ nghĩa vụ quân sự thay cho tầng lớp võ sĩ Sa-mu-rai.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Nhật Bản và cuộc Duy tân Minh Trị\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Quân đội được tổ chức và huấn luyện theo kiểu phương Tây, thực hiện chế độ nghĩa vụ quân sự thay cho tầng lớp võ sĩ Sa-mu-rai.",
+      "displayOrder": 6,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +166,112 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Trong lĩnh vực văn hóa – giáo dục, cuộc Duy tân Minh Trị chú trọng điều gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhật Bản thi hành chính sách giáo dục bắt buộc, chú trọng khoa học – kĩ thuật và cử lưu học sinh ưu tú sang châu Âu, Mỹ học tập.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Giáo dục bắt buộc, khoa học – kĩ thuật và cử lưu học sinh sang châu Âu, Mỹ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ dạy Nho học truyền thống",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cấm người dân học khoa học phương Tây",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Xóa bỏ toàn bộ trường học công lập",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cuộc Duy tân Minh Trị năm 1868 mang tính chất của cuộc cách mạng nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cuộc Duy tân Minh Trị mang tính chất của một cuộc cách mạng tư sản không triệt để (vẫn duy trì Thiên hoàng và quyền lợi một bộ phận địa chủ).",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Cách mạng tư sản không triệt để",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Cách mạng tư sản triệt để nhất",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cách mạng vô sản",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Khởi nghĩa nông dân",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhờ cuộc Duy tân Minh Trị, Nhật Bản thoát khỏi nguy cơ trở thành thuộc địa và trở thành nước tư bản công nghiệp duy nhất ở châu Á cuối thế kỉ XIX.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Nhật Bản phát triển nhanh chóng về kinh tế và quân sự, trở thành nước tư bản công nghiệp duy nhất ở châu Á cuối thế kỉ XIX.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Sau khi giàu mạnh, giới cầm quyền Nhật Bản đã chuyển sang con đường nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sau khi giàu mạnh, giới cầm quyền Nhật Bản chuyển sang con đường đế quốc chủ nghĩa, tiến hành chiến tranh xâm lược Trung Quốc (1894–1895) và Nga (1904–1905).",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Chuyển sang con đường đế quốc chủ nghĩa, tiến hành chiến tranh xâm lược",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Quay lại chế độ Mạc phủ đóng cửa",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Giúp đỡ các nước châu Á giành độc lập",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Giải tán quân đội và giữ thái độ trung lập tuyệt đối",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

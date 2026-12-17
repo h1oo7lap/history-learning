@@ -4,87 +4,88 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { toast } from 'sonner';
 import {
-  Clock,
-  GitBranch,
-  Layers,
-  Link2,
-  Pencil,
-  Plus,
-  RefreshCw,
-  Trash2,
-  Users,
+ Clock,
+ GitBranch,
+ Layers,
+ Link2,
+ Pencil,
+ Plus,
+ RefreshCw,
+ Trash2,
+ Users,
 } from 'lucide-react';
 import type {
-  AtlasEntryMode,
-  AtlasKind,
-  AtlasRelationKind,
+ AtlasEntryMode,
+ AtlasKind,
+ AtlasRelationKind,
 } from '@history-learning/shared';
 import { Button } from '@/components/ui/Button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
 import { Badge } from '@/components/ui/Badge';
 import {
-  atlasAdminApi,
-  type AdminAtlasData,
-  type AdminAtlasEntryItem,
-  type AdminAtlasFamilyTreeItem,
-  type AdminAtlasRelationItem,
-  type AdminAtlasSceneItem,
-  type AdminAtlasTaxonomyTarget,
+ atlasAdminApi,
+ type AdminAtlasData,
+ type AdminAtlasEntryItem,
+ type AdminAtlasFamilyTreeItem,
+ type AdminAtlasRelationItem,
+ type AdminAtlasSceneItem,
+ type AdminAtlasTaxonomyTarget,
 } from '@/features/atlas/api';
 import { useAdminAtlas, useAtlasAdminMutation } from '@/features/atlas/hooks';
 
 type TabKey = 'entries' | 'relations' | 'trees' | 'scenes' | 'aliases';
 
 const TABS: Array<{ key: TabKey; label: string; icon: React.ComponentType<{ size?: number }> }> = [
-  { key: 'entries', label: 'Mốc niên biểu', icon: Clock },
-  { key: 'relations', label: 'Quan hệ nhân vật', icon: Users },
-  { key: 'trees', label: 'Cây phả hệ', icon: GitBranch },
-  { key: 'scenes', label: 'Bối cảnh nền', icon: Layers },
-  { key: 'aliases', label: 'Tên gọi khác', icon: Link2 },
+ { key: 'entries', label: 'Mốc niên biểu', icon: Clock },
+ { key: 'relations', label: 'Quan hệ nhân vật', icon: Users },
+ { key: 'trees', label: 'Cây phả hệ', icon: GitBranch },
+ { key: 'scenes', label: 'Bối cảnh nền', icon: Layers },
+ { key: 'aliases', label: 'Tên gọi khác', icon: Link2 },
 ];
 
 const MODE_LABELS: Record<AtlasEntryMode, string> = {
-  ancient: 'Sơ đồ triều đại',
-  modern: 'Lịch sử hiện đại',
-  events: 'Sự kiện lịch sử',
+ ancient: 'Sơ đồ triều đại',
+ modern: 'Lịch sử hiện đại',
+ events: 'Sự kiện lịch sử',
 };
 
 const RELATION_LABELS: Record<AtlasRelationKind, string> = {
-  family: 'Gia đình',
-  succession: 'Kế vị',
-  service: 'Vua – tướng / mưu sĩ',
-  event: 'Hoạt động lịch sử',
+ family: 'Gia đình',
+ succession: 'Kế vị',
+ service: 'Vua – tướng / mưu sĩ',
+ event: 'Hoạt động lịch sử',
 };
 
 const inputCls =
-  'w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-seal';
+ 'w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-seal';
 
 function formatYear(y: number) {
-  return y < 0 ? `${-y} TCN` : String(y);
+ return y < 0 ? `${-y} TCN` : String(y);
 }
 
 function getErrMsg(err: unknown) {
-  return err instanceof Error ? err.message : 'Thao tác thất bại';
+ return err instanceof Error ? err.message : 'Thao tác thất bại';
 }
 
 export default function AtlasAdminPage() {
-  const { data, isLoading, isError, refetch } = useAdminAtlas();
-  const [tab, setTab] = useState<TabKey>('entries');
+ const { data, isLoading, isError, refetch } = useAdminAtlas();
+ const [tab, setTab] = useState<TabKey>('entries');
 
-  return (
+ return (
     <div className="space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div>
-          <h1 className="font-serif text-2xl font-bold text-ink">Quản lý Historical Atlas</h1>
-          <p className="text-sm text-muted">
-            Liên kết trực tiếp với Nhân vật, Sự kiện, Thời kỳ trong CMS. Ảnh chân dung nhân vật
-            quản lý tại{' '}
-            <Link href="/admin/characters" className="text-seal underline">
-              Nhân vật
-            </Link>
-            .
-          </p>
-        </div>
+      <header className="a15-video-head">
+        <p>KHO NỘI DUNG / ATLAS</p>
+        <h1 className="text-2xl font-bold">Quản lý Historical Atlas</h1>
+        <span>
+          Liên kết trực tiếp với Nhân vật, Sự kiện, Thời kỳ trong CMS. Ảnh chân dung nhân vật quản
+          lý tại{' '}
+          <Link href="/admin/characters" className="underline text-[#e6c58b]">
+            Nhân vật
+          </Link>
+          .
+        </span>
+      </header>
+      <div>
         <Button variant="secondary" size="sm" onClick={() => void refetch()}>
           <RefreshCw size={14} className="mr-1.5" />
           Tải lại
@@ -135,48 +136,48 @@ export default function AtlasAdminPage() {
       {data && tab === 'scenes' && <ScenesTab scenes={data.scenes} />}
       {data && tab === 'aliases' && <AliasesTab data={data} />}
     </div>
-  );
+ );
 }
 
 /* ─────────────────────────── 1. ENTRIES TAB ─────────────────────────── */
 
 function EntriesTab({
-  entries,
-  characters,
-  periods,
-  events,
+ entries,
+ characters,
+ periods,
+ events,
 }: {
-  entries: AdminAtlasEntryItem[];
-  characters: AdminAtlasTaxonomyTarget[];
-  periods: AdminAtlasTaxonomyTarget[];
-  events: AdminAtlasTaxonomyTarget[];
+ entries: AdminAtlasEntryItem[];
+ characters: AdminAtlasTaxonomyTarget[];
+ periods: AdminAtlasTaxonomyTarget[];
+ events: AdminAtlasTaxonomyTarget[];
 }) {
-  const [filterMode, setFilterMode] = useState<'all' | AtlasEntryMode>('all');
-  const [editingId, setEditingId] = useState<string | null>(null);
-  const [mode, setMode] = useState<AtlasEntryMode>('ancient');
-  const [name, setName] = useState('');
-  const [startYear, setStartYear] = useState('1009');
-  const [endYear, setEndYear] = useState('1225');
-  const [lane, setLane] = useState('0');
-  const [role, setRole] = useState('Triều đại');
-  const [description, setDescription] = useState('');
-  const [periodId, setPeriodId] = useState('');
-  const [eventId, setEventId] = useState('');
-  const [characterIds, setCharacterIds] = useState<string[]>([]);
-  const [peopleText, setPeopleText] = useState('');
-  const [image, setImage] = useState('');
-  const [displayOrder, setDisplayOrder] = useState('0');
+ const [filterMode, setFilterMode] = useState<'all' | AtlasEntryMode>('all');
+ const [editingId, setEditingId] = useState<string | null>(null);
+ const [mode, setMode] = useState<AtlasEntryMode>('ancient');
+ const [name, setName] = useState('');
+ const [startYear, setStartYear] = useState('1009');
+ const [endYear, setEndYear] = useState('1225');
+ const [lane, setLane] = useState('0');
+ const [role, setRole] = useState('Triều đại');
+ const [description, setDescription] = useState('');
+ const [periodId, setPeriodId] = useState('');
+ const [eventId, setEventId] = useState('');
+ const [characterIds, setCharacterIds] = useState<string[]>([]);
+ const [peopleText, setPeopleText] = useState('');
+ const [image, setImage] = useState('');
+ const [displayOrder, setDisplayOrder] = useState('0');
 
-  const createMut = useAtlasAdminMutation(atlasAdminApi.createEntry);
-  const updateMut = useAtlasAdminMutation(
+ const createMut = useAtlasAdminMutation(atlasAdminApi.createEntry);
+ const updateMut = useAtlasAdminMutation(
     ({ id, dto }: { id: string; dto: Parameters<typeof atlasAdminApi.updateEntry>[1] }) =>
       atlasAdminApi.updateEntry(id, dto),
-  );
-  const deleteMut = useAtlasAdminMutation(atlasAdminApi.deleteEntry);
+ );
+ const deleteMut = useAtlasAdminMutation(atlasAdminApi.deleteEntry);
 
-  const charNameById = new Map(characters.map((c) => [c.id, c.name]));
+ const charNameById = new Map(characters.map((c) => [c.id, c.name]));
 
-  const resetForm = () => {
+ const resetForm = () => {
     setEditingId(null);
     setMode('ancient');
     setName('');
@@ -191,9 +192,9 @@ function EntriesTab({
     setPeopleText('');
     setImage('');
     setDisplayOrder('0');
-  };
+ };
 
-  const startEdit = (item: AdminAtlasEntryItem) => {
+ const startEdit = (item: AdminAtlasEntryItem) => {
     setEditingId(item.id);
     setMode(item.mode);
     setName(item.name);
@@ -208,15 +209,15 @@ function EntriesTab({
     setPeopleText(item.people.join(', '));
     setImage(item.image ?? '');
     setDisplayOrder(String(item.displayOrder));
-  };
+ };
 
-  const toggleCharacter = (id: string) => {
+ const toggleCharacter = (id: string) => {
     setCharacterIds((prev) =>
       prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id],
     );
-  };
+ };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+ const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const dto = {
       mode,
@@ -248,9 +249,9 @@ function EntriesTab({
     } catch (err) {
       toast.error(getErrMsg(err));
     }
-  };
+ };
 
-  const handleDelete = async (item: AdminAtlasEntryItem) => {
+ const handleDelete = async (item: AdminAtlasEntryItem) => {
     if (!confirm(`Xóa mốc "${item.name}"?`)) return;
     try {
       await deleteMut.mutateAsync(item.id);
@@ -259,12 +260,12 @@ function EntriesTab({
     } catch (err) {
       toast.error(getErrMsg(err));
     }
-  };
+ };
 
-  const visible =
+ const visible =
     filterMode === 'all' ? entries : entries.filter((item) => item.mode === filterMode);
 
-  return (
+ return (
     <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
       <Card className="lg:col-span-1 h-fit">
         <CardHeader>
@@ -515,37 +516,37 @@ function EntriesTab({
         </CardContent>
       </Card>
     </div>
-  );
+ );
 }
 
 /* ─────────────────────────── 2. RELATIONS TAB ─────────────────────────── */
 
 function RelationsTab({
-  relations,
-  characters,
+ relations,
+ characters,
 }: {
-  relations: AdminAtlasRelationItem[];
-  characters: AdminAtlasTaxonomyTarget[];
+ relations: AdminAtlasRelationItem[];
+ characters: AdminAtlasTaxonomyTarget[];
 }) {
-  const [editingId, setEditingId] = useState<string | null>(null);
-  const [fromCharacterId, setFromCharacterId] = useState('');
-  const [toCharacterId, setToCharacterId] = useState('');
-  const [fromName, setFromName] = useState('');
-  const [toName, setToName] = useState('');
-  const [kind, setKind] = useState<AtlasRelationKind>('family');
-  const [label, setLabel] = useState('');
-  const [displayOrder, setDisplayOrder] = useState('0');
+ const [editingId, setEditingId] = useState<string | null>(null);
+ const [fromCharacterId, setFromCharacterId] = useState('');
+ const [toCharacterId, setToCharacterId] = useState('');
+ const [fromName, setFromName] = useState('');
+ const [toName, setToName] = useState('');
+ const [kind, setKind] = useState<AtlasRelationKind>('family');
+ const [label, setLabel] = useState('');
+ const [displayOrder, setDisplayOrder] = useState('0');
 
-  const createMut = useAtlasAdminMutation(atlasAdminApi.createRelation);
-  const updateMut = useAtlasAdminMutation(
+ const createMut = useAtlasAdminMutation(atlasAdminApi.createRelation);
+ const updateMut = useAtlasAdminMutation(
     ({ id, dto }: { id: string; dto: Parameters<typeof atlasAdminApi.updateRelation>[1] }) =>
       atlasAdminApi.updateRelation(id, dto),
-  );
-  const deleteMut = useAtlasAdminMutation(atlasAdminApi.deleteRelation);
+ );
+ const deleteMut = useAtlasAdminMutation(atlasAdminApi.deleteRelation);
 
-  const charMap = new Map(characters.map((c) => [c.id, c.name]));
+ const charMap = new Map(characters.map((c) => [c.id, c.name]));
 
-  const reset = () => {
+ const reset = () => {
     setEditingId(null);
     setFromCharacterId('');
     setToCharacterId('');
@@ -554,9 +555,9 @@ function RelationsTab({
     setKind('family');
     setLabel('');
     setDisplayOrder('0');
-  };
+ };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+ const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const resolvedFromName = (fromCharacterId ? charMap.get(fromCharacterId) : undefined) ?? fromName.trim();
     const resolvedToName = (toCharacterId ? charMap.get(toCharacterId) : undefined) ?? toName.trim();
@@ -581,9 +582,9 @@ function RelationsTab({
     } catch (err) {
       toast.error(getErrMsg(err));
     }
-  };
+ };
 
-  return (
+ return (
     <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
       <Card className="h-fit">
         <CardHeader>
@@ -759,29 +760,29 @@ function RelationsTab({
         </CardContent>
       </Card>
     </div>
-  );
+ );
 }
 
 /* ─────────────────────────── 3. FAMILY TREES TAB ─────────────────────────── */
 
 function FamilyTreesTab({ trees }: { trees: AdminAtlasFamilyTreeItem[] }) {
-  const [editingId, setEditingId] = useState<string | null>(null);
-  const [slug, setSlug] = useState('');
-  const [title, setTitle] = useState('');
-  const [matchText, setMatchText] = useState('');
-  const [rootJson, setRootJson] = useState(
+ const [editingId, setEditingId] = useState<string | null>(null);
+ const [slug, setSlug] = useState('');
+ const [title, setTitle] = useState('');
+ const [matchText, setMatchText] = useState('');
+ const [rootJson, setRootJson] = useState(
     JSON.stringify({ name: 'Tổ tiên', title: 'Danh xưng', years: '1200–1260', children: [] }, null, 2),
-  );
-  const [displayOrder, setDisplayOrder] = useState('0');
+ );
+ const [displayOrder, setDisplayOrder] = useState('0');
 
-  const createMut = useAtlasAdminMutation(atlasAdminApi.createFamilyTree);
-  const updateMut = useAtlasAdminMutation(
+ const createMut = useAtlasAdminMutation(atlasAdminApi.createFamilyTree);
+ const updateMut = useAtlasAdminMutation(
     ({ id, dto }: { id: string; dto: Parameters<typeof atlasAdminApi.updateFamilyTree>[1] }) =>
       atlasAdminApi.updateFamilyTree(id, dto),
-  );
-  const deleteMut = useAtlasAdminMutation(atlasAdminApi.deleteFamilyTree);
+ );
+ const deleteMut = useAtlasAdminMutation(atlasAdminApi.deleteFamilyTree);
 
-  const reset = () => {
+ const reset = () => {
     setEditingId(null);
     setSlug('');
     setTitle('');
@@ -790,9 +791,9 @@ function FamilyTreesTab({ trees }: { trees: AdminAtlasFamilyTreeItem[] }) {
       JSON.stringify({ name: 'Tổ tiên', title: 'Danh xưng', years: '1200–1260', children: [] }, null, 2),
     );
     setDisplayOrder('0');
-  };
+ };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+ const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     let parsedRoot: AdminAtlasFamilyTreeItem['root'];
     try {
@@ -825,9 +826,9 @@ function FamilyTreesTab({ trees }: { trees: AdminAtlasFamilyTreeItem[] }) {
     } catch (err) {
       toast.error(getErrMsg(err));
     }
-  };
+ };
 
-  return (
+ return (
     <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
       <Card className="h-fit">
         <CardHeader>
@@ -958,36 +959,36 @@ function FamilyTreesTab({ trees }: { trees: AdminAtlasFamilyTreeItem[] }) {
         </CardContent>
       </Card>
     </div>
-  );
+ );
 }
 
 /* ─────────────────────────── 4. SCENES TAB ─────────────────────────── */
 
 function ScenesTab({ scenes }: { scenes: AdminAtlasSceneItem[] }) {
-  const [editingId, setEditingId] = useState<string | null>(null);
-  const [endYear, setEndYear] = useState('1400');
-  const [title, setTitle] = useState('');
-  const [color, setColor] = useState('#718b67');
-  const [image, setImage] = useState('');
-  const [displayOrder, setDisplayOrder] = useState('0');
+ const [editingId, setEditingId] = useState<string | null>(null);
+ const [endYear, setEndYear] = useState('1400');
+ const [title, setTitle] = useState('');
+ const [color, setColor] = useState('#718b67');
+ const [image, setImage] = useState('');
+ const [displayOrder, setDisplayOrder] = useState('0');
 
-  const createMut = useAtlasAdminMutation(atlasAdminApi.createScene);
-  const updateMut = useAtlasAdminMutation(
+ const createMut = useAtlasAdminMutation(atlasAdminApi.createScene);
+ const updateMut = useAtlasAdminMutation(
     ({ id, dto }: { id: string; dto: Parameters<typeof atlasAdminApi.updateScene>[1] }) =>
       atlasAdminApi.updateScene(id, dto),
-  );
-  const deleteMut = useAtlasAdminMutation(atlasAdminApi.deleteScene);
+ );
+ const deleteMut = useAtlasAdminMutation(atlasAdminApi.deleteScene);
 
-  const reset = () => {
+ const reset = () => {
     setEditingId(null);
     setEndYear('1400');
     setTitle('');
     setColor('#718b67');
     setImage('');
     setDisplayOrder('0');
-  };
+ };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+ const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const dto = {
       endYear: Number(endYear),
@@ -1008,9 +1009,9 @@ function ScenesTab({ scenes }: { scenes: AdminAtlasSceneItem[] }) {
     } catch (err) {
       toast.error(getErrMsg(err));
     }
-  };
+ };
 
-  return (
+ return (
     <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
       <Card className="h-fit">
         <CardHeader>
@@ -1149,24 +1150,24 @@ function ScenesTab({ scenes }: { scenes: AdminAtlasSceneItem[] }) {
         </CardContent>
       </Card>
     </div>
-  );
+ );
 }
 
 /* ─────────────────────────── 5. ALIASES TAB ─────────────────────────── */
 
 function AliasesTab({ data }: { data: AdminAtlasData }) {
-  const [kind, setKind] = useState<AtlasKind>('character');
-  const [name, setName] = useState('');
-  const [targetId, setTargetId] = useState('');
-  const [enabled, setEnabled] = useState(true);
+ const [kind, setKind] = useState<AtlasKind>('character');
+ const [name, setName] = useState('');
+ const [targetId, setTargetId] = useState('');
+ const [enabled, setEnabled] = useState(true);
 
-  const upsertMut = useAtlasAdminMutation(atlasAdminApi.upsertAlias);
-  const deleteMut = useAtlasAdminMutation(atlasAdminApi.deleteAlias);
+ const upsertMut = useAtlasAdminMutation(atlasAdminApi.upsertAlias);
+ const deleteMut = useAtlasAdminMutation(atlasAdminApi.deleteAlias);
 
-  const targets =
+ const targets =
     data[kind === 'character' ? 'characters' : kind === 'event' ? 'events' : 'periods'];
 
-  const handleSubmit = async (e: React.FormEvent) => {
+ const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     try {
       await upsertMut.mutateAsync({ kind, name: name.trim(), targetId, enabled });
@@ -1176,9 +1177,9 @@ function AliasesTab({ data }: { data: AdminAtlasData }) {
     } catch (err) {
       toast.error(getErrMsg(err));
     }
-  };
+ };
 
-  return (
+ return (
     <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
       <Card className="h-fit">
         <CardHeader>
@@ -1311,5 +1312,5 @@ function AliasesTab({ data }: { data: AdminAtlasData }) {
         </CardContent>
       </Card>
     </div>
-  );
+ );
 }

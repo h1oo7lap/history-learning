@@ -3,7 +3,7 @@
   "slug": "08-phong-trao-giai-phong-dan-toc-o-chau-a-va-chau-phi-lop-9",
   "chapter": "Chủ đề 2. Thế giới sau năm 1945",
   "summary": "Tìm hiểu làn sóng đấu tranh giải phóng dân tộc mạnh mẽ ở châu Á, châu Phi và Mỹ La-tinh sau năm 1945 làm sụp đổ hệ thống thuộc địa thực dân.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 8,
@@ -14,71 +14,37 @@
     "van-hoa-nghe-thuat-truyen-thong"
   ],
   "periods": [],
-  "characters": [],
-  "events": [],
-  "media": [
+  "characters": [
     {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Phong trào giải phóng dân tộc ở châu Á và châu Phi",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Phong trào giải phóng dân tộc ở châu Á và châu Phi\" (Chủ đề 2. Thế giới sau năm 1945).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Phong trào giải phóng dân tộc ở châu Á và châu Phi",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Phong trào giải phóng dân tộc ở châu Á và châu Phi\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Phong trào giải phóng dân tộc ở châu Á và châu Phi",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Phong trào giải phóng dân tộc ở châu Á và châu Phi\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Phong trào giải phóng dân tộc ở châu Á và châu Phi",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Phong trào giải phóng dân tộc ở châu Á và châu Phi\".",
-      "displayOrder": 4
+      "slug": "ho-chi-minh",
+      "role": "Lãnh tụ giải phóng dân tộc"
     }
   ],
+  "events": [
+    "cach-mang-thang-tam-1945",
+    "chien-dich-dien-bien-phu"
+  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được các giai đoạn và thắng lợi tiêu biểu của phong trào giải phóng dân tộc ở châu Á, châu Phi sau 1945.\n- Nêu được ý nghĩa của sự kiện Năm châu Phi (1960) và cuộc đấu tranh chống chế độ A-pác-thai ở Nam Phi.\n- Hiểu được vai trò của phong trào giải phóng dân tộc đối với bản đồ chính trị thế giới."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được những nét chính của phong trào giải phóng dân tộc ở châu Á (Đông Nam Á, Ấn Độ, Trung Quốc) sau năm 1945.\n- Nêu được diễn biến tiêu biểu của phong trào giải phóng dân tộc ở châu Phi và khu vực Mỹ La-tinh.\n- Giải thích được ý nghĩa lịch sử của sự sụp đổ hệ thống thuộc địa chủ nghĩa thực dân."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Thắng lợi ở châu Á\n- Ngay sau Chiến tranh thế giới thứ hai, hàng loạt quốc gia tuyên bố độc lập: **In-đô-nê-xi-a, Việt Nam, Lào (1945)**, **Ấn Độ (1947–1950)**, **Trung Quốc (1949)**.\n- Chiến thắng Điện Biên Phủ (1954) của Việt Nam và thắng lợi năm 1975 góp phần cổ vũ mạnh mẽ các dân tộc thuộc địa.\n\n### 2. Làn sóng độc lập ở châu Phi\n- Mở đầu với cách mạng Ai Cập (1952), An-giê-ri (1954–1962).\n- Năm **1960** được gọi là **\"Năm châu Phi\"** khi có **17 nước** ở lục địa này giành được độc lập.\n- Năm 1993–1994, chế độ phân biệt chủng tộc **A-pác-thai** ở Nam Phi bị xóa bỏ, **Nen-xơn Man-đê-la** trở thành Tổng thống da đen đầu tiên."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Phong trào giải phóng dân tộc ở châu Á và châu Phi",
-      "caption": "Tư liệu minh họa: Phong trào giải phóng dân tộc ở châu Á và châu Phi (Chủ đề 2. Thế giới sau năm 1945) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Phong trào giải phóng dân tộc ở châu Á và châu Phi — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Phong trào giải phóng dân tộc ở châu Á\n\nSau Chiến tranh thế giới thứ hai, sự suy yếu của các nước thực dân phương Tây và thất bại của quân phiệt Nhật Bản đã tạo thời cơ thuận lợi cho các dân tộc thuộc địa vùng lên giành độc lập:\n\n- **Tại Đông Nam Á:** Ngay trong tháng 8/1945, nhân dân nhiều nước đã nổi dậy giành chính quyền như **In-đô-nê-xi-a** (17/8/1945), **Việt Nam** (Cách mạng tháng Tám, thành lập nước Việt Nam Dân chủ Cộng hòa ngày 2/9/1945) và **Lào** (10/1945). Sau đó, các dân tộc Đông Dương tiếp tục kháng chiến chống thực dân Pháp và đế quốc Mỹ xâm lược để bảo vệ độc lập và thống nhất đất nước. Các nước khác trong khu vực như Phi-líp-pin, Miến Điện (Mi-an-ma), Ma-lai-xi-a… cũng lần lượt giành được độc lập.\n- **Tại Ấn Độ:** Dưới sự lãnh đạo của Đảng Quốc đại và tinh thần đấu tranh bất bạo động của **M. Gan-đi**, phong trào đòi độc lập dâng cao buộc thực dân Anh phải nhượng bộ. Ngày **15/8/1947**, Ấn Độ giành được độc lập (tách thành hai quốc gia Ấn Độ và Pa-ki-xtan).\n- **Tại Trung Quốc:** Sau cuộc nội chiến 1946–1949, cách mạng dân tộc dân chủ thắng lợi, ngày **1/10/1949**, nước **Cộng hòa Nhân dân Trung Hoa** ra đời, mở ra kỷ nguyên mới cho lịch sử Trung Quốc.\n\n### 2.2. Phong trào giải phóng dân tộc ở châu Phi và Mỹ La-tinh\n\n- **Ở châu Phi:** Phong trào bùng nổ từ thập niên 1950 (mở đầu là Ai Cập năm 1952, tiếp đến là An-giê-ri kháng chiến chống Pháp 1954–1962). Đỉnh cao là **\"Năm châu Phi\" (1960)** với **17 quốc gia** đồng loạt tuyên bố độc lập. Đến năm 1975, thắng lợi của nhân dân Mô-dăm-bích và Ăng-gô-la đã làm sụp đổ hoàn toàn hệ thống thuộc địa kiểu cũ của thực dân phương Tây. Sau nhiều thập kỷ đấu tranh bền bỉ dưới sự lãnh đạo của **Nen-xơn Man-đê-la**, chế độ phân biệt chủng tộc A-pác-thai ở Nam Phi bị xóa bỏ (1993–1994).\n- **Ở Mỹ La-tinh:** Khu vực này được ví như \"lục địa bùng cháy\" trong cuộc đấu tranh chống chế độ độc tài thân Mỹ. Tiêu biểu là thắng lợi của **Cách mạng Cu-ba (1/1/1959)** do **Phi-đen Cát-xtơ-rô** lãnh đạo, lật đổ chế độ độc tài Ba-ti-xta và đưa Cu-ba đi theo con đường xã hội chủ nghĩa.\n\n### 2.3. Ý nghĩa lịch sử\n\nPhong trào giải phóng dân tộc sau năm 1945 đã làm **sụp đổ hoàn toàn hệ thống thuộc địa** của chủ nghĩa thực dân tồn tại hàng trăm năm, đưa hơn 100 quốc gia độc lập mới ra đời ở châu Á, châu Phi và Mỹ La-tinh, góp phần làm thay đổi sâu sắc bản đồ chính trị thế giới."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Vì sao năm 1960 được lịch sử gọi là \"Năm châu Phi\"? (Gợi ý: Có tới 17 nước châu Phi giành được độc lập trong năm này.)\n2. Những nước nào ở Đông Nam Á giành được độc lập ngay trong năm 1945? (Gợi ý: In-đô-nê-xi-a, Việt Nam, Lào.)\n3. Tên vị anh hùng lãnh đạo nhân dân Nam Phi xóa bỏ chế độ phân biệt chủng tộc A-pác-thai là ai? (Gợi ý: Nen-xơn Man-đê-la.)"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Ba quốc gia nào ở Đông Nam Á đã tuyên bố độc lập sớm nhất ngay trong năm 1945?\n\nGợi ý: In-đô-nê-xi-a (17/8/1945), Việt Nam (2/9/1945) và Lào (12/10/1945).\n\n**Câu 2.** Vì sao năm 1960 được gọi là \"Năm châu Phi\"?\n\nGợi ý: Vì trong năm 1960 có tới 17 nước châu Phi đồng loạt giành được độc lập, đánh dấu bước phát triển nhảy vọt của phong trào giải phóng dân tộc tại châu lục này.\n\n**Câu 3.** Sự kiện nào đánh dấu bước ngoặt của phong trào cách mạng ở Mỹ La-tinh sau năm 1945?\n\nGợi ý: Thắng lợi của Cách mạng Cu-ba (1/1/1959) do Phi-đen Cát-xtơ-rô lãnh đạo.\n\n**Câu 4.** Ý nghĩa lớn nhất của phong trào giải phóng dân tộc ở châu Á, châu Phi và Mỹ La-tinh sau Chiến tranh thế giới thứ hai là gì?\n\nGợi ý: Làm sụp đổ hoàn toàn hệ thống thuộc địa của chủ nghĩa thực dân, dẫn tới sự ra đời của hàng loạt quốc gia độc lập và làm thay đổi bản đồ chính trị thế giới."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Sau năm 1945, phong trào giải phóng dân tộc bùng nổ mạnh mẽ ở **châu Á, châu Phi và Mỹ La-tinh**.\n- Tiêu biểu là thắng lợi của **Việt Nam, In-đô-nê-xi-a, Ấn Độ, Trung Quốc**, **\"Năm châu Phi\" (1960)**, cuộc đấu tranh xóa bỏ **chế độ A-pác-thai** ở Nam Phi và **Cách mạng Cu-ba (1959)**.\n- Phong trào đã xóa bỏ hệ thống thuộc địa thực dân, làm thay đổi sâu sắc cục diện thế giới."
     }
   ]
 }

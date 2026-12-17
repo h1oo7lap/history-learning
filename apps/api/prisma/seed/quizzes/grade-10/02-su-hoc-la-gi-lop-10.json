@@ -1,45 +1,257 @@
 {
   "title": "Kiểm tra: Sử học là gì?",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Sử học là gì?\" (Chủ đề 1. Lịch sử và Sử học).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Sử học là gì?\"?",
+      "content": "Sử học là ngành khoa học chuyên nghiên cứu về đối tượng nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Sử học là gì?\".",
+      "explanation": "Sử học là ngành khoa học chuyên nghiên cứu về quá khứ của con người và xã hội loài người.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Quá khứ của con người và xã hội loài người",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Các quy luật vận động của các hành tinh trong vũ trụ",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Cấu trúc hóa học của các loại khoáng sản tự nhiên",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Chỉ nghiên cứu tiểu sử của các vị vua chúa thời phong kiến",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Sử học là gì?\" là Đúng hay Sai?",
+      "content": "Đối tượng nghiên cứu của Sử học bao gồm những phương diện nào của xã hội loài người?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đối tượng nghiên cứu của Sử học bao gồm toàn bộ quá trình hình thành, phát triển và biến đổi của xã hội loài người trên mọi phương diện: chính trị – quân sự, kinh tế – xã hội, văn hóa – tư tưởng trong không gian và thời gian cụ thể.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Mọi phương diện: chính trị – quân sự, kinh tế – xã hội, văn hóa – tư tưởng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ nghiên cứu các cuộc chiến tranh và khởi nghĩa",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chỉ nghiên cứu hoạt động thương mại và tiền tệ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chỉ nghiên cứu tín ngưỡng và tôn giáo cổ đại",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phạm vi nghiên cứu của Sử học chỉ giới hạn ở cấp độ lịch sử một quốc gia hoặc lịch sử thế giới, không nghiên cứu lịch sử cá nhân hay địa phương.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Sử học là gì?\".",
-      "displayOrder": 2,
+      "explanation": "Nhận định này Sai. Phạm vi nghiên cứu của Sử học có thể là lịch sử một cá nhân, một dòng họ, một địa phương, một quốc gia hoặc toàn thể nhân loại.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Ngành khoa học nào giúp Sử học khai quật di chỉ, hiện vật dưới lòng đất để bổ sung thông tin cho những thời kì chưa có chữ viết?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khảo cổ học khai quật các di chỉ, hiện vật dưới lòng đất (như trống đồng Đông Sơn, Hoàng thành Thăng Long) giúp bổ sung thông tin cho những thời kì chưa có chữ viết hoặc sử liệu thành văn còn thiếu.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Khảo cổ học",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thiên văn học",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Toán học",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vật lí hạt nhân",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Việc nghiên cứu địa hình sông Bạch Đằng và quy luật thủy triều để hiểu chiến thắng năm 938 và 1288 thể hiện sự kết hợp giữa Sử học với ngành nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Địa lí học giúp xác định vị trí địa danh cổ, điều kiện tự nhiên, khí hậu, dòng sông, địa hình chiến trường và quy luật thủy triều.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Địa lí học",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hóa học",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Y học",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Âm nhạc học",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phương pháp đồng vị phóng xạ các-bon (C14) được ứng dụng trong nghiên cứu lịch sử nhằm mục đích gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khoa học tự nhiên ứng dụng phương pháp đồng vị phóng xạ các-bon (C14) để xác định niên đại di vật cổ.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Xác định niên đại của các di vật cổ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Dịch thuật các văn bản chữ Hán cổ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vẽ lại bản đồ hành chính hiện đại",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phỏng vấn các nhân chứng lịch sử còn sống",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Dân tộc học / Nhân học hỗ trợ Sử học bằng cách nghiên cứu phong tục, ngôn ngữ, tín ngưỡng và đời sống của các cộng đồng người.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Đúng. Dân tộc học / Nhân học nghiên cứu phong tục, ngôn ngữ, tín ngưỡng và đời sống cộng đồng để lí giải các hiện tượng lịch sử – xã hội trong quá khứ.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Vì sao nói Sử học là ngành khoa học có tính liên ngành?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Vì để phục dựng quá khứ một cách chân thực và toàn diện, Sử học cần kết hợp chặt chẽ với nhiều ngành khoa học khác như khảo cổ học, địa lí học, nhân học, khoa học tự nhiên và công nghệ.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Vì Sử học cần kết hợp với nhiều ngành khoa học khác để phục dựng quá khứ chân thực, toàn diện",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vì Sử học chỉ sử dụng phương pháp của toán học để tính toán sự kiện",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vì các nhà sử học bắt buộc phải làm việc trong phòng thí nghiệm hóa học",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vì Sử học không có đối tượng nghiên cứu riêng của mình",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sử học giữ vai trò nền tảng trong nhóm các ngành khoa học nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sử học giữ vai trò nền tảng trong nhóm các khoa học xã hội và nhân văn.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Khoa học xã hội và nhân văn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Khoa học kĩ thuật và cơ khí",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Khoa học y sinh và dược phẩm",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Khoa học máy tính và trí tuệ nhân tạo",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Công nghệ viễn thám, bản đồ số (GIS) và phân tích ADN cổ cũng có thể được ứng dụng trong nghiên cứu Sử học.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Đúng. Khoa học tự nhiên và công nghệ hiện đại như phân tích ADN cổ, công nghệ viễn thám, bản đồ số (GIS) và số hóa tư liệu hỗ trợ rất hiệu quả cho Sử học.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

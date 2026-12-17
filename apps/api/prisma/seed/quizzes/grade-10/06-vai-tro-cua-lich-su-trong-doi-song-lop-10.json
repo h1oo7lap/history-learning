@@ -1,45 +1,103 @@
 {
   "title": "Kiểm tra: Vai trò của lịch sử trong đời sống",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Vai trò của lịch sử trong đời sống\" (Chủ đề 1. Lịch sử và Sử học).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Vai trò của lịch sử trong đời sống\"?",
+      "content": "Tri thức lịch sử có vai trò gì đối với việc gìn giữ bản sắc và cội nguồn của mỗi cá nhân và cộng đồng?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Vai trò của lịch sử trong đời sống\".",
+      "explanation": "Tri thức lịch sử giúp mỗi cá nhân hiểu rõ truyền thống gia đình, quê hương, dân tộc; qua đó hình thành lòng tự hào và ý thức tự cường dân tộc.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Giúp hiểu rõ truyền thống gia đình, quê hương, dân tộc và hình thành lòng tự hào, tự cường",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Giúp xóa bỏ hoàn toàn mọi phong tục truyền thống của địa phương",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Chỉ có tác dụng giúp học sinh vượt qua các kì thi ở trường",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Làm cho con người chỉ hướng về quá khứ mà không quan tâm đến tương lai",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Vai trò của lịch sử trong đời sống\" là Đúng hay Sai?",
+      "content": "Việc tìm hiểu lịch sử giúp rèn luyện những năng lực nào cho việc học tập suốt đời?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Việc tìm hiểu lịch sử rèn luyện tư duy phản biện, khả năng phân tích thông tin đa chiều và sự thích ứng trước những biến đổi nhanh chóng của thế giới.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Tư duy phản biện, khả năng phân tích thông tin đa chiều và sự thích ứng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ rèn luyện kĩ năng học thuộc lòng máy móc các con số",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Kĩ năng sửa chữa máy móc công nghiệp nặng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Khả năng dự đoán chính xác kết quả xổ số",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Di sản văn hóa nào sau đây thuộc nhóm di sản văn hóa vật thể?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hoàng thành Thăng Long, Phố cổ Hội An, Cố đô Huế là các di tích kiến trúc thuộc nhóm di sản văn hóa vật thể.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Hoàng thành Thăng Long, Phố cổ Hội An, Cố đô Huế",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhã nhạc cung đình Huế",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Dân ca Quan họ Bắc Ninh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Không gian văn hóa Cồng chiêng Tây Nguyên",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Dân ca Quan họ Bắc Ninh và Nhã nhạc cung đình Huế thuộc nhóm di sản văn hóa phi vật thể.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Vai trò của lịch sử trong đời sống\".",
-      "displayOrder": 2,
+      "explanation": "Nhận định này Đúng. Nhã nhạc cung đình Huế, Dân ca Quan họ Bắc Ninh, Không gian văn hóa Cồng chiêng Tây Nguyên đều là di sản văn hóa phi vật thể.",
+      "displayOrder": 4,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +108,160 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Sử học đóng góp như thế nào vào công tác bảo tồn và phát huy giá trị di sản văn hóa?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sử học cung cấp cơ sở khoa học: xác định nguồn gốc, niên đại, giá trị lịch sử – văn hóa – nghệ thuật của di sản, làm căn cứ lập hồ sơ xếp hạng di tích hoặc trình UNESCO ghi danh.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Cung cấp cơ sở khoa học xác định nguồn gốc, niên đại và giá trị để lập hồ sơ bảo tồn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thay thế hoàn toàn các kiến trúc sư trong việc xây dựng khách sạn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đề xuất phá bỏ các di tích cũ để xây dựng công trình hiện đại",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Không có vai trò gì vì di sản chỉ thuộc lĩnh vực nghệ thuật",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhờ tư liệu sử học và khảo cổ học, công tác trùng tu di sản tránh được tình trạng nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhờ tư liệu sử học và khảo cổ học, công tác bảo tồn tránh được tình trạng làm sai lệch hoặc biến dạng giá trị gốc của di sản.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Làm sai lệch hoặc biến dạng giá trị gốc của di sản",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thu hút quá nhiều khách du lịch quốc tế",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phải mất thời gian nghiên cứu trước khi thi công",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Giữ nguyên được nét cổ kính của công trình",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tri thức lịch sử là \"linh hồn\" tạo nên sức hấp dẫn của du lịch văn hóa – lịch sử.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Đúng. Các câu chuyện, nhân vật và sự kiện lịch sử làm tăng giá trị trải nghiệm cho du khách tại bảo tàng, di tích và lễ hội.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Lịch sử đóng góp gì cho sự phát triển của công nghiệp văn hóa?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lịch sử cung cấp kho tàng đề tài phong phú cho điện ảnh, âm nhạc, trò chơi điện tử, thiết kế thời trang và nghệ thuật biểu diễn thực cảnh.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Cung cấp kho tàng đề tài phong phú cho điện ảnh, âm nhạc, trò chơi điện tử, thời trang...",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Cung cấp nguyên liệu thô như sắt, thép cho các nhà máy",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chỉ dùng để viết sách giáo khoa, không ứng dụng vào giải trí",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hạn chế sự sáng tạo của các nghệ sĩ đương đại",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Mối quan hệ giữa Sử học với du lịch và công nghiệp văn hóa là tác động một chiều: chỉ có Sử học hỗ trợ du lịch chứ du lịch không giúp ích cho bảo tồn di sản.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Sai. Đây là tác động hai chiều: phát triển du lịch và công nghiệp văn hóa tạo nguồn thu và động lực xã hội để đầu tư trở lại cho việc nghiên cứu, tu bổ và bảo vệ di sản bền vững.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Quá khứ cung cấp những bài học kinh nghiệm thành công và thất bại về quản trị đất nước, kinh tế – xã hội, ngoại giao để thế hệ sau làm gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thế hệ sau rút ra bài học kinh nghiệm để vận dụng sáng tạo vào cuộc sống hiện đại và định hướng cho tương lai.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Vận dụng sáng tạo vào cuộc sống hiện đại và định hướng cho tương lai",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Áp dụng rập khuôn máy móc mọi chính sách của người xưa",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Quên đi hiện tại để sống theo lối sống thời cổ đại",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phê phán toàn bộ những gì thế hệ trước đã làm",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

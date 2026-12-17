@@ -1,0 +1,9 @@
+{
+  "name": "Chiếu dời đô",
+  "slug": "chieu-doi-do",
+  "type": "ARTIFACT",
+  "rarity": "RARE",
+  "shortDescription": "Bài chiếu dời đô của vua Lý Thái Tổ từ Hoa Lư về Thăng Long",
+  "unlockType": "LESSON_COMPLETE",
+  "unlockRefSlug": "01-nha-ly-va-su-phat-trien-dat-nuoc-lop-5"
+}

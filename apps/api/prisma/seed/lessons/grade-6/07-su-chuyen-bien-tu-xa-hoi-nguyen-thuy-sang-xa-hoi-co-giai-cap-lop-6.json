@@ -3,7 +3,7 @@
   "slug": "07-su-chuyen-bien-tu-xa-hoi-nguyen-thuy-sang-xa-hoi-co-giai-cap-lop-6",
   "chapter": "Chủ đề 2. Nguồn gốc loài người",
   "summary": "Giải thích cơ chế tan rã của xã hội nguyên thủy và sự ra đời của chế độ tư hữu, giai cấp và nhà nước đầu tiên.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 7,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp\" (Chủ đề 2. Nguồn gốc loài người).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được nguyên nhân dẫn đến sự tan rã của xã hội nguyên thủy.\n- Giải thích được sự xuất hiện của chế độ tư hữu và phân hóa giàu – nghèo.\n- Hiểu vì sao xã hội phương Đông phân hóa chậm hơn nhưng vẫn hình thành nhà nước sớm."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được nguyên nhân dẫn đến sự tan rã của xã hội nguyên thủy.\n- Giải thích được quá trình xuất hiện chế độ tư hữu, sự phân hóa giàu – nghèo và hình thành giai cấp, nhà nước.\n- Nêu được nét đặc thù trong quá trình tan rã của xã hội nguyên thủy ở phương Đông và Việt Nam."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Nguyên nhân dẫn đến sự chuyển biến\n- Khi công cụ kim loại phổ biến, năng suất lao động tăng cao tạo ra **của cải dư thừa**.\n- Những người đứng đầu thị tộc, bộ lạc lợi dụng chức quyền chiếm đoạt phần dư thừa đó làm tài sản riêng -> xuất hiện **chế độ tư hữu**.\n\n### 2. Sự phân hóa giai cấp và ra đời nhà nước\n- Gia đình phụ hệ dần thay thế thị tộc; xã hội phân hóa thành kẻ giàu (quý tộc) và người nghèo (dân thường, nô lệ).\n- Nguyên tắc \"làm chung, hưởng chung\" tan vỡ, **xã hội có giai cấp** và **nhà nước đầu tiên** ra đời để điều hành xã hội và bảo vệ trật tự mới.\n- Ở phương Đông (Ai Cập, Lưỡng Hà, Ấn Độ, Trung Quốc, Việt Nam), do nhu cầu trị thủy và làm thủy lợi lớn, quá trình liên kết cộng đồng diễn ra mạnh mẽ."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp",
-      "caption": "Tư liệu minh họa: Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp (Chủ đề 2. Nguồn gốc loài người) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nguyên nhân dẫn đến sự tan rã của xã hội nguyên thủy\n\nTrong xã hội thị tộc trước kia, năng suất lao động còn thấp nên mọi người phải làm chung và hưởng chung, chưa có người giàu, kẻ nghèo. Nhưng khi **công cụ kim loại** xuất hiện và phổ biến:\n\n- Năng suất lao động tăng lên rõ rệt, sản phẩm làm ra không chỉ đủ nuôi sống bản thân mà còn có **của cải dư thừa**.\n- Một số người đứng đầu thị tộc, bộ lạc (tộc trưởng, thủ lĩnh quân sự) đã lợi dụng chức quyền để chiếm đoạt phần sản phẩm dư thừa hoặc đất đai tốt làm tài sản riêng cho gia đình mình. Từ đó, **chế độ tư hữu** (sở hữu tư nhân) ra đời, phá vỡ nguyên tắc \"làm chung, hưởng chung\" của công xã thị tộc.\n\n### 2.2. Sự phân hóa giai cấp và ra đời nhà nước đầu tiên\n\nChế độ tư hữu xuất hiện đã làm biến đổi sâu sắc cấu trúc xã hội:\n\n- **Gia đình phụ hệ** tách ra khỏi thị tộc để sản xuất và sở hữu tài sản riêng.\n- Xã hội bắt đầu **phân hóa giàu – nghèo** và hình thành các **giai cấp** đối lập nhau: tầng lớp quý tộc giàu có nắm quyền lực, tầng lớp dân thường tự do và tầng lớp nô lệ (thường là tù binh chiến tranh hoặc người nghèo mắc nợ).\n- Để quản lí xã hội ngày càng phức tạp, điều hành công việc chung và bảo vệ quyền lợi của tầng lớp thống trị, **nhà nước đầu tiên** đã ra đời. Xã hội nguyên thủy tan rã, nhường chỗ cho **xã hội có giai cấp và nhà nước** (thời kì cổ đại).\n\n### 2.3. Nét riêng trong sự chuyển biến ở phương Đông và Việt Nam\n\nỞ các nước phương Đông cổ đại (Ai Cập, Lưỡng Hà, Ấn Độ, Trung Quốc) và ở Việt Nam, cư dân sinh sống bằng nghề **trồng lúa nước** bên các lưu vực sông lớn. Do nhu cầu đắp đê **trị thủy**, đào kênh làm **thủy lợi** và chống giặc ngoại xâm đòi hỏi sức mạnh tập thể, các công xã nông thôn vẫn tiếp tục tồn tại lâu dài và sự phân hóa giai cấp diễn ra chậm hơn, không quá gay gắt như ở phương Tây, nhưng nhà nước vẫn hình thành rất sớm để tổ chức sản xuất và bảo vệ cộng đồng."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Nguyên nhân sâu xa nào làm tan rã xã hội nguyên thủy? (Gợi ý: Sự xuất hiện công cụ kim loại làm tăng năng suất lao động và tạo ra của cải dư thừa.)\n2. Chế độ tư hữu là gì và dẫn đến hệ quả nào? (Gợi ý: Chế độ chiếm hữu tài sản riêng, dẫn đến phân hóa giàu – nghèo và hình thành giai cấp.)\n3. Vì sao cư dân phương Đông lại liên kết hình thành nhà nước sớm?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Nguyên nhân sâu xa nào dẫn tới sự tan rã của xã hội nguyên thủy?\n\nGợi ý: Sự xuất hiện của công cụ kim loại làm tăng năng suất lao động, tạo ra của cải dư thừa thường xuyên.\n\n**Câu 2.** Chế độ tư hữu là gì? Nó đã tác động như thế nào đến công xã thị tộc?\n\nGợi ý: Chế độ tư hữu là việc cá nhân, gia đình chiếm hữu tài sản riêng; nó phá vỡ nguyên tắc \"làm chung, hưởng chung\" và làm tan rã công xã thị tộc.\n\n**Câu 3.** Xã hội có giai cấp hình thành với những tầng lớp chủ yếu nào?\n\nGợi ý: Quý tộc giàu có (nắm quyền lực), dân thường tự do và nô lệ.\n\n**Câu 4.** Vì sao ở phương Đông và Việt Nam, công xã nông thôn lại tồn tại lâu dài khi xã hội chuyển sang thời kì có nhà nước?\n\nGợi ý: Do nhu cầu hợp sức làm thủy lợi, trị thủy phục vụ nông nghiệp trồng lúa nước và nhu cầu đoàn kết chống ngoại xâm."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- **Công cụ kim loại** -> tăng năng suất lao động -> **của cải dư thừa** -> **chế độ tư hữu** ra đời.\n- Chế độ tư hữu dẫn đến phân hóa giàu – nghèo, hình thành **giai cấp** và **nhà nước**.\n- Ở phương Đông và Việt Nam, nhu cầu **trị thủy – thủy lợi** và chống ngoại xâm thúc đẩy nhà nước ra đời sớm trong khi công xã nông thôn vẫn được duy trì."
     }
   ]
 }

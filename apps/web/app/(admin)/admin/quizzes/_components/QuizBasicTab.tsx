@@ -8,40 +8,40 @@ import type { QuizStatus, Lesson } from '@/features/admin/api';
 import { formatGrade } from '@/lib/format';
 
 export interface QuizBasicTabProps {
-  title: string;
-  setTitle: (val: string) => void;
-  description: string;
-  setDescription: (val: string) => void;
-  status: QuizStatus;
-  setStatus: (val: QuizStatus) => void;
-  gradeId: string;
-  setGradeId: (val: string) => void;
-  lessonIds: string[];
-  setLessonIds: (val: string[]) => void;
-  isEditing: boolean;
-  errors: Record<string, string>;
-  clearError: (field: string) => void;
+ title: string;
+ setTitle: (val: string) => void;
+ description: string;
+ setDescription: (val: string) => void;
+ status: QuizStatus;
+ setStatus: (val: QuizStatus) => void;
+ gradeId: string;
+ setGradeId: (val: string) => void;
+ lessonIds: string[];
+ setLessonIds: (val: string[]) => void;
+ isEditing: boolean;
+ errors: Record<string, string>;
+ clearError: (field: string) => void;
 }
 
 export function QuizBasicTab({
-  title,
-  setTitle,
-  description,
-  setDescription,
-  status,
-  setStatus,
-  gradeId,
-  setGradeId,
-  lessonIds,
-  setLessonIds,
-  isEditing,
-  errors,
-  clearError,
+ title,
+ setTitle,
+ description,
+ setDescription,
+ status,
+ setStatus,
+ gradeId,
+ setGradeId,
+ lessonIds,
+ setLessonIds,
+ isEditing,
+ errors,
+ clearError,
 }: QuizBasicTabProps) {
-  const [lessonSearch, setLessonSearch] = useState('');
-  const { data: gradeOptions = [] } = useGradeOptions();
+ const [lessonSearch, setLessonSearch] = useState('');
+ const { data: gradeOptions = [] } = useGradeOptions();
 
-  const { data: lessonsData, isLoading: lessonsLoading } = useQuery({
+ const { data: lessonsData, isLoading: lessonsLoading } = useQuery({
     queryKey: ['admin-quiz-lesson-lookup', gradeId, lessonSearch],
     queryFn: () =>
       lessonsAdminApi.list({
@@ -50,32 +50,32 @@ export function QuizBasicTab({
         pageSize: 100,
       }),
     enabled: Boolean(gradeId),
-  });
+ });
 
-  const lessons: Lesson[] = lessonsData?.items ?? [];
+ const lessons: Lesson[] = lessonsData?.items ?? [];
 
-  const handleToggleLesson = (id: string) => {
+ const handleToggleLesson = (id: string) => {
     if (lessonIds.includes(id)) {
       setLessonIds(lessonIds.filter((lid) => lid !== id));
     } else {
       setLessonIds([...lessonIds, id]);
       clearError('lessonIds');
     }
-  };
+ };
 
-  const handleSelectAllLessons = () => {
+ const handleSelectAllLessons = () => {
     const allIds = lessons.map((l) => l.id);
     const combined = Array.from(new Set([...lessonIds, ...allIds]));
     setLessonIds(combined);
     if (combined.length > 0) clearError('lessonIds');
-  };
+ };
 
-  const handleDeselectAllLessons = () => {
+ const handleDeselectAllLessons = () => {
     const currentGradeLessonIds = new Set(lessons.map((l) => l.id));
     setLessonIds(lessonIds.filter((id) => !currentGradeLessonIds.has(id)));
-  };
+ };
 
-  return (
+ return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
       {/* ─── 1. Tiêu đề Quiz ─── */}
       <div>
@@ -146,7 +146,7 @@ export function QuizBasicTab({
                 onClick={handleSelectAllLessons}
                 style={{ fontSize: '0.75rem', color: 'var(--brand-600)', padding: '0.15rem 0.4rem' }}
               >
-                ✓ Chọn tất cả
+                Chọn tất cả
               </button>
               <button
                 type="button"
@@ -154,7 +154,7 @@ export function QuizBasicTab({
                 onClick={handleDeselectAllLessons}
                 style={{ fontSize: '0.75rem', color: 'var(--muted)', padding: '0.15rem 0.4rem' }}
               >
-                ✕ Bỏ chọn
+                Bỏ chọn
               </button>
             </div>
           )}
@@ -186,7 +186,7 @@ export function QuizBasicTab({
             <input
               type="text"
               className="input"
-              placeholder="🔍 Tìm nhanh bài học theo tên..."
+              placeholder="Tìm nhanh bài học theo tên..."
               value={lessonSearch}
               onChange={(e) => setLessonSearch(e.target.value)}
               style={{ fontSize: '0.84rem', marginBottom: '0.5rem' }}
@@ -258,7 +258,7 @@ export function QuizBasicTab({
             </div>
             {errors.lessonIds && <p className="field-error" style={{ marginTop: '0.35rem' }}>{errors.lessonIds}</p>}
             <p style={{ fontSize: '0.72rem', color: 'var(--muted)', marginTop: '0.35rem' }}>
-              💡 Mỗi bài quiz cần liên kết với ít nhất 1 bài học. Học sinh cần hoàn thành các bài học này để mở khóa quiz.
+               Mỗi bài quiz cần liên kết với ít nhất 1 bài học. Học sinh cần hoàn thành các bài học này để mở khóa quiz.
             </p>
           </div>
         )}
@@ -295,14 +295,14 @@ export function QuizBasicTab({
           onChange={(e) => setStatus(e.target.value as QuizStatus)}
           style={{ fontSize: '0.88rem' }}
         >
-          <option value="DRAFT">📝 Bản nháp (DRAFT) — Chưa hiển thị cho học sinh</option>
-          <option value="PUBLISHED">📢 Đã xuất bản (PUBLISHED) — Học sinh có thể làm bài</option>
-          <option value="ARCHIVED">📦 Lưu trữ (ARCHIVED) — Tạm dừng bài quiz</option>
+          <option value="DRAFT">Bản nháp (DRAFT) — Chưa hiển thị cho học sinh</option>
+          <option value="PUBLISHED"> Đã xuất bản (PUBLISHED) — Học sinh có thể làm bài</option>
+          <option value="ARCHIVED"> Lưu trữ (ARCHIVED) — Tạm dừng bài quiz</option>
         </select>
         <p style={{ fontSize: '0.75rem', color: 'var(--muted)', marginTop: '0.25rem' }}>
           Lưu ý: Để chuyển sang &ldquo;Đã xuất bản&rdquo;, bài quiz phải có ít nhất 1 câu hỏi và đáp án hợp lệ.
         </p>
       </div>
     </div>
-  );
+ );
 }

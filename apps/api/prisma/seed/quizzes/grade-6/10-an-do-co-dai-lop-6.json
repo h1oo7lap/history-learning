@@ -1,44 +1,44 @@
 {
   "title": "Kiểm tra: Ấn Độ cổ đại",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Ấn Độ cổ đại\" (Chủ đề 3. Xã hội cổ đại phương Đông).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Ấn Độ cổ đại\"?",
+      "content": "Nền văn minh Ấn Độ cổ đại hình thành gắn liền với lưu vực hai con sông lớn nào ở miền Bắc Ấn Độ?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Ấn Độ cổ đại\".",
+      "explanation": "Ở miền Bắc Ấn Độ có hai con sông lớn bồi đắp nên hai đồng bằng phì nhiêu là sông Ấn (phía Tây Bắc) và sông Hằng (phía Đông Bắc).",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Sông Ấn và sông Hằng",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Sông Ti-gơ-rơ và sông Ơ-phơ-rát",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Sông Nin và sông Công-gô",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Sông Hoàng Hà và sông Trường Giang",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Ấn Độ cổ đại\" là Đúng hay Sai?",
+      "content": "Hai đô thị cổ Mô-hen-giô Đa-rô và Ha-ráp-pa xuất hiện dọc lưu vực sông Ấn vào khoảng năm 2500 TCN.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Ấn Độ cổ đại\".",
+      "explanation": "Đúng. Khoảng năm 2500 TCN, những thành thị cổ đại đầu tiên đã xuất hiện dọc lưu vực sông Ấn, tiêu biểu là Mô-hen-giô Đa-rô và Ha-ráp-pa.",
       "displayOrder": 2,
       "answers": [
         {
@@ -50,6 +50,218 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Trong chế độ đẳng cấp Vác-na (Varna) của Ấn Độ cổ đại, đẳng cấp nào giữ vị trí cao nhất?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đẳng cấp Bra-man (tăng lữ, giáo sĩ) giữ vị trí cao nhất trong chế độ Vác-na, lo việc tế lễ và truyền giảng tôn giáo.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Bra-man (tăng lữ, giáo sĩ)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ksa-tri-a (quý tộc, chiến binh)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vai-si-a (nông dân, thợ thủ công, thương nhân)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Su-đra (người hầu hạ, địa vị thấp kém)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong chế độ đẳng cấp Vác-na, người thuộc các đẳng cấp khác nhau có thể tự do kết hôn và thay đổi đẳng cấp theo tài năng.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Quy định của chế độ Vác-na rất khắc nghiệt: con cái sinh ra thuộc đẳng cấp nào suốt đời ở đẳng cấp đó và người khác đẳng cấp không được kết hôn với nhau.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Hai tôn giáo lớn nào ra đời ở Ấn Độ cổ đại và có ảnh hưởng sâu rộng đến châu Á, đặc biệt là Đông Nam Á?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ấn Độ là nơi ra đời của hai tôn giáo lớn trên thế giới là Hin-đu giáo (Ấn Độ giáo) và Phật giáo.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Hin-đu giáo và Phật giáo",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nho giáo và Đạo giáo",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thiên Chúa giáo và Hồi giáo",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thần đạo và Bái hỏa giáo",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phật giáo ra đời vào thế kỉ VI TCN ở Ấn Độ do ai sáng lập?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phật giáo do Tất-đạt-đa Cồ-đàm sáng lập vào thế kỉ VI TCN với tư tưởng bình đẳng, từ bi, bác ái.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Tất-đạt-đa Cồ-đàm",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Khổng Tử",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lão Tử",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ha-mu-ra-bi",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Loại chữ viết nào của người Ấn Độ cổ đại đã trở thành cơ sở cho nhiều chữ viết ở Đông Nam Á sau này?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Ấn Độ cổ đại sáng tạo ra chữ Phạn (Sanskrit), làm cơ sở cho nhiều chữ viết ở khu vực Đông Nam Á sau này.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Chữ Phạn (Sanskrit)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chữ hình nêm",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chữ tượng hình Ai Cập",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chữ Giáp cốt",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Hai bộ sử thi đồ sộ Ma-ha-bha-ra-ta và Ra-ma-y-a-na là di sản văn học tiêu biểu của Ấn Độ cổ đại.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Ấn Độ cổ đại để lại hai bộ sử thi đồ sộ nổi tiếng thế giới là Ma-ha-bha-ra-ta và Ra-ma-y-a-na.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Phát minh toán học vĩ đại nào của người Ấn Độ cổ đại vẫn được cả thế giới sử dụng ngày nay?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Ấn Độ cổ đại sáng tạo ra hệ thống 10 chữ số (từ 0 đến 9), đặc biệt là phát minh ra số 0, giúp việc tính toán trở nên thuận tiện.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Hệ thống 10 chữ số từ 0 đến 9, đặc biệt là số 0",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hệ đếm cơ số 60",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Định lí về tam giác vuông",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bảng cửu chương bằng chữ hình nêm",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Công trình kiến trúc nào sau đây là di sản tiêu biểu của Ấn Độ cổ đại?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đại bảo tháp San-chi và hệ thống chùa hang A-gian-ta là những công trình kiến trúc kì vĩ mang đậm dấu ấn tôn giáo của Ấn Độ cổ đại.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đại bảo tháp San-chi và chùa hang A-gian-ta",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Quần thể Kim tự tháp Ghi-da",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vườn treo Ba-bi-lon",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đền Pác-tê-nông",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

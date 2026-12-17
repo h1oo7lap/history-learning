@@ -3,7 +3,7 @@
   "slug": "04-cach-mang-tu-san-phap-lop-11",
   "chapter": "Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản",
   "summary": "Phân tích tiến trình đi lên đỉnh cao của Cách mạng tư sản Pháp (1789–1794), vai trò của quần chúng nhân dân và ý nghĩa thời đại.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Prise_de_la_Bastille.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 4,
@@ -17,70 +17,37 @@
     "the-gioi-can-dai"
   ],
   "characters": [],
-  "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Cách mạng tư sản Pháp",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Cách mạng tư sản Pháp\" (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Cách mạng tư sản Pháp",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Cách mạng tư sản Pháp\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Cách mạng tư sản Pháp",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Cách mạng tư sản Pháp\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Cách mạng tư sản Pháp",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Cách mạng tư sản Pháp\".",
-      "displayOrder": 4
-    }
+  "events": [
+    "cach-mang-tu-san-phap-1789"
   ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được các giai đoạn phát triển từ lập hiến -> cộng hòa -> chuyên chính Gia-cô-banh.\n- Phân tích được vai trò quyết định của quần chúng nhân dân trong Cách mạng tư sản Pháp.\n- Chứng minh Cách mạng tư sản Pháp là cuộc cách mạng tư sản triệt để nhất."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được tình hình nước Pháp trước cách mạng (kinh tế, chính trị, chế độ Ba đẳng cấp).\n- Phân tích được diễn biến theo chiều hướng đi lên của Cách mạng tư sản Pháp (1789–1794) qua các giai đoạn cầm quyền của phái Lập hiến, Gi-rông-đanh và Gia-cô-banh.\n- Đánh giá được vai trò quyết định của quần chúng nhân dân trong tiến trình cách mạng.\n- Giải thích được vì sao Cách mạng tư sản Pháp được coi là cuộc cách mạng tư sản triệt để nhất thời cận đại."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Tiến trình đi lên đỉnh cao\n- Từ phá ngục Ba-xti (14/7/1789), cách mạng phát triển qua 3 nấc thang:\n  - Phái Lập hiến (1789–1792): Ban hành *Tuyên ngôn Nhân quyền và Dân quyền*, thiết lập quân chủ lập hiến.\n  - Phái Gi-rông-đanh (1792–1793): Xử tử vua Lu-i XVI, lập nền Cộng hòa thứ nhất.\n  - **Phái Gia-cô-banh** (1793–1794, đứng đầu là **M. Rô-be-spie**): Đưa cách mạng lên đỉnh cao, ban hành sắc lệnh chia ruộng đất cho nông dân, tổng động viên đánh bại liên quân phong kiến châu Âu.\n\n### 2. Ý nghĩa lịch sử\n- Lật đổ tận gốc chế độ phong kiến chuyên chế ở Pháp, giải quyết quyền lợi ruộng đất cho nông dân, mở đường cho chủ nghĩa tư bản phát triển và tạo ra hệ tư tưởng dân chủ tư sản lan rộng toàn châu Âu."
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nước Pháp trước cách mạng\n\n- Cuối thế kỉ XVIII, Pháp vẫn là nước nông nghiệp lạc hậu dưới chế độ **quân chủ chuyên chế** của vua **Lu-i XVI**. Ngân khố kiệt quệ vì chiến tranh và chi tiêu xa hoa.\n- Xã hội chia làm **Ba đẳng cấp**: Đẳng cấp thứ nhất (Tăng lữ) và Đẳng cấp thứ hai (Quý tộc) hưởng mọi đặc quyền, không phải nộp thuế; Đẳng cấp thứ ba (tư sản, nông dân, bình dân thành thị) không có quyền lực chính trị nhưng phải gánh mọi loại thuế.\n\n### 2.2. Tiến trình cách mạng đi lên đỉnh cao (1789–1794)\n\n- **Bùng nổ và phái Lập hiến (1789–1792):** Ngày **5/5/1789**, Hội nghị Ba đẳng cấp họp nhưng bế tắc. Ngày **14/7/1789**, quần chúng nhân dân Pa-ri tấn công và chiếm pháo đài **Ba-xti**, mở đầu cách mạng. Tháng **8/1789**, Quốc hội Lập hiến thông qua **Tuyên ngôn Nhân quyền và Dân quyền** (*\"Mọi người sinh ra tự do và bình đẳng về quyền lợi\"*). Năm 1791, Hiến pháp đầu tiên được ban hành, thiết lập chế độ quân chủ lập hiến.\n- **Phái Gi-rông-đanh và nền Cộng hòa thứ nhất (8/1792–6/1793):** Trước nguy cơ phản cách mạng và sự can thiệp của liên quân phong kiến Áo – Phổ, ngày **10/8/1792** nhân dân Pa-ri khởi nghĩa bắt giam vua Lu-i XVI. Tháng **9/1792**, nước Pháp thành lập **nền Cộng hòa thứ nhất**; tháng 1/1793, Lu-i XVI bị xử tử.\n- **Chuyên chính dân chủ Gia-cô-banh — Đỉnh cao của cách mạng (6/1793–7/1794):** Phái Gia-cô-banh (đứng đầu là **Mác-xi-mi-li-êng Rô-be-xpi-e**) nắm quyền trong tình thế Tổ quốc lâm nguy. Chính quyền Gia-cô-banh ban hành các sắc lệnh giải quyết triệt để vấn đề ruộng đất cho nông dân, quy định giá tối đa lương thực, thực hiện tổng động viên và đánh bại liên quân ngoại xâm.\n- **Thoái trào (7/1794):** Ngày **27/7/1794** (9 tháng Te-mi-đo), cuộc đảo chính phản cách mạng nổ ra, Rô-be-xpi-e bị xử tử, cách mạng bước vào thoái trào.\n\n### 2.3. Ý nghĩa lịch sử\n\n- Là cuộc cách mạng tư sản **triệt để nhất** thời cận đại: lật đổ chế độ phong kiến chuyên chế, xóa bỏ tàn dư phong kiến ở nông thôn, giải quyết vấn đề ruộng đất cho nông dân và mở đường cho chủ nghĩa tư bản phát triển.\n- Khẳng định vai trò to lớn của **quần chúng nhân dân** trong việc đẩy cách mạng tiến lên không ngừng.\n- Tư tưởng tự do, bình đẳng, bác ái lan tỏa khắp châu Âu và thế giới, mở ra thời đại thắng lợi của chủ nghĩa tư bản."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Cách mạng tư sản Pháp",
-      "caption": "Tư liệu minh họa: Cách mạng tư sản Pháp (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Cách mạng tư sản Pháp — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prise_de_la_Bastille.jpg",
+      "alt": "Tranh vẽ sự kiện chiếm pháo đài Ba-xti ngày 14/7/1789 của Jean-Pierre Houël",
+      "caption": "Quần chúng nhân dân Pa-ri tấn công và chiếm pháo đài Ba-xti ngày 14/7/1789, mở đầu Cách mạng tư sản Pháp. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Giai đoạn nào được coi là đỉnh cao của Cách mạng tư sản Pháp? (Gợi ý: Thời kì chuyên chính dân chủ cách mạng Gia-cô-banh 1793–1794.)\n2. Quần chúng nhân dân đóng vai trò gì trong việc đẩy cách mạng Pháp tiến lên?\n3. So sánh mức độ triệt để giữa Cách mạng tư sản Anh và Cách mạng tư sản Pháp."
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Sự kiện nào đánh dấu sự bùng nổ của Cách mạng tư sản Pháp?\n\nGợi ý: Cuộc tấn công và chiếm pháo đài Ba-xti của quần chúng nhân dân Pa-ri vào ngày 14/7/1789.\n\n**Câu 2.** Tuyên ngôn Nhân quyền và Dân quyền (8/1789) khẳng định những giá trị cốt lõi nào?\n\nGợi ý: Tự do, bình đẳng, quyền sở hữu, quyền an toàn và quyền chống áp bức.\n\n**Câu 3.** Vì sao thời kì cầm quyền của phái Gia-cô-banh (1793–1794) được xem là đỉnh cao của Cách mạng tư sản Pháp?\n\nGợi ý: Vì chính quyền Gia-cô-banh đã thực hiện những biện pháp dân chủ, cách mạng triệt để: giải quyết ruộng đất cho nông dân, bảo vệ đời sống dân nghèo và đánh bại thù trong giặc ngoài.\n\n**Câu 4.** Quần chúng nhân dân đóng vai trò như thế nào trong Cách mạng tư sản Pháp?\n\nGợi ý: Là lực lượng chủ yếu trực tiếp làm nên các bước ngoặt (chiếm Ba-xti 1789, khởi nghĩa 10/8/1792, đưa phái Gia-cô-banh lên nắm quyền 1793), đẩy cách mạng đi lên không ngừng."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Cách mạng tư sản Pháp (1789–1794) diễn ra liên tục qua các giai đoạn từ Lập hiến, Gi-rông-đanh đến đỉnh cao là chuyên chính Gia-cô-banh.\n- Các sự kiện mốc: Chiếm Ba-xti (14/7/1789), Tuyên ngôn Nhân quyền và Dân quyền (8/1789), lập nền Cộng hòa (9/1792), chuyên chính Gia-cô-banh (1793–1794).\n- Nhờ sự tham gia quyết liệt của quần chúng nhân dân, đây là cuộc cách mạng tư sản triệt để nhất thời cận đại."
     }
   ]
 }

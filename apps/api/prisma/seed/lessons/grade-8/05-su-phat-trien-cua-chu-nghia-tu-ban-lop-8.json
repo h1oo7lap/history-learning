@@ -3,7 +3,7 @@
   "slug": "05-su-phat-trien-cua-chu-nghia-tu-ban-lop-8",
   "chapter": "Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại",
   "summary": "Tìm hiểu sự thắng lợi và mở rộng của chủ nghĩa tư bản ở châu Âu và Bắc Mỹ nửa sau thế kỉ XIX (thống nhất I-ta-li-a, Đức, Nội chiến Mỹ, cải cách ở Nga).",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 5,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Sự phát triển của chủ nghĩa tư bản",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Sự phát triển của chủ nghĩa tư bản\" (Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Sự phát triển của chủ nghĩa tư bản",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Sự phát triển của chủ nghĩa tư bản\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Sự phát triển của chủ nghĩa tư bản",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Sự phát triển của chủ nghĩa tư bản\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Sự phát triển của chủ nghĩa tư bản",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Sự phát triển của chủ nghĩa tư bản\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được những sự kiện đánh dấu sự xác lập của chủ nghĩa tư bản trên phạm vi châu Âu và Bắc Mỹ.\n- Hiểu được ý nghĩa của Nội chiến Mỹ (1861–1865) và sự thống nhất nước Đức (1871).\n- Nhận biết được những thành tựu của Cách mạng công nghiệp lần thứ hai."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Nêu được những sự kiện đánh dấu sự thắng lợi và mở rộng của chủ nghĩa tư bản ở châu Âu và Bắc Mỹ nửa sau thế kỉ XIX.\n- Trình bày được nét chính và ý nghĩa của quá trình thống nhất I-ta-li-a, thống nhất Đức, Nội chiến Mỹ và cuộc cải cách nông nô ở Nga.\n- Nhận biết được các thành tựu nổi bật của Cách mạng công nghiệp lần thứ hai cuối thế kỉ XIX."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Chủ nghĩa tư bản xác lập trên quy mô lớn\n- Nửa sau thế kỉ XIX, hàng loạt cuộc cách mạng và cải cách nổ ra:\n  - **Thống nhất I-ta-li-a (1859–1870)** với vai trò của G. Ga-ri-ban-đi và Ca-vua.\n  - **Thống nhất nước Đức (1864–1871)** dưới sự lãnh đạo của thủ tướng **Bi-xmác**, đưa Đức thành cường quốc công nghiệp hàng đầu châu Âu.\n  - **Nội chiến Mỹ (1861–1865)**: Tổng thống **A. Lin-côn** đánh bại phe chủ nô miền Nam, xóa bỏ chế độ nô lệ, thống nhất thị trường tư bản.\n  - **Nga (1861)**: Nga hoàng A-lếch-xan-đơ II ban hành sắc lệnh giải phóng nông nô.\n\n### 2. Cách mạng công nghiệp lần thứ hai\n- Cuối thế kỉ XIX, các phát minh về **điện năng** (T. Ê-đi-xơn), động cơ đốt trong, ô tô, máy bay, điện tín thúc đẩy sản xuất tăng vọt."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Sự phát triển của chủ nghĩa tư bản",
-      "caption": "Tư liệu minh họa: Sự phát triển của chủ nghĩa tư bản (Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Sự phát triển của chủ nghĩa tư bản — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Chủ nghĩa tư bản xác lập trên phạm vi châu Âu và Bắc Mỹ\n\nNửa sau thế kỉ XIX, chủ nghĩa tư bản tiếp tục phát triển mạnh mẽ và gặt hái thắng lợi thông qua hàng loạt cuộc cách mạng, chiến tranh thống nhất và cải cách:\n\n- **Thống nhất I-ta-li-a (1859–1870):** Trước giữa thế kỉ XIX, I-ta-li-a bị chia cắt thành nhiều vương quốc nhỏ và chịu ách thống trị của ngoại bang. Dưới sự lãnh đạo của Thủ tướng vương quốc Pi-ê-môn là **Ca-vua** và người anh hùng dân tộc **G. Ga-ri-ban-đi** cùng đội quân \"Áo đỏ\", nhân dân I-ta-li-a đã đấu tranh thống nhất đất nước vào năm 1870.\n- **Thống nhất nước Đức (1864–1871):** Nước Đức bị chia cắt thành hàng chục bang phong kiến, cản trở thị trường thống nhất. Thủ tướng Phổ là **Ô-tô Phôn Bi-xmác** đã dùng chính sách \"sắt và máu\" (tiến hành chiến tranh với Đan Mạch, Áo và Pháp) để thống nhất đất nước. Tháng 1/1871, Đế chế Đức ra đời, mở đường cho Đức nhanh chóng vươn lên thành cường quốc công nghiệp hàng đầu châu Âu.\n- **Nội chiến ở Mỹ (1861–1865):** Mâu thuẫn giữa miền Bắc (phát triển công nghiệp tư bản, dùng lao động tự do) và miền Nam (kinh tế đồn điền dựa trên lao động nô lệ da đen) dẫn tới nội chiến. Tổng thống **Áp-ra-ham Lin-côn** đã ban hành *Sắc lệnh giải phóng nô lệ* (1863) và đánh bại phe chủ nô miền Nam năm 1865, giữ vững sự thống nhất quốc gia và tạo thị trường rộng lớn cho kinh tế tư bản Mỹ.\n- **Cải cách nông nô ở Nga (1861):** Trước nguy cơ bùng nổ cách mạng từ bên dưới, Nga hoàng **A-lếch-xan-đơ II** ban hành sắc lệnh giải phóng nông nô, xóa bỏ chế độ nông nô, tạo nguồn nhân công cho công nghiệp tư bản Nga phát triển.\n\n### 2.2. Cách mạng công nghiệp lần thứ hai\n\nTừ khoảng thập niên 70 của thế kỉ XIX, nhờ ứng dụng các phát minh khoa học mới, nhân loại bước vào **Cách mạng công nghiệp lần thứ hai** với trọng tâm là **điện năng, luyện kim, hóa chất và động cơ đốt trong**:\n\n- **Năng lượng điện:** Phát minh máy phát điện, động cơ điện và bóng đèn điện (tiêu biểu là **T. Ê-đi-xơn**) làm thay đổi hoàn toàn sản xuất công nghiệp và sinh hoạt.\n- **Giao thông và thông tin:** Động cơ đốt trong ra đời thúc đẩy ngành sản xuất ô tô (C. Ben, H. Pho) và máy bay (anh em nhà Rai, 1903); điện tín và điện thoại (A. G. Ben) kết nối thế giới nhanh chóng.\n- **Hệ quả:** Sản lượng công nghiệp thế giới tăng vọt, nhưng đồng thời thúc đẩy sự ra đời của các công ty độc quyền khổng lồ."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Nội chiến Mỹ (1861–1865) do Tổng thống A. Lin-côn lãnh đạo mang lại kết quả quan trọng nào? (Gợi ý: Xóa bỏ chế độ nô lệ, giữ vững thống nhất đất nước và thúc đẩy kinh tế tư bản.)\n2. Ai là người đóng vai trò chủ chốt trong quá trình thống nhất nước Đức bằng \"sắt và máu\"? (Gợi ý: Thủ tướng Ót-tô phôn Bi-xmác.)\n3. Nêu điểm mới của Cách mạng công nghiệp lần thứ hai so với lần thứ nhất."
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Kể tên các nhân vật tiêu biểu gắn với quá trình thống nhất I-ta-li-a và thống nhất nước Đức.\n\nGợi ý: Thống nhất I-ta-li-a gắn với Ca-vua và G. Ga-ri-ban-đi; thống nhất nước Đức gắn với Thủ tướng Phổ Ô-tô Phôn Bi-xmác.\n\n**Câu 2.** Nguyên nhân nào dẫn tới cuộc Nội chiến ở Mỹ (1861–1865)?\n\nGợi ý: Mâu thuẫn gay gắt giữa nền công nghiệp tư bản ở miền Bắc (cần lao động tự do) và kinh tế đồn điền chủ nô ở miền Nam (duy trì chế độ nô lệ).\n\n**Câu 3.** Thắng lợi của phe miền Bắc do Tổng thống A. Lin-côn lãnh đạo có ý nghĩa gì đối với nước Mỹ?\n\nGợi ý: Xóa bỏ chế độ nô lệ, giữ vững sự thống nhất đất nước và mở đường cho chủ nghĩa tư bản ở Mỹ phát triển mạnh mẽ.\n\n**Câu 4.** Nêu những lĩnh vực và phát minh tiêu biểu của Cách mạng công nghiệp lần thứ hai.\n\nGợi ý: Điện năng (máy phát điện, bóng đèn của Ê-đi-xơn), động cơ đốt trong, ô tô, máy bay (anh em nhà Rai), điện thoại (A. G. Ben) và ngành hóa chất, luyện kim."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Nửa sau thế kỉ XIX, chủ nghĩa tư bản thắng lợi và mở rộng qua: **thống nhất I-ta-li-a (1870)**, **thống nhất Đức (1871)**, **Nội chiến Mỹ (1861–1865)** và **cải cách nông nô ở Nga (1861)**.\n- **Cách mạng công nghiệp lần thứ hai** cuối thế kỉ XIX gắn với **điện năng, động cơ đốt trong, ô tô, máy bay và thông tin liên lạc**, đưa sản xuất tư bản lên tầm cao mới."
     }
   ]
 }

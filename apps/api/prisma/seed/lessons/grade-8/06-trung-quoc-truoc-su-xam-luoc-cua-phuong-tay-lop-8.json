@@ -3,7 +3,7 @@
   "slug": "06-trung-quoc-truoc-su-xam-luoc-cua-phuong-tay-lop-8",
   "chapter": "Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX",
   "summary": "Tìm hiểu quá trình các nước đế quốc xâm lược, xâu xé Trung Quốc từ Chiến tranh thuốc phiện (1840) cùng các phong trào đấu tranh tiêu biểu (Thái bình Thiên quốc, Duy tân Mậu Tuất, Cách mạng Tân Hợi 1911).",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 6,
@@ -16,69 +16,27 @@
   "periods": [],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Trung Quốc trước sự xâm lược của phương Tây",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Trung Quốc trước sự xâm lược của phương Tây\" (Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Trung Quốc trước sự xâm lược của phương Tây",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Trung Quốc trước sự xâm lược của phương Tây\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Trung Quốc trước sự xâm lược của phương Tây",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Trung Quốc trước sự xâm lược của phương Tây\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Trung Quốc trước sự xâm lược của phương Tây",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Trung Quốc trước sự xâm lược của phương Tây\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được quá trình Trung Quốc trở thành nước nửa thuộc địa, nửa phong kiến.\n- Nêu được diễn biến và ý nghĩa của Cách mạng Tân Hợi năm 1911 do Tôn Trung Sơn lãnh đạo.\n- Phân tích được hạn chế của Cách mạng Tân Hợi."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được quá trình các nước đế quốc xâm lược, xâu xé Trung Quốc từ Chiến tranh thuốc phiện (1840–1842) đến cuối thế kỉ XIX.\n- Nêu được các phong trào đấu tranh tiêu biểu của nhân dân Trung Quốc: Thái bình Thiên quốc, Duy tân Mậu Tuất và phong trào Nghĩa Hòa đoàn.\n- Trình bày được diễn biến chính, ý nghĩa và hạn chế của Cách mạng Tân Hợi (1911) do Tôn Trung Sơn lãnh đạo."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Quá trình bị xâu xé\n- Từ **Chiến tranh thuốc phiện (1840–1842)** do thực dân Anh gây ra, triều đình Mãn Thanh suy yếu liên tiếp phải kí các điều ước bất bình đẳng.\n- Cuối thế kỉ XIX, các đế quốc Anh, Pháp, Đức, Nga, Nhật, Mỹ chia nhau \"cắt bánh\" vùng ảnh hưởng, biến Trung Quốc thành nước **nửa thuộc địa, nửa phong kiến**.\n\n### 2. Phong trào đấu tranh và Cách mạng Tân Hợi (1911)\n- Nhân dân nổi dậy mạnh mẽ: khởi nghĩa **Thái bình Thiên quốc**, phong trào **Nghĩa Hòa Đoàn**, cuộc vận động **Duy tân Mậu Tuất (1898)**.\n- Năm **1911**, **Tôn Trung Sơn** và Trung Quốc Đồng minh hội lãnh đạo **Cách mạng Tân Hợi**, lật đổ triều đình Mãn Thanh, thành lập **Trung Hoa Dân Quốc** (1912). Tuy nhiên cách mạng chưa xóa bỏ tàn tích phong kiến và chưa đánh đuổi được đế quốc."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Trung Quốc trước sự xâm lược của phương Tây",
-      "caption": "Tư liệu minh họa: Trung Quốc trước sự xâm lược của phương Tây (Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Trung Quốc trước sự xâm lược của phương Tây — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Quá trình xâm lược và xâu xé Trung Quốc\n\nGiữa thế kỉ XIX, Trung Quốc dưới triều đại phong kiến **Mãn Thanh** lâm vào tình trạng suy yếu, bảo thủ và thực hiện chính sách \"bế quan tỏa cảng\". Trong khi đó, các nước tư bản phương Tây ráo riết tìm kiếm thị trường tiêu thụ hàng hóa và nguồn nguyên liệu.\n\n- **Chiến tranh thuốc phiện (1840–1842):** Tư bản Anh buôn bán thuốc phiện trái phép vào Trung Quốc. Khi triều đình Mãn Thanh cử Lâm Tắc Từ tiêu hủy thuốc phiện ở Quảng Châu, thực dân Anh lấy cớ phát động chiến tranh. Thất bại nặng nề, nhà Thanh buộc phải kí **Hiệp ước Nam Kinh (1842)**, nhượng Hồng Kông cho Anh, bồi thường chiến phí và mở 5 cửa biển cho phương Tây buôn bán.\n- **Biến Trung Quốc thành nước nửa thuộc địa, nửa phong kiến:** Sau Anh, lần lượt Pháp, Nga, Đức, Nhật, Mỹ xâu xé, chia nhau vùng ảnh hưởng tại Trung Quốc (như Đức chiếm Sơn Đông, Anh chiếm lưu vực sông Dương Tử, Pháp chiếm vùng Hoa Nam, Nga chiếm vùng Đông Bắc). Cuối thế kỉ XIX, Trung Quốc trở thành nước **nửa thuộc địa, nửa phong kiến**.\n\n### 2.2. Các phong trào đấu tranh tiêu biểu cuối thế kỉ XIX\n\n- **Phong trào Thái bình Thiên quốc (1851–1864):** Do **Hồng Tú Toàn** lãnh đạo, là cuộc khởi nghĩa nông dân quy mô lớn chống lại triều đình Mãn Thanh và sự can thiệp của phương Tây, nhưng cuối cùng bị đàn áp.\n- **Cuộc vận động Duy tân (1898):** Do **Khang Hữu Vi** và **Lương Khải Siêu** khởi xướng nhằm cải cách đất nước theo con đường tư bản chủ nghĩa, song chỉ tồn tại được hơn 100 ngày (**Bách nhật Duy tân**) thì bị thế lực bảo thủ của Từ Hi Thái hậu dập tắt.\n- **Phong trào Nghĩa Hòa đoàn (1899–1901):** Phong trào nông dân chống đế quốc rầm rộ ở miền Bắc Trung Quốc, nhưng bị liên quân 8 nước đế quốc đàn áp đẫm máu.\n\n### 2.3. Cách mạng Tân Hợi (1911)\n\n- **Tổ chức và tư tưởng:** Năm 1905, **Tôn Trung Sơn** thành lập **Trung Quốc Đồng minh hội** với học thuyết **Tam dân** (*Dân tộc độc lập, Dân quyền tự do, Dân sinh hạnh phúc*), nhằm đánh đổ Mãn Thanh, thành lập Dân quốc.\n- **Diễn biến:** Ngày **10/10/1911**, khởi nghĩa bùng nổ tại **Vũ Xương** và nhanh chóng lan rộng ra nhiều tỉnh miền Nam, miền Trung. Tháng 12/1911, **Trung Hoa Dân quốc** được thành lập, Tôn Trung Sơn được bầu làm Đại Tổng thống lâm thời.\n- **Kết quả và hạn chế:** Đầu năm 1912, vua Thanh thoái vị, chấm dứt hơn 2.000 năm chế độ quân chủ chuyên chế ở Trung Quốc. Tuy nhiên, do tư sản Trung Quốc thỏa hiệp, chính quyền rơi vào tay **Viên Thế Khải**; cách mạng không xóa bỏ được tận gốc chế độ phong kiến và không đuổi được đế quốc xâm lược."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Sự kiện nào mở đầu cho quá trình các nước tư bản phương Tây xâm lược Trung Quốc? (Gợi ý: Chiến tranh thuốc phiện năm 1840–1842.)\n2. Cách mạng Tân Hợi (1911) do ai lãnh đạo và đạt được thành quả lớn nhất nào? (Gợi ý: Tôn Trung Sơn; lật đổ chế độ quân chủ chuyên chế tồn tại hàng nghìn năm, lập Trung Hoa Dân Quốc.)\n3. Nêu hạn chế cơ bản của Cách mạng Tân Hợi 1911."
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Sự kiện nào mở đầu cho quá trình xâm lược Trung Quốc của các nước tư bản phương Tây?\n\nGợi ý: Chiến tranh thuốc phiện (1840–1842) do thực dân Anh phát động, kết thúc bằng Hiệp ước Nam Kinh năm 1842.\n\n**Câu 2.** Vì sao cuối thế kỉ XIX, Trung Quốc trở thành nước nửa thuộc địa, nửa phong kiến?\n\nGợi ý: Vì triều đình Mãn Thanh vẫn còn tồn tại trên danh nghĩa nhưng thực chất bị các nước đế quốc (Anh, Pháp, Đức, Nga, Nhật, Mỹ) xâu xé, chia nhau vùng ảnh hưởng và thao túng kinh tế – chính trị.\n\n**Câu 3.** Kể tên ba phong trào yêu nước, cải cách tiêu biểu ở Trung Quốc trước năm 1911.\n\nGợi ý: Phong trào Thái bình Thiên quốc (1851–1864), Cuộc vận động Duy tân Mậu Tuất (1898) và Phong trào Nghĩa Hòa đoàn (1899–1901).\n\n**Câu 4.** Nêu ý nghĩa lịch sử và hạn chế của Cách mạng Tân Hợi năm 1911.\n\nGợi ý: Ý nghĩa: lật đổ triều đình Mãn Thanh, chấm dứt chế độ quân chủ chuyên chế hơn 2.000 năm và mở đường cho chủ nghĩa tư bản phát triển. Hạn chế: không thủ tiêu triệt để phong kiến, không đánh đuổi được đế quốc và quyền lực rơi vào tay Viên Thế Khải."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Từ **Chiến tranh thuốc phiện (1840–1842)**, Trung Quốc từng bước bị các nước đế quốc xâu xé thành nước **nửa thuộc địa, nửa phong kiến**.\n- Nhân dân và sĩ phu Trung Quốc đã nổi dậy qua các phong trào **Thái bình Thiên quốc**, **Duy tân (1898)** và **Nghĩa Hòa đoàn**.\n- **Cách mạng Tân Hợi (10/1911)** do **Tôn Trung Sơn** và Trung Quốc Đồng minh hội lãnh đạo đã lật đổ triều Mãn Thanh, lập nên **Trung Hoa Dân quốc**, nhưng vẫn là cuộc cách mạng tư sản **không triệt để**."
     }
   ]
 }

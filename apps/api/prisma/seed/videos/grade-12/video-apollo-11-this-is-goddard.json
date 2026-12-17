@@ -1,0 +1,41 @@
+{
+  "slug": "video-apollo-11-this-is-goddard",
+  "kind": "DOCUMENTARY",
+  "title": "Apollo 11 qua tư liệu NASA Goddard",
+  "description": "Phim tư liệu về vai trò của hệ thống liên lạc trong chuyến bay Apollo 11. Có thể sử dụng để tìm hiểu thành tựu khoa học và công nghệ trong bối cảnh cuộc đua không gian. Video tiếng Anh, có nguồn phụ đề gốc.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_12",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "en",
+  "provider": "MP4",
+  "sourceUrl": "https://svs.gsfc.nasa.gov/13270/",
+  "sourceName": "NASA Goddard Space Flight Center / National Archives",
+  "publisher": "NASA Goddard Space Flight Center / National Archives",
+  "playbackKey": "https://svs.gsfc.nasa.gov/vis/a010000/a013200/a013270/Apollo11.mp4",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Ưu tiên phát từ NASA, ghi nguồn NASA Goddard và National Archives, kiểm tra điều khoản của tư liệu ghi nguồn bên thứ ba trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [],
+  "transcript": {
+    "sourceUrl": "https://svs.gsfc.nasa.gov/vis/a010000/a013200/a013270/Apollo11.en_US.srt",
+    "verifiedAt": "2026-12-01T19:39:19.73",
+    "segments": [
+      {
+        "at": 19,
+        "text": "Lời dẫn nói rằng công tác chuẩn bị phóng Apollo 11 tại Cape Kennedy đã hoàn tất."
+      },
+      {
+        "at": 28,
+        "text": "Phụ đề nêu ba phi hành gia của Apollo 11 là Armstrong, Aldrin và Collins."
+      },
+      {
+        "at": 222,
+        "text": "Tàu đổ bộ Mặt Trăng Eagle bắt đầu hạ thấp độ cao về phía bề mặt Mặt Trăng."
+      }
+    ]
+  }
+}

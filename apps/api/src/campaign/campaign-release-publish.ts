@@ -33,7 +33,7 @@ export async function publishDraftRelease(tx: Prisma.TransactionClient, releaseI
             !video.durationSeconds || !video.embedReviewed || !video.rightsNote) throw new Error(`Invalid video: ${a.id}`);
       } else if (a.type === 'LESSON') {
         const r = a.lessonRevision;
-        if (a.quizRevisionId || a.config !== null || !r || r.status !== 'PUBLISHED' || r.lesson.status !== 'PUBLISHED' || r.lesson.gradeId !== release.campaign.gradeId) throw new Error(`Invalid lesson revision: ${a.id}`);
+        if (a.quizRevisionId || a.config !== null || !r || r.status !== 'PUBLISHED' || r.lesson.status !== 'PUBLISHED') throw new Error(`Invalid lesson revision: ${a.id}`);
       } else if (a.type === 'QUIZ') {
         const r = a.quizRevision;
         if (a.lessonRevisionId || a.config !== null || !r || r.status !== 'PUBLISHED' || r.quiz.status !== 'PUBLISHED' || r.quiz.gradeId !== release.campaign.gradeId || r.quiz.lessons.length === 0 || r.quiz.lessons.some(ql => ql.lesson.status !== 'PUBLISHED' || ql.lesson.gradeId !== release.campaign.gradeId)) throw new Error(`Invalid quiz revision: ${a.id}`);

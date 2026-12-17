@@ -1,120 +1,128 @@
 'use client';
 
+import { Pencil, Trash2 } from 'lucide-react';
+
 import { useState, useEffect, useCallback, useRef, type ReactNode } from 'react';
 import { StatusBadge } from '../admin/StatusBadge';
 
 // ─── Types ──────────────────────────────────────────────────────
 
 export interface ColumnDef<T> {
-  key: string;
-  header: string;
-  /** Custom cell renderer. Falls back to item[key] */
-  render?: (item: T, index: number) => ReactNode;
-  /** Header alignment */
-  align?: 'left' | 'center' | 'right';
-  /** Minimum width */
-  minWidth?: number;
-  /** Maximum width */
-  maxWidth?: number;
-  /** Don't wrap */
-  nowrap?: boolean;
-  /** Truncate text with ellipsis (...) and show tooltip */
-  ellipsis?: boolean;
+ key: string;
+ header: string;
+ /** Custom cell renderer. Falls back to item[key] */
+ render?: (item: T, index: number) => ReactNode;
+ /** Header alignment */
+ align?: 'left' | 'center' | 'right';
+ /** Minimum width */
+ minWidth?: number;
+ /** Maximum width */
+ maxWidth?: number;
+ /** Don't wrap */
+ nowrap?: boolean;
+ /** Truncate text with ellipsis (...) and show tooltip */
+ ellipsis?: boolean;
 }
 
 export interface PaginatedData<T> {
-  items: T[];
-  page: number;
-  pageSize: number;
-  total: number;
-  totalPages: number;
+ items: T[];
+ page: number;
+ pageSize: number;
+ total: number;
+ totalPages: number;
 }
 
 export interface DataTableProps<T extends { id: string }> {
-  /** Column definitions */
-  columns: ColumnDef<T>[];
-  /** Paginated result from server */
-  data: PaginatedData<T> | undefined;
-  /** Loading state */
-  isLoading: boolean;
-  /** Error state */
-  isError: boolean;
-  /** Current page (1-indexed) */
-  page: number;
-  /** Page size */
-  pageSize: number;
-  /** Search query */
-  search: string;
-  /** Status filter */
-  statusFilter: string;
-  /** Page change handler */
-  onPageChange: (page: number) => void;
-  /** Page size change handler */
-  onPageSizeChange: (size: number) => void;
-  /** Search change handler (debounced internally) */
-  onSearchChange: (search: string) => void;
-  /** Status filter change handler */
-  onStatusFilterChange: (status: string) => void;
-  /** Optional: status filter options. Default: ACTIVE/INACTIVE */
-  statusOptions?: { value: string; label: string }[];
-  /** Entity label for empty states */
-  entityLabel: string;
-  /** Emoji icon for the entity */
-  entityIcon: string;
-  /** Search placeholder */
-  searchPlaceholder?: string;
-  /** "Create" button label */
-  createLabel?: string;
-  /** On create click */
-  onCreate?: () => void;
-  /** Optional row actions renderer */
-  renderActions?: (item: T) => ReactNode;
-  /** Custom extra filter elements */
-  extraFilters?: ReactNode;
-  /** Whether extra filters are currently active */
-  hasExtraFilters?: boolean;
-  /** Callback to reset extra filters */
-  onClearExtraFilters?: () => void;
-  /** Unique id prefix for testing */
-  idPrefix?: string;
+ /** Column definitions */
+ columns: ColumnDef<T>[];
+ /** Paginated result from server */
+ data: PaginatedData<T> | undefined;
+ /** Loading state */
+ isLoading: boolean;
+ /** Error state */
+ isError: boolean;
+ /** Current page (1-indexed) */
+ page: number;
+ /** Page size */
+ pageSize: number;
+ /** Search query */
+ search: string;
+ /** Status filter */
+ statusFilter: string;
+ /** Page change handler */
+ onPageChange: (page: number) => void;
+ /** Page size change handler */
+ onPageSizeChange: (size: number) => void;
+ /** Search change handler (debounced internally) */
+ onSearchChange: (search: string) => void;
+ /** Status filter change handler */
+ onStatusFilterChange: (status: string) => void;
+ /** Optional: status filter options. Default: ACTIVE/INACTIVE */
+ statusOptions?: { value: string; label: string }[];
+ /** Entity label for empty states */
+ entityLabel: string;
+ /** Optional eyebrow text for the banner */
+ eyebrow?: string;
+ /** Optional description text for the banner */
+ description?: string;
+ /** Emoji icon for the entity */
+ entityIcon: React.ReactNode;
+ /** Search placeholder */
+ searchPlaceholder?: string;
+ /** "Create" button label */
+ createLabel?: string;
+ /** On create click */
+ onCreate?: () => void;
+ /** Optional row actions renderer */
+ renderActions?: (item: T) => ReactNode;
+ /** Custom extra filter elements */
+ extraFilters?: ReactNode;
+ /** Whether extra filters are currently active */
+ hasExtraFilters?: boolean;
+ /** Callback to reset extra filters */
+ onClearExtraFilters?: () => void;
+ /** Unique id prefix for testing */
+ idPrefix?: string;
 }
 
 // ─── Component ──────────────────────────────────────────────────
 
 export function DataTable<T extends { id: string }>({
-  columns,
-  data,
-  isLoading,
-  isError,
-  page,
-  pageSize,
-  search,
-  statusFilter,
-  onPageChange,
-  onPageSizeChange,
-  onSearchChange,
-  onStatusFilterChange,
-  statusOptions,
-  entityLabel,
-  entityIcon,
-  searchPlaceholder,
-  createLabel,
-  extraFilters,
-  hasExtraFilters,
-  onClearExtraFilters,
-  onCreate,
-  renderActions,
-  idPrefix,
+ columns,
+ data,
+ isLoading,
+ isError,
+ page,
+ pageSize,
+ search,
+ statusFilter,
+ onPageChange,
+ onPageSizeChange,
+ onSearchChange,
+ onStatusFilterChange,
+ statusOptions,
+ entityLabel,
+ eyebrow,
+ description,
+ entityIcon,
+ searchPlaceholder,
+ createLabel,
+ extraFilters,
+ hasExtraFilters,
+ onClearExtraFilters,
+ onCreate,
+ renderActions,
+ idPrefix,
 }: DataTableProps<T>) {
-  const [searchInput, setSearchInput] = useState(search);
-  const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+ const [searchInput, setSearchInput] = useState(search);
+ const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  // Keep searchInput in sync when parent clears search
-  useEffect(() => {
+ // Keep searchInput in sync when parent clears search
+ useEffect(() => {
     setSearchInput(search);
-  }, [search]);
+ }, [search]);
 
-  const handleSearchInput = useCallback(
+ const handleSearchInput = useCallback(
     (val: string) => {
       setSearchInput(val);
       if (debounceRef.current) clearTimeout(debounceRef.current);
@@ -124,37 +132,45 @@ export function DataTable<T extends { id: string }>({
       }, 300);
     },
     [onSearchChange, onPageChange],
-  );
+ );
 
-  const handleSearchKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+ const handleSearchKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === 'Enter') {
       if (debounceRef.current) clearTimeout(debounceRef.current);
       onSearchChange(searchInput);
       onPageChange(1);
     }
-  };
+ };
 
-  const handleStatusChange = (val: string) => {
+ const handleStatusChange = (val: string) => {
     onStatusFilterChange(val);
     onPageChange(1);
-  };
+ };
 
-  const clearFilters = () => {
+ const clearFilters = () => {
     setSearchInput('');
     onSearchChange('');
     onStatusFilterChange('');
     onClearExtraFilters?.();
     onPageChange(1);
-  };
+ };
 
-  const hasFilters = Boolean(search || statusFilter || hasExtraFilters);
-  const totalPages = data?.totalPages ?? 1;
-  const defaultStatusOptions = statusOptions ?? [
+ const [lastData, setLastData] = useState<PaginatedData<T> | undefined>(data);
+ useEffect(() => {
+    if (data) {
+       setLastData(data);
+    }
+ }, [data]);
+ const activeData = data ?? (isLoading ? lastData : undefined);
+ const showInitialLoading = isLoading && !activeData;
+ const hasFilters = Boolean(search || statusFilter || hasExtraFilters);
+ const totalPages = activeData?.totalPages ?? 1;
+ const defaultStatusOptions = statusOptions ?? [
     { value: 'ACTIVE', label: 'Hoạt động' },
     { value: 'INACTIVE', label: 'Ẩn' },
-  ];
+ ];
 
-  const thStyle: React.CSSProperties = {
+ const thStyle: React.CSSProperties = {
     padding: '0.75rem 1rem',
     textAlign: 'left',
     fontWeight: 600,
@@ -163,84 +179,38 @@ export function DataTable<T extends { id: string }>({
     fontSize: '0.8rem',
     textTransform: 'uppercase',
     letterSpacing: '0.04em',
-  };
+ };
 
-  const tdStyle: React.CSSProperties = {
+ const tdStyle: React.CSSProperties = {
     padding: '0.875rem 1rem',
-  };
+ };
 
-  return (
-    <div>
+ return (
+    <div className="space-y-4">
       {/* Header */}
-      <div
-        style={{
-          display: 'flex',
-          alignItems: 'flex-start',
-          justifyContent: 'space-between',
-          marginBottom: '1.5rem',
-          gap: '1rem',
-          flexWrap: 'wrap',
-        }}
-      >
-        <div>
-          <h1 style={{ fontSize: '1.5rem', fontWeight: 800, margin: 0 }}>
-            {entityIcon} {entityLabel}
-          </h1>
-          <p style={{ color: 'var(--muted)', fontSize: '0.875rem', margin: '0.25rem 0 0' }}>
-            Quản lý {entityLabel.toLowerCase()}
-          </p>
-        </div>
-        {onCreate && (
-          <button
-            className="btn btn-primary btn-sm"
-            onClick={onCreate}
-            id={idPrefix ? `btn-create-${idPrefix}` : undefined}
-          >
-            + {createLabel ?? `Thêm ${entityLabel.toLowerCase()}`}
-          </button>
-        )}
-      </div>
+      <header className="a15-video-head">
+        <p>{eyebrow ?? `KHO NỘI DUNG / ${entityLabel.toUpperCase()}`}</p>
+        <h1 className="text-2xl font-bold">Quản lý {entityLabel.toLowerCase()}</h1>
+        <span>{description ?? `Quản lý danh sách, trạng thái và nội dung ${entityLabel.toLowerCase()}.`}</span>
+      </header>
 
       {/* Filters */}
-      <div
-        style={{
-          display: 'flex',
-          gap: '0.75rem',
-          marginBottom: '1rem',
-          flexWrap: 'wrap',
-          alignItems: 'center',
-        }}
-      >
-        <div style={{ position: 'relative', flex: '1 1 240px', maxWidth: 320 }}>
-          <span
-            style={{
-              position: 'absolute',
-              left: '0.75rem',
-              top: '50%',
-              transform: 'translateY(-50%)',
-              color: 'var(--muted)',
-              fontSize: '0.9rem',
-              pointerEvents: 'none',
-            }}
-          >
-            🔍
-          </span>
+      <div className="a15-filter flex flex-wrap items-center gap-2">
+        <div className="min-w-[220px] flex-1">
           <input
-            className="input"
+            className="a15-control w-full rounded-lg border border-line bg-card p-2"
             placeholder={searchPlaceholder ?? `Tìm kiếm ${entityLabel.toLowerCase()}...`}
             value={searchInput}
             onChange={(e) => handleSearchInput(e.target.value)}
             onKeyDown={handleSearchKeyDown}
-            style={{ paddingLeft: '2.25rem' }}
             id={idPrefix ? `input-search-${idPrefix}` : undefined}
           />
         </div>
         {extraFilters}
         <select
-          className="input"
+          className="a15-control rounded-lg border border-line bg-card p-2 sm:w-48"
           value={statusFilter}
           onChange={(e) => handleStatusChange(e.target.value)}
-          style={{ maxWidth: 180, flex: '0 0 auto' }}
           id={idPrefix ? `select-status-${idPrefix}` : undefined}
         >
           <option value="">Tất cả trạng thái</option>
@@ -251,15 +221,28 @@ export function DataTable<T extends { id: string }>({
           ))}
         </select>
         {hasFilters && (
-          <button className="btn btn-ghost btn-sm" onClick={clearFilters}>
-            ✕ Xóa bộ lọc
+          <button type="button" className="btn btn-ghost btn-sm" onClick={clearFilters}>
+            Xóa bộ lọc
           </button>
         )}
       </div>
 
+      {onCreate && (
+        <div>
+          <button
+            type="button"
+            className="a15-button rounded-lg border border-[#173b33] bg-[#173b33] px-3 py-2 text-sm font-medium text-[#fff8e7] hover:bg-[#102e29] disabled:opacity-50"
+            onClick={onCreate}
+            id={idPrefix ? `btn-create-${idPrefix}` : undefined}
+          >
+            {createLabel ?? `Thêm ${entityLabel.toLowerCase()}`}
+          </button>
+        </div>
+      )}
+
       {/* Table card */}
-      <div className="card" style={{ overflow: 'hidden' }}>
-        {isLoading ? (
+      <div className="card" style={{ overflow: 'hidden', opacity: isLoading && activeData ? 0.6 : 1, pointerEvents: isLoading && activeData ? 'none' : undefined, transition: 'opacity 150ms ease' }}>
+        {showInitialLoading ? (
           <div style={{ padding: '3rem', textAlign: 'center', color: 'var(--muted)' }}>
             <div
               className="data-table-spinner"
@@ -277,13 +260,13 @@ export function DataTable<T extends { id: string }>({
           </div>
         ) : isError ? (
           <div style={{ padding: '3rem', textAlign: 'center', color: 'var(--error)' }}>
-            <div style={{ fontSize: '2.5rem', marginBottom: '0.75rem' }}>⚠️</div>
+            <div style={{ fontSize: '2.5rem', marginBottom: '0.75rem' }}></div>
             <p style={{ fontWeight: 600 }}>Không thể tải dữ liệu</p>
             <p style={{ color: 'var(--muted)', fontSize: '0.875rem' }}>
               Vui lòng kiểm tra kết nối và thử lại.
             </p>
           </div>
-        ) : !data?.items.length ? (
+        ) : !activeData?.items.length ? (
           <div style={{ padding: '3rem', textAlign: 'center' }}>
             <div style={{ fontSize: '3rem', marginBottom: '1rem', opacity: 0.5 }}>{entityIcon}</div>
             <h3 style={{ fontWeight: 700, marginBottom: '0.5rem' }}>
@@ -327,12 +310,12 @@ export function DataTable<T extends { id: string }>({
                 </tr>
               </thead>
               <tbody>
-                {data.items.map((item, rowIdx) => (
+                {activeData.items.map((item, rowIdx) => (
                   <tr
                     key={item.id}
                     style={{
                       borderBottom:
-                        rowIdx < data.items.length - 1 ? '1px solid var(--border)' : 'none',
+                        rowIdx < activeData.items.length - 1 ? '1px solid var(--border)' : 'none',
                       transition: 'background 0.12s ease',
                     }}
                     onMouseEnter={(e) => (e.currentTarget.style.background = 'var(--surface-2)')}
@@ -394,7 +377,7 @@ export function DataTable<T extends { id: string }>({
       </div>
 
       {/* Pagination */}
-      {data && (totalPages > 1 || data.total > 0) && (
+      {activeData && (totalPages > 1 || activeData.total > 0) && (
         <div
           style={{
             display: 'flex',
@@ -407,7 +390,7 @@ export function DataTable<T extends { id: string }>({
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', flexWrap: 'wrap' }}>
             <p style={{ color: 'var(--muted)', fontSize: '0.875rem', margin: 0 }}>
-              Tổng cộng <strong>{data.total}</strong> {entityLabel.toLowerCase()}
+              Tổng cộng <strong>{activeData.total}</strong> {entityLabel.toLowerCase()}
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
               <span style={{ fontSize: '0.875rem', color: 'var(--muted)', whiteSpace: 'nowrap' }}>
@@ -502,18 +485,18 @@ export function DataTable<T extends { id: string }>({
         }
       `}</style>
     </div>
-  );
+ );
 }
 
 // ─── Pre-built column helpers ───────────────────────────────────
 
 /** Standard "Name + description" column */
 export function nameColumn<T extends { name: string; description?: string | null }>(
-  header = 'Tên',
-  options?: { maxWidth?: number },
+ header = 'Tên',
+ options?: { maxWidth?: number },
 ): ColumnDef<T> {
-  const maxWidth = options?.maxWidth ?? 280;
-  return {
+ const maxWidth = options?.maxWidth ?? 280;
+ return {
     key: 'name',
     header,
     maxWidth,
@@ -548,12 +531,12 @@ export function nameColumn<T extends { name: string; description?: string | null
         )}
       </div>
     ),
-  };
+ };
 }
 
 /** Standard "slug" column */
 export function slugColumn<T extends { slug: string }>(maxWidth = 180): ColumnDef<T> {
-  return {
+ return {
     key: 'slug',
     header: 'Slug',
     maxWidth,
@@ -577,24 +560,24 @@ export function slugColumn<T extends { slug: string }>(maxWidth = 180): ColumnDe
         {item.slug}
       </code>
     ),
-  };
+ };
 }
 
 /** Standard "status" column */
 export function statusColumn<T extends { status: string }>(): ColumnDef<T> {
-  return {
+ return {
     key: 'status',
     header: 'Trạng thái',
     render: (item) => <StatusBadge status={item.status} />,
-  };
+ };
 }
 
 /** Standard "createdAt" column */
 export function dateColumn<T>(
-  key: string = 'createdAt',
-  header: string = 'Ngày tạo',
+ key: string = 'createdAt',
+ header: string = 'Ngày tạo',
 ): ColumnDef<T> {
-  return {
+ return {
     key,
     header,
     nowrap: true,
@@ -603,16 +586,16 @@ export function dateColumn<T>(
         {new Date(String((item as Record<string, unknown>)[key])).toLocaleDateString('vi-VN')}
       </span>
     ),
-  };
+ };
 }
 
 /** Standard action buttons (edit, delete) */
 export function actionButtons<T extends { id: string }>(
-  onEdit: (item: T) => void,
-  onDelete: (item: T) => void,
-  idPrefix?: string,
+ onEdit: (item: T) => void,
+ onDelete: (item: T) => void,
+ idPrefix?: string,
 ) {
-  return function ActionButtonsCell(item: T) {
+ return function ActionButtonsCell(item: T) {
     return (
       <>
         <button
@@ -622,7 +605,7 @@ export function actionButtons<T extends { id: string }>(
           style={{ padding: '0.3rem 0.6rem', fontSize: '1rem' }}
           id={idPrefix ? `btn-edit-${item.id}` : undefined}
         >
-          ✏️
+          <Pencil size={15} aria-hidden="true" />
         </button>
         <button
           className="btn btn-ghost btn-sm"
@@ -631,9 +614,9 @@ export function actionButtons<T extends { id: string }>(
           style={{ padding: '0.3rem 0.6rem', fontSize: '1rem', color: 'var(--error)' }}
           id={idPrefix ? `btn-delete-${item.id}` : undefined}
         >
-          🗑️
+          <Trash2 size={15} aria-hidden="true" />
         </button>
       </>
     );
-  };
+ };
 }

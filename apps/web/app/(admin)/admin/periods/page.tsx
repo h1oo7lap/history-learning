@@ -1,15 +1,17 @@
 'use client';
 
+import { Clock } from 'lucide-react';
+
 import { toast } from 'sonner';
 import {
-  DataTable,
-  EntityForm,
-  ConfirmDialog,
-  nameColumn,
-  slugColumn,
-  statusColumn,
-  dateColumn,
-  actionButtons,
+ DataTable,
+ EntityForm,
+ ConfirmDialog,
+ nameColumn,
+ slugColumn,
+ statusColumn,
+ dateColumn,
+ actionButtons,
 } from '@/components/admin-crud';
 import type { FieldDef, ColumnDef } from '@/components/admin-crud';
 import { useAdminResource } from '@/components/admin-crud/useAdminResource';
@@ -19,50 +21,50 @@ import type { Period } from '@/features/admin/api';
 // ─── Helpers ────────────────────────────────────────────────────
 
 function formatYear(year: number | null): string {
-  if (year == null) return '—';
-  if (year < 0) return `${Math.abs(year)} TCN`;
-  return String(year);
+ if (year == null) return '—';
+ if (year < 0) return `${Math.abs(year)} TCN`;
+ return String(year);
 }
 
 // ─── Field definitions ─────────────────────────────────────────
 
 const FIELDS: FieldDef[] = [
-  {
+ {
     name: 'name',
     label: 'Tên giai đoạn',
     type: 'text',
     required: true,
     placeholder: 'Ví dụ: Thời kỳ Bắc thuộc',
-  },
-  {
+ },
+ {
     name: 'slug',
     label: 'Slug',
     type: 'text',
     placeholder: 'thoi-ky-bac-thuoc',
     hint: '(để trống = tự động)',
-  },
-  {
+ },
+ {
     name: 'startYear',
     label: 'Năm bắt đầu',
     type: 'number',
     placeholder: 'Ví dụ: 111',
     group: 'years',
-  },
-  {
+ },
+ {
     name: 'endYear',
     label: 'Năm kết thúc',
     type: 'number',
     placeholder: 'Ví dụ: 938',
     group: 'years',
-  },
-  {
+ },
+ {
     name: 'description',
     label: 'Mô tả',
     type: 'textarea',
     placeholder: 'Mô tả ngắn về giai đoạn lịch sử...',
     rows: 3,
-  },
-  {
+ },
+ {
     name: 'status',
     label: 'Trạng thái',
     type: 'select',
@@ -70,16 +72,16 @@ const FIELDS: FieldDef[] = [
       { value: 'ACTIVE', label: 'Hoạt động' },
       { value: 'INACTIVE', label: 'Ẩn' },
     ],
-  },
+ },
 ];
 
 // ─── Column definitions ────────────────────────────────────────
 
 const yearColumn: ColumnDef<Period> = {
-  key: 'years',
-  header: 'Niên đại',
-  nowrap: true,
-  render: (item) => {
+ key: 'years',
+ header: 'Niên đại',
+ nowrap: true,
+ render: (item) => {
     if (item.startYear == null && item.endYear == null) {
       return <span style={{ color: 'var(--muted)' }}>—</span>;
     }
@@ -88,27 +90,27 @@ const yearColumn: ColumnDef<Period> = {
         {formatYear(item.startYear)} → {formatYear(item.endYear)}
       </span>
     );
-  },
+ },
 };
 
 const columns = [
-  nameColumn<Period>(),
-  slugColumn<Period>(),
-  yearColumn,
-  statusColumn<Period>(),
-  dateColumn<Period>(),
+ nameColumn<Period>(),
+ slugColumn<Period>(),
+ yearColumn,
+ statusColumn<Period>(),
+ dateColumn<Period>(),
 ];
 
 // ─── Page ──────────────────────────────────────────────────────
 
 export default function AdminPeriodsPage() {
-  const resource = useAdminResource<Period>();
-  const { data, isLoading, isError } = useAdminPeriods(resource.query);
-  const createMutation = useCreatePeriod();
-  const updateMutation = useUpdatePeriod();
-  const deleteMutation = useDeletePeriod();
+ const resource = useAdminResource<Period>();
+ const { data, isLoading, isError } = useAdminPeriods(resource.query);
+ const createMutation = useCreatePeriod();
+ const updateMutation = useUpdatePeriod();
+ const deleteMutation = useDeletePeriod();
 
-  const handleSubmit = async (formData: Record<string, unknown>) => {
+ const handleSubmit = async (formData: Record<string, unknown>) => {
     const dto = {
       name: formData.name as string,
       ...(formData.slug ? { slug: formData.slug as string } : {}),
@@ -130,9 +132,9 @@ export default function AdminPeriodsPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Đã xảy ra lỗi');
     }
-  };
+ };
 
-  const handleDelete = async () => {
+ const handleDelete = async () => {
     if (!resource.deleteTarget) return;
     try {
       await deleteMutation.mutateAsync(resource.deleteTarget.id);
@@ -141,9 +143,9 @@ export default function AdminPeriodsPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Xóa thất bại');
     }
-  };
+ };
 
-  return (
+ return (
     <div>
       <DataTable<Period>
         columns={columns}
@@ -159,7 +161,7 @@ export default function AdminPeriodsPage() {
         onSearchChange={resource.setSearch}
         onStatusFilterChange={resource.setStatusFilter}
         entityLabel="Giai đoạn"
-        entityIcon="🕰️"
+        entityIcon={<Clock size={18} aria-hidden="true" />}
         searchPlaceholder="Tìm kiếm giai đoạn..."
         onCreate={resource.openCreate}
         renderActions={actionButtons<Period>(resource.openEdit, resource.confirmDelete)}
@@ -187,5 +189,5 @@ export default function AdminPeriodsPage() {
         onCancel={resource.cancelDelete}
       />
     </div>
-  );
+ );
 }

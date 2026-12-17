@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useRef, useCallback, useEffect } from 'react';
+import { FileText, Image as ImageIcon, Volume2, Video, X } from 'lucide-react';
 import { api } from '@/lib/api-client';
 import { extractYoutubeId, ImageBlockSchema } from '@history-learning/shared';
 
@@ -253,7 +254,7 @@ function ImageBlockEditor({
                   cursor: 'pointer',
                 }}
               >
-                ✕ Xóa ảnh
+                 Xóa ảnh
               </button>
             </div>
           </div>
@@ -270,7 +271,7 @@ function ImageBlockEditor({
               }}
               title={block.url}
             >
-              🔗 {block.url}
+               {block.url}
             </span>
             <button
               type="button"
@@ -281,7 +282,7 @@ function ImageBlockEditor({
               }}
               style={{ fontSize: '0.75rem' }}
             >
-              📷 Đổi ảnh khác
+               Đổi ảnh khác
             </button>
           </div>
         </div>
@@ -315,7 +316,7 @@ function ImageBlockEditor({
                 cursor: 'pointer',
               }}
             >
-              📤 Tải lên file
+               Tải lên file
             </button>
             <button
               type="button"
@@ -334,7 +335,7 @@ function ImageBlockEditor({
                 cursor: 'pointer',
               }}
             >
-              🔗 Nhập URL trực tiếp
+               Nhập URL trực tiếp
             </button>
           </div>
 
@@ -362,7 +363,7 @@ function ImageBlockEditor({
                 transition: 'all 0.15s',
               }}
             >
-              <div style={{ fontSize: '1.5rem', marginBottom: '0.25rem', opacity: 0.6 }}>🖼️</div>
+              <div style={{ fontSize: '1.5rem', marginBottom: '0.25rem', opacity: 0.6 }}></div>
               <p style={{ color: 'var(--muted)', fontSize: '0.8rem', margin: 0 }}>
                 Kéo thả hình ảnh hoặc <span style={{ color: 'var(--brand-500)', fontWeight: 600 }}>chọn ảnh từ máy</span>
               </p>
@@ -420,7 +421,7 @@ function ImageBlockEditor({
       {/* Error alert */}
       {error && (
         <div style={{ padding: '0.4rem 0.6rem', background: 'rgb(239 68 68 / 0.1)', borderRadius: 'var(--radius-sm)', border: '1px solid rgb(239 68 68 / 0.2)' }}>
-          <p className="field-error" style={{ margin: 0, fontSize: '0.78rem' }}>⚠️ {error}</p>
+          <p className="field-error" style={{ margin: 0, fontSize: '0.78rem' }}> {error}</p>
         </div>
       )}
 
@@ -510,7 +511,7 @@ function AudioBlockEditor({
       {block.url ? (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', background: 'var(--surface-2)', padding: '0.75rem', borderRadius: 'var(--radius-md)', border: '1px solid var(--border)' }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem' }}>
-            <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--foreground)' }}>🎵 Tệp âm thanh đã chọn:</span>
+            <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--foreground)' }}> Tệp âm thanh đã chọn:</span>
             <button
               type="button"
               className="btn btn-ghost btn-sm"
@@ -521,7 +522,7 @@ function AudioBlockEditor({
               }}
               style={{ fontSize: '0.75rem', color: '#dc2626' }}
             >
-              🗑️ Xóa âm thanh
+               Xóa âm thanh
             </button>
           </div>
           <audio controls src={block.url} style={{ width: '100%', height: 40 }} />
@@ -547,7 +548,7 @@ function AudioBlockEditor({
                 cursor: 'pointer',
               }}
             >
-              📤 Tải lên file
+               Tải lên file
             </button>
             <button
               type="button"
@@ -563,7 +564,7 @@ function AudioBlockEditor({
                 cursor: 'pointer',
               }}
             >
-              🔗 Nhập URL trực tiếp
+               Nhập URL trực tiếp
             </button>
           </div>
 
@@ -583,7 +584,7 @@ function AudioBlockEditor({
                   onClick={() => inputRef.current?.click()}
                   style={{ fontSize: '0.8rem', width: '100%', justifyContent: 'center', border: '1px dashed var(--border)', padding: '0.75rem' }}
                 >
-                  🎵 Chọn file âm thanh (MP3, WAV, OGG, M4A · Tối đa 20MB)
+                   Chọn file âm thanh (MP3, WAV, OGG, M4A · Tối đa 20MB)
                 </button>
               </div>
             )
@@ -623,7 +624,7 @@ function AudioBlockEditor({
 
       {error && (
         <div style={{ padding: '0.5rem', background: 'rgb(239 68 68 / 0.1)', borderRadius: 'var(--radius-sm)', border: '1px solid rgb(239 68 68 / 0.2)' }}>
-          <p className="field-error" style={{ margin: 0, fontSize: '0.78rem' }}>⚠️ {error}</p>
+          <p className="field-error" style={{ margin: 0, fontSize: '0.78rem' }}> {error}</p>
         </div>
       )}
       <input
@@ -691,7 +692,7 @@ function VideoBlockEditor({
       )}
 
       {block.youtubeId && !err && (
-        <div style={{ fontSize: '0.75rem', color: 'var(--muted)' }}>✅ ID: {block.youtubeId}</div>
+        <div style={{ fontSize: '0.75rem', color: 'var(--muted)' }}> ID: {block.youtubeId}</div>
       )}
     </div>
   );
@@ -700,10 +701,17 @@ function VideoBlockEditor({
 // ─── Block wrapper with controls ────────────────────────────────────────────
 
 const BLOCK_LABELS: Record<BlockType, string> = {
-  text: '📝 Van ban',
-  image: '🖼️ Hinh anh',
-  audio: '🎵 Am thanh',
-  video: '▶️ Video YouTube',
+  text: 'Văn bản',
+  image: 'Hình ảnh',
+  audio: 'Âm thanh',
+  video: 'Video YouTube',
+};
+
+const BLOCK_ICONS: Record<BlockType, React.ReactNode> = {
+  text: <FileText size={14} aria-hidden="true" />,
+  image: <ImageIcon size={14} aria-hidden="true" />,
+  audio: <Volume2 size={14} aria-hidden="true" />,
+  video: <Video size={14} aria-hidden="true" />,
 };
 
 const BLOCK_COLORS: Record<BlockType, string> = {
@@ -749,7 +757,10 @@ function BlockWrapper({
         }}
       >
         <span style={{ fontSize: '0.78rem', fontWeight: 700, color, flex: 1 }}>
-          {BLOCK_LABELS[block.type]}
+          <span className="inline-flex items-center gap-1.5">
+            {BLOCK_ICONS[block.type]}
+            <span>{BLOCK_LABELS[block.type]}</span>
+          </span>
         </span>
         <div style={{ display: 'flex', gap: '0.25rem' }}>
           <button
@@ -791,7 +802,7 @@ function BlockWrapper({
               fontSize: '0.7rem', color: '#dc2626',
             }}
           >
-            ✕
+            <X size={14} aria-hidden="true" />
           </button>
         </div>
       </div>
@@ -842,7 +853,7 @@ export function BlockEditor({ value, onChange }: BlockEditorProps) {
             padding: '2rem', textAlign: 'center', color: 'var(--muted)',
           }}
         >
-          <div style={{ fontSize: '2rem', marginBottom: '0.5rem', opacity: 0.4 }}>📄</div>
+          <div style={{ fontSize: '2rem', marginBottom: '0.5rem', opacity: 0.4 }}></div>
           <p style={{ margin: 0, fontSize: '0.9rem' }}>Chua co block nao. Them block ben duoi.</p>
         </div>
       )}
@@ -898,7 +909,10 @@ export function BlockEditor({ value, onChange }: BlockEditorProps) {
             onMouseEnter={(e) => { (e.currentTarget as HTMLButtonElement).style.background = `${BLOCK_COLORS[type]}20`; }}
             onMouseLeave={(e) => { (e.currentTarget as HTMLButtonElement).style.background = `${BLOCK_COLORS[type]}10`; }}
           >
-            {BLOCK_LABELS[type]}
+            <span className="inline-flex items-center gap-1.5">
+              {BLOCK_ICONS[type]}
+              <span>{BLOCK_LABELS[type]}</span>
+            </span>
           </button>
         ))}
       </div>

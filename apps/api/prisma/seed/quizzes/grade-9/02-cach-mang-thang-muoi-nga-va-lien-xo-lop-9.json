@@ -1,45 +1,247 @@
 {
   "title": "Kiểm tra: Cách mạng tháng Mười Nga và Liên Xô",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Cách mạng tháng Mười Nga và Liên Xô\" (Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Cách mạng tháng Mười Nga và Liên Xô\"?",
+      "content": "Sau Cách mạng tháng Hai năm 1917, ở nước Nga tồn tại cục diện hai chính quyền song song nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Cách mạng tháng Mười Nga và Liên Xô\".",
+      "explanation": "Sau Cách mạng tháng Hai (2/1917) lật đổ chế độ Nga hoàng, ở Nga tồn tại song song Chính phủ lâm thời tư sản và các Xô viết đại biểu công nhân, nông dân, binh lính.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Chính phủ lâm thời tư sản và các Xô viết đại biểu công nhân, nông dân, binh lính",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Chính phủ Nga hoàng và Quốc hội Đu-ma",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Đảng Bôn-sê-vích và phe Liên minh",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Chính quyền Xô viết và Hội Quốc liên",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Cách mạng tháng Mười Nga và Liên Xô\" là Đúng hay Sai?",
+      "content": "Sự kiện nào đánh dấu thắng lợi của cuộc khởi nghĩa vũ trang trong Cách mạng tháng Mười Nga (1917)?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đêm 25/10/1917 theo lịch Nga (7/11/1917), quân khởi nghĩa đánh chiếm Cung điện Mùa Đông, lật đổ Chính phủ lâm thời tư sản.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Quân khởi nghĩa đánh chiếm Cung điện Mùa Đông (đêm 25/10/1917 theo lịch Nga)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nga hoàng Ni-cô-lai II tuyên bố thoái vị vào tháng 2/1917",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đại hội Xô viết toàn Liên bang họp tại Mát-xcơ-va năm 1922",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nước Nga ký Hòa ước Véc-xai với các nước thắng trận",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ai là người lãnh đạo Đảng Bôn-sê-vích tiến hành thắng lợi Cách mạng tháng Mười Nga năm 1917?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Dưới sự lãnh đạo của V. I. Lê-nin và Đảng Bôn-sê-vích, cuộc khởi nghĩa vũ trang ở Pê-tơ-rô-grát đã giành thắng lợi.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "V. I. Lê-nin",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ph. Ru-dơ-ven",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "U. Sớc-sin",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tôn Trung Sơn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) chính thức được thành lập vào ngày tháng năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 30/12/1922, Đại hội lần thứ nhất các Xô viết toàn Liên bang thông qua Tuyên ngôn và Hiệp ước thành lập Liên Xô.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Ngày 30/12/1922",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ngày 7/11/1917",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ngày 1/1/1921",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ngày 2/9/1925",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Chính sách kinh tế mới (NEP) do Lê-nin đề xướng từ năm 1921 có nội dung nổi bật nào sau đây?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "NEP thay thế chế độ trưng thu lương thực bằng thuế lương thực, cho phép tự do buôn bán và khuyến khích tư nhân phát triển kinh tế nhỏ dưới sự kiểm soát của nhà nước.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Thay chế độ trưng thu lương thực bằng thuế lương thực và cho phép tự do buôn bán",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Cấm hoàn toàn hoạt động thương mại tư nhân và đóng cửa thị trường",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chỉ tập trung phát triển nông nghiệp, tạm dừng toàn bộ công nghiệp nặng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thực hiện quân sự hóa toàn bộ nền kinh tế để chuẩn bị nội chiến",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhờ thực hiện các kế hoạch 5 năm (1928–1941), vị thế công nghiệp của Liên Xô trước Chiến tranh thế giới thứ hai như thế nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Từ một nước nông nghiệp lạc hậu, Liên Xô vươn lên thành cường quốc công nghiệp đứng đầu châu Âu và thứ hai thế giới (sau Mỹ).",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Đứng đầu châu Âu và thứ hai thế giới (sau Mỹ)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vẫn là nước nông nghiệp lạc hậu phụ thuộc vào Tây Âu",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đứng thứ nhất thế giới, vượt qua cả Mỹ và Anh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chỉ phát triển được công nghiệp nhẹ và thủ công nghiệp",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cách mạng tháng Mười Nga năm 1917 đã đưa nhân dân lao động lên nắm chính quyền và xây dựng nhà nước xã hội chủ nghĩa đầu tiên trên thế giới.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Cách mạng tháng Mười Nga và Liên Xô\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Thắng lợi của Cách mạng tháng Mười mở ra kỷ nguyên mới cho nước Nga và cổ vũ mạnh mẽ phong trào cách mạng thế giới.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Liên Xô được thành lập năm 1922 dựa trên nguyên tắc tự nguyện và bình đẳng giữa các nước cộng hòa Xô viết.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Ban đầu Liên Xô gồm 4 nước cộng hòa (Nga, U-crai-na, Bê-lô-ru-xi-a và Ngoại Cáp-ca-dơ) liên minh trên nguyên tắc tự nguyện và bình đẳng.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Chính sách kinh tế mới (NEP) đã làm kinh tế Liên Xô suy sụp nghiêm trọng hơn vào năm 1925.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Nhờ thực hiện NEP từ năm 1921, kinh tế Liên Xô đã nhanh chóng được phục hồi vào năm 1925.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Cách mạng tháng Mười Nga có ý nghĩa quốc tế to lớn, cổ vũ phong trào công nhân và phong trào giải phóng dân tộc ở các nước thuộc địa, trong đó có Việt Nam.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Cách mạng tháng Mười làm thay đổi cục diện thế giới và tạo nguồn cổ vũ mạnh mẽ cho các dân tộc thuộc địa đấu tranh giành độc lập.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

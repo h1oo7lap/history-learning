@@ -1,56 +1,132 @@
 {
   "title": "Kiểm tra: Các nguồn tư liệu lịch sử",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Các nguồn tư liệu lịch sử\" (Chủ đề 1. Làm quen với lịch sử).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Các nguồn tư liệu lịch sử\"?",
+      "content": "Ba nguồn tư liệu lịch sử cơ bản được giới thiệu trong bài học là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Các nguồn tư liệu lịch sử\".",
+      "explanation": "Ba nguồn tư liệu lịch sử cơ bản gồm: tư liệu truyền miệng, tư liệu hiện vật và tư liệu chữ viết.",
       "displayOrder": 1,
       "answers": [
-        {
-          "content": "Phương án đúng (mẫu)",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Phương án nhiễu A (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 2
-        },
-        {
-          "content": "Phương án nhiễu B (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 3
-        },
-        {
-          "content": "Phương án nhiễu C (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 4
-        }
+        { "content": "Tư liệu truyền miệng, tư liệu hiện vật và tư liệu chữ viết", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Tư liệu âm thanh, tư liệu bản đồ và tư liệu số", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Tư liệu tự nhiên, tư liệu địa lý và tư liệu toán học", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Tư liệu báo chí, tư liệu truyền hình và tư liệu mạng", "isCorrect": false, "displayOrder": 4 }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Các nguồn tư liệu lịch sử\" là Đúng hay Sai?",
-      "type": "TRUE_FALSE",
+      "content": "Truyền thuyết Thánh Gióng và Con Rồng cháu Tiên thuộc loại tư liệu nào?",
+      "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Các nguồn tư liệu lịch sử\".",
+      "explanation": "Truyền thuyết Thánh Gióng và Con Rồng cháu Tiên được kể và truyền từ thế hệ này sang thế hệ khác bằng lời nói nên thuộc tư liệu truyền miệng.",
       "displayOrder": 2,
       "answers": [
-        {
-          "content": "Đúng",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Sai",
-          "isCorrect": false,
-          "displayOrder": 2
-        }
+        { "content": "Tư liệu truyền miệng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Tư liệu hiện vật", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Tư liệu chữ viết", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Tư liệu khảo cổ hiện đại", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Tư liệu truyền miệng giúp chúng ta biết thêm về phong tục, đời sống và những câu chuyện lưu truyền từ lâu đời.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Tư liệu truyền miệng phản ánh phong tục, đời sống và những câu chuyện được lưu truyền qua nhiều thế hệ.",
+      "displayOrder": 3,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Ví dụ nào sau đây thuộc loại tư liệu hiện vật?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trống đồng Đông Sơn, rìu đá, đồ gốm cổ, Thành Cổ Loa và Hoàng thành Thăng Long là những đồ vật, công trình thuộc tư liệu hiện vật.",
+      "displayOrder": 4,
+      "answers": [
+        { "content": "Trống đồng Đông Sơn và Thành Cổ Loa", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sách lịch sử và nhật ký cũ", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Lời kể của ông bà về ngày xưa", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Truyền thuyết Thánh Gióng", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Tư liệu chữ viết là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tư liệu chữ viết là những thông tin về quá khứ được ghi lại bằng chữ viết trên giấy, đá hoặc các vật liệu khác.",
+      "displayOrder": 5,
+      "answers": [
+        { "content": "Những thông tin về quá khứ được ghi lại bằng chữ viết", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Những câu chuyện chỉ truyền bằng lời nói", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Những công cụ bằng đá và đồ gốm", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Những công trình kiến trúc không có chữ", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Sách lịch sử, nhật ký và thư từ cũ thuộc loại tư liệu chữ viết.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Sách lịch sử, nhật ký, thư từ cũ và các bản ghi chép là những ví dụ tiêu biểu của tư liệu chữ viết.",
+      "displayOrder": 6,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Bia Tiến sĩ tại Văn Miếu – Quốc Tử Giám cho thấy điều gì về tư liệu lịch sử?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phần bia đá là tư liệu hiện vật, còn nội dung chữ khắc trên bia là tư liệu chữ viết.",
+      "displayOrder": 7,
+      "answers": [
+        { "content": "Phần bia đá là tư liệu hiện vật, chữ khắc trên bia là tư liệu chữ viết", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chỉ là tư liệu truyền miệng", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Không có giá trị lịch sử", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chỉ là đồ dùng sinh hoạt hằng ngày", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Qua việc quan sát tư liệu hiện vật và di tích, chúng ta có thể tìm hiểu điều gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Quan sát hiện vật và di tích giúp chúng ta tìm hiểu cách người xưa lao động, sinh hoạt và xây dựng cuộc sống.",
+      "displayOrder": 8,
+      "answers": [
+        { "content": "Cách người xưa lao động, sinh hoạt và xây dựng cuộc sống", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Tên các bài hát hiện đại", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Dự báo dân số trong tương lai", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Cách sử dụng máy tính", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Kết hợp nhiều nguồn tư liệu giúp chúng ta hiểu sự việc đầy đủ và chính xác hơn.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Mỗi nguồn tư liệu cung cấp thông tin khác nhau nên kết hợp nhiều nguồn giúp kiểm tra và hiểu sự việc đầy đủ hơn.",
+      "displayOrder": 9,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Khi tìm hiểu về cuộc sống của người Việt cổ, chúng ta có thể kết hợp những nguồn tư liệu nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chúng ta có thể nghe các câu chuyện lưu truyền, quan sát trống đồng và đọc những tài liệu lịch sử liên quan.",
+      "displayOrder": 10,
+      "answers": [
+        { "content": "Nghe câu chuyện lưu truyền, quan sát trống đồng và đọc tài liệu lịch sử", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chỉ đọc một câu chuyện truyền miệng", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chỉ nhìn ảnh hiện đại rồi suy đoán", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Không cần kiểm chứng thông tin", "isCorrect": false, "displayOrder": 4 }
       ]
     }
   ]

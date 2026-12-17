@@ -1,0 +1,266 @@
+{
+  "slug": "a212c-p07b-g12-the-gioi-sau-1945-va-hoi-nhap",
+  "grade": "GRADE_12",
+  "status": "ACTIVE",
+  "title": "Thế giới sau năm 1945 và Việt Nam hội nhập",
+  "description": "Từ cơ cấu Liên hợp quốc và sự phục hồi của Nhật Bản đến một cột mốc hội nhập khu vực của Việt Nam.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g12-lien-hop-quoc-va-viet-nam",
+      "title": "Liên hợp quốc và Việt Nam gia nhập năm 1977",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Liên hợp quốc và Việt Nam gia nhập năm 1977",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g12-lien-hop-quoc-va-viet-nam"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Liên hợp quốc và Việt Nam gia nhập năm 1977",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Liên hợp quốc và Việt Nam gia nhập năm 1977"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Dựng bảng về cơ cấu Liên hợp quốc",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "sequence_action",
+            "payload": {
+              "states": [
+                {
+                  "id": "start",
+                  "label": "Bắt đầu",
+                  "description": "Em đang có một câu hỏi về chức năng của các cơ quan."
+                },
+                {
+                  "id": "source",
+                  "label": "Có nguồn",
+                  "description": "Em đã đọc căn cứ về cơ cấu trong Hiến chương."
+                },
+                {
+                  "id": "group",
+                  "label": "Có phân loại",
+                  "description": "Em đã ghép cơ quan với chức năng."
+                },
+                {
+                  "id": "done",
+                  "label": "Bảng hoàn chỉnh",
+                  "description": "Bảng đã có nội dung và căn cứ."
+                },
+                {
+                  "id": "retry",
+                  "label": "Cần làm lại",
+                  "description": "Bảng chưa có căn cứ để kiểm chứng."
+                }
+              ],
+              "actions": [
+                {
+                  "id": "publish",
+                  "label": "Ghi kết luận kèm nguồn"
+                },
+                {
+                  "id": "read",
+                  "label": "Đọc phần cơ cấu trong Hiến chương"
+                },
+                {
+                  "id": "match",
+                  "label": "Ghép từng cơ quan với chức năng"
+                },
+                {
+                  "id": "guess",
+                  "label": "Đoán chức năng từ tên rồi chốt"
+                }
+              ],
+              "maxActions": 4,
+              "transitions": [
+                {
+                  "actionId": "read",
+                  "toStateId": "source",
+                  "fromStateId": "start"
+                },
+                {
+                  "actionId": "guess",
+                  "toStateId": "retry",
+                  "fromStateId": "start"
+                },
+                {
+                  "actionId": "match",
+                  "toStateId": "group",
+                  "fromStateId": "source"
+                },
+                {
+                  "actionId": "guess",
+                  "toStateId": "retry",
+                  "fromStateId": "source"
+                },
+                {
+                  "actionId": "publish",
+                  "toStateId": "done",
+                  "fromStateId": "group"
+                }
+              ],
+              "initialStateId": "start"
+            },
+            "validation": {
+              "explanation": "Tìm căn cứ, ghép cơ quan theo chức năng rồi kết luận kèm nguồn. Ví dụ, Hội đồng Bảo an có vai trò trọng yếu trong hòa bình và an ninh quốc tế.",
+              "goalStateIds": [
+                "done"
+              ]
+            },
+            "instructions": "Làm lần lượt các bước để tạo một bảng giải thích chức năng cơ quan. Có thể làm lại nếu chọn sai.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g12-nhat-ban-phuc-hoi-va-tang-truong",
+      "title": "Nhật Bản 1945–1973: cải cách sau chiến tranh và tăng trưởng kinh tế",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g12-lien-hop-quoc-va-viet-nam"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Nhật Bản 1945–1973: cải cách sau chiến tranh và tăng trưởng kinh tế",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g12-nhat-ban-phuc-hoi-va-tang-truong"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Nhật Bản 1945–1973: cải cách sau chiến tranh và tăng trưởng kinh tế",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Nhật Bản 1945–1973: cải cách sau chiến tranh và tăng trưởng kinh tế"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "TIMELINE",
+          "title": "Ba mốc trong cải cách và phục hồi của Nhật Bản",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "ordering",
+            "payload": {
+              "items": [
+                {
+                  "id": "end",
+                  "label": "Kết thúc thời chiếm đóng"
+                },
+                {
+                  "id": "constitution",
+                  "label": "Hiến pháp mới có hiệu lực"
+                },
+                {
+                  "id": "treaty",
+                  "label": "Ký Hòa ước Xan Phran-xi-xcô"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hiến pháp có hiệu lực năm 1947, hòa ước ký năm 1951, thời chiếm đóng kết thúc năm 1952.",
+              "correctOrder": [
+                "constitution",
+                "treaty",
+                "end"
+              ]
+            },
+            "instructions": "Xếp các sự kiện từ sớm đến muộn.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g12-asean-1967-1995",
+      "title": "ASEAN từ khi thành lập đến khi Việt Nam gia nhập",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g12-nhat-ban-phuc-hoi-va-tang-truong"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "ASEAN từ khi thành lập đến khi Việt Nam gia nhập",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g12-asean-1967-1995"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: ASEAN từ khi thành lập đến khi Việt Nam gia nhập",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: ASEAN từ khi thành lập đến khi Việt Nam gia nhập"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Phiếu tư liệu Việt Nam gia nhập ASEAN",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "timed_interaction",
+            "payload": {
+              "actions": [
+                {
+                  "id": "asean-start",
+                  "label": "08/08/1967"
+                },
+                {
+                  "id": "vietnam-un",
+                  "label": "20/09/1977"
+                },
+                {
+                  "id": "vietnam-asean",
+                  "label": "28/07/1995"
+                }
+              ],
+              "durationMs": 45000,
+              "targetCount": 1,
+              "minActionIntervalMs": 250
+            },
+            "validation": {
+              "explanation": "Việt Nam gia nhập ASEAN ngày 28/07/1995. Hai mốc còn lại là ngày thành lập ASEAN và ngày Việt Nam gia nhập Liên hợp quốc.",
+              "acceptedActionIds": [
+                "vietnam-asean"
+              ]
+            },
+            "instructions": "Trong 45 giây, chọn mốc Việt Nam gia nhập ASEAN. Một lựa chọn chính xác là đủ để hoàn thành.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

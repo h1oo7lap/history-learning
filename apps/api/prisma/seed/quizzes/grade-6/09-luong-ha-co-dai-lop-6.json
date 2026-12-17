@@ -1,44 +1,44 @@
 {
   "title": "Kiểm tra: Lưỡng Hà cổ đại",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Lưỡng Hà cổ đại\" (Chủ đề 3. Xã hội cổ đại phương Đông).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Lưỡng Hà cổ đại\"?",
+      "content": "Tên gọi \"Lưỡng Hà\" có nghĩa là gì và nằm trên lưu vực của hai con sông nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Lưỡng Hà cổ đại\".",
+      "explanation": "Lưỡng Hà (Mesopotamia) nghĩa là \"vùng đất giữa hai con sông\", nằm ở Tây Á trên lưu vực sông Ti-gơ-rơ và sông Ơ-phơ-rát.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Vùng đất giữa hai con sông Ti-gơ-rơ và Ơ-phơ-rát",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Vùng đất giữa hai con sông Ấn và sông Hằng",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Vùng đất nằm dọc theo hạ lưu sông Nin",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Vùng đất giữa sông Hoàng Hà và Trường Giang",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Lưỡng Hà cổ đại\" là Đúng hay Sai?",
+      "content": "Địa hình mở, bằng phẳng của Lưỡng Hà vừa thuận lợi cho buôn bán giao lưu, vừa khiến khu vực này dễ bị các tộc người bên ngoài xâm nhập.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Lưỡng Hà cổ đại\".",
+      "explanation": "Đúng. Khác với Ai Cập có sa mạc và biển bao bọc, Lưỡng Hà có địa hình mở nên sớm thành trung tâm buôn bán nhưng cũng thường xuyên bị xâm nhập, dẫn đến sự thay thế liên tiếp của nhiều quốc gia cổ đại.",
       "displayOrder": 2,
       "answers": [
         {
@@ -50,6 +50,218 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Cư dân nào đã xây dựng những nhà nước thành bang đầu tiên ở hạ lưu Lưỡng Hà vào khoảng thiên niên kỉ IV TCN?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khoảng thiên niên kỉ IV TCN, người Xu-me (Sumer) đã xây dựng những nhà nước thành bang đầu tiên ở hạ lưu Lưỡng Hà như Ua, U-rúc, La-gát.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Người Xu-me (Sumer)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Người A-ri-a",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Người Ai Cập",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Người Hy Lạp",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Vị vua nào của vương quốc Ba-bi-lon đã thống nhất phần lớn vùng Lưỡng Hà vào đầu thế kỉ XVIII TCN và ban hành bộ luật thành văn nổi tiếng?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đầu thế kỉ XVIII TCN, vua Ha-mu-ra-bi của vương quốc Ba-bi-lon đã thống nhất phần lớn Lưỡng Hà và cho khắc Bộ luật Ha-mu-ra-bi trên bia đá.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Vua Ha-mu-ra-bi",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vua Na-mơ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vua Kê-ốp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vua A-sô-ca",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Bộ luật Ha-mu-ra-bi gồm 282 điều, là một trong những bộ luật thành văn hoàn chỉnh và cổ xưa nhất thế giới.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Bộ luật Ha-mu-ra-bi gồm 282 điều quy định về hình phạt, quyền sở hữu tài sản, thương mại, hôn nhân gia đình nhằm giữ gìn trật tự xã hội.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Người Xu-me ở Lưỡng Hà cổ đại đã sáng tạo ra loại chữ viết nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Xu-me sáng tạo ra chữ hình nêm (chữ tiết hình), dùng que vót nhọn viết lên các tấm đất sét ướt rồi đem nung khô.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Chữ hình nêm (chữ tiết hình)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chữ tượng hình viết trên giấy pa-pi-rút",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chữ Phạn (Sanskrit)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chữ cái La-tinh",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tác phẩm văn học nổi tiếng nhất của người Lưỡng Hà cổ đại là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Kho tàng văn học nổi tiếng nhất của Lưỡng Hà cổ đại là sử thi Gin-ga-mét.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Sử thi Gin-ga-mét",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sử thi Ma-ha-bha-ra-ta",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sử thi Ra-ma-y-a-na",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sử thi I-li-át",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Hệ đếm cơ số 60 do người Lưỡng Hà cổ đại phát minh là cơ sở cho cách chia 1 giờ = 60 phút và vòng tròn = 360 độ ngày nay.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Phát minh hệ đếm cơ số 60 của người Lưỡng Hà cổ đại vẫn được ứng dụng hằng ngày để tính thời gian và đo góc.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Vì sao các công trình kiến trúc Lưỡng Hà cổ đại chủ yếu được xây dựng bằng gạch đất sét nung?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Do vùng đồng bằng Lưỡng Hà khan hiếm đá tự nhiên nhưng có nhiều đất sét từ phù sa sông nên người dân chủ yếu xây dựng bằng gạch đất sét nung.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Vì vùng Lưỡng Hà khan hiếm đá tự nhiên nhưng có nhiều đất sét",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vì người Lưỡng Hà không biết kĩ thuật đẽo gọt đá",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vì gạch đất sét nung bền vững hơn đá tự nhiên",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vì Bộ luật Ha-mu-ra-bi cấm sử dụng đá để xây nhà",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Công trình kiến trúc nào của Lưỡng Hà cổ đại được coi là một trong bảy kì quan thế giới cổ đại?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Vườn treo Ba-bi-lon là công trình kiến trúc nổi tiếng nhất của Lưỡng Hà cổ đại và được coi là một trong bảy kì quan thế giới cổ đại.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Vườn treo Ba-bi-lon",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Kim tự tháp Kê-ốp",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đại bảo tháp San-chi",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tượng Nhân sư ở Ghi-da",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

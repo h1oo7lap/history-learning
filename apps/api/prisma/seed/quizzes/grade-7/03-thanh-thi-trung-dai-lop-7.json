@@ -1,45 +1,257 @@
 {
   "title": "Kiểm tra: Thành thị trung đại",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Thành thị trung đại\" (Chủ đề 1. Tây Âu thời trung đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Thành thị trung đại\"?",
+      "content": "Thành thị trung đại ở Tây Âu bắt đầu ra đời từ khoảng thời gian nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Thành thị trung đại\".",
+      "explanation": "Từ khoảng thế kỉ XI, sự phát triển của sản xuất nông nghiệp và thủ công nghiệp đã dẫn đến sự ra đời của các thành thị trung đại ở Tây Âu.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Từ khoảng thế kỉ XI",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Từ khoảng thế kỉ V",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Từ khoảng thế kỉ VIII",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Từ khoảng thế kỉ XVI",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Thành thị trung đại\" là Đúng hay Sai?",
+      "content": "Thợ thủ công thường chọn những địa điểm nào để dựng xưởng sản xuất và lập chợ buôn bán?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhiều thợ thủ công rời lãnh địa, mang hàng hóa đến các ngã ba đường, bến sông, cửa biển hoặc gần các thành cổ để dựng xưởng sản xuất và lập chợ.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Ngã ba đường, bến sông, cửa biển hoặc gần các thành cổ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Bên trong lâu đài của các lãnh chúa",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Các vùng núi cao hiểm trở ít người qua lại",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Giữa các cánh đồng lúa mì của nông nô",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cư dân chủ yếu trong các thành thị trung đại là những ai?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cư dân chủ yếu trong thành thị là thợ thủ công và thương nhân, gọi chung là tầng lớp thị dân.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Thợ thủ công và thương nhân (tầng lớp thị dân)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lãnh chúa phong kiến và nông nô",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tăng lữ và binh lính đánh thuê",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chủ đồn điền và nô lệ da đen",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Để bảo vệ quyền lợi nghề nghiệp và chống lại sự sách nhiễu của lãnh chúa, thợ thủ công cùng nghề đã lập ra tổ chức nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thợ thủ công cùng nghề lập ra phường hội, còn thương nhân lập ra thương hội để bảo vệ quyền lợi nghề nghiệp và giữ độc quyền sản xuất – buôn bán.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Phường hội",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Công đoàn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hội đồng hương",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hợp tác xã nông nghiệp",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Hội chợ nào ở Pháp được xem là nổi tiếng nhất trong các thành thị trung đại Tây Âu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trong các thành thị lớn thường diễn ra các hội chợ sầm uất, nổi tiếng nhất là hội chợ Săm-pa-nhơ ở Pháp.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Hội chợ Săm-pa-nhơ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hội chợ Vơ-ni-dơ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hội chợ Lu-bếch",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hội chợ Giê-nô-a",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Về mặt kinh tế, sự ra đời của thành thị trung đại có vai trò gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thành thị trung đại phá vỡ nền kinh tế tự nhiên, tự cấp tự túc của lãnh địa và thúc đẩy kinh tế hàng hóa – tiền tệ phát triển mạnh mẽ.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Phá vỡ kinh tế tự cấp tự túc, thúc đẩy kinh tế hàng hóa – tiền tệ phát triển",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Củng cố nền kinh tế đóng kín của các lãnh địa phong kiến",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Xóa bỏ hoàn toàn hoạt động buôn bán bằng tiền",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đưa nông nghiệp trở thành ngành duy nhất của Tây Âu",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trường đại học nào sau đây ra đời sớm ở châu Âu gắn liền với sự phát triển của thành thị trung đại?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thành thị tạo môi trường cởi mở cho tri thức phát triển, dẫn đến sự ra đời của các trường đại học đầu tiên như Bô-lô-nha (I-ta-li-a, 1088), Pa-ri (Pháp), Ốc-xphớt (Anh).",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Đại học Bô-lô-nha (I-ta-li-a)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đại học Ha-vớt (Mỹ)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đại học Tô-ky-ô (Nhật Bản)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đại học Bắc Kinh (Trung Quốc)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhiều thành thị trung đại đã đấu tranh bằng tiền chuộc hoặc khởi nghĩa vũ trang để giành quyền tự trị.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Thành thị trung đại\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Nhiều thành thị đã đấu tranh bằng tiền chuộc hoặc khởi nghĩa vũ trang để thoát khỏi sự kiểm soát của lãnh chúa và giành quyền tự trị.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Tầng lớp thị dân thường liên minh với các lãnh chúa phong kiến để chống lại nhà vua.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Thị dân thường liên minh với nhà vua để chống lại các lãnh chúa phong kiến, góp phần làm suy yếu chế độ phong kiến phân quyền.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Vơ-ni-dơ, Giê-nô-a (I-ta-li-a), Pa-ri (Pháp) và Luân Đôn (Anh) là những thành thị trung đại tiêu biểu ở Tây Âu.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Đây đều là những thành thị trung đại tiêu biểu, sầm uất ở Tây Âu.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

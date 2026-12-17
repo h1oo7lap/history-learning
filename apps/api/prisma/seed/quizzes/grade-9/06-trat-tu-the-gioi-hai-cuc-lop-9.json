@@ -1,45 +1,190 @@
 {
   "title": "Kiểm tra: Trật tự thế giới hai cực",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Trật tự thế giới hai cực\" (Chủ đề 2. Thế giới sau năm 1945).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Trật tự thế giới hai cực\"?",
+      "content": "Hội nghị I-an-ta (2/1945) có sự tham dự của nguyên thủ ba cường quốc nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Trật tự thế giới hai cực\".",
+      "explanation": "Nguyên thủ ba cường quốc trụ cột của phe Đồng minh gồm I. Xta-lin (Liên Xô), Ph. Ru-dơ-ven (Mỹ) và U. Sớc-sin (Anh) đã họp tại I-an-ta từ ngày 4 đến 11/2/1945.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Liên Xô, Mỹ và Anh",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Liên Xô, Mỹ và Pháp",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Mỹ, Anh và Trung Quốc",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Đức, I-ta-li-a và Nhật Bản",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Trật tự thế giới hai cực\" là Đúng hay Sai?",
+      "content": "Đặc trưng nổi bật của Trật tự thế giới hai cực I-an-ta sau Chiến tranh thế giới thứ hai là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thế giới bị phân chia thành hai cực đối lập nhau do hai siêu cường Mỹ (phe tư bản chủ nghĩa) và Liên Xô (phe xã hội chủ nghĩa) đứng đầu.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Thế giới bị chia thành hai cực đối lập do Mỹ và Liên Xô đứng đầu",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Các nước châu Âu thống nhất thành một liên bang duy nhất",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Anh và Pháp tiếp tục giữ vai trò chi phối toàn bộ thế giới như trước năm 1939",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Không có sự phân chia phạm vi ảnh hưởng giữa các cường quốc",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Theo thỏa thuận tại Hội nghị I-an-ta, bán đảo Triều Tiên tạm thời được phân chia làm hai miền theo ranh giới nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ở châu Á, Hội nghị I-an-ta thỏa thuận Triều Tiên tạm chia làm hai miền theo vĩ tuyến 38.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Vĩ tuyến 38",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vĩ tuyến 17",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Kinh tuyến 105",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vĩ tuyến 16",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Hiến chương Liên hợp quốc chính thức có hiệu lực (được lấy làm Ngày Liên hợp quốc) vào ngày tháng năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 24/10/1945, Hiến chương Liên hợp quốc chính thức có hiệu lực và được lấy làm Ngày Liên hợp quốc.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Ngày 24/10/1945",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ngày 11/2/1945",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ngày 26/6/1945",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ngày 2/9/1945",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm quốc gia nào là Ủy viên thường trực của Hội đồng Bảo an Liên hợp quốc?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "5 nước lớn giữ vai trò Ủy viên thường trực Hội đồng Bảo an Liên hợp quốc là Liên Xô (nay là Liên bang Nga), Mỹ, Anh, Pháp và Trung Quốc.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Liên Xô (Nga), Mỹ, Anh, Pháp và Trung Quốc",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Liên Xô, Mỹ, Anh, Đức và Nhật Bản",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Mỹ, Anh, Pháp, I-ta-li-a và Tây Ban Nha",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Liên Xô, Trung Quốc, Ấn Độ, Bra-xin và Mỹ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Việt Nam chính thức gia nhập tổ chức Liên hợp quốc vào năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Việt Nam chính thức gia nhập Liên hợp quốc vào năm 1977.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Năm 1977",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Năm 1945",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Năm 1954",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Năm 1986",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Theo thỏa thuận tại Hội nghị I-an-ta, Liên Xô sẽ tham chiến chống Nhật ở châu Á sau khi phát xít Đức đầu hàng.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Trật tự thế giới hai cực\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Một trong những quyết định quan trọng của Hội nghị I-an-ta là Liên Xô sẽ tham chiến chống Nhật ở châu Á sau khi Đức đầu hàng.",
+      "displayOrder": 7,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +194,63 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Tại châu Âu, Hội nghị I-an-ta thỏa thuận Liên Xô kiểm soát miền Tây nước Đức và các nước Tây Âu.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Liên Xô kiểm soát miền Đông nước Đức, Đông Béc-lin và các nước Đông Âu; còn Mỹ, Anh, Pháp kiểm soát miền Tây nước Đức, Tây Béc-lin và các nước Tây Âu.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Một trong những nguyên tắc hoạt động cơ bản của Liên hợp quốc là bình đẳng chủ quyền giữa các quốc gia và giải quyết tranh chấp bằng biện pháp hòa bình.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Hiến chương Liên hợp quốc quy định rõ các nguyên tắc bình đẳng chủ quyền, tôn trọng toàn vẹn lãnh thổ và giải quyết tranh chấp bằng biện pháp hòa bình.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Trật tự hai cực I-an-ta chỉ tồn tại trong vòng 5 năm sau Chiến tranh thế giới thứ hai rồi sụp đổ vào năm 1950.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Trật tự hai cực I-an-ta chi phối sâu sắc quan hệ quốc tế trong suốt nửa sau thế kỷ XX (1945–1991).",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]

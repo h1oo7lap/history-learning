@@ -1,56 +1,132 @@
 {
   "title": "Kiểm tra: Nước Văn Lang",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Nước Văn Lang\" (Chủ đề 2. Buổi đầu dựng nước).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Nước Văn Lang\"?",
+      "content": "Nhà nước Văn Lang ra đời vào khoảng thời gian nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Nước Văn Lang\".",
+      "explanation": "Nhà nước Văn Lang ra đời vào khoảng thế kỉ VII trước Công nguyên (TCN).",
       "displayOrder": 1,
       "answers": [
-        {
-          "content": "Phương án đúng (mẫu)",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Phương án nhiễu A (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 2
-        },
-        {
-          "content": "Phương án nhiễu B (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 3
-        },
-        {
-          "content": "Phương án nhiễu C (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 4
-        }
+        { "content": "Khoảng thế kỉ VII TCN", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Khoảng thế kỉ X CN", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Khoảng thế kỉ I CN", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Khoảng thế kỉ XV CN", "isCorrect": false, "displayOrder": 4 }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Nước Văn Lang\" là Đúng hay Sai?",
-      "type": "TRUE_FALSE",
+      "content": "Kinh đô của nước Văn Lang được đặt ở đâu?",
+      "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Nước Văn Lang\".",
+      "explanation": "Kinh đô của nước Văn Lang đặt tại Phong Châu, thuộc tỉnh Phú Thọ ngày nay.",
       "displayOrder": 2,
       "answers": [
-        {
-          "content": "Đúng",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Sai",
-          "isCorrect": false,
-          "displayOrder": 2
-        }
+        { "content": "Phong Châu (Phú Thọ ngày nay)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Cổ Loa (Hà Nội ngày nay)", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Hoa Lư (Ninh Bình ngày nay)", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Thăng Long (Hà Nội ngày nay)", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Nước Văn Lang được xem là nhà nước sơ khai đầu tiên trong lịch sử Việt Nam.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Sự ra đời của nước Văn Lang mở đầu cho thời kì dựng nước trong lịch sử dân tộc.",
+      "displayOrder": 3,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Địa bàn chủ yếu của nước Văn Lang thuộc khu vực nào ngày nay?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Địa bàn nước Văn Lang chủ yếu ở Bắc Bộ và Bắc Trung Bộ ngày nay, gắn với lưu vực các dòng sông lớn như sông Hồng, sông Mã, sông Cả.",
+      "displayOrder": 4,
+      "answers": [
+        { "content": "Bắc Bộ và Bắc Trung Bộ ngày nay", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chỉ ở vùng núi Tây Nguyên", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chỉ ở đồng bằng sông Cửu Long", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Ngoài lãnh thổ Việt Nam ngày nay", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Ai là người đứng đầu nhà nước Văn Lang?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hùng Vương là người đứng đầu nhà nước Văn Lang, tương truyền có 18 đời vua nối tiếp nhau.",
+      "displayOrder": 5,
+      "answers": [
+        { "content": "Hùng Vương", "isCorrect": true, "displayOrder": 1 },
+        { "content": "An Dương Vương", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Ngô Quyền", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Triệu Đà", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Giúp việc cho Hùng Vương ở trung ương là các Lạc hầu.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Trong bộ máy nhà nước Văn Lang, Lạc hầu là người giúp việc cho Hùng Vương.",
+      "displayOrder": 6,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Cả nước Văn Lang được chia thành bao nhiêu bộ và ai đứng đầu mỗi bộ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Theo ghi chép lịch sử, nước Văn Lang chia thành 15 bộ, đứng đầu mỗi bộ là Lạc tướng.",
+      "displayOrder": 7,
+      "answers": [
+        { "content": "15 bộ, đứng đầu mỗi bộ là Lạc tướng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "10 bộ, đứng đầu mỗi bộ là Bồ chính", "isCorrect": false, "displayOrder": 2 },
+        { "content": "20 bộ, đứng đầu mỗi bộ là Lạc hầu", "isCorrect": false, "displayOrder": 3 },
+        { "content": "5 bộ, đứng đầu mỗi bộ là Hùng Vương", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Ở các làng, bản (chiềng, chạ) thời Văn Lang, ai là người đứng đầu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các chiềng, chạ thời Văn Lang do Bồ chính đứng đầu.",
+      "displayOrder": 8,
+      "answers": [
+        { "content": "Bồ chính", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Lạc hầu", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Lạc tướng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Thái thú", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Bộ máy tổ chức nhà nước Văn Lang đã hoàn chỉnh giống như nhà nước hiện đại ngày nay.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Bộ máy tổ chức nhà nước Văn Lang còn đơn giản, sơ khai, chưa hoàn chỉnh như nhà nước ngày nay.",
+      "displayOrder": 9,
+      "answers": [
+        { "content": "Đúng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": true, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Những yếu tố nào đã thúc đẩy các cộng đồng người Việt cổ liên kết lại để lập nên nhà nước Văn Lang?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sự phát triển của sản xuất nông nghiệp, nhu cầu làm thủy lợi và bảo vệ cuộc sống đã thúc đẩy các cộng đồng người Việt cổ liên kết với nhau.",
+      "displayOrder": 10,
+      "answers": [
+        { "content": "Phát triển nông nghiệp, nhu cầu làm thủy lợi và bảo vệ cuộc sống", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Nhu cầu đi du lịch xa", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Sự phát triển của công nghiệp máy móc", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Việc buôn bán bằng đường hàng không", "isCorrect": false, "displayOrder": 4 }
       ]
     }
   ]

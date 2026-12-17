@@ -3,7 +3,7 @@
   "slug": "09-su-ra-doi-cua-lien-bang-cong-hoa-xa-hoi-chu-nghia-xo-viet-lop-11",
   "chapter": "Chủ đề 2. Chủ nghĩa xã hội từ năm 1917 đến nay",
   "summary": "Tìm hiểu quá trình đấu tranh bảo vệ chính quyền Xô viết, sự thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (1922) và ý nghĩa lịch sử.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 9,
@@ -16,71 +16,34 @@
   "periods": [
     "the-gioi-hien-dai"
   ],
-  "characters": [],
-  "events": [],
-  "media": [
+  "characters": [
     {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết\" (Chủ đề 2. Chủ nghĩa xã hội từ năm 1917 đến nay).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết\".",
-      "displayOrder": 4
+      "slug": "lenin",
+      "role": "Người sáng lập Liên Xô"
     }
   ],
+  "events": [],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được hoàn cảnh lịch sử dẫn tới sự thành lập Liên bang Xô viết năm 1922.\n- Trình bày được nguyên tắc thành lập và cơ cấu ban đầu của Liên Xô.\n- Phân tích được ý nghĩa của sự ra đời Liên Xô đối với các dân tộc Xô viết và thế giới."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được quá trình nhân dân Nga và các dân tộc Xô viết đấu tranh bảo vệ chính quyền cách mạng (1918–1920).\n- Nêu được hoàn cảnh, nguyên tắc và sự kiện thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) năm 1922.\n- Phân tích được ý nghĩa lịch sử của sự ra đời Liên bang Cộng hòa xã hội chủ nghĩa Xô viết."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Bối cảnh và quá trình thành lập (1918–1922)\n- Sau Cách mạng tháng Mười, nước Nga Xô viết và các nước cộng hòa Xô viết anh em phải đoàn kết chống lại sự bao vây của 14 nước đế quốc và nội chiến (1918–1920).\n- Trước yêu cầu hợp tác xây dựng kinh tế và bảo vệ Tổ quốc, ngày **30/12/1922**, Đại hội Xô viết toàn Liên bang thông qua Tuyên ngôn thành lập **Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô)** trên cơ sở **tự nguyện và bình đẳng** của 4 nước cộng hòa đầu tiên (Nga, U-crai-na, Bê-lô-rút-xi-a, Ngoại Cáp-ca-dơ).\n\n### 2. Ý nghĩa\n- Đánh dấu sự xác lập chế độ xã hội chủ nghĩa trên một đất nước rộng lớn, tạo sức mạnh tổng hợp đánh bại chủ nghĩa phát xít sau này và trở thành chỗ dựa của phong trào cách mạng thế giới."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
-      "caption": "Tư liệu minh họa: Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Chủ đề 2. Chủ nghĩa xã hội từ năm 1917 đến nay) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Quá trình bảo vệ chính quyền Xô viết (1918–1920)\n\n- Ngay sau Cách mạng tháng Mười, nước Nga Xô viết phải đối mặt với thù trong giặc ngoài: 14 nước đế quốc liên kết với các thế lực phản cách mạng (Bạch vệ) tấn công hòng tiêu diệt chính quyền non trẻ.\n- Nhà nước Xô viết thực hiện chính sách **Cộng sản thời chiến** (trưng thu lương thực thừa, quốc hữu hóa công nghiệp, tổng động viên) và thành lập **Hồng quân**.\n- Nhờ sự đoàn kết chiến đấu, đến cuối năm 1920, quân dân Xô viết đã đánh bại hoàn toàn quân can thiệp nước ngoài và lực lượng Bạch vệ, bảo vệ vững chắc chính quyền cách mạng.\n\n### 2.2. Sự thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (1922)\n\n- Sau nội chiến, đất nước lâm vào khủng hoảng kinh tế nghiêm trọng. Năm 1921, V. I. Lê-nin đề xướng **Chính sách kinh tế mới (NEP)** nhằm khôi phục sản xuất và thương mại.\n- Đồng thời, nhu cầu liên minh chặt chẽ giữa nước Nga Xô viết và các nước cộng hòa Xô viết anh em (U-crai-na, Bê-lô-rút-xi-a, Ngoại Cáp-ca-dơ) về kinh tế, quốc phòng trở nên cấp thiết.\n- Ngày **30/12/1922**, Đại hội lần thứ nhất các Xô viết toàn Liên bang thông qua Tuyên ngôn và Hiệp ước thành lập **Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (gọi tắt là Liên Xô)** trên nguyên tắc **tự nguyện, bình đẳng và quyền tự quyết** của các dân tộc. Năm 1924, Hiến pháp đầu tiên của Liên Xô được thông qua.\n\n### 2.3. Ý nghĩa lịch sử\n\n- **Đối với Liên Xô:** Tạo nên sức mạnh tổng hợp về kinh tế, quân sự và chính trị để xây dựng chủ nghĩa xã hội và bảo vệ Tổ quốc; giải quyết đúng đắn vấn đề dân tộc trên nền tảng bình đẳng.\n- **Đối với thế giới:** Chứng minh tính khả thi của mô hình nhà nước xã hội chủ nghĩa đa dân tộc; tạo thành chỗ dựa vững chắc cho phong trào cách mạng và giải phóng dân tộc trên toàn thế giới."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Liên Xô được thành lập vào ngày tháng năm nào và trên nguyên tắc nào? (Gợi ý: 30/12/1922, trên nguyên tắc tự nguyện, bình đẳng giữa các dân tộc.)\n2. Bốn nước cộng hòa đầu tiên gia nhập Liên bang Xô viết năm 1922 là những nước nào? (Gợi ý: Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ.)\n3. Ý nghĩa quốc tế của sự ra đời Liên bang Xô viết là gì?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Trong giai đoạn 1918–1920, nước Nga Xô viết đã làm gì để bảo vệ chính quyền cách mạng?\n\nGợi ý: Thực hiện chính sách Cộng sản thời chiến, thành lập Hồng quân và đánh bại sự can thiệp của 14 nước đế quốc cùng lực lượng Bạch vệ.\n\n**Câu 2.** Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) được thành lập vào thời gian nào và gồm những nước cộng hòa đầu tiên nào?\n\nGợi ý: Ngày 30/12/1922, gồm 4 nước cộng hòa đầu tiên: Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ.\n\n**Câu 3.** Nguyên tắc cơ bản trong việc thành lập Liên Xô là gì?\n\nGợi ý: Nguyên tắc tự nguyện, bình đẳng và tôn trọng quyền tự quyết của các dân tộc.\n\n**Câu 4.** Sự ra đời của Liên Xô có ý nghĩa như thế nào đối với phong trào cách mạng thế giới?\n\nGợi ý: Trở thành thành trì, chỗ dựa vững chắc cho phong trào công nhân quốc tế và phong trào giải phóng dân tộc ở các nước thuộc địa."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Từ 1918–1920, nhân dân Xô viết đã chiến thắng thù trong giặc ngoài, bảo vệ thành quả Cách mạng tháng Mười.\n- Ngày 30/12/1922, Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) chính thức thành lập trên nguyên tắc bình đẳng, tự nguyện.\n- Sự ra đời của Liên Xô tạo điều kiện cho công cuộc xây dựng chủ nghĩa xã hội và cổ vũ mạnh mẽ cách mạng thế giới."
     }
   ]
 }

@@ -16,8 +16,19 @@
   "periods": [
     "bac-thuoc-va-dau-tranh-gianh-doc-lap"
   ],
-  "characters": [],
-  "events": [],
+  "characters": [
+    {
+      "slug": "hai-ba-trung",
+      "role": "Biểu tượng đấu tranh"
+    },
+    {
+      "slug": "ngo-quyen",
+      "role": "Người giành độc lập"
+    }
+  ],
+  "events": [
+    "chien-thang-bach-dang-938"
+  ],
   "media": [],
   "blocks": [
     {

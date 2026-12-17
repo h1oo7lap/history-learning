@@ -1,0 +1,26 @@
+{
+  "slug": "video-co-do-hue-unesco",
+  "kind": "HERITAGE",
+  "title": "Quần thể di tích Cố đô Huế qua tư liệu UNESCO/NHK",
+  "description": "Quan sát vị trí của sông Hương và các công trình trong quần thể. Chọn một hình ảnh để giải thích vì sao Huế từng là trung tâm của triều Nguyễn.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_4",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "und",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://whc.unesco.org/en/documents/104016",
+  "sourceName": "UNESCO TV / NHK",
+  "publisher": "UNESCO TV / NHK",
+  "playbackKey": "nm772MwvvnM",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Tư liệu có bản quyền NHK. UNESCO nêu người tái sử dụng phải xin phép chủ sở hữu. Giữ bản nháp cho đến khi đối chiếu quyền sử dụng và khả năng nhúng.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "primary-g04-sgk-19"
+  ],
+  "transcript": null
+}

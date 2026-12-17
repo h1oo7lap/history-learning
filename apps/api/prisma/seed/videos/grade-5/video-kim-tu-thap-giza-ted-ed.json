@@ -1,0 +1,26 @@
+{
+  "slug": "video-kim-tu-thap-giza-ted-ed",
+  "kind": "ANIMATION",
+  "title": "Kim tự tháp Giza được xây dựng như thế nào?",
+  "description": "Hoạt hình tiếng Anh về công trình của pharaon Khufu. Nêu một dấu vết hoặc cách giải thích được đề cập, rồi phân biệt bằng chứng với giả thuyết về xây dựng.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_5",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "en",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.ted.com/talks/soraya_field_fiorio_how_did_they_build_the_great_pyramid_of_giza",
+  "sourceName": "TED-Ed",
+  "publisher": "TED-Ed",
+  "playbackKey": "fJBlEPOj4Fk",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Kiểm tra bản nhúng chính thức và điều kiện của nhà phát hành trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "primary-g05-sgk-24"
+  ],
+  "transcript": null
+}

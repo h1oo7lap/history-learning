@@ -1,45 +1,247 @@
 {
   "title": "Kiểm tra: Ai Cập cổ đại",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Ai Cập cổ đại\" (Chủ đề 3. Xã hội cổ đại phương Đông).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Ai Cập cổ đại\"?",
+      "content": "Ai Cập cổ đại nằm ở khu vực nào và gắn liền với con sông nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Ai Cập cổ đại\".",
+      "explanation": "Ai Cập cổ đại nằm ở vùng Đông Bắc châu Phi, dọc theo hạ lưu sông Nin – con sông dài nhất thế giới.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Đông Bắc châu Phi, dọc theo hạ lưu sông Nin",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Tây Á, giữa lưu vực sông Ti-gơ-rơ và Ơ-phơ-rát",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Nam Á, dọc theo lưu vực sông Ấn và sông Hằng",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Đông Á, dọc theo lưu vực sông Hoàng Hà",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Ai Cập cổ đại\" là Đúng hay Sai?",
+      "content": "Sông Nin không chỉ bồi đắp phù sa màu mỡ cho nông nghiệp mà còn là tuyến giao thông đường thủy huyết mạch nối liền Thượng và Hạ Ai Cập.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Ai Cập cổ đại\".",
+      "explanation": "Đúng. Hằng năm nước sông Nin dâng cao bồi đắp phù sa cho trồng lúa mì, lúa mạch, đồng thời là tuyến giao thông thủy kết nối miền Thượng và miền Hạ Ai Cập.",
       "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Ai là người đã thống nhất Thượng Ai Cập và Hạ Ai Cập vào khoảng năm 3000 TCN?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khoảng năm 3000 TCN, vua Na-mơ (còn gọi là Mê-nét) đã thống nhất Thượng và Hạ Ai Cập, lập ra nhà nước Ai Cập thống nhất.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Vua Na-mơ (Mê-nét)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vua Ha-mu-ra-bi",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vua Kê-ốp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vua A-sô-ca",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Người đứng đầu nhà nước Ai Cập cổ đại được gọi là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đứng đầu nhà nước Ai Cập cổ đại là Pha-ra-ông (nghĩa là \"Ngôi nhà lớn\"), nắm mọi quyền hành tối cao về chính trị, quân sự và tôn giáo.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Pha-ra-ông",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thiên tử",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Pa-tê-xi",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bra-man",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Người Ai Cập cổ đại sáng tạo ra chữ tượng hình và thường viết lên giấy làm từ thân cây pa-pi-rút (Papyrus).",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Từ khoảng 3000 TCN, người Ai Cập đã sáng tạo ra chữ tượng hình, khắc trên đá hoặc viết trên thân cây pa-pi-rút.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Dương lịch cổ của người Ai Cập cổ đại được xây dựng dựa trên cơ sở nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Dựa vào chu kì mọc của sao Thiên Lang và mực nước sông Nin, người Ai Cập cổ đại đã lập ra Dương lịch cổ (1 năm có 365 ngày, chia làm 12 tháng).",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Chu kì mọc của sao Thiên Lang và mực nước sông Nin",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chu kì quay của Mặt Trăng quanh Trái Đất",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sự thay đổi nhiệt độ giữa bốn mùa trong năm",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chu kì hoạt động của núi lửa vùng Địa Trung Hải",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhu cầu thực tiễn nào đã thúc đẩy người Ai Cập cổ đại phát triển giỏi về hình học và số học?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Ai Cập cổ đại giỏi số học và hình học để phục vụ việc đo đạc lại ruộng đất sau mỗi mùa lũ sông Nin và tính toán xây dựng các công trình.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Đo đạc lại ruộng đất sau mùa lũ và xây dựng công trình",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tính toán quỹ đạo chuyển động của các hành tinh xa xôi",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chế tạo vũ khí bằng sắt cho quân đội",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đo đạc độ sâu của đại dương để đi biển",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhờ tục ướp xác, người Ai Cập cổ đại hiểu rõ cấu tạo cơ thể người và đạt trình độ cao trong phẫu thuật, chữa bệnh.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Tục ướp xác giúp người Ai Cập cổ đại tích lũy nhiều hiểu biết về giải phẫu cơ thể người và phát triển y học.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Công trình kiến trúc tiêu biểu nào của Ai Cập cổ đại được xây dựng làm lăng mộ cho các Pha-ra-ông?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các Kim tự tháp (tiêu biểu là Kim tự tháp Kê-ốp ở Ghi-da) là lăng mộ của các Pha-ra-ông, thể hiện quyền lực tối cao và trình độ kiến trúc kì vĩ của Ai Cập cổ đại.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Kim tự tháp",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vườn treo Ba-bi-lon",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đại bảo tháp San-chi",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đền tháp Ziggurat",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Người Ai Cập cổ đại đã tìm ra giá trị gần đúng của số pi (π) khoảng 3,16.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Trong toán học, người Ai Cập cổ đại đã biết tính diện tích hình tam giác, hình chữ nhật và tìm ra số π ≈ 3,16.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

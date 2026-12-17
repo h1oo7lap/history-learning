@@ -3,7 +3,7 @@
   "slug": "06-trat-tu-the-gioi-hai-cuc-lop-9",
   "chapter": "Chủ đề 2. Thế giới sau năm 1945",
   "summary": "Tìm hiểu Hội nghị I-an-ta (2/1945), sự hình thành Trật tự thế giới hai cực do Mỹ và Liên Xô đứng đầu cùng vai trò của Liên hợp quốc.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 6,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Trật tự thế giới hai cực",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Trật tự thế giới hai cực\" (Chủ đề 2. Thế giới sau năm 1945).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Trật tự thế giới hai cực",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Trật tự thế giới hai cực\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Trật tự thế giới hai cực",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Trật tự thế giới hai cực\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Trật tự thế giới hai cực",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Trật tự thế giới hai cực\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được nội dung cơ bản của Hội nghị I-an-ta (2/1945).\n- Hiểu được sự hình thành và đặc điểm của Trật tự thế giới hai cực I-an-ta.\n- Nêu được mục đích và nguyên tắc hoạt động của tổ chức Liên hợp quốc."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được hoàn cảnh và những quyết định quan trọng của Hội nghị I-an-ta (2/1945).\n- Giải thích được sự hình thành Trật tự thế giới hai cực I-an-ta sau Chiến tranh thế giới thứ hai.\n- Nêu được mục đích, nguyên tắc hoạt động và vai trò của tổ chức Liên hợp quốc."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Hội nghị I-an-ta (2/1945)\n- Khi chiến tranh sắp kết thúc, nguyên thủ 3 nước Liên Xô (Xta-lin), Mỹ (Ru-dơ-ven), Anh (Sớc-sin) họp tại **I-an-ta** (Liên Xô) để quyết định việc kết thúc chiến tranh, thành lập tổ chức **Liên hợp quốc** và **phân chia phạm vi ảnh hưởng** ở châu Âu và châu Á.\n\n### 2. Trật tự hai cực I-an-ta\n- Những quyết định của Hội nghị I-an-ta trở thành khuôn khổ của trật tự thế giới mới gọi là **Trật tự hai cực I-an-ta**, trong đó **Mỹ** đứng đầu cực tư bản chủ nghĩa và **Liên Xô** đứng đầu cực xã hội chủ nghĩa, đối đầu gay gắt với nhau suốt hơn 4 thập kỉ."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Trật tự thế giới hai cực",
-      "caption": "Tư liệu minh họa: Trật tự thế giới hai cực (Chủ đề 2. Thế giới sau năm 1945) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Trật tự thế giới hai cực — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Hội nghị I-an-ta (2/1945) và sự hình thành Trật tự hai cực\n\nĐầu năm 1945, khi Chiến tranh thế giới thứ hai bước vào giai đoạn kết thúc, nguyên thủ ba cường quốc trụ cột của phe Đồng minh gồm **I. Xta-lin** (Liên Xô), **Ph. Ru-dơ-ven** (Mỹ) và **U. Sớc-sin** (Anh) đã họp tại **I-an-ta** (Liên Xô) từ ngày 4 đến 11/2/1945 để bàn về việc kết thúc chiến tranh và tổ chức lại thế giới sau chiến tranh.\n\n**Những quyết định quan trọng của Hội nghị:**\n\n- Tiêu diệt tận gốc chủ nghĩa phát xít Đức và chủ nghĩa quân phiệt Nhật Bản; Liên Xô sẽ tham chiến chống Nhật ở châu Á sau khi Đức đầu hàng.\n- Thành lập tổ chức **Liên hợp quốc** nhằm duy trì hòa bình và an ninh thế giới.\n- Thỏa thuận việc đóng quân, giải giáp quân đội phát xít và phân chia phạm vi ảnh hưởng ở châu Âu và châu Á:\n  - **Ở châu Âu:** Liên Xô kiểm soát miền Đông nước Đức, Đông Béc-lin và các nước Đông Âu; Mỹ, Anh, Pháp kiểm soát miền Tây nước Đức, Tây Béc-lin và các nước Tây Âu.\n  - **Ở châu Á:** Liên Xô thu hồi một số quyền lợi ở Viễn Đông; Mỹ chiếm đóng Nhật Bản; Triều Tiên tạm chia làm hai miền theo vĩ tuyến 38; Trung Quốc cần trở thành quốc gia thống nhất, dân chủ.\n\nNhững thỏa thuận này cùng các hiệp ước sau đó (như Hội nghị Pốt-xđam, 7–8/1945) đã định hình nên **Trật tự thế giới hai cực I-an-ta**, với đặc trưng nổi bật là thế giới bị chia thành hai cực đối lập nhau do **Mỹ** (đại diện cho phe tư bản chủ nghĩa) và **Liên Xô** (đại diện cho phe xã hội chủ nghĩa) đứng đầu.\n\n### 2.2. Sự thành lập và vai trò của Liên hợp quốc\n\nTừ ngày 25/4 đến 26/6/1945, đại biểu của 50 quốc gia họp tại Xan Phran-xi-xcô (Mỹ) thông qua **Hiến chương Liên hợp quốc**. Ngày **24/10/1945**, Hiến chương chính thức có hiệu lực (được lấy làm Ngày Liên hợp quốc).\n\n- **Mục đích:** Duy trì hòa bình và an ninh quốc tế; phát triển mối quan hệ hữu nghị giữa các dân tộc trên cơ sở tôn trọng bình đẳng và quyền tự quyết; hợp tác quốc tế để giải quyết các vấn đề kinh tế, xã hội, văn hóa và nhân đạo.\n- **Nguyên tắc hoạt động cơ bản:** Bình đẳng chủ quyền giữa các quốc gia; tôn trọng toàn vẹn lãnh thổ và độc lập chính trị; không can thiệp vào công việc nội bộ của nhau; giải quyết tranh chấp bằng biện pháp hòa bình; chung sống hòa bình và sự nhất trí giữa 5 nước lớn (Liên Xô/Nga, Mỹ, Anh, Pháp, Trung Quốc) trong Hội đồng Bảo an.\n- **Vai trò:** Là diễn đàn quốc tế lớn nhất giúp ngăn ngừa một cuộc chiến tranh thế giới mới, thúc đẩy quá trình phi thực dân hóa, hỗ trợ nhân đạo và hợp tác phát triển toàn cầu (Việt Nam gia nhập Liên hợp quốc năm 1977)."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Hội nghị I-an-ta diễn ra vào thời gian nào với sự tham gia của những nước nào? (Gợi ý: Tháng 2/1945, gồm Liên Xô, Mỹ, Anh.)\n2. Hai siêu cường đứng đầu hai cực trong Trật tự I-an-ta là ai? (Gợi ý: Mỹ và Liên Xô.)\n3. Tổ chức quốc tế nào được quyết định thành lập tại Hội nghị I-an-ta nhằm duy trì hòa bình thế giới? (Gợi ý: Liên hợp quốc.)"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Hội nghị I-an-ta diễn ra vào thời gian nào và có sự tham dự của những nước nào?\n\nGợi ý: Diễn ra từ ngày 4 đến 11/2/1945 với sự tham dự của nguyên thủ ba cường quốc: Liên Xô, Mỹ và Anh.\n\n**Câu 2.** Vì sao trật tự thế giới sau năm 1945 được gọi là \"Trật tự hai cực I-an-ta\"?\n\nGợi ý: Vì trật tự này được hình thành từ các quyết định của Hội nghị I-an-ta và thế giới bị phân chia thành hai cực đối lập nhau do hai siêu cường Mỹ và Liên Xô đứng đầu.\n\n**Câu 3.** Mục đích chính của tổ chức Liên hợp quốc là gì?\n\nGợi ý: Duy trì hòa bình và an ninh thế giới, phát triển quan hệ hữu nghị giữa các dân tộc và thúc đẩy hợp tác quốc tế.\n\n**Câu 4.** Kể tên 5 nước Ủy viên thường trực Hội đồng Bảo an Liên hợp quốc.\n\nGợi ý: Liên Xô (nay là Liên bang Nga), Mỹ, Anh, Pháp và Trung Quốc."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- **Hội nghị I-an-ta (2/1945)** đã đặt nền móng cho **Trật tự thế giới hai cực** do **Mỹ** và **Liên Xô** đứng đầu.\n- **Liên hợp quốc** chính thức hoạt động từ ngày **24/10/1945** với sứ mệnh duy trì hòa bình, an ninh và hợp tác quốc tế.\n- Trật tự hai cực I-an-ta chi phối sâu sắc quan hệ quốc tế trong suốt nửa sau thế kỷ XX (1945–1991)."
     }
   ]
 }

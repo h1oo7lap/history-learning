@@ -1,0 +1,227 @@
+{
+  "slug": "a212c-p07d-g11-cach-mang-va-cai-cach",
+  "grade": "GRADE_11",
+  "status": "ACTIVE",
+  "title": "Cách mạng và cải cách qua ba trường hợp",
+  "description": "Đọc các mốc Hà Lan, Anh và Nhật Bản để phân biệt thay đổi chính trị và cải cách xã hội.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g11-cach-mang-ha-lan",
+      "title": "Cách mạng Hà Lan từ năm 1566 đến năm 1648",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Cách mạng Hà Lan từ năm 1566 đến năm 1648",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g11-cach-mang-ha-lan"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Cách mạng Hà Lan từ năm 1566 đến năm 1648",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Cách mạng Hà Lan từ năm 1566 đến năm 1648"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "TIMELINE",
+          "title": "Ba bước ngoặt ở Nê-đéc-lan",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "ordering",
+            "payload": {
+              "items": [
+                {
+                  "id": "recognize",
+                  "label": "Tây Ban Nha công nhận độc lập"
+                },
+                {
+                  "id": "unite",
+                  "label": "Đại diện các tỉnh miền Bắc họp ở U-trếch"
+                },
+                {
+                  "id": "protest",
+                  "label": "Phong trào phản kháng bùng lên"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Ba mốc lần lượt là 1566, 1579 và 1648.",
+              "correctOrder": [
+                "protest",
+                "unite",
+                "recognize"
+              ]
+            },
+            "instructions": "Xếp theo thứ tự thời gian.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g11-cach-mang-tu-san-anh",
+      "title": "Cách mạng tư sản Anh thế kỉ XVII",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g11-cach-mang-ha-lan"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Cách mạng tư sản Anh thế kỉ XVII",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g11-cach-mang-tu-san-anh"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Cách mạng tư sản Anh thế kỉ XVII",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Cách mạng tư sản Anh thế kỉ XVII"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "IDENTIFICATION",
+          "title": "Nhận diện thể chế sau cách mạng ở Anh",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "identification",
+            "payload": {
+              "options": [
+                {
+                  "id": "republic",
+                  "label": "Cộng hòa"
+                },
+                {
+                  "id": "constitutional",
+                  "label": "Quân chủ lập hiến"
+                },
+                {
+                  "id": "absolute",
+                  "label": "Quân chủ chuyên chế"
+                }
+              ],
+              "question": "Thể chế được xác lập ở Anh sau biến động 1688–1689 được bài học gọi là gì?"
+            },
+            "validation": {
+              "explanation": "Đây là mốc gắn với việc xác lập chế độ quân chủ lập hiến ở Anh.",
+              "correctOptionId": "constitutional"
+            },
+            "instructions": "Chọn thuật ngữ theo bài đã đọc.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g11-duy-tan-minh-tri",
+      "title": "Duy tân Minh Trị: từ khủng hoảng Mạc phủ đến hiện đại hóa Nhật Bản",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g11-cach-mang-tu-san-anh"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Duy tân Minh Trị: từ khủng hoảng Mạc phủ đến hiện đại hóa Nhật Bản",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g11-duy-tan-minh-tri"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Duy tân Minh Trị: từ khủng hoảng Mạc phủ đến hiện đại hóa Nhật Bản",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Duy tân Minh Trị: từ khủng hoảng Mạc phủ đến hiện đại hóa Nhật Bản"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MATCHING",
+          "title": "Ghép cải cách với lĩnh vực",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "money",
+                  "label": "Thống nhất tiền tệ"
+                },
+                {
+                  "id": "school",
+                  "label": "Thực hiện chế độ giáo dục bắt buộc"
+                },
+                {
+                  "id": "constitution",
+                  "label": "Ban hành Hiến pháp 1889"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "politics",
+                  "label": "Chính trị"
+                },
+                {
+                  "id": "economy",
+                  "label": "Kinh tế"
+                },
+                {
+                  "id": "education",
+                  "label": "Giáo dục"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Phân loại chính sách giúp so sánh các mặt của công cuộc Duy tân Minh Trị.",
+              "correctPairs": [
+                {
+                  "leftId": "money",
+                  "rightId": "economy"
+                },
+                {
+                  "leftId": "school",
+                  "rightId": "education"
+                },
+                {
+                  "leftId": "constitution",
+                  "rightId": "politics"
+                }
+              ]
+            },
+            "instructions": "Nối mỗi cải cách với lĩnh vực chính.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

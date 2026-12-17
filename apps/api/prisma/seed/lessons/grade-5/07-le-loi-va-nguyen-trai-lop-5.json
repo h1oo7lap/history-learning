@@ -2,8 +2,8 @@
   "title": "Lê Lợi và Nguyễn Trãi",
   "slug": "07-le-loi-va-nguyen-trai-lop-5",
   "chapter": "Chủ đề 2. Đại Việt thời Hậu Lê",
-  "summary": "Tìm hiểu công lao và tư tưởng nhân nghĩa sáng ngời của hai danh nhân Lê Lợi và Nguyễn Trãi trong sự nghiệp giải phóng dân tộc.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "summary": "Tìm hiểu vai trò của Lê Lợi và Nguyễn Trãi trong khởi nghĩa Lam Sơn, cùng tư tưởng nhân nghĩa và giá trị lịch sử của tác phẩm Bình Ngô đại cáo.",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Statue_of_Nguyen_Trai.jpg",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 7,
@@ -19,79 +19,55 @@
   "characters": [
     {
       "slug": "le-loi",
-      "role": "Lãnh tụ khởi nghĩa Lam Sơn"
+      "role": "Lãnh tụ khởi nghĩa Lam Sơn, người sáng lập triều Hậu Lê"
     },
     {
       "slug": "nguyen-trai",
-      "role": "Quân sư, danh nhân văn hóa"
+      "role": "Nhà chính trị, quân sư và nhà văn hóa có nhiều đóng góp cho khởi nghĩa Lam Sơn"
     }
   ],
   "events": [
     "khoi-nghia-lam-son"
   ],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Lê Lợi và Nguyễn Trãi",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Lê Lợi và Nguyễn Trãi\" (Chủ đề 2. Đại Việt thời Hậu Lê).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Lê Lợi và Nguyễn Trãi",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Lê Lợi và Nguyễn Trãi\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Lê Lợi và Nguyễn Trãi",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Lê Lợi và Nguyễn Trãi\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Lê Lợi và Nguyễn Trãi",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Lê Lợi và Nguyễn Trãi\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được vai trò của Lê Lợi và Nguyễn Trãi đối với thắng lợi của khởi nghĩa Lam Sơn.\n- Hiểu được tư tưởng \"lấy đại nghĩa để thắng hung tàn\" qua *Bình Ngô đại cáo*.\n- Biết trân trọng tài năng, đạo đức của các bậc danh nhân dân tộc."
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được vai trò của Lê Lợi và Nguyễn Trãi trong cuộc khởi nghĩa Lam Sơn.\n- Biết được một số đóng góp của Nguyễn Trãi đối với sự nghiệp giải phóng dân tộc.\n- Hiểu ý nghĩa tư tưởng nhân nghĩa được thể hiện trong Bình Ngô đại cáo.\n- Trân trọng tinh thần yêu nước, tài năng và phẩm chất của các danh nhân dân tộc."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### Lê Lợi – Minh chủ kiên cường\n- **Lê Lợi** (Lê Thái Tổ) là người khởi xướng, quy tụ nhân tài và kiên trì lãnh đạo nghĩa quân suốt 10 năm gian khổ (\"nếm mật nằm gai\") đến thắng lợi cuối cùng.\n- Sau chiến thắng, ông lên ngôi vua năm 1428, lập ra **nhà Hậu Lê**.\n\n### Nguyễn Trãi – Danh nhân văn hóa thế giới\n- **Nguyễn Trãi** là quân sư kiệt xuất của Lê Lợi, người đề ra chiến lược \"tâm công\" (đánh vào lòng người), viết thư dụ hàng các thành giặc mà không tốn xương máu.\n- Đầu năm 1428, ông thay Lê Lợi soạn thảo **_Bình Ngô đại cáo_** – bản tuyên ngôn độc lập hào hùng khẳng định chủ quyền và tư tưởng nhân nghĩa của dân tộc Đại Việt."
+      "text": "## 2. Kiến thức trọng tâm\n\n### Lê Lợi – Người lãnh đạo khởi nghĩa Lam Sơn\n\n- Lê Lợi là người dựng cờ khởi nghĩa tại Lam Sơn, Thanh Hóa vào năm 1418 và trở thành lãnh tụ của cuộc khởi nghĩa.\n- Ông quy tụ nhiều người tài, đoàn kết nhân dân và kiên trì lãnh đạo nghĩa quân vượt qua khó khăn trong suốt cuộc kháng chiến.\n- Sau thắng lợi năm 1427, năm 1428 Lê Lợi lên ngôi hoàng đế, lập ra triều Hậu Lê.\n\n### Nguyễn Trãi – Người có nhiều đóng góp cho cuộc khởi nghĩa\n\n- Nguyễn Trãi là người tài giỏi, giàu lòng yêu nước và thương dân. Ông tìm đến giúp Lê Lợi, đóng góp kế sách và tham gia hoạch định đường lối kháng chiến.\n- Ông soạn nhiều văn thư, thư từ ngoại giao, góp phần thuyết phục đối phương chấm dứt chiến tranh. Tư tưởng dùng chính nghĩa và lòng nhân nghĩa để thu phục lòng người thường được gọi là \"tâm công\".\n- Năm 1428, Nguyễn Trãi soạn Bình Ngô đại cáo thay lời Lê Lợi, tuyên bố chiến thắng và khẳng định nền độc lập, chủ quyền của Đại Việt.\n\n### Bình Ngô đại cáo – Áng văn khẳng định độc lập dân tộc\n\n- Tác phẩm nêu cao tư tưởng nhân nghĩa, đề cao cuộc sống yên ổn của nhân dân và khẳng định quyền độc lập của Đại Việt.\n- Tư tưởng nổi bật được thể hiện qua quan niệm: lấy chính nghĩa và lòng nhân ái để chiến thắng sự tàn bạo.\n- Bình Ngô đại cáo là tác phẩm tiêu biểu của văn học yêu nước Việt Nam và có giá trị lịch sử sâu sắc."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Lê Lợi và Nguyễn Trãi",
-      "caption": "Tư liệu minh họa: Lê Lợi và Nguyễn Trãi (Chủ đề 2. Đại Việt thời Hậu Lê) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Statue_of_Nguyen_Trai.jpg",
+      "alt": "Tượng Nguyễn Trãi tại Công viên Nguyễn Trãi, Hà Nội",
+      "caption": "Tượng Nguyễn Trãi tại Công viên Nguyễn Trãi, Hà Nội. Ảnh: NHHP, giấy phép CC BY-SA 3.0."
     },
     {
       "id": "blk-aud-1",
       "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Lê Lợi và Nguyễn Trãi — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://res.cloudinary.com/dshyrky7d/video/upload/v1797495884/l4bn3todwod0w0jgsshd.mp3",
+      "title": "Audio bài học: Lê Lợi và Nguyễn Trãi"
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Vai trò của Nguyễn Trãi trong cuộc khởi nghĩa Lam Sơn là gì? (Gợi ý: Quân sư tài ba, thực hiện kế sách tâm công và soạn thảo *Bình Ngô đại cáo*.)\n2. Tư tưởng nhân nghĩa của Nguyễn Trãi thể hiện như thế nào khi quân Minh đầu hàng? (Gợi ý: Tha tội chết cho hàng vạn tù binh, cấp thuyền ngựa cho về nước.)\n3. Vì sao *Bình Ngô đại cáo* có vị trí đặc biệt trong lịch sử văn học và lịch sử dân tộc?"
+      "text": "## 3. Những mốc thời gian cần nhớ\n\n- **1418:** Lê Lợi dựng cờ khởi nghĩa tại Lam Sơn.\n- **1427:** Khởi nghĩa Lam Sơn giành thắng lợi, quân Minh chấp nhận rút khỏi Đại Việt.\n- **1428:** Lê Lợi lên ngôi hoàng đế; Nguyễn Trãi soạn Bình Ngô đại cáo thay lời nhà vua.\n\nBa mốc thời gian trên giúp em hiểu quá trình từ khởi nghĩa, giành độc lập đến xây dựng triều đại mới."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Câu hỏi ôn tập\n\n1. Lê Lợi có vai trò như thế nào trong cuộc khởi nghĩa Lam Sơn?\n   - Gợi ý: Là người khởi xướng và lãnh đạo cuộc khởi nghĩa.\n\n2. Nguyễn Trãi đã đóng góp những gì cho cuộc khởi nghĩa Lam Sơn?\n   - Gợi ý: Đề xuất kế sách, tham gia hoạch định đường lối, soạn văn thư và góp phần vào hoạt động ngoại giao.\n\n3. Bình Ngô đại cáo được Nguyễn Trãi soạn vào năm nào và có ý nghĩa gì?\n   - Gợi ý: Năm 1428; tuyên bố chiến thắng, khẳng định nền độc lập và chủ quyền của Đại Việt.\n\n4. Tư tưởng nhân nghĩa trong Bình Ngô đại cáo nhắc nhở chúng ta điều gì?\n   - Gợi ý: Yêu chuộng hòa bình, coi trọng cuộc sống của nhân dân và đề cao lẽ phải."
+    },
+    {
+      "id": "blk-5",
+      "type": "text",
+      "text": "## 5. Ghi nhớ\n\nLê Lợi là người lãnh đạo cuộc khởi nghĩa Lam Sơn, còn Nguyễn Trãi có nhiều đóng góp về chính trị, tư tưởng và ngoại giao. Sau thắng lợi, Nguyễn Trãi soạn Bình Ngô đại cáo, khẳng định nền độc lập của Đại Việt và nêu cao tư tưởng nhân nghĩa. Hai ông là những nhân vật tiêu biểu trong lịch sử dân tộc."
     }
   ]
 }

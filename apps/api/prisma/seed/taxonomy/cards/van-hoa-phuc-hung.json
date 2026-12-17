@@ -1,0 +1,9 @@
+{
+  "name": "Văn hóa Phục hưng",
+  "slug": "van-hoa-phuc-hung",
+  "type": "EVENT",
+  "rarity": "EPIC",
+  "shortDescription": "Phong trào phục hưng giá trị nhân văn và khoa học ở Tây Âu",
+  "unlockType": "QUIZ_PASS",
+  "unlockRefSlug": "05-phong-trao-van-hoa-phuc-hung-lop-7"
+}

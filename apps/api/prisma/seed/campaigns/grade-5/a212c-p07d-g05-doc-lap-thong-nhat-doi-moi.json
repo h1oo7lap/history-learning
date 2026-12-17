@@ -1,0 +1,230 @@
+{
+  "slug": "a212c-p07d-g05-doc-lap-thong-nhat-doi-moi",
+  "grade": "GRADE_5",
+  "status": "ACTIVE",
+  "title": "Độc lập, thống nhất và Đổi mới",
+  "description": "Đọc tư liệu về năm 1945, chiến dịch mùa Xuân 1975 và thay đổi trong thời kì Đổi mới.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "primary-g05-sgk-14",
+      "title": "Cách mạng tháng Tám năm 1945",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Cách mạng tháng Tám năm 1945",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "primary-g05-sgk-14"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Cách mạng tháng Tám năm 1945",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Cách mạng tháng Tám năm 1945"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MATCHING",
+          "title": "Hai mốc mùa thu năm 1945",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "aug",
+                  "label": "19/8/1945"
+                },
+                {
+                  "id": "sep",
+                  "label": "2/9/1945"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "independence",
+                  "label": "Đọc Tuyên ngôn Độc lập tại Ba Đình"
+                },
+                {
+                  "id": "power",
+                  "label": "Hà Nội giành chính quyền"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai mốc diễn ra lần lượt vào tháng Tám và tháng Chín.",
+              "correctPairs": [
+                {
+                  "leftId": "aug",
+                  "rightId": "power"
+                },
+                {
+                  "leftId": "sep",
+                  "rightId": "independence"
+                }
+              ]
+            },
+            "instructions": "Nối từng ngày với sự kiện.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "primary-g05-sgk-16",
+      "title": "Chiến dịch Hồ Chí Minh năm 1975",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "primary-g05-sgk-14"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Chiến dịch Hồ Chí Minh năm 1975",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "primary-g05-sgk-16"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Chiến dịch Hồ Chí Minh năm 1975",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Chiến dịch Hồ Chí Minh năm 1975"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Chọn chú thích cho mốc 30/4",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "wrong",
+                  "label": "Ngày bắt đầu thời kì Đổi mới"
+                },
+                {
+                  "id": "right",
+                  "label": "Chính quyền Sài Gòn tuyên bố đầu hàng"
+                },
+                {
+                  "id": "early",
+                  "label": "Ngày đọc Tuyên ngôn Độc lập"
+                }
+              ],
+              "question": "Em sẽ chú thích thế nào cho mốc 30/4/1975?"
+            },
+            "validation": {
+              "explanation": "Mốc 30/4/1975 gắn với thắng lợi của Chiến dịch Hồ Chí Minh.",
+              "correctOptionId": "right"
+            },
+            "instructions": "Đọc và chọn câu phù hợp với bài.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "primary-g05-sgk-17",
+      "title": "Đất nước Đổi mới",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "primary-g05-sgk-16"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Đất nước Đổi mới",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "primary-g05-sgk-17"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Đất nước Đổi mới",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Đất nước Đổi mới"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Đặt mốc vào hai ngăn hồ sơ",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "placement",
+            "payload": {
+              "items": [
+                {
+                  "id": "doi",
+                  "label": "Việt Nam bước vào thời kì Đổi mới"
+                },
+                {
+                  "id": "tem",
+                  "label": "Nhiều hàng hóa phân phối bằng tem phiếu thời bao cấp"
+                }
+              ],
+              "slots": [
+                {
+                  "x": 24,
+                  "y": 50,
+                  "id": "before",
+                  "label": "Trước Đổi mới"
+                },
+                {
+                  "x": 76,
+                  "y": 50,
+                  "id": "start",
+                  "label": "Mốc 1986"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Năm 1986 là mốc mở đầu thời kì Đổi mới. Tem phiếu là ví dụ về phân phối thời bao cấp.",
+              "correctPlacements": [
+                {
+                  "itemId": "doi",
+                  "slotId": "start"
+                },
+                {
+                  "itemId": "tem",
+                  "slotId": "before"
+                }
+              ]
+            },
+            "instructions": "Kéo mỗi tấm thẻ vào ngăn đúng.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

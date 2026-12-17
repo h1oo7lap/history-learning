@@ -1,45 +1,103 @@
 {
   "title": "Kiểm tra: Văn minh Ai Cập cổ đại",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Văn minh Ai Cập cổ đại\" (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Văn minh Ai Cập cổ đại\"?",
+      "content": "Văn minh Ai Cập cổ đại hình thành ở khu vực nào và gắn liền với dòng sông nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Văn minh Ai Cập cổ đại\".",
+      "explanation": "Văn minh Ai Cập cổ đại nằm ở vùng Đông Bắc châu Phi, dọc lưu vực sông Nin.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Đông Bắc châu Phi, dọc lưu vực sông Nin",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Tây Á, dọc lưu vực sông Ti-grơ và Ơ-phơ-rát",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Nam Á, dọc lưu vực sông Ấn và sông Hằng",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Đông Á, dọc lưu vực sông Hoàng Hà",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Văn minh Ai Cập cổ đại\" là Đúng hay Sai?",
+      "content": "Vì sao sử gia Hê-rô-đốt lại nhận xét: \"Ai Cập là tặng phẩm của sông Nin\"?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hằng năm nước sông Nin dâng lên bồi đắp lớp phù sa màu mỡ, cung cấp nước tưới tiêu cho nông nghiệp phát triển sớm giữa vùng sa mạc Bắc Phi.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Vì sông Nin hằng năm bồi đắp phù sa màu mỡ, tạo điều kiện cho nông nghiệp phát triển sớm",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vì sông Nin chảy qua tất cả các châu lục trên thế giới",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vì sông Nin có nhiều mỏ vàng và kim cương nhất châu Phi",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vì người Ai Cập không làm nông nghiệp mà chỉ sống trên thuyền",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Người đứng đầu nắm quyền tối cao về chính trị và tôn giáo trong nhà nước Ai Cập cổ đại được gọi là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà nước thống nhất Ai Cập cổ đại (khoảng năm 3200 TCN) đứng đầu là Pha-ra-ông – người nắm quyền tối cao về chính trị và tôn giáo.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Pha-ra-ông",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thiên tử",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sa hoàng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chấp chính quan",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Người Ai Cập cổ đại sáng tạo ra chữ tượng hình và viết trên vỏ cây pa-pi-rút.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Văn minh Ai Cập cổ đại\".",
-      "displayOrder": 2,
+      "explanation": "Nhận định này Đúng. Người Ai Cập sáng tạo ra chữ tượng hình (khoảng hơn 3000 năm TCN), ban đầu khắc trên đá, sau viết trên vỏ cây pa-pi-rút.",
+      "displayOrder": 4,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +107,160 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Loại lịch do người Ai Cập cổ đại sáng tạo ra dựa vào chu kì dâng nước của sông Nin và sự vận động của Mặt Trời là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Ai Cập cổ đại sáng tạo ra Dương lịch với 1 năm có 365 ngày, chia thành 12 tháng, mỗi tháng 30 ngày và 5 ngày lễ cuối năm.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Dương lịch (365 ngày/năm)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Âm lịch (354 ngày/năm)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lịch Maya",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Lịch vạn niên",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thành tựu toán học của người Ai Cập cổ đại gắn liền với nhu cầu thực tiễn nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Ai Cập sử dụng hệ đếm thập phân, tính diện tích các hình và thể tích hình chóp cụt để phục vụ đo đạc lại ruộng đất sau mỗi mùa nước lũ và xây dựng công trình.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Đo đạc ruộng đất và xây dựng các công trình kiến trúc",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tính toán quỹ đạo phóng tên lửa vào vũ trụ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lập trình máy tính và mật mã học hiện đại",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Kinh doanh chứng khoán và ngân hàng quốc tế",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tục ướp xác của người Ai Cập cổ đại đã thúc đẩy lĩnh vực khoa học nào phát triển?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Do tục ướp xác để bảo tồn thi thể, người Ai Cập có hiểu biết sâu sắc về giải phẫu cơ thể người, các cơ quan nội tạng và kĩ thuật bào chế thuốc chữa bệnh (Y học).",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Y học và giải phẫu cơ thể người",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thiên văn học vũ trụ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Địa chất học dầu khí",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vật lí lượng tử",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Công trình kiến trúc nào sau đây là biểu tượng tiêu biểu nhất của văn minh Ai Cập cổ đại?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tiêu biểu nhất cho kiến trúc và điêu khắc Ai Cập cổ đại là hệ thống Kim tự tháp (nổi bật là quần thể Kim tự tháp Ghi-za) và tượng Nhân sư (Sphinx).",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Quần thể Kim tự tháp Ghi-za và tượng Nhân sư",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đấu trường Cô-li-dê",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vạn Lí Trường Thành",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đền Pác-tê-nông",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Người Ai Cập cổ đại tính được số pi (π) xấp xỉ bằng 3,16.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Đúng. Trong toán học, người Ai Cập cổ đại đã biết tính diện tích hình tròn với số pi xấp xỉ 3,16.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Thành tựu của văn minh Ai Cập cổ đại không có ảnh hưởng gì đến văn minh Hy Lạp – La Mã sau này.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Sai. Những thành tựu về lịch pháp, toán học, y học và kĩ thuật xây dựng của người Ai Cập đã đặt nền móng quan trọng và ảnh hưởng mạnh mẽ tới Hy Lạp – La Mã.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]

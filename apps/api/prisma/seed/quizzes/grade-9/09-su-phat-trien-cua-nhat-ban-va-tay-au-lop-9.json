@@ -1,45 +1,247 @@
 {
   "title": "Kiểm tra: Sự phát triển của Nhật Bản và Tây Âu",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Sự phát triển của Nhật Bản và Tây Âu\" (Chủ đề 2. Thế giới sau năm 1945).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Sự phát triển của Nhật Bản và Tây Âu\"?",
+      "content": "Trong giai đoạn 1952–1973, nền kinh tế Nhật Bản đạt tốc độ tăng trưởng \"thần kỳ\" và vươn lên đứng thứ mấy trong thế giới tư bản?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Sự phát triển của Nhật Bản và Tây Âu\".",
+      "explanation": "Từ cuối thập niên 1960, Nhật Bản vượt qua các nước Tây Âu, trở thành nền kinh tế lớn thứ hai trong thế giới tư bản (chỉ sau Mỹ).",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Thứ hai (chỉ sau Mỹ)",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Thứ nhất, vượt qua Mỹ",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Thứ ba, sau Mỹ và Anh",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Thứ tư, sau Mỹ, Đức và Pháp",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Sự phát triển của Nhật Bản và Tây Âu\" là Đúng hay Sai?",
+      "content": "Nhờ Hiệp ước an ninh Mỹ – Nhật, chi phí quốc phòng của Nhật Bản được giữ ở mức nào để tập trung vốn cho phát triển kinh tế?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chi phí quốc phòng của Nhật Bản thấp (không quá 1% GDP) nhờ Hiệp ước an ninh Mỹ – Nhật, giúp tập trung vốn đầu tư cho phát triển kinh tế.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Không quá 1% GDP",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Khoảng 10% GDP",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trên 20% GDP",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Không có chi phí quốc phòng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sau Chiến tranh thế giới thứ hai, nguồn viện trợ nào của Mỹ đã góp phần giúp các nước Tây Âu nhanh chóng phục hồi kinh tế vào đầu thập niên 1950?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhờ nỗ lực của từng quốc gia và nguồn viện trợ từ Kế hoạch Mác-san của Mỹ, đến đầu thập niên 1950 kinh tế Tây Âu cơ bản được phục hồi.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Kế hoạch Mác-san",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chính sách mới (New Deal)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hội đồng Tương trợ kinh tế (SEV)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hiệp ước Rô-ma",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tổ chức liên kết khu vực đầu tiên được 6 nước Tây Âu thành lập vào năm 1951 có tên là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1951, 6 nước (Pháp, CHLB Đức, I-ta-li-a, Bỉ, Hà Lan, Lúc-xăm-bua) thành lập Cộng đồng Than – Thép châu Âu.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Cộng đồng Than – Thép châu Âu",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Cộng đồng Kinh tế châu Âu (EEC)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cộng đồng châu Âu (EC)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Liên minh châu Âu (EU)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Liên minh châu Âu (EU) chính thức mang tên gọi này từ năm nào theo Hiệp ước Ma-a-xtơ-rích (1991)?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1993 (theo Hiệp ước Ma-a-xtơ-rích năm 1991), Cộng đồng châu Âu (EC) đổi tên thành Liên minh châu Âu (EU).",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Năm 1993",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Năm 1957",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Năm 1967",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Năm 1973",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Đến thập niên 1970, ba trung tâm kinh tế – tài chính lớn của thế giới là những quốc gia và khu vực nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đến thập niên 1970, Mỹ, Tây Âu và Nhật Bản trở thành ba trung tâm kinh tế – tài chính lớn của thế giới.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Mỹ, Tây Âu và Nhật Bản",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Mỹ, Liên Xô và Trung Quốc",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Anh, Pháp và Đức",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhật Bản, Ấn Độ và Liên Xô",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong giai đoạn 1945–1952, Nhật Bản đặt dưới sự chiếm đóng của quân đội Mỹ và tiến hành nhiều cải cách dân chủ.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Sự phát triển của Nhật Bản và Tây Âu\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Sau thất bại năm 1945, Nhật Bản đặt dưới sự chiếm đóng của quân đội Mỹ (1945–1952) và thực hiện các cải cách như ban hành Hiến pháp mới, cải cách ruộng đất.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Một trong những nguyên nhân giúp kinh tế Nhật Bản phát triển thần kỳ là việc coi trọng giáo dục, đào tạo nhân lực và áp dụng khoa học – kỹ thuật hiện đại.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Người Nhật có tính kỷ luật cao, coi trọng giáo dục và tích cực mua bằng phát minh sáng chế rồi cải tiến nhanh chóng.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Các nước Tây Âu đẩy mạnh liên kết khu vực nhằm mục đích tăng sự phụ thuộc hoàn toàn vào kinh tế Mỹ.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Các nước Tây Âu liên kết khu vực nhằm hợp tác phát triển kinh tế, tăng sức cạnh tranh và giảm bớt sự phụ thuộc vào Mỹ.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Năm 1957, các nước Tây Âu ký Hiệp ước Rô-ma thành lập Cộng đồng Kinh tế châu Âu (EEC).",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Hiệp ước Rô-ma năm 1957 đã thành lập Cộng đồng Kinh tế châu Âu (EEC), tiền thân quan trọng của Liên minh châu Âu (EU).",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

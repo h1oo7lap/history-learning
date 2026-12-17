@@ -1,45 +1,248 @@
 {
   "title": "Kiểm tra: Nhà Hậu Lê",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Nhà Hậu Lê\" (Chủ đề 2. Đại Việt thời Hậu Lê).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Nhà Hậu Lê\"?",
+      "content": "Năm 1428, sau thắng lợi của khởi nghĩa Lam Sơn, Lê Lợi lên ngôi hoàng đế và lấy niên hiệu là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Nhà Hậu Lê\".",
+      "explanation": "Năm 1428, Lê Lợi lên ngôi hoàng đế, lấy niên hiệu Thuận Thiên và mở đầu triều Lê sơ.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Thuận Thiên",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Hồng Đức",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Thái Bình",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Quang Trung",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Nhà Hậu Lê\" là Đúng hay Sai?",
+      "content": "Dưới triều vua nào của thời Lê sơ, bộ máy nhà nước được tổ chức chặt chẽ và hoàn thiện hơn?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Dưới triều vua Lê Thánh Tông (1460–1497), bộ máy nhà nước thời Lê sơ được tổ chức chặt chẽ và hoàn thiện hơn.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Vua Lê Thánh Tông (1460–1497)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vua Lê Uy Mục",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vua Lê Tương Dực",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vua Trần Thái Tông",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ở trung ương dưới thời Lê Thánh Tông, hệ thống Lục bộ gồm những bộ nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Dưới thời Lê Thánh Tông, hệ thống Lục bộ gồm: Bộ Lại, Bộ Hộ, Bộ Lễ, Bộ Binh, Bộ Hình và Bộ Công.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Bộ Lại, Bộ Hộ, Bộ Lễ, Bộ Binh, Bộ Hình và Bộ Công",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Bộ Văn, Bộ Võ, Bộ Tài, Bộ Nông, Bộ Sử và Bộ Luật",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bộ Nội, Bộ Ngoại, Bộ Quân, Bộ Dân, Bộ Học và Bộ Giao",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bộ Chính, Bộ Kinh, Bộ Văn, Bộ Giáo, Bộ Y và Bộ Xây",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ở trung ương thời Lê Thánh Tông, ai là người đứng đầu và nắm quyền lực cao nhất?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ở trung ương thời Lê sơ, nhà vua đứng đầu và nắm quyền lực cao nhất.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Nhà vua",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thái thượng hoàng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chúa Trịnh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Quốc công Tiết chế",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Chính sách phân chia ruộng đất công theo quy định cho các đối tượng trong xã hội dưới thời Lê Thánh Tông là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chính sách quân điền dưới thời Lê Thánh Tông phân chia ruộng đất công theo quy định cho các đối tượng trong xã hội.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Chính sách quân điền",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chính sách ngụ binh ư nông",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chính sách đồn điền",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chính sách tâm công",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Chính sách quân điền dưới thời Lê Thánh Tông mang lại tác dụng gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chính sách quân điền góp phần ổn định sản xuất nông nghiệp và đời sống ở các địa phương.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Góp phần ổn định sản xuất nông nghiệp và đời sống ở các địa phương",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ phục vụ cho việc xây dựng cung điện",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Làm giảm diện tích đất trồng trọt",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Xóa bỏ hoàn toàn các đơn vị hành chính địa phương",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1466, vua Lê Thánh Tông tiến hành cải cách ở địa phương nhằm mục đích gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Triều đình Lê Thánh Tông tổ chức lại chính quyền địa phương (từ năm 1466) và có các cơ quan giám sát để tăng cường quản lí đất nước.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Tăng cường quản lí đất nước ở các địa phương",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Giải tán toàn bộ quân đội",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chuyển kinh đô về Lam Sơn",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đóng cửa các trường học",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Triều đại do Lê Lợi mở đầu vào năm 1428 được gọi là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1428, Lê Lợi lên ngôi hoàng đế, mở đầu triều Lê sơ.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Triều Lê sơ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Triều Lý",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Triều Trần",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Triều Mạc",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thời Lê Thánh Tông kéo dài từ năm 1460 đến năm 1497.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Nhà Hậu Lê\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Vua Lê Thánh Tông trị vì từ năm 1460 đến năm 1497.",
+      "displayOrder": 9,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +252,25 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Dưới thời Lê Thánh Tông, hệ thống Lục bộ chỉ có 4 bộ là Bộ Lại, Bộ Hộ, Bộ Lễ và Bộ Binh.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Hệ thống Lục bộ gồm 6 bộ: Bộ Lại, Bộ Hộ, Bộ Lễ, Bộ Binh, Bộ Hình và Bộ Công.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]

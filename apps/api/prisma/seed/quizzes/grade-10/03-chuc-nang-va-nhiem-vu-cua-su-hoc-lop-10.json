@@ -1,45 +1,103 @@
 {
   "title": "Kiểm tra: Chức năng và nhiệm vụ của Sử học",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Chức năng và nhiệm vụ của Sử học\" (Chủ đề 1. Lịch sử và Sử học).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Chức năng và nhiệm vụ của Sử học\"?",
+      "content": "Sử học đảm nhiệm hai chức năng cơ bản nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Chức năng và nhiệm vụ của Sử học\".",
+      "explanation": "Sử học đảm nhiệm đồng thời hai chức năng gắn bó mật thiết với nhau là chức năng khoa học và chức năng xã hội.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Chức năng khoa học và chức năng xã hội",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Chức năng kinh tế và chức năng quân sự",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Chức năng giải trí và chức năng thương mại",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Chức năng dự báo thời tiết và chức năng ngoại giao",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Chức năng và nhiệm vụ của Sử học\" là Đúng hay Sai?",
+      "content": "Nội dung cốt lõi của chức năng khoa học trong Sử học là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chức năng khoa học của Sử học là khôi phục lại hiện thực lịch sử một cách chân thực, khách quan; từ đó phân tích, lí giải nguyên nhân, diễn biến và rút ra quy luật vận động, phát triển của xã hội loài người.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Khôi phục hiện thực lịch sử chân thực, khách quan và rút ra quy luật vận động của xã hội",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sáng tác các câu chuyện truyền thuyết để thu hút người đọc",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chỉ ghi chép lại những sự kiện có lợi cho tầng lớp cầm quyền",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tổ chức các lễ hội văn hóa truyền thống tại địa phương",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Chức năng xã hội của Sử học thể hiện qua việc nào sau đây?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chức năng xã hội của Sử học phục vụ trực tiếp cho đời sống hiện tại thông qua việc giáo dục tư tưởng, tình cảm, đạo đức, truyền bá tri thức và cung cấp bài học kinh nghiệm thực tiễn.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Giáo dục tư tưởng, tình cảm, đạo đức, truyền bá tri thức và cung cấp bài học kinh nghiệm",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phân tích thành phần hóa học của các hiện vật khảo cổ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Xây dựng các công trình thủy lợi phục vụ nông nghiệp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đo đạc khoảng cách địa lí giữa các quốc gia cổ đại",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nếu chỉ đề cao chức năng xã hội mà xem nhẹ tính chân thực khoa học, tri thức lịch sử rất dễ bị bóp méo.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Chức năng và nhiệm vụ của Sử học\".",
-      "displayOrder": 2,
+      "explanation": "Nhận định này Đúng. Tính chân thực, khách quan là nền tảng để Sử học phát huy đúng vai trò giáo dục và dự báo; nếu xem nhẹ tính khoa học, tri thức lịch sử dễ bị bóp méo.",
+      "displayOrder": 4,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +108,170 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Sử học thực hiện ba nhiệm vụ trọng tâm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Từ hai chức năng cơ bản, Sử học thực hiện ba nhiệm vụ trọng tâm: nhận thức, giáo dục và dự báo.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Nhận thức, giáo dục và dự báo",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Khai quật, trưng bày và bán vé tham quan",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sáng tác, biểu diễn và phê bình văn học",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sản xuất, phân phối và tiêu dùng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhiệm vụ nào của Sử học là nền tảng để thực hiện các nhiệm vụ khác?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhiệm vụ nhận thức cung cấp tri thức khoa học giúp con người hiểu đúng về nguồn gốc, quá trình hình thành và phát triển của dân tộc cũng như nhân loại, là nền tảng để thực hiện nhiệm vụ giáo dục và dự báo.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Nhiệm vụ nhận thức",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhiệm vụ dự báo",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhiệm vụ giải trí",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhiệm vụ kinh doanh di sản",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Hai câu thơ của Chủ tịch Hồ Chí Minh trong tác phẩm \"Lịch sử nước ta\" (1942): \"Dân ta phải biết sử ta / Cho tường gốc tích nước nhà Việt Nam\" thể hiện rõ nhất nhiệm vụ nào của Sử học?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hai câu thơ thể hiện nhiệm vụ nhận thức (hiểu rõ gốc tích dân tộc) và nhiệm vụ giáo dục (bồi dưỡng lòng yêu nước, niềm tự hào dân tộc).",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Nhiệm vụ nhận thức và nhiệm vụ giáo dục",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ thể hiện nhiệm vụ dự báo kinh tế",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhiệm vụ khai quật khảo cổ học",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhiệm vụ phân tích khí hậu cổ đại",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhiệm vụ dự báo của Sử học có cơ sở từ đâu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trên cơ sở nắm bắt quy luật vận động từ quá khứ đến hiện tại, Sử học góp phần nhận diện xu hướng phát triển trong tương lai, giúp con người chủ động lập kế hoạch và phòng tránh sai lầm.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Từ việc nắm bắt quy luật vận động từ quá khứ đến hiện tại để nhận diện xu hướng tương lai",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Từ việc xem bói và dự đoán ngẫu nhiên không cần căn cứ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Từ việc sao chép nguyên xi các sự kiện quá khứ vào tương lai",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Từ việc bỏ qua hiện tại và chỉ tập trung vào truyền thuyết",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sử học có thể thực hiện tốt nhiệm vụ dự báo mà không cần có nhận thức đúng đắn về quá khứ.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Sai. Ba nhiệm vụ nhận thức, giáo dục và dự báo có mối liên hệ chặt chẽ: phải có nhận thức đúng quá khứ mới có cơ sở giáo dục đúng đắn và dự báo khoa học.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Nhiệm vụ giáo dục của Sử học góp phần bồi dưỡng những giá trị nào cho người học?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhiệm vụ giáo dục của Sử học bồi dưỡng lòng yêu nước, niềm tự hào dân tộc, tinh thần nhân văn, ý thức trân trọng di sản và trách nhiệm công dân.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Lòng yêu nước, niềm tự hào dân tộc, tinh thần nhân văn và trách nhiệm công dân",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Kĩ năng lập trình phần mềm và thiết kế đồ họa 3D",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Kĩ thuật canh tác nông nghiệp công nghệ cao",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tâm lí kì thị và tách biệt với các dân tộc khác",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

@@ -1,45 +1,257 @@
 {
   "title": "Kiểm tra: Lãnh địa phong kiến",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Lãnh địa phong kiến\" (Chủ đề 1. Tây Âu thời trung đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Lãnh địa phong kiến\"?",
+      "content": "Lãnh địa phong kiến xuất hiện phổ biến ở Tây Âu từ thời gian nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Lãnh địa phong kiến\".",
+      "explanation": "Từ thế kỉ IX, sau khi đế quốc của Sác-lơ-ma-nhơ tan rã, đất đai Tây Âu bị chia cắt thành hàng nghìn lãnh địa phong kiến.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Từ thế kỉ IX",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Từ thế kỉ V",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Từ thế kỉ XI",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Từ thế kỉ XV",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Lãnh địa phong kiến\" là Đúng hay Sai?",
+      "content": "Cấu trúc của một lãnh địa phong kiến gồm hai phần chính nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Một lãnh địa gồm hai phần chính: đất của lãnh chúa (lâu đài kiên cố, nhà thờ, kho tàng, xưởng thủ công) và đất khẩu phần giao cho nông nô cày cấy.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đất của lãnh chúa và đất khẩu phần của nông nô",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Khu thành thị và khu nông thôn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đất của nhà vua và đất của Giáo hội",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đất công xã và đất tư hữu của thương nhân",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Đặc điểm nổi bật của nền kinh tế trong lãnh địa phong kiến là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Kinh tế trong lãnh địa mang tính tự nhiên, tự cấp, tự túc và khép kín; nông nô tự sản xuất hầu hết mọi thứ cần thiết.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Tự nhiên, tự cấp, tự túc và khép kín",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Kinh tế hàng hóa – tiền tệ phát triển mạnh",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chuyên môn hóa sản xuất để xuất khẩu",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phụ thuộc hoàn toàn vào thương mại đường biển",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Người trong lãnh địa phong kiến thường chỉ mua từ bên ngoài những mặt hàng nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hoạt động trao đổi với bên ngoài rất ít ỏi; người trong lãnh địa chỉ mua một số mặt hàng không tự làm được như muối, sắt hoặc đồ xa xỉ cho lãnh chúa.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Muối, sắt và một số sản phẩm xa xỉ phục vụ lãnh chúa",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lúa mì, lúa mạch và rau củ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vải vóc, đồ gốm và nông cụ thông thường",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Gia súc, gia cầm và gỗ xây dựng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thời gian chủ yếu của lãnh chúa trong lãnh địa được dùng để làm gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lãnh chúa sống nhàn rỗi, xa hoa trong lâu đài, chủ yếu luyện tập cung kiếm, cưỡi ngựa, đấu thương, săn bắn và tổ chức yến tiệc, hội hè.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Luyện tập cung kiếm, cưỡi ngựa, săn bắn và tổ chức yến tiệc",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Trực tiếp cày ruộng và chăn nuôi gia súc",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Buôn bán hàng hóa tại các hội chợ lớn",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sản xuất đồ gốm và rèn công cụ trong xưởng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ngoài tô ruộng đất, nông nô còn phải nộp cho lãnh chúa những thứ thuế nào sau đây?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nông nô phải nộp nhiều thứ thuế vô lí và nặng nề như thuế thân, thuế sử dụng cối xay bột, thuế lò nướng bánh, thuế cưới xin, thuế thừa kế…",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Thuế thân, thuế cối xay bột, thuế lò nướng bánh, thuế cưới xin, thuế thừa kế",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thuế xuất nhập khẩu và thuế môn bài",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thuế thu nhập doanh nghiệp và thuế giá trị gia tăng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chỉ phải nộp một khoản thuế thân duy nhất mỗi năm",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự tồn tại của các lãnh địa phong kiến phản ánh tình trạng chính trị nào ở Tây Âu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Mỗi lãnh địa như một \"vương quốc thu nhỏ\" có quân đội, tòa án, luật pháp riêng, phản ánh tình trạng phong kiến phân quyền ở Tây Âu.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Chế độ phong kiến phân quyền",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chế độ phong kiến tập quyền cao độ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chế độ cộng hòa dân chủ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chế độ quân chủ lập hiến",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong lãnh địa phong kiến, lãnh chúa có quân đội riêng, tòa án riêng, luật pháp riêng và thậm chí đúc tiền riêng.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Lãnh địa phong kiến\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Lãnh địa tồn tại như một đơn vị kinh tế, chính trị độc lập; nhà vua hầu như không thể can thiệp sâu vào công việc nội bộ của lãnh địa.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Do cuộc sống trong lãnh địa đầy đủ và yên bình, nông nô không bao giờ bỏ trốn hay đấu tranh chống lại lãnh chúa.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Do bị áp bức và bóc lột nặng nề, nông nô thường xuyên bỏ trốn khỏi lãnh địa hoặc nổi dậy đấu tranh chống lại lãnh chúa.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Khu đất của lãnh chúa trong lãnh địa thường gồm lâu đài kiên cố có tường cao, hào sâu bao quanh, nhà thờ và xưởng thủ công.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Đất của lãnh chúa gồm lâu đài kiên cố có tường cao, hào sâu bao quanh, nhà thờ, kho tàng, xưởng thủ công và khu đất tốt nhất.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

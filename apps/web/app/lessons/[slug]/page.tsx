@@ -13,6 +13,7 @@ import {
   GraduationCap,
   Calendar,
   ArrowLeft,
+  Lock,
   ArrowRight,
   Users,
   Bookmark,
@@ -123,8 +124,8 @@ export default async function LessonPage({
     }
     return (
       <div className="max-w-2xl mx-auto px-4 py-16 sm:py-24 text-center space-y-6">
-        <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-seal/10 text-seal text-3xl border border-seal/20">
-          🔒
+        <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-seal/10 text-seal border border-seal/20">
+          <Lock size={28} aria-hidden="true" />
         </div>
         <div className="space-y-2">
           <h1 className="font-serif text-2xl sm:text-3xl font-bold text-ink">

@@ -3,7 +3,7 @@
   "slug": "07-chu-nghia-tu-ban-hien-dai-lop-11",
   "chapter": "Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản",
   "summary": "Tìm hiểu quá trình tự điều chỉnh, tiềm năng và những thách thức, mâu thuẫn nội tại của chủ nghĩa tư bản hiện đại từ sau Chiến tranh thế giới thứ hai đến nay.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 7,
@@ -20,69 +20,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Chủ nghĩa tư bản hiện đại",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Chủ nghĩa tư bản hiện đại\" (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Chủ nghĩa tư bản hiện đại",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Chủ nghĩa tư bản hiện đại\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Chủ nghĩa tư bản hiện đại",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Chủ nghĩa tư bản hiện đại\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Chủ nghĩa tư bản hiện đại",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Chủ nghĩa tư bản hiện đại\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được khái niệm chủ nghĩa tư bản hiện đại và những biểu hiện thích ứng mới của nó.\n- Phân tích được tiềm năng to lớn của chủ nghĩa tư bản hiện đại (khoa học – công nghệ, kinh tế tri thức).\n- Chỉ ra được những thách thức, mâu thuẫn khó khắc phục của chủ nghĩa tư bản hiện đại."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được khái niệm và những nét mới của chủ nghĩa tư bản hiện đại từ sau Chiến tranh thế giới thứ hai (1945) đến nay.\n- Phân tích được tiềm năng của chủ nghĩa tư bản hiện đại trong khoa học – công nghệ, kinh tế và quản lý.\n- Nhận diện được những thách thức và mâu thuẫn nội tại mà chủ nghĩa tư bản hiện đại đang phải đối mặt."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Khái niệm và sự tự điều chỉnh\n- **Chủ nghĩa tư bản hiện đại** (từ sau 1945 đến nay) là chủ nghĩa tư bản độc quyền nhà nước và xuyên quốc gia, có khả năng tự điều chỉnh để thích nghi với bối cảnh mới (kết hợp thị trường với điều tiết vĩ mô của nhà nước, xây dựng nhà nước phúc lợi).\n\n### 2. Tiềm năng và thách thức\n- **Tiềm năng**: Đi đầu trong cách mạng khoa học – công nghệ (4.0, AI, kinh tế số), năng suất lao động cao, quản trị hiện đại và mạng lưới các tập đoàn đa quốc gia hùng mạnh.\n- **Thách thức**: Khủng hoảng tài chính – kinh tế chu kì (như năm 2008), phân hóa giàu – nghèo ngày càng sâu sắc, thất nghiệp cơ cấu, xung đột sắc tộc – xã hội và các vấn đề môi trường toàn cầu."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Chủ nghĩa tư bản hiện đại",
-      "caption": "Tư liệu minh họa: Chủ nghĩa tư bản hiện đại (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Chủ nghĩa tư bản hiện đại — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Khái niệm và sự tự điều chỉnh của chủ nghĩa tư bản hiện đại\n\n**Chủ nghĩa tư bản hiện đại** là thuật ngữ dùng để chỉ chủ nghĩa tư bản từ sau Chiến tranh thế giới thứ hai (1945) đến nay. Trước những cuộc khủng hoảng kinh tế và phong trào đấu tranh của nhân dân lao động, chủ nghĩa tư bản đã có những bước **tự điều chỉnh** quan trọng:\n\n- **Vai trò điều tiết của Nhà nước:** Nhà nước tư sản can thiệp sâu hơn vào nền kinh tế thông qua chính sách tài khóa, tiền tệ, kế hoạch hóa định hướng và hệ thống an sinh xã hội.\n- **Chuyển dịch cơ cấu kinh tế:** Từ công nghiệp truyền thống sang kinh tế tri thức, dịch vụ chất lượng cao, công nghệ thông tin và tài chính toàn cầu.\n- **Toàn cầu hóa kinh tế:** Sự trỗi dậy của các tập đoàn đa quốc gia (MNCs) có mạng lưới sản xuất và tiêu thụ xuyên biên giới.\n\n### 2.2. Tiềm năng của chủ nghĩa tư bản hiện đại\n\n- **Trình độ khoa học – công nghệ cao:** Các nước tư bản phát triển (Mỹ, Nhật Bản, Đức, Anh, Pháp...) đi đầu trong Cách mạng công nghiệp lần thứ ba và thứ tư (tự động hóa, trí tuệ nhân tạo, công nghệ sinh học, năng lượng mới).\n- **Năng lực quản lý và tài chính:** Có hệ thống thị trường tài chính phát triển, kinh nghiệm quản trị doanh nghiệp hiện đại và khả năng thích ứng linh hoạt với biến động thị trường.\n- **Sức sản xuất lớn:** Tạo ra khối lượng hàng hóa, dịch vụ khổng lồ và nâng cao mức sống vật chất ở nhiều quốc gia phát triển.\n\n### 2.3. Những thách thức và mâu thuẫn nội tại\n\nDù có nhiều tiềm năng, chủ nghĩa tư bản hiện đại vẫn tồn tại những giới hạn khó vượt qua:\n\n- **Khủng hoảng kinh tế – tài chính mang tính chu kì:** Tiêu biểu là cuộc khủng hoảng tài chính toàn cầu năm 2008 bắt nguồn từ Mỹ, gây suy thoái sâu rộng.\n- **Bất bình đẳng xã hội gia tăng:** Khoảng cách giàu – nghèo ngày càng lớn; một tỉ lệ nhỏ dân số nắm giữ phần lớn tài sản xã hội.\n- **Các vấn đề toàn cầu và xung đột:** Biến đổi khí hậu, ô nhiễm môi trường, cạn kiệt tài nguyên, xung đột địa chính trị, chủ nghĩa dân túy và làn sóng di cư gây bất ổn chính trị – xã hội."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Chủ nghĩa tư bản hiện đại đã làm gì để thích nghi và tránh sụp đổ sau khủng hoảng 1929–1933 và Chiến tranh thế giới thứ hai? (Gợi ý: Tăng cường vai trò điều tiết của Nhà nước, mở rộng phúc lợi xã hội, ứng dụng khoa học công nghệ.)\n2. Nêu 2 tiềm năng nổi bật và 2 thách thức lớn của chủ nghĩa tư bản hiện đại hiện nay.\n3. Sự phát triển của các tập đoàn công nghệ đa quốc gia thể hiện đặc điểm gì của chủ nghĩa tư bản hiện đại?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Chủ nghĩa tư bản hiện đại được hiểu là giai đoạn nào của chủ nghĩa tư bản?\n\nGợi ý: Là giai đoạn phát triển của chủ nghĩa tư bản từ sau Chiến tranh thế giới thứ hai (1945) đến nay.\n\n**Câu 2.** Nêu hai biểu hiện cho thấy sự tự điều chỉnh của chủ nghĩa tư bản hiện đại.\n\nGợi ý: Nhà nước tăng cường điều tiết kinh tế và xây dựng hệ thống phúc lợi xã hội; chuyển dịch sang kinh tế tri thức và toàn cầu hóa thông qua các tập đoàn đa quốc gia.\n\n**Câu 3.** Tiềm năng lớn nhất của chủ nghĩa tư bản hiện đại thể hiện ở những lĩnh vực nào?\n\nGợi ý: Khoa học – công nghệ tiên tiến (AI, tự động hóa, công nghệ sinh học), năng lực quản trị hiện đại và sức sản xuất kinh tế – tài chính lớn.\n\n**Câu 4.** Kể tên ba thách thức lớn mà chủ nghĩa tư bản hiện đại đang đối mặt.\n\nGợi ý: Khủng hoảng kinh tế – tài chính chu kì (như năm 2008), bất bình đẳng giàu – nghèo gia tăng, và các vấn đề môi trường – biến đổi khí hậu hoặc bất ổn chính trị."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Chủ nghĩa tư bản hiện đại (từ sau năm 1945) đã tự điều chỉnh thông qua vai trò điều tiết của Nhà nước, kinh tế tri thức và toàn cầu hóa.\n- Tiềm năng nổi bật nằm ở khoa học – công nghệ, quản trị hiện đại và sức sản xuất lớn.\n- Tuy nhiên, chủ nghĩa tư bản hiện đại vẫn đối mặt với khủng hoảng chu kì, bất bình đẳng xã hội và nhiều thách thức toàn cầu."
     }
   ]
 }

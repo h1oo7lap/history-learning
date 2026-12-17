@@ -1,19 +1,20 @@
+import { Pencil, Plus } from 'lucide-react';
 import { useState, useEffect, useRef } from 'react';
 import {
-  useGradeOptions,
-  useTopicOptions,
-  usePeriodOptions,
-  useCharacterOptions,
-  useEventOptions,
+ useGradeOptions,
+ useTopicOptions,
+ usePeriodOptions,
+ useCharacterOptions,
+ useEventOptions,
 } from '@/features/admin/hooks';
 import type {
-  Lesson,
-  CreateLessonPayload,
-  UpdateLessonPayload,
-  Difficulty,
-  LessonStatus,
-  GradeOption,
-  TaxonomyOption,
+ Lesson,
+ CreateLessonPayload,
+ UpdateLessonPayload,
+ Difficulty,
+ LessonStatus,
+ GradeOption,
+ TaxonomyOption,
 } from '@/features/admin/api';
 import type { ContentBlock } from '@/components/content/BlockEditor';
 import type { CharacterWithRole } from './types';
@@ -22,56 +23,56 @@ import { LessonMetaTab } from './LessonMetaTab';
 import { LessonRelationsTab } from './LessonRelationsTab';
 
 export interface LessonFormProps {
-  open: boolean;
-  lesson: Lesson | null;
-  isPending: boolean;
-  onSubmit: (data: CreateLessonPayload | UpdateLessonPayload) => void | Promise<void>;
-  onClose: () => void;
+ open: boolean;
+ lesson: Lesson | null;
+ isPending: boolean;
+ onSubmit: (data: CreateLessonPayload | UpdateLessonPayload) => void | Promise<void>;
+ onClose: () => void;
 }
 
 export function LessonForm({ open, lesson, isPending, onSubmit, onClose }: LessonFormProps) {
-  const dialogRef = useRef<HTMLDialogElement>(null);
-  const [activeTab, setActiveTab] = useState<'basic' | 'meta' | 'relations'>('basic');
+ const dialogRef = useRef<HTMLDialogElement>(null);
+ const [activeTab, setActiveTab] = useState<'basic' | 'meta' | 'relations'>('basic');
 
-  // Fetch relation options
-  const { data: gradeOptions = [], isLoading: gradesLoading } = useGradeOptions();
-  const { data: topicOptions = [], isLoading: topicsLoading } = useTopicOptions();
-  const { data: periodOptions = [], isLoading: periodsLoading } = usePeriodOptions();
-  const { data: characterOptions = [], isLoading: charsLoading } = useCharacterOptions();
-  const { data: eventOptions = [], isLoading: eventsLoading } = useEventOptions();
+ // Fetch relation options
+ const { data: gradeOptions = [], isLoading: gradesLoading } = useGradeOptions();
+ const { data: topicOptions = [], isLoading: topicsLoading } = useTopicOptions();
+ const { data: periodOptions = [], isLoading: periodsLoading } = usePeriodOptions();
+ const { data: characterOptions = [], isLoading: charsLoading } = useCharacterOptions();
+ const { data: eventOptions = [], isLoading: eventsLoading } = useEventOptions();
 
-  // Form state
-  const [title, setTitle] = useState('');
-  const [slug, setSlug] = useState('');
-  const [summary, setSummary] = useState('');
-  const [content, setContent] = useState('');
-  const [thumbnail, setThumbnail] = useState('');
-  const [isFeatured, setIsFeatured] = useState<boolean>(false);
-  const [difficulty, setDifficulty] = useState<Difficulty>('EASY');
-  const [estimatedTime, setEstimatedTime] = useState('10');
-  const [displayOrder, setDisplayOrder] = useState('0');
-  const [status, setStatus] = useState<LessonStatus>('DRAFT');
-  const [gradeId, setGradeId] = useState<string>('');
-  const [topicIds, setTopicIds] = useState<string[]>([]);
-  const [periodIds, setPeriodIds] = useState<string[]>([]);
-  const [characters, setCharacters] = useState<CharacterWithRole[]>([]);
-  const [eventIds, setEventIds] = useState<string[]>([]);
-  const [errors, setErrors] = useState<Record<string, string>>({});
-  // Block editor state
-  const [contentMode, setContentMode] = useState<'html' | 'blocks'>('html');
-  const [blocks, setBlocks] = useState<ContentBlock[]>([]);
+ // Form state
+ const [title, setTitle] = useState('');
+ const [slug, setSlug] = useState('');
+ const [summary, setSummary] = useState('');
+ const [content, setContent] = useState('');
+ const [thumbnail, setThumbnail] = useState('');
+ const [isFeatured, setIsFeatured] = useState<boolean>(false);
+ const [difficulty, setDifficulty] = useState<Difficulty>('EASY');
+ const [estimatedTime, setEstimatedTime] = useState('10');
+ const [displayOrder, setDisplayOrder] = useState('0');
+ const [status, setStatus] = useState<LessonStatus>('DRAFT');
+ const [gradeId, setGradeId] = useState<string>('');
+ const [topicIds, setTopicIds] = useState<string[]>([]);
+ const [periodIds, setPeriodIds] = useState<string[]>([]);
+ const [characters, setCharacters] = useState<CharacterWithRole[]>([]);
+ const [eventIds, setEventIds] = useState<string[]>([]);
+ const [errors, setErrors] = useState<Record<string, string>>({});
+ // Block editor state
+ const [contentMode, setContentMode] = useState<'html' | 'blocks'>('html');
+ const [blocks, setBlocks] = useState<ContentBlock[]>([]);
 
-  const clearError = (field: string) => {
+ const clearError = (field: string) => {
     setErrors((prev) => {
       if (!prev[field]) return prev;
       const n = { ...prev };
       delete n[field];
       return n;
     });
-  };
+ };
 
-  // Initialize from lesson when editing
-  useEffect(() => {
+ // Initialize from lesson when editing
+ useEffect(() => {
     const el = dialogRef.current;
     if (!el) return;
 
@@ -130,9 +131,9 @@ export function LessonForm({ open, lesson, isPending, onSubmit, onClose }: Lesso
     } else {
       if (el.open) el.close();
     }
-  }, [open, lesson]);
+ }, [open, lesson]);
 
-  const validate = (): boolean => {
+ const validate = (): boolean => {
     const errs: Record<string, string> = {};
     if (!title.trim()) errs.title = 'Tiêu đề không được để trống';
     if (title.trim().length < 5) errs.title = 'Tiêu đề tối thiểu 5 ký tự';
@@ -182,9 +183,9 @@ export function LessonForm({ open, lesson, isPending, onSubmit, onClose }: Lesso
       else if (errs.gradeId) setActiveTab('relations');
     }
     return Object.keys(errs).length === 0;
-  };
+ };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+ const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!validate()) return;
 
@@ -213,17 +214,17 @@ export function LessonForm({ open, lesson, isPending, onSubmit, onClose }: Lesso
     };
 
     await onSubmit(dto);
-  };
+ };
 
-  if (!open) return null;
+ if (!open) return null;
 
-  const tabs: { key: typeof activeTab; label: string; icon: string }[] = [
-    { key: 'basic', label: 'Cơ bản', icon: '📝' },
-    { key: 'meta', label: 'Thông tin', icon: '⚙️' },
-    { key: 'relations', label: 'Liên kết', icon: '🔗' },
-  ];
+ const tabs: { key: typeof activeTab; label: string; icon: string }[] = [
+    { key: 'basic', label: 'Cơ bản', icon: '' },
+    { key: 'meta', label: 'Thông tin', icon: '' },
+    { key: 'relations', label: 'Liên kết', icon: '' },
+ ];
 
-  return (
+ return (
     <dialog
       ref={dialogRef}
       style={{
@@ -263,7 +264,17 @@ export function LessonForm({ open, lesson, isPending, onSubmit, onClose }: Lesso
           }}
         >
           <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: 0 }}>
-            {lesson ? '✏️ Sửa bài học' : '➕ Thêm bài học'}
+            {lesson ? (
+              <span className="inline-flex items-center gap-2">
+                <Pencil size={18} aria-hidden="true" />
+                <span>Sửa bài học</span>
+              </span>
+            ) : (
+              <span className="inline-flex items-center gap-2">
+                <Plus size={18} aria-hidden="true" />
+                <span>Thêm bài học</span>
+              </span>
+            )}
           </h2>
           <button
             onClick={onClose}
@@ -285,7 +296,7 @@ export function LessonForm({ open, lesson, isPending, onSubmit, onClose }: Lesso
             onMouseEnter={(e) => (e.currentTarget.style.background = 'var(--surface-2)')}
             onMouseLeave={(e) => (e.currentTarget.style.background = '')}
           >
-            ✕
+            
           </button>
         </div>
 
@@ -456,5 +467,5 @@ export function LessonForm({ open, lesson, isPending, onSubmit, onClose }: Lesso
         }
       `}</style>
     </dialog>
-  );
+ );
 }

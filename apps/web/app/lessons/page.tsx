@@ -14,6 +14,7 @@ import {
 import type { PaginatedLessons } from '@/features/lessons/api';
 import { LessonCard } from '@/components/lessons/LessonCard';
 import { LessonFilterBar } from '@/components/lessons/LessonFilterBar';
+import { LessonGradeSelect } from '@/components/lessons/LessonGradeSelect';
 import { Button } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { ErrorState } from '@/components/ui/ErrorState';
@@ -47,6 +48,7 @@ interface CurrentUserSummary {
   id: string;
   fullName: string;
   email: string;
+  role?: string;
   gradeId: string | null;
   grade?: { id: string; name: string; code: string } | null;
 }
@@ -183,7 +185,13 @@ export default async function LessonsPage({
   const activeGradeId = activeGradeObj?.id ?? '';
   const activeGradeLabel = activeGradeObj ? formatGrade(activeGradeObj) : '';
 
+  const isAdmin = currentUser?.role === 'ADMIN';
   const isViewingUserGrade = Boolean(userGradeId && activeGradeId === userGradeId);
+  const userGradeIndex = userGradeId ? allGrades.findIndex((g) => g.id === userGradeId) : -1;
+  const activeGradeIndex = activeGradeId ? allGrades.findIndex((g) => g.id === activeGradeId) : -1;
+  const isHigherGrade = Boolean(
+    !isAdmin && userGradeIndex !== -1 && activeGradeIndex !== -1 && activeGradeIndex > userGradeIndex,
+  );
 
   const search = sp.search ?? '';
   const difficulty = sp.difficulty ?? '';
@@ -231,7 +239,18 @@ export default async function LessonsPage({
       <section className="ui14-hero ui14-library hl-hero relative overflow-hidden rounded-[28px] bg-[#173b33] p-7 text-[#fff7e8] sm:p-10">
         <BannerParticles />
         <div aria-hidden="true" className="absolute -right-16 -top-20 h-64 w-64 rounded-full border-[24px] border-[#c6a15b]/15" />
-        <div className="relative"><p className="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#e7c47d]"><BookOpen size={17}/> Thư viện lịch sử</p><h1 className="font-serif text-3xl font-bold sm:text-5xl">Mở từng trang sử Việt</h1><p className="mt-3 max-w-xl text-sm leading-relaxed text-[#f4e8d0] sm:text-base">Khám phá bài học theo khối lớp, tìm hiểu nhân vật và những dấu mốc lịch sử.</p><p className="mt-5 text-sm font-semibold text-[#e7c47d]">{activeGradeLabel}{data ? ` · ${data.total} bài học phù hợp` : ''}</p></div>
+        <div className="relative flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <p className="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#e7c47d]"><BookOpen size={17}/> Thư viện lịch sử</p>
+            <h1 className="font-serif text-3xl font-bold sm:text-5xl">Mở từng trang sử Việt</h1>
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#f4e8d0] sm:text-base">Khám phá bài học theo khối lớp, tìm hiểu nhân vật và những dấu mốc lịch sử.</p>
+            <p className="mt-5 text-sm font-semibold text-[#e7c47d]">{activeGradeLabel}{data ? ` · ${data.total} bài học phù hợp` : ''}</p>
+          </div>
+          <LessonGradeSelect
+            grades={allGrades.map((g) => ({ id: g.id, name: formatGrade(g) }))}
+            activeGradeId={activeGradeId}
+          />
+        </div>
       </section>
 
       {/* ─── Thông báo ngữ cảnh lớp học ─── */}
@@ -281,74 +300,6 @@ export default async function LessonsPage({
           </Link>
         </div>
       )}
-
-      {/* ─── Thanh Tabs chia theo Lớp ─── */}
-      <nav
-        aria-label="Chọn khối lớp bài học"
-        className="rounded-md border border-line bg-card p-4 sm:p-5 shadow-card space-y-4"
-      >
-        <div className="flex items-center justify-between flex-wrap gap-2 pb-2 border-b border-line/60">
-          <div>
-            <h2 className="font-serif text-base sm:text-lg font-bold text-ink flex items-center gap-2">
-              <GraduationCap size={20} className="text-seal shrink-0" aria-hidden="true" />
-              <span>Khối lớp học</span>
-            </h2>
-            <p className="text-xs text-muted mt-0.5">
-              Mỗi bài học được biên soạn chuẩn theo một khối lớp cụ thể
-            </p>
-          </div>
-          {userGradeObj && (
-            <span className="text-xs font-medium text-seal bg-seal/10 border border-seal/20 px-2.5 py-1 rounded-full flex min-w-0 max-w-full items-center flex-wrap gap-1.5">
-              <UserCheck size={14} className="shrink-0" aria-hidden="true" />
-              <span className="min-w-0 [overflow-wrap:anywhere]">Lớp của bạn: <strong>{userGradeLabel}</strong></span>
-            </span>
-          )}
-        </div>
-
-        <div className="space-y-3">
-          {educationLevels.map((lvl) => (
-            <div
-              key={lvl.id}
-              className="flex min-w-0 flex-col sm:flex-row sm:items-center gap-2.5 pt-1.5 border-t border-line/40 first:border-t-0 first:pt-0"
-            >
-              <span className="text-xs font-semibold uppercase tracking-wider text-bronze-ink min-w-0 sm:w-28 shrink-0 [overflow-wrap:anywhere]">
-                {lvl.name}
-              </span>
-              <div className="flex min-w-0 flex-wrap gap-2">
-                {lvl.grades.map((g) => {
-                  const isActive = g.id === activeGradeId;
-                  const isUserGrade = g.id === userGradeId;
-                  return (
-                    <Link
-                      key={g.id}
-                      href={buildGradeUrl(g.id)}
-                      className={cn(
-                        'relative inline-flex min-w-0 max-w-full items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal min-h-[40px]',
-                        isActive
-                          ? 'bg-seal text-paper shadow-sm'
-                          : 'bg-paper hover:bg-line/40 text-ink border border-line hover:border-bronze/60'
-                      )}
-                      aria-current={isActive ? 'page' : undefined}
-                    >
-                      <span className="min-w-0 [overflow-wrap:anywhere]">{formatGrade(g)}</span>
-                      {isUserGrade && (
-                        <span
-                          className={cn(
-                            'text-[10px] px-1.5 py-0.5 rounded-full font-semibold shrink-0',
-                            isActive ? 'bg-paper/20 text-paper' : 'bg-seal/15 text-seal'
-                          )}
-                        >
-                          Của bạn
-                        </span>
-                      )}
-                    </Link>
-                  );
-                })}
-              </div>
-            </div>
-          ))}
-        </div>
-      </nav>
 
       {/* ─── Search & Filter Bar (Tự động lọc khi gõ hoặc chọn độ khó) ─── */}
       <LessonFilterBar
@@ -417,7 +368,12 @@ export default async function LessonsPage({
               className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
             >
               {data.items.map((lesson) => (
-                <LessonCard key={lesson.id} lesson={lesson} />
+                <LessonCard
+                  key={lesson.id}
+                  lesson={lesson}
+                  isHigherGrade={isHigherGrade}
+                  userGradeLabel={userGradeLabel}
+                />
               ))}
             </div>
           )}

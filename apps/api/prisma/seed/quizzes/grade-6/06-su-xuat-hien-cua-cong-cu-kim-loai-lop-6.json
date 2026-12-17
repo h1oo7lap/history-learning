@@ -1,45 +1,151 @@
 {
   "title": "Kiểm tra: Sự xuất hiện của công cụ kim loại",
-  "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Sự xuất hiện của công cụ kim loại\" (Chủ đề 2. Nguồn gốc loài người).",
-  "timeLimit": 300,
+  "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Sự xuất hiện của công cụ kim loại\" (Chủ đề 2. Thời kì nguyên thủy).",
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Sự xuất hiện của công cụ kim loại\"?",
+      "content": "Kim loại đầu tiên mà con người phát hiện và sử dụng để chế tạo công cụ (khoảng 3500 TCN) là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Sự xuất hiện của công cụ kim loại\".",
+      "explanation": "Khoảng 3500 TCN, cư dân vùng Tây Á và Ai Cập cổ đại là những người đầu tiên biết dùng đồng đỏ để chế tạo công cụ.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Đồng đỏ",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Đồng thau",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Sắt",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Nhôm",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Sự xuất hiện của công cụ kim loại\" là Đúng hay Sai?",
+      "content": "Hợp kim đồng thau được con người tạo ra bằng cách pha đồng với kim loại nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khoảng 2500 – 2000 TCN, con người biết pha đồng với thiếc (hoặc chì) để tạo ra hợp kim đồng thau cứng hơn.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Thiếc (hoặc chì)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sắt và kẽm",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vàng và bạc",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thủy ngân",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Đồng đỏ rất cứng nên đã thay thế hoàn toàn công cụ bằng đá ngay từ khi mới xuất hiện.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Sự xuất hiện của công cụ kim loại\".",
-      "displayOrder": 2,
+      "explanation": "Sai. Đồng đỏ còn mềm nên chưa thay thế hoàn toàn được đồ đá.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Vì sao công cụ bằng sắt tạo ra cuộc cách mạng thực sự trong sản xuất?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sắt cứng, sắc bén hơn đồng thau và quặng sắt có trữ lượng lớn, phổ biến ở nhiều nơi trên thế giới.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Vì sắt cứng, sắc bén hơn đồng thau và quặng sắt phổ biến ở nhiều nơi",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vì sắt mềm hơn đồng nên dễ uốn nắn bằng tay",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vì sắt chỉ có duy nhất ở vùng Ai Cập cổ đại",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vì sắt không cần nung ở nhiệt độ cao",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Công cụ kim loại đã tác động như thế nào đến diện tích canh tác nông nghiệp?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhờ rìu, cuốc, lưỡi cày bằng đồng và sắt, con người chặt phá rừng rậm, khai khẩn đất hoang ở các đồng bằng phù sa ven sông lớn.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Giúp chặt phá rừng rậm, khai khẩn đất hoang ở các đồng bằng ven sông",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Làm thu hẹp diện tích trồng trọt vì người dân bỏ nghề nông",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chỉ dùng để săn thú chứ không dùng trong nông nghiệp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Khiến con người phải quay lại sống trong hang động",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự xuất hiện của công cụ kim loại làm năng suất lao động tăng cao, tạo ra lượng sản phẩm dư thừa thường xuyên.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Nhờ công cụ kim loại, nông nghiệp và thủ công nghiệp phát triển mạnh, tạo ra sản phẩm dư thừa thường xuyên và thúc đẩy trao đổi buôn bán.",
+      "displayOrder": 6,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +156,112 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Nền văn hóa nào được coi là đỉnh cao rực rỡ của thời đại kim khí ở Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Văn hóa Đông Sơn (khoảng thế kỉ VII TCN – thế kỉ I CN) là đỉnh cao rực rỡ của thời đại kim khí ở Việt Nam với kĩ thuật đúc đồng điêu luyện.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Văn hóa Đông Sơn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Văn hóa Hòa Bình",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Văn hóa Sơn Vi",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Văn hóa Bắc Sơn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Hiện vật tiêu biểu nhất cho kĩ thuật đúc đồng điêu luyện của Văn hóa Đông Sơn là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trống đồng Đông Sơn là hiện vật tiêu biểu nhất cho trình độ đúc đồng đỉnh cao của cư dân Văn hóa Đông Sơn.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Trống đồng Đông Sơn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Rìu đá Núi Đọ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đồ gốm Hòa Bình",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chữ tượng hình trên đá",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ở Việt Nam, các nền văn hóa Phùng Nguyên, Đồng Đậu, Gò Mun phân bố chủ yếu ở lưu vực sông Hồng.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Phùng Nguyên, Đồng Đậu, Gò Mun là các nền văn hóa kim khí liên tục ở lưu vực sông Hồng.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Hai nền văn hóa kim khí tiêu biểu ở miền Trung và miền Nam Việt Nam được nêu trong bài là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bài học nêu văn hóa Sa Huỳnh ở miền Trung và văn hóa Đồng Nai ở miền Nam.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Văn hóa Sa Huỳnh (miền Trung) và văn hóa Đồng Nai (miền Nam)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Văn hóa Phùng Nguyên (miền Trung) và văn hóa Gò Mun (miền Nam)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Văn hóa Sơn Vi (miền Trung) và văn hóa Ngườm (miền Nam)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Văn hóa Xu-me (miền Trung) và văn hóa Ba-bi-lon (miền Nam)",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

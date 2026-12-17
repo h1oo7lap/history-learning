@@ -2,8 +2,8 @@
   "title": "Nhà Lý và sự phát triển đất nước",
   "slug": "01-nha-ly-va-su-phat-trien-dat-nuoc-lop-5",
   "chapter": "Chủ đề 1. Đại Việt thời Lý – Trần",
-  "summary": "Tìm hiểu sự thành lập nhà Lý, sự kiện Lý Công Uẩn dời đô về Thăng Long năm 1010 và công cuộc xây dựng đất nước Đại Việt phồn thịnh.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "summary": "Tìm hiểu sự thành lập nhà Lý, sự kiện Lý Công Uẩn dời đô về Thăng Long năm 1010 và những thành tựu nổi bật trong công cuộc xây dựng đất nước Đại Việt về chính trị, kinh tế, văn hóa và giáo dục.",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ly_Thai_To_statue.jpg",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 1,
@@ -19,73 +19,65 @@
   "characters": [
     {
       "slug": "ly-cong-uan",
-      "role": "Vị vua khai sáng triều Lý"
+      "role": "Vị vua sáng lập triều Lý, tức Lý Thái Tổ"
     }
   ],
-  "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Nhà Lý và sự phát triển đất nước",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Nhà Lý và sự phát triển đất nước\" (Chủ đề 1. Đại Việt thời Lý – Trần).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Nhà Lý và sự phát triển đất nước",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Nhà Lý và sự phát triển đất nước\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Nhà Lý và sự phát triển đất nước",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Nhà Lý và sự phát triển đất nước\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Nhà Lý và sự phát triển đất nước",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Nhà Lý và sự phát triển đất nước\".",
-      "displayOrder": 4
-    }
+  "events": [
+    "doi-do-ve-thang-long"
   ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được hoàn cảnh nhà Lý ra đời (1009) và sự kiện dời đô ra Thăng Long (1010).\n- Trình bày được những thành tựu tiêu biểu về chính trị, kinh tế, văn hóa, giáo dục thời Lý.\n- Hiểu ý nghĩa lịch sử của Chiếu dời đô và tên nước Đại Việt."
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được sự kiện thành lập nhà Lý vào năm 1009.\n- Trình bày được việc Lý Thái Tổ dời đô từ Hoa Lư về Thăng Long năm 1010.\n- Kể được một số thành tựu tiêu biểu về chính trị, kinh tế, văn hóa và giáo dục dưới thời Lý.\n- Hiểu được ý nghĩa của việc dời đô và công cuộc xây dựng đất nước thời Lý."
+    },
+    {
+      "id": "blk-audio-01",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/dshyrky7d/video/upload/v1797494951/history-learning/lessons/audio/wc3n0dnj3yz22vur2mom.mp3",
+      "title": "Audio bài học: Nhà Lý và sự phát triển đất nước"
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### Nhà Lý thành lập và dời đô về Thăng Long\n- Năm **1009**, Lý Công Uẩn (Lý Thái Tổ) lên ngôi vua, lập ra **nhà Lý**.\n- Năm **1010**, nhận thấy Hoa Lư chật hẹp, Lý Thái Tổ ban *Chiếu dời đô*, chuyển kinh đô về thành Đại La và đổi tên là **Thăng Long** (Hà Nội ngày nay).\n- Năm 1054, vua Lý Thánh Tông đặt quốc hiệu là **Đại Việt**.\n\n### Xây dựng và phát triển đất nước\n- **Chính trị – Luật pháp**: Ban hành bộ luật thành văn đầu tiên là *Hình thư* (1042), tổ chức quân đội theo chính sách \"ngụ binh ư nông\".\n- **Kinh tế**: Khuyến khích cày ruộng, đắp đê Cơ Xá, phát triển nghề thủ công (gốm men ngọc, dệt lụa) và buôn bán ở Vân Đồn.\n- **Giáo dục – Văn hóa**: Năm 1070 xây dựng **Văn Miếu**, năm 1075 mở khoa thi đầu tiên, năm 1076 lập **Quốc Tử Giám** – trường đại học đầu tiên của nước ta."
+      "text": "## 2. Kiến thức trọng tâm\n\n### Nhà Lý thành lập và dời đô về Thăng Long\n\n- Cuối năm **1009**, sau khi vua Lê Long Đĩnh mất, Lý Công Uẩn được các đại thần và nhà sư có uy tín tôn lên làm vua. Nhà Lý được thành lập, mở đầu triều đại kéo dài hơn 200 năm.\n- Năm **1010**, Lý Thái Tổ quyết định dời đô từ Hoa Lư (Ninh Bình) về thành Đại La.\n- Khi đến Đại La, nhà vua đổi tên vùng đất này thành **Thăng Long**, nghĩa là Rồng bay lên. Sự kiện được ghi lại trong **Chiếu dời đô**.\n- Việc dời đô tạo điều kiện để xây dựng một trung tâm chính trị, kinh tế và văn hóa lớn, mở ra giai đoạn phát triển mới của đất nước.\n\n### Những thành tựu trong xây dựng đất nước\n\n**Chính trị và pháp luật**\n- Nhà Lý từng bước củng cố bộ máy nhà nước, xây dựng chính quyền từ trung ương đến địa phương.\n- Năm **1042**, nhà Lý ban hành bộ **Hình thư**, bộ luật thành văn đầu tiên của nước ta được sử sách ghi nhận.\n- Quân đội được tổ chức và củng cố để bảo vệ đất nước. Chính sách **ngụ binh ư nông** kết hợp việc luyện tập, phục vụ quân đội với lao động sản xuất.\n\n**Kinh tế**\n- Nhà nước quan tâm đến sản xuất nông nghiệp, khuyến khích khai hoang, làm thủy lợi và bảo vệ mùa màng.\n- Các nghề thủ công như làm gốm, dệt vải, đúc đồng và xây dựng tiếp tục phát triển.\n- Hoạt động trao đổi, buôn bán trong nước và với bên ngoài ngày càng mở rộng. Năm **1149**, nhà Lý lập trang Vân Đồn để trao đổi hàng hóa với thương nhân nước ngoài.\n\n**Văn hóa và giáo dục**\n- Phật giáo phát triển, nhiều chùa và công trình kiến trúc được xây dựng.\n- Năm **1049**, vua Lý Thái Tông cho xây dựng chùa Diên Hựu, thường được biết đến với tên gọi **Chùa Một Cột**.\n- Năm **1070**, vua Lý Thánh Tông cho xây dựng **Văn Miếu**.\n- Năm **1075**, triều đình tổ chức khoa thi Nho học đầu tiên.\n- Năm **1076**, vua Lý Nhân Tông cho lập **Quốc Tử Giám**, nơi học tập của con em hoàng gia và quý tộc, sau đó được mở rộng cho những người có năng lực.\n\nNhững thành tựu trên cho thấy nhà Lý đã quan tâm xây dựng đất nước trên nhiều lĩnh vực, góp phần củng cố nền độc lập và phát triển nền văn hóa Đại Việt."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Nhà Lý và sự phát triển đất nước",
-      "caption": "Tư liệu minh họa: Nhà Lý và sự phát triển đất nước (Chủ đề 1. Đại Việt thời Lý – Trần) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ly_Thai_To_statue.jpg",
+      "alt": "Tượng vua Lý Thái Tổ tại Hà Nội",
+      "caption": "Tượng vua Lý Thái Tổ – người sáng lập triều Lý và quyết định dời đô về Thăng Long năm 1010."
     },
     {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Nhà Lý và sự phát triển đất nước — [Thay bằng file audio Cloudinary thực tế]"
+      "id": "blk-img-2",
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Temple_of_Literature_Hanoi.jpg",
+      "alt": "Cổng Văn Miếu tại Hà Nội",
+      "caption": "Văn Miếu được xây dựng năm 1070 dưới thời vua Lý Thánh Tông, thể hiện sự quan tâm của triều đình đối với văn hóa và giáo dục."
     },
     {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "id": "blk-img-3",
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/One_Pillar_Pagoda_Hanoi.jpg",
+      "alt": "Chùa Một Cột tại Hà Nội",
+      "caption": "Chùa Một Cột, còn gọi là chùa Diên Hựu, được xây dựng năm 1049 dưới thời vua Lý Thái Tông."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Vì sao Lý Thái Tổ quyết định dời đô từ Hoa Lư về Thăng Long năm 1010? (Gợi ý: Thăng Long ở trung tâm đất nước, đất rộng bằng phẳng, giao thông thuận lợi, muôn vật phong phú.)\n2. Hãy kể những thành tựu nổi bật về văn hóa, giáo dục dưới thời Lý. (Gợi ý: Dựng Văn Miếu, mở Quốc Tử Giám, xây chùa Một Cột...) \n3. Quốc hiệu Đại Việt được đặt vào năm nào?"
+      "text": "## 3. Các mốc thời gian cần nhớ\n\n- **1009:** Nhà Lý thành lập, Lý Công Uẩn lên ngôi vua.\n- **1010:** Lý Thái Tổ dời đô từ Hoa Lư về Thăng Long.\n- **1042:** Ban hành bộ Hình thư.\n- **1049:** Xây dựng chùa Diên Hựu (Chùa Một Cột).\n- **1054:** Vua Lý Thánh Tông đổi quốc hiệu thành Đại Việt.\n- **1070:** Xây dựng Văn Miếu.\n- **1075:** Tổ chức khoa thi Nho học đầu tiên.\n- **1076:** Thành lập Quốc Tử Giám.\n- **1149:** Thành lập trang Vân Đồn."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Câu hỏi ôn tập\n\n1. Nhà Lý được thành lập vào năm nào? Ai là người sáng lập triều Lý?\n2. Lý Thái Tổ dời đô từ đâu đến đâu vào năm 1010? Kinh đô mới được đặt tên là gì?\n3. Vì sao việc dời đô về Thăng Long có ý nghĩa quan trọng đối với đất nước?\n4. Bộ Hình thư được ban hành vào năm nào và có ý nghĩa gì?\n5. Hãy kể tên những công trình hoặc sự kiện tiêu biểu về văn hóa, giáo dục dưới thời Lý.\n6. Sắp xếp các sự kiện sau theo thứ tự thời gian: xây dựng Văn Miếu, nhà Lý thành lập, dời đô về Thăng Long, lập Quốc Tử Giám."
+    },
+    {
+      "id": "blk-5",
+      "type": "text",
+      "text": "## 5. Ghi nhớ\n\n- Nhà Lý thành lập năm **1009**, do Lý Công Uẩn sáng lập.\n- Năm **1010**, Lý Thái Tổ dời đô về Thăng Long, đặt nền móng cho sự phát triển lâu dài của kinh đô.\n- Năm **1054**, quốc hiệu Đại Việt ra đời.\n- Nhà Lý đạt nhiều thành tựu về chính trị, pháp luật, kinh tế, văn hóa và giáo dục.\n\n**Ý nghĩa:** Thời Lý là giai đoạn phát triển quan trọng của quốc gia Đại Việt, góp phần củng cố nền độc lập và xây dựng nền tảng cho sự phát triển của đất nước."
     }
   ]
 }

@@ -3,7 +3,7 @@
   "slug": "04-cac-cuoc-phat-kien-dia-li-lop-7",
   "chapter": "Chủ đề 1. Tây Âu thời trung đại",
   "summary": "Tìm hiểu nguyên nhân, các cuộc hải trình vĩ đại của C. Cô-lôm-bô, V. đa Ga-ma, Ph. Ma-gien-lăng và hệ quả lịch sử của phát kiến địa lí.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa-Maria.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 4,
@@ -16,71 +16,43 @@
   "periods": [
     "the-gioi-trung-dai"
   ],
-  "characters": [],
-  "events": [],
-  "media": [
+  "characters": [
     {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Các cuộc phát kiến địa lí",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Các cuộc phát kiến địa lí\" (Chủ đề 1. Tây Âu thời trung đại).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Các cuộc phát kiến địa lí",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Các cuộc phát kiến địa lí\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Các cuộc phát kiến địa lí",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Các cuộc phát kiến địa lí\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Các cuộc phát kiến địa lí",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Các cuộc phát kiến địa lí\".",
-      "displayOrder": 4
+      "slug": "christopher-columbus",
+      "role": "Nhà thám hiểm"
     }
   ],
+  "events": [
+    "phat-kien-dia-li"
+  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được nguyên nhân thúc đẩy các cuộc phát kiến địa lí cuối thế kỉ XV – đầu thế kỉ XVI.\n- Kể được tên các nhà thám hiểm tiêu biểu và hành trình của họ.\n- Phân tích được tác động hai mặt (tích cực và tiêu cực) của các cuộc phát kiến địa lí."
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được nguyên nhân và điều kiện thúc đẩy các cuộc phát kiến địa lí vào cuối thế kỉ XV – đầu thế kỉ XVI.\n- Trình bày được hành trình của các nhà thám hiểm tiêu biểu: B. Đi-a-xơ, C. Cô-lôm-bô, V. đa Ga-ma và Ph. Ma-gien-lăng.\n- Phân tích được hệ quả hai mặt (tích cực và tiêu cực) của các cuộc phát kiến địa lí đối với lịch sử thế giới."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Nguyên nhân và các cuộc phát kiến tiêu biểu\n- Nhu cầu tìm kiếm vàng bạc, thị trường và con đường giao thương mới sang phương Đông (khi con đường tơ lụa bị người Thổ Nhĩ Kì kiểm soát), cùng tiến bộ về kĩ thuật đóng tàu, la bàn.\n- **1487**: B. Đi-a-xơ đi vòng qua điểm cực Nam châu Phi (Mũi Hảo Vọng).\n- **1492**: **C. Cô-lôm-bô** vượt Đại Tây Dương tìm ra châu Mỹ.\n- **1497–1498**: **V. đa Ga-ma** cập bến Ca-li-cút (Ấn Độ).\n- **1519–1522**: Đoàn thám hiểm của **Ph. Ma-gien-lăng** thực hiện chuyến đi vòng quanh thế giới đầu tiên.\n\n### 2. Hệ quả lịch sử\n- **Tích cực**: Mở ra những vùng đất mới, khẳng định Trái Đất hình cầu, thúc đẩy giao lưu kinh tế – văn hóa toàn cầu và sự phát triển của chủ nghĩa tư bản.\n- **Tiêu cực**: Nảy sinh nạn cướp bóc thuộc địa và buôn bán nô lệ da đen tàn khốc."
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nguyên nhân và điều kiện của các cuộc phát kiến địa lí\n\n- **Nguyên nhân kinh tế**: Từ giữa thế kỉ XV, sản xuất phát triển làm tăng nhu cầu về **vàng bạc, hương liệu, tơ lụa và thị trường** ở phương Đông (Ấn Độ, Trung Quốc).\n- **Con đường buôn bán bị tắc nghẽn**: Sau khi người Thổ Nhĩ Kì (Ốt-tô-man) chiếm Công-xtan-ti-nốp (1453), con đường giao thương truyền thống từ châu Âu sang phương Đông qua Địa Trung Hải bị kiểm soát và đánh thuế rất nặng.\n- **Điều kiện khoa học – kĩ thuật**: Người châu Âu đã hiểu biết hơn về đại dương, tin rằng Trái Đất hình cầu; sử dụng **la bàn, bản đồ hàng hải** và đóng được loại tàu buồm lớn **Ca-ra-ven** có khả năng vượt đại dương.\n- **Bồ Đào Nha** và **Tây Ban Nha** là hai quốc gia tiên phong tài trợ cho các cuộc thám hiểm đường biển.\n\n### 2.2. Các cuộc phát kiến địa lí tiêu biểu\n\n- **Năm 1487**: Nhà thám hiểm Bồ Đào Nha **B. Đi-a-xơ** dẫn đầu đoàn thuyền đi dọc bờ tây châu Phi, vòng qua điểm cực Nam châu Phi (sau này được đặt tên là **Mũi Hảo Vọng**).\n- **Năm 1492**: **C. Cô-lôm-bô** (được Tây Ban Nha tài trợ) vượt Đại Tây Dương về hướng Tây, đặt chân lên vùng đất mới mà sau này được xác định là **châu Mỹ**.\n- **Năm 1497 – 1498**: **V. đa Ga-ma** (người Bồ Đào Nha) đi vòng qua Mũi Hảo Vọng, vượt Ấn Độ Dương và cập bến **Ca-li-cút** (tây nam Ấn Độ), mở ra con đường biển từ châu Âu sang châu Á.\n- **Năm 1519 – 1522**: Đoàn thám hiểm do **Ph. Ma-gien-lăng** chỉ huy (dưới cờ Tây Ban Nha) xuất phát đi về hướng Tây, vượt Đại Tây Dương, qua eo biển phía nam châu Mỹ tiến vào Thái Bình Dương (ông hi sinh tại Phi-líp-pin, đoàn thuyền tiếp tục hành trình về Tây Ban Nha), hoàn thành **chuyến đi vòng quanh thế giới bằng đường biển đầu tiên**.\n\n### 2.3. Hệ quả lịch sử\n\n- **Mặt tích cực**:\n  - Tìm ra những vùng đất mới, châu lục mới, mở rộng phạm vi giao lưu giữa các châu lục.\n  - Chứng minh thực tế **Trái Đất hình cầu**, làm phong phú tri thức địa lí và khoa học.\n  - Thúc đẩy thương mại quốc tế phát triển, tạo điều kiện cho quá trình tích lũy tư bản ban đầu và sự ra đời của **chủ nghĩa tư bản** ở châu Âu.\n- **Mặt tiêu cực**:\n  - Mở đầu quá trình thực dân châu Âu xâm chiếm, cướp bóc tài nguyên ở châu Mỹ, châu Phi và châu Á.\n  - Làm bùng phát nạn **buôn bán nô lệ da đen** từ châu Phi sang châu Mỹ, gây ra nhiều đau thương cho nhân loại và sự tàn phá nền văn hóa bản địa."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Các cuộc phát kiến địa lí",
-      "caption": "Tư liệu minh họa: Các cuộc phát kiến địa lí (Chủ đề 1. Tây Âu thời trung đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Các cuộc phát kiến địa lí — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa-Maria.jpg",
+      "alt": "Bản phục dựng tàu buồm Santa María của C. Cô-lôm-bô",
+      "caption": "Bản phục dựng tàu buồm Santa María – soái hạm trong chuyến hải trình năm 1492 của C. Cô-lôm-bô. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Vì sao người châu Âu tiến hành các cuộc phát kiến địa lí vào cuối thế kỉ XV? (Gợi ý: Tìm kiếm hương liệu, vàng bạc, thị trường và đường biển mới sang phương Đông.)\n2. Ai là người dẫn đầu đoàn thám hiểm đầu tiên đi vòng quanh thế giới? (Gợi ý: Ph. Ma-gien-lăng.)\n3. Nêu mặt tích cực và tiêu cực của các cuộc phát kiến địa lí."
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Vì sao cuối thế kỉ XV người châu Âu phải tìm con đường biển mới sang phương Đông?\n   - Gợi ý: Vì nhu cầu vàng bạc, hương liệu, thị trường tăng cao trong khi con đường bộ và Địa Trung Hải truyền thống bị người Thổ Nhĩ Kì kiểm soát.\n2. Những tiến bộ kĩ thuật nào đã giúp các nhà thám hiểm thực hiện được những chuyến hải trình vượt đại dương?\n   - Gợi ý: Sự tiến bộ trong kĩ thuật đóng tàu buồm Ca-ra-ven, sử dụng la bàn, bản đồ hàng hải và quan niệm Trái Đất hình cầu.\n3. Hãy kể tên 4 cuộc phát kiến địa lí tiêu biểu cuối thế kỉ XV – đầu thế kỉ XVI và người dẫn đầu.\n   - Gợi ý: B. Đi-a-xơ vòng qua Mũi Hảo Vọng (1487); C. Cô-lôm-bô tìm ra châu Mỹ (1492); V. đa Ga-ma đến Ấn Độ (1497–1498); Ph. Ma-gien-lăng đi vòng quanh thế giới (1519–1522).\n4. Chuyến hải trình của Ph. Ma-gien-lăng (1519–1522) có ý nghĩa khoa học đặc biệt gì?\n   - Gợi ý: Khẳng định một cách thực nghiệm rằng Trái Đất có hình cầu và các đại dương thông nhau.\n5. Trình bày mặt tích cực và tiêu cực của các cuộc phát kiến địa lí.\n   - Gợi ý: Tích cực là mở rộng giao lưu kinh tế – văn hóa toàn cầu, thúc đẩy chủ nghĩa tư bản; tiêu cực là dẫn tới xâm lược thuộc địa và nạn buôn bán nô lệ da đen."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Cuối thế kỉ XV – đầu thế kỉ XVI, Bồ Đào Nha và Tây Ban Nha đi đầu trong các cuộc **phát kiến địa lí**.\n- Bốn mốc tiêu biểu: **B. Đi-a-xơ** (1487), **C. Cô-lôm-bô** (1492 – châu Mỹ), **V. đa Ga-ma** (1497–1498 – Ấn Độ), **Ph. Ma-gien-lăng** (1519–1522 – vòng quanh thế giới).\n- Phát kiến địa lí vừa thúc đẩy kinh tế, khoa học và sự phát triển của chủ nghĩa tư bản, vừa mở đầu cho chủ nghĩa thực dân và nạn buôn bán nô lệ."
     }
   ]
 }

@@ -1,45 +1,161 @@
 {
   "title": "Kiểm tra: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ\" (Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ\"?",
+      "content": "Từ đầu thế kỉ XVII đến nửa đầu thế kỉ XVIII, thực dân Anh đã thiết lập 13 thuộc địa ở khu vực nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ\".",
+      "explanation": "Thực dân Anh thiết lập 13 thuộc địa dọc bờ Đại Tây Dương ở Bắc Mỹ.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Dọc bờ Đại Tây Dương ở Bắc Mỹ",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Dọc bờ Thái Bình Dương ở Nam Mỹ",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Khu vực Trung Mỹ và Ca-ri-bê",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Vùng đồng bằng sông Mi-xi-xi-pi",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ\" là Đúng hay Sai?",
+      "content": "Vì sao chính phủ Anh ban hành nhiều chính sách kìm hãm kinh tế 13 thuộc địa?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lo sợ 13 thuộc địa trở thành đối thủ cạnh tranh, chính phủ Anh cấm thuộc địa tự sản xuất hàng công nghiệp, bắt buộc chỉ buôn bán với chính quốc và đánh thuế nặng.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Lo sợ 13 thuộc địa trở thành đối thủ cạnh tranh",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Muốn khuyến khích thuộc địa phát triển công nghiệp nặng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Để giúp nhân dân thuộc địa có cuộc sống tự do hơn",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Do 13 thuộc địa không có tài nguyên thiên nhiên",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự kiện \"Chè Bô-xtơn\" (12/1773) diễn ra nhằm phản đối điều gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhân dân cảng Bô-xtơn tấn công ba tàu chở trà của Anh và ném hàng trăm thùng trà xuống biển để phản đối chế độ thuế vô lý của Anh.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Chế độ thuế vô lý của thực dân Anh",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lệnh giải phóng nô lệ ở miền Nam",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hiệp ước Véc-xai năm 1783",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hiến pháp năm 1787 của Hoa Kỳ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ai được Đại hội Lục địa lần thứ hai cử làm Tổng chỉ huy quân đội thuộc địa năm 1775?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đại hội Lục địa lần thứ hai cử Gioóc-giơ Oa-sinh-tơn làm Tổng chỉ huy quân đội thuộc địa.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Gioóc-giơ Oa-sinh-tơn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tô-mát Giép-phéc-xơn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Áp-ra-ham Lin-côn",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ô-li-vơ Crôm-oen",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ngày 4/7/1776, Đại hội Lục địa thông qua bản Tuyên ngôn Độc lập do ai soạn thảo?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bản Tuyên ngôn Độc lập ngày 4/7/1776 do Tô-mát Giép-phéc-xơn soạn thảo, tuyên bố thành lập Hợp chúng quốc Hoa Kỳ.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Tô-mát Giép-phéc-xơn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Gioóc-giơ Oa-sinh-tơn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "M. Rô-be-spie",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vôn-te",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Chiến thắng tại Xa-ra-tô-ga (10/1777) tạo bước ngoặt của cuộc chiến tranh và giúp Mỹ nhận được sự ủng hộ của Pháp, Tây Ban Nha, Hà Lan.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Thắng lợi tại Xa-ra-tô-ga (10/1777) tạo bước ngoặt và giúp Mỹ nhận được sự ủng hộ của Pháp, Tây Ban Nha, Hà Lan.",
+      "displayOrder": 6,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +166,112 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Hiệp ước nào được kí kết năm 1783, buộc Anh chính thức công nhận nền độc lập của 13 thuộc địa ở Bắc Mỹ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1783, Anh kí Hiệp ước Véc-xai, chính thức công nhận nền độc lập của 13 thuộc địa ở Bắc Mỹ.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Hiệp ước Véc-xai",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hiệp ước Nam Kinh",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đạo luật Quyền lực",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tuyên ngôn Nhân quyền và Dân quyền",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Theo Hiến pháp năm 1787, Hợp chúng quốc Hoa Kỳ theo thể chế chính trị nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hiến pháp năm 1787 quy định thể chế cộng hòa tổng thống theo nguyên tắc tam quyền phân lập.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Cộng hòa tổng thống",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Quân chủ lập hiến",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Quân chủ chuyên chế",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chuyên chính dân chủ cách mạng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ đã xóa bỏ hoàn toàn chế độ nô lệ ở miền Nam ngay sau năm 1783.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Cách mạng vẫn còn hạn chế vì chưa xóa bỏ chế độ nô lệ ở miền Nam và chưa đem lại quyền lợi cho người da đỏ cùng phụ nữ.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Tính chất của Chiến tranh giành độc lập ở Bắc Mỹ (1775–1783) là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cuộc chiến mang tính chất là một cuộc chiến tranh giải phóng dân tộc, đồng thời là một cuộc cách mạng tư sản.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Chiến tranh giải phóng dân tộc đồng thời là cách mạng tư sản",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nội chiến giữa hai miền Bắc – Nam nước Mỹ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cuộc cải cách từ trên xuống của vua Anh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cuộc chiến tranh đế quốc tranh giành thuộc địa",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

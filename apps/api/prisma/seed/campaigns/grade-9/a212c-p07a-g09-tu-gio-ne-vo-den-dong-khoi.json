@@ -1,0 +1,99 @@
+{
+  "slug": "a212c-p07a-g09-tu-gio-ne-vo-den-dong-khoi",
+  "grade": "GRADE_9",
+  "status": "ACTIVE",
+  "title": "Từ Hiệp định Giơ-ne-vơ đến phong trào Đồng khởi",
+  "description": "Đọc Hiệp định Giơ-ne-vơ, tìm hiểu công cuộc khôi phục và xây dựng ở miền Bắc, rồi khảo sát phong trào Đồng khởi ở Bến Tre.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g09-hiep-dinh-gio-ne-vo-1954",
+      "title": "Hội nghị và Hiệp định Giơ-ne-vơ năm 1954",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Hội nghị và Hiệp định Giơ-ne-vơ năm 1954",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g09-hiep-dinh-gio-ne-vo-1954"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Hội nghị và Hiệp định Giơ-ne-vơ năm 1954",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Hội nghị và Hiệp định Giơ-ne-vơ năm 1954"
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g09-mien-bac-khoi-phuc-va-xay-dung",
+      "title": "Miền Bắc khôi phục và xây dựng kinh tế, 1954–1965",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g09-hiep-dinh-gio-ne-vo-1954"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Miền Bắc khôi phục và xây dựng kinh tế, 1954–1965",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g09-mien-bac-khoi-phuc-va-xay-dung"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Miền Bắc khôi phục và xây dựng kinh tế, 1954–1965",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Miền Bắc khôi phục và xây dựng kinh tế, 1954–1965"
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g09-dong-khoi-ben-tre",
+      "title": "Phong trào Đồng khởi ở Bến Tre",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g09-mien-bac-khoi-phuc-va-xay-dung"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Phong trào Đồng khởi ở Bến Tre",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g09-dong-khoi-ben-tre"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Phong trào Đồng khởi ở Bến Tre",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Phong trào Đồng khởi ở Bến Tre"
+        }
+      ]
+    }
+  ]
+}

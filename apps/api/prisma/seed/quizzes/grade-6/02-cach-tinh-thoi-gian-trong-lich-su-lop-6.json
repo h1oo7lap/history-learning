@@ -1,45 +1,74 @@
 {
   "title": "Kiểm tra: Cách tính thời gian trong lịch sử",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Cách tính thời gian trong lịch sử\" (Chủ đề 1. Lịch sử và con người).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Cách tính thời gian trong lịch sử\"?",
+      "content": "Vì sao việc xác định thời gian lại rất quan trọng khi tìm hiểu lịch sử?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Cách tính thời gian trong lịch sử\".",
+      "explanation": "Xác định thời gian giúp chúng ta biết sự kiện nào diễn ra trước, sự kiện nào diễn ra sau và hiểu được mối quan hệ nguyên nhân – kết quả giữa các sự kiện.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Giúp sắp xếp sự kiện đúng trình tự trước – sau và hiểu mối quan hệ nhân – quả",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Giúp thay đổi thứ tự các sự kiện cho dễ nhớ hơn",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Chỉ để trang trí cho các bảng biểu lịch sử",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Để tính toán tuổi thọ của các công trình hiện đại",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Cách tính thời gian trong lịch sử\" là Đúng hay Sai?",
+      "content": "Âm lịch được tính dựa trên chu kì chuyển động của thiên thể nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Âm lịch là loại lịch được tính theo chu kì chuyển động của Mặt Trăng quanh Trái Đất (khoảng 29,5 ngày/tháng, một năm khoảng 354 ngày).",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Chu kì chuyển động của Mặt Trăng quanh Trái Đất",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chu kì chuyển động của Trái Đất quanh Mặt Trời",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chu kì chuyển động của sao Hỏa quanh Mặt Trời",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chu kì tự quay của Mặt Trời",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Dương lịch được tính theo chu kì chuyển động của Trái Đất quanh Mặt Trời, một năm thường có 365 ngày.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Cách tính thời gian trong lịch sử\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Trái Đất quay hết một vòng quanh Mặt Trời mất 365 ngày 6 giờ, nên một năm Dương lịch có 365 ngày và cứ 4 năm có một năm nhuận 366 ngày.",
+      "displayOrder": 3,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +79,189 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Công lịch lấy sự kiện nào làm mốc bắt đầu năm đầu tiên (năm 1) của Công nguyên?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Công lịch lấy năm tương truyền Chúa Giê-su ra đời làm năm đầu tiên (năm 1) của Công nguyên (CN).",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Năm tương truyền Chúa Giê-su ra đời",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Năm xây dựng Kim tự tháp Kê-ốp",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Năm thành lập nước Văn Lang",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Năm phát minh ra chữ viết",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong Công lịch, 1 thế kỉ tương ứng với bao nhiêu năm?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Theo quy ước đơn vị thời gian: 1 thập kỉ = 10 năm, 1 thế kỉ = 100 năm, 1 thiên niên kỉ = 1.000 năm.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "100 năm",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "10 năm",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "500 năm",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "1.000 năm",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trên trục thời gian Công lịch có năm 0 nằm giữa năm 1 Trước Công nguyên và năm 1 Công nguyên.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Trục thời gian Công lịch không có năm 0; từ năm 1 Trước Công nguyên (TCN) chuyển thẳng sang năm 1 Công nguyên (CN).",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Thế kỉ VII TCN tương ứng với khoảng thời gian nào sau đây?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thế kỉ VII TCN tính từ năm 700 TCN đến năm 601 TCN.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Từ năm 700 TCN đến năm 601 TCN",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Từ năm 600 TCN đến năm 501 TCN",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Từ năm 701 CN đến năm 800 CN",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Từ năm 800 TCN đến năm 701 TCN",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cuộc khởi nghĩa Hai Bà Trưng nổ ra năm 40 và Chiến thắng Điện Biên Phủ diễn ra năm 1954 cách nhau bao nhiêu năm?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cả hai mốc đều thuộc Công nguyên nên khoảng cách thời gian là: 1954 - 40 = 1.914 năm.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "1.914 năm",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "1.994 năm",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "1.814 năm",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "1.945 năm",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ở Việt Nam hiện nay, Âm lịch vẫn được dùng song song với Dương lịch để tính ngày lễ, Tết cổ truyền và mùa vụ nông nghiệp.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Âm lịch vẫn được sử dụng song song với Dương lịch trong đời sống văn hóa, lễ Tết và sản xuất nông nghiệp ở Việt Nam.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "1 thiên niên kỉ bằng bao nhiêu năm?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "1 thiên niên kỉ bằng 1.000 năm (ví dụ: thiên niên kỉ I tính từ năm 1 đến năm 1000).",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "1.000 năm",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "100 năm",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "10.000 năm",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "500 năm",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

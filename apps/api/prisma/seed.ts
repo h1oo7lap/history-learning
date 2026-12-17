@@ -24,6 +24,9 @@ async function main() {
   const { seedQuizzes } = await import('./seed/quizzes.js');
   await seedQuizzes(prisma);
 
+  const { linkHistoryCardUnlocks } = await import('./seed/taxonomy.js');
+  await linkHistoryCardUnlocks(prisma);
+
   // Seed standalone exam practice quizzes ("Luyện đề")
   const { seedExams } = await import('./seed/exams.js');
   await seedExams(prisma);
@@ -36,7 +39,11 @@ async function main() {
   const { seedAtlas } = await import('./seed/atlas.js');
   await seedAtlas(prisma);
 
-  // Seed sample Campaigns (published journeys with lessons, interactive activities, rewards)
+  // Seed Historical Videos
+  const { seedVideos } = await import('./seed/videos.js');
+  await seedVideos(prisma);
+
+  // Seed Campaigns (published journeys with lessons, interactive activities, rewards)
   const { seedCampaigns } = await import('./seed/campaigns.js');
   await seedCampaigns(prisma);
 

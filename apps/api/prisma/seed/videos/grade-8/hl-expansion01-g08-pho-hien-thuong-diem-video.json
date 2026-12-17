@@ -1,0 +1,55 @@
+{
+  "slug": "hl-expansion01-g08-pho-hien-thuong-diem-video",
+  "kind": "REVIEW",
+  "title": "Tóm tắt: Phố Hiến và mạng lưới thương điếm ở Đàng Ngoài",
+  "description": "Video đồ họa chữ ôn tập: Xem địa thế, nghề thủ công và chính sách giao thương cùng định hình một đô thị. Có 3 thẻ nội dung, câu hỏi tự kiểm và nguồn đối chiếu.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_8",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "MP4",
+  "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g08-pho-hien-thuong-diem.mp4",
+  "sourceName": "History Learning",
+  "publisher": "History Learning",
+  "playbackKey": "http://localhost:3002/hl-test-media/hl-expansion01-g08-pho-hien-thuong-diem.mp4",
+  "thumbnailUrl": null,
+  "durationSeconds": 54,
+  "rightsNote": "Video tóm tắt do History Learning biên soạn, dạng chữ động, dùng tư liệu diễn giải và không chứa bản quét hoặc đoạn phim bên thứ ba.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "hl-expansion01-g08-pho-hien-thuong-diem"
+  ],
+  "transcript": {
+    "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g08-pho-hien-thuong-diem.mp4",
+    "verifiedAt": "2026-12-04T16:39:36.025",
+    "segments": [
+      {
+        "at": 0,
+        "text": "Xem địa thế, nghề thủ công và chính sách giao thương cùng định hình một đô thị."
+      },
+      {
+        "at": 8,
+        "text": "1637 – Hà Lan. Mở thương điếm tại Phố Hiến."
+      },
+      {
+        "at": 18,
+        "text": "1644 – Thăng Long. Hà Lan được lập thêm cơ sở giao dịch tại kinh đô."
+      },
+      {
+        "at": 28,
+        "text": "1673 – Anh. Được phép đặt cơ sở giao dịch ở Phố Hiến."
+      },
+      {
+        "at": 38,
+        "text": "Khu Bắc Hòa được nguồn nhắc đến khi nói về cộng đồng nào? Người Hoa."
+      },
+      {
+        "at": 47,
+        "text": "Lịch sử Việt Nam, tập 4, Trần Thị Vinh (chủ biên), 2017, tr. 224."
+      }
+    ]
+  }
+}

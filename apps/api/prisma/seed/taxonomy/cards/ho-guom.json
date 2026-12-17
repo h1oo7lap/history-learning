@@ -1,0 +1,9 @@
+{
+  "name": "Hồ Gươm",
+  "slug": "ho-guom",
+  "type": "LOCATION",
+  "rarity": "COMMON",
+  "shortDescription": "Hồ gắn liền với truyền thuyết trả gươm của vua Lê",
+  "unlockType": "LESSON_COMPLETE",
+  "unlockRefSlug": "08-nha-hau-le-lop-5"
+}

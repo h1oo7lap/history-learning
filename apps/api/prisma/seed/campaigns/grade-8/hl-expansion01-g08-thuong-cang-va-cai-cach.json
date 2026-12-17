@@ -1,0 +1,1542 @@
+{
+  "slug": "hl-expansion01-g08-thuong-cang-va-cai-cach",
+  "grade": "GRADE_8",
+  "status": "ACTIVE",
+  "title": "Thương cảng và cải cách ở Đại Việt",
+  "description": "Đọc các nguồn về Phố Hiến, Hội An và chính sách của Quang Trung.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "hl-expansion01-g08-pho-hien-thuong-diem",
+      "title": "Phố Hiến và mạng lưới thương điếm ở Đàng Ngoài",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Phố Hiến và mạng lưới thương điếm ở Đàng Ngoài",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "hl-expansion01-g08-pho-hien-thuong-diem"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Phố Hiến và mạng lưới thương điếm ở Đàng Ngoài",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Phố Hiến và mạng lưới thương điếm ở Đàng Ngoài"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "EXPLORATION",
+          "title": "Đọc ba thẻ tư liệu",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "exploration",
+            "payload": {
+              "points": [
+                {
+                  "id": "photo",
+                  "label": "1637 – Hà Lan",
+                  "description": "Mở thương điếm tại Phố Hiến"
+                },
+                {
+                  "id": "memo",
+                  "label": "1644 – Thăng Long",
+                  "description": "Hà Lan được lập thêm cơ sở giao dịch tại kinh đô"
+                },
+                {
+                  "id": "limits",
+                  "label": "1673 – Anh",
+                  "description": "Được phép đặt cơ sở giao dịch ở Phố Hiến"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Ghi một cụm từ nhớ được từ mỗi thẻ.",
+              "completionRule": "ALL_POINTS"
+            },
+            "instructions": "Mở cả ba thẻ và đọc chú thích.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-2",
+          "type": "IDENTIFICATION",
+          "title": "Nhận diện chi tiết trong bài",
+          "isRequired": true,
+          "displayOrder": 4,
+          "config": {
+            "kind": "identification",
+            "payload": {
+              "options": [
+                {
+                  "id": "book",
+                  "label": "Người Hà Lan"
+                },
+                {
+                  "id": "event",
+                  "label": "Người Hoa"
+                },
+                {
+                  "id": "explain",
+                  "label": "Người Anh"
+                }
+              ],
+              "question": "Khu Bắc Hòa được nguồn nhắc đến khi nói về cộng đồng nào?"
+            },
+            "validation": {
+              "explanation": "Người Hoa. Đối chiếu Lịch sử Việt Nam, tập 4, Trần Thị Vinh (chủ biên), 2017, tr. 224.",
+              "correctOptionId": "event"
+            },
+            "instructions": "Chọn đáp án có căn cứ trong bài học.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-3",
+          "type": "MATCHING",
+          "title": "Nối tư liệu với thông tin",
+          "isRequired": true,
+          "displayOrder": 5,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "photo",
+                  "label": "1637 – Hà Lan"
+                },
+                {
+                  "id": "letter",
+                  "label": "1644 – Thăng Long"
+                },
+                {
+                  "id": "study",
+                  "label": "1673 – Anh"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "research",
+                  "label": "Được phép đặt cơ sở giao dịch ở Phố Hiến"
+                },
+                {
+                  "id": "view",
+                  "label": "Mở thương điếm tại Phố Hiến"
+                },
+                {
+                  "id": "account",
+                  "label": "Hà Lan được lập thêm cơ sở giao dịch tại kinh đô"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Kiểm tra lại từng cặp với ba thẻ tư liệu.",
+              "correctPairs": [
+                {
+                  "leftId": "photo",
+                  "rightId": "view"
+                },
+                {
+                  "leftId": "letter",
+                  "rightId": "account"
+                },
+                {
+                  "leftId": "study",
+                  "rightId": "research"
+                }
+              ]
+            },
+            "instructions": "Ghép nhan đề thẻ với lời giải thích.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-4",
+          "type": "TIMELINE",
+          "title": "Sắp xếp ba bước",
+          "isRequired": true,
+          "displayOrder": 6,
+          "config": {
+            "kind": "ordering",
+            "payload": {
+              "items": [
+                {
+                  "id": "write",
+                  "label": "1673 – Anh"
+                },
+                {
+                  "id": "observe",
+                  "label": "1637 – Hà Lan"
+                },
+                {
+                  "id": "cross",
+                  "label": "1644 – Thăng Long"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Thứ tự là 1637 – Hà Lan, rồi 1644 – Thăng Long, rồi 1673 – Anh.",
+              "correctOrder": [
+                "observe",
+                "cross",
+                "write"
+              ]
+            },
+            "instructions": "Xếp thẻ theo trình tự trình bày trong bài.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-5",
+          "type": "MINIGAME",
+          "title": "Phân loại thông tin",
+          "isRequired": true,
+          "displayOrder": 7,
+          "config": {
+            "kind": "classification",
+            "payload": {
+              "items": [
+                {
+                  "id": "shape",
+                  "label": "Mở thương điếm tại Phố Hiến"
+                },
+                {
+                  "id": "untold",
+                  "label": "Lượng hàng thực bán của từng phường"
+                },
+                {
+                  "id": "stamp",
+                  "label": "Được phép đặt cơ sở giao dịch ở Phố Hiến"
+                }
+              ],
+              "groups": [
+                {
+                  "id": "known",
+                  "label": "Có thể đọc từ nguồn"
+                },
+                {
+                  "id": "unknown",
+                  "label": "Cần thêm tư liệu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ sự kiện đã có trong bài. Dữ liệu định lượng còn lại cần nguồn riêng.",
+              "correctAssignments": [
+                {
+                  "itemId": "shape",
+                  "groupId": "known"
+                },
+                {
+                  "itemId": "untold",
+                  "groupId": "unknown"
+                },
+                {
+                  "itemId": "stamp",
+                  "groupId": "known"
+                }
+              ]
+            },
+            "instructions": "Phân biệt thông tin có trong bài với dữ liệu cần tìm thêm.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-6",
+          "type": "MINIGAME",
+          "title": "Chọn cách kiểm tra nguồn",
+          "isRequired": true,
+          "displayOrder": 8,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "fast",
+                  "label": "Chọn câu trả lời theo độ dài"
+                },
+                {
+                  "id": "check",
+                  "label": "Đọc tập 4, tr. 224 và ghi phần nguồn xác nhận"
+                },
+                {
+                  "id": "merge",
+                  "label": "Chỉ xem biểu tượng của chặng"
+                }
+              ],
+              "question": "Muốn kiểm tra thông tin ở mục “Một điểm dừng trên sông Hồng”, em sẽ làm gì?"
+            },
+            "validation": {
+              "explanation": "Đọc tập 4, tr. 224 và ghi phần nguồn xác nhận.",
+              "correctOptionId": "check"
+            },
+            "instructions": "Chọn thao tác giúp kiểm chứng thông tin.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-7",
+          "type": "MINIGAME",
+          "title": "Đặt hai thẻ vào hồ sơ",
+          "isRequired": true,
+          "displayOrder": 9,
+          "config": {
+            "kind": "placement",
+            "payload": {
+              "items": [
+                {
+                  "id": "account",
+                  "label": "Lượng hàng thực bán của từng phường"
+                },
+                {
+                  "id": "construction",
+                  "label": "Mở thương điếm tại Phố Hiến"
+                }
+              ],
+              "slots": [
+                {
+                  "x": 24,
+                  "y": 50,
+                  "id": "left",
+                  "label": "Có căn cứ trong bài"
+                },
+                {
+                  "x": 76,
+                  "y": 50,
+                  "id": "right",
+                  "label": "Cần tìm thêm tư liệu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ sự kiện đã có trong bài. Dữ liệu định lượng còn lại cần nguồn riêng.",
+              "correctPlacements": [
+                {
+                  "itemId": "account",
+                  "slotId": "right"
+                },
+                {
+                  "itemId": "construction",
+                  "slotId": "left"
+                }
+              ]
+            },
+            "instructions": "Kéo mỗi thẻ đến ngăn phù hợp với thông tin em đã đọc.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-8",
+          "type": "MINIGAME",
+          "title": "Thực hiện từng bước xử lý tư liệu",
+          "isRequired": true,
+          "displayOrder": 10,
+          "config": {
+            "kind": "sequence_action",
+            "payload": {
+              "states": [
+                {
+                  "id": "start",
+                  "label": "Bắt đầu",
+                  "description": "Xác định thông tin cần đối chiếu: 1637 – Hà Lan."
+                },
+                {
+                  "id": "mid1",
+                  "label": "Đã có dữ liệu",
+                  "description": "Tìm nhóm tư liệu tiếp theo về 1644 – Thăng Long."
+                },
+                {
+                  "id": "mid2",
+                  "label": "Đã đối chiếu",
+                  "description": "Đã đối chiếu. Ghi một kết luận trong phạm vi tài liệu."
+                },
+                {
+                  "id": "done",
+                  "label": "Hoàn thành",
+                  "description": "Đã hoàn thành. Nhớ chỉ ra điều cần kiểm chứng thêm."
+                },
+                {
+                  "id": "retry",
+                  "label": "Cần làm lại",
+                  "description": "Đọc trang nguồn trước khi đưa ra kết luận."
+                }
+              ],
+              "actions": [
+                {
+                  "id": "write",
+                  "label": "Viết nhận định kèm căn cứ"
+                },
+                {
+                  "id": "observe",
+                  "label": "Đọc chi tiết và chú thích của từng nguồn"
+                },
+                {
+                  "id": "cross",
+                  "label": "Đối chiếu hai nguồn"
+                },
+                {
+                  "id": "guess",
+                  "label": "Kết luận ngay khi chưa đọc nguồn"
+                }
+              ],
+              "maxActions": 4,
+              "transitions": [
+                {
+                  "actionId": "observe",
+                  "toStateId": "mid1",
+                  "fromStateId": "start"
+                },
+                {
+                  "actionId": "cross",
+                  "toStateId": "mid2",
+                  "fromStateId": "mid1"
+                },
+                {
+                  "actionId": "write",
+                  "toStateId": "done",
+                  "fromStateId": "mid2"
+                },
+                {
+                  "actionId": "guess",
+                  "toStateId": "retry",
+                  "fromStateId": "start"
+                }
+              ],
+              "initialStateId": "start"
+            },
+            "validation": {
+              "explanation": "Kết luận lịch sử cần dựa trên chi tiết đã đọc và đối chiếu.",
+              "goalStateIds": [
+                "done"
+              ]
+            },
+            "instructions": "Mở nguồn, đối chiếu các thẻ rồi ghi nhận định.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-9",
+          "type": "MINIGAME",
+          "title": "Gom hai thẻ trong kho tư liệu",
+          "isRequired": true,
+          "displayOrder": 11,
+          "config": {
+            "kind": "grid_navigation",
+            "payload": {
+              "goal": {
+                "x": 3,
+                "y": 2
+              },
+              "start": {
+                "x": 0,
+                "y": 0
+              },
+              "width": 4,
+              "height": 3,
+              "maxMoves": 12,
+              "obstacles": [
+                {
+                  "x": 1,
+                  "y": 1
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                }
+              ],
+              "collectibles": [
+                {
+                  "x": 2,
+                  "y": 0,
+                  "id": "first",
+                  "label": "1637 – Hà Lan"
+                },
+                {
+                  "x": 0,
+                  "y": 2,
+                  "id": "second",
+                  "label": "1644 – Thăng Long"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ đã thu thập giúp kể lại hai phần của bài.",
+              "completionRule": "GOAL_AND_ALL_COLLECTIBLES"
+            },
+            "instructions": "Di chuyển trong phòng minh họa. Thu đủ hai thẻ rồi đến cửa ra.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-10",
+          "type": "MINIGAME",
+          "title": "Phiếu kiểm tra trong 45 giây",
+          "isRequired": true,
+          "displayOrder": 12,
+          "config": {
+            "kind": "timed_interaction",
+            "payload": {
+              "actions": [
+                {
+                  "id": "color",
+                  "label": "Phố Hiến và Thăng Long là cùng một nơi"
+                },
+                {
+                  "id": "date",
+                  "label": "Địa điểm đặt thương điếm có thể thay đổi"
+                },
+                {
+                  "id": "font",
+                  "label": "Người Anh mở cơ sở năm 1644"
+                }
+              ],
+              "durationMs": 45000,
+              "targetCount": 1,
+              "minActionIntervalMs": 250
+            },
+            "validation": {
+              "explanation": "Địa điểm đặt thương điếm có thể thay đổi. Đọc mục Khi địa điểm giao dịch thay đổi.",
+              "acceptedActionIds": [
+                "date"
+              ]
+            },
+            "instructions": "Trong 45 giây, trả lời: So sánh 1637 với 1644 làm rõ điều gì?",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "hl-expansion01-g08-hoi-an-so-thue-cang",
+      "title": "Hội An và những con số của một thương cảng",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "hl-expansion01-g08-pho-hien-thuong-diem"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Hội An và những con số của một thương cảng",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "hl-expansion01-g08-hoi-an-so-thue-cang"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Hội An và những con số của một thương cảng",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Hội An và những con số của một thương cảng"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "EXPLORATION",
+          "title": "Đọc ba thẻ tư liệu",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "exploration",
+            "payload": {
+              "points": [
+                {
+                  "id": "photo",
+                  "label": "1771 – 16 tàu",
+                  "description": "Tiền thuế ghi nhận 30.800 quan"
+                },
+                {
+                  "id": "memo",
+                  "label": "1772 – 12 tàu",
+                  "description": "Tiền thuế ghi nhận 14.300 quan"
+                },
+                {
+                  "id": "limits",
+                  "label": "1773 – 8 tàu",
+                  "description": "Tiền thuế ghi nhận 13.200 quan"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Ghi một cụm từ nhớ được từ mỗi thẻ.",
+              "completionRule": "ALL_POINTS"
+            },
+            "instructions": "Mở cả ba thẻ và đọc chú thích.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-2",
+          "type": "IDENTIFICATION",
+          "title": "Nhận diện chi tiết trong bài",
+          "isRequired": true,
+          "displayOrder": 4,
+          "config": {
+            "kind": "identification",
+            "payload": {
+              "options": [
+                {
+                  "id": "book",
+                  "label": "Hồng"
+                },
+                {
+                  "id": "event",
+                  "label": "Thu Bồn"
+                },
+                {
+                  "id": "explain",
+                  "label": "Lam"
+                }
+              ],
+              "question": "Hội An gắn với con sông nào?"
+            },
+            "validation": {
+              "explanation": "Thu Bồn. Đối chiếu Lịch sử Việt Nam, tập 4, Trần Thị Vinh (chủ biên), 2017, tr. 225.",
+              "correctOptionId": "event"
+            },
+            "instructions": "Chọn đáp án có căn cứ trong bài học.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-3",
+          "type": "MATCHING",
+          "title": "Nối tư liệu với thông tin",
+          "isRequired": true,
+          "displayOrder": 5,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "photo",
+                  "label": "1771 – 16 tàu"
+                },
+                {
+                  "id": "letter",
+                  "label": "1772 – 12 tàu"
+                },
+                {
+                  "id": "study",
+                  "label": "1773 – 8 tàu"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "research",
+                  "label": "Tiền thuế ghi nhận 13.200 quan"
+                },
+                {
+                  "id": "view",
+                  "label": "Tiền thuế ghi nhận 30.800 quan"
+                },
+                {
+                  "id": "account",
+                  "label": "Tiền thuế ghi nhận 14.300 quan"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Kiểm tra lại từng cặp với ba thẻ tư liệu.",
+              "correctPairs": [
+                {
+                  "leftId": "photo",
+                  "rightId": "view"
+                },
+                {
+                  "leftId": "letter",
+                  "rightId": "account"
+                },
+                {
+                  "leftId": "study",
+                  "rightId": "research"
+                }
+              ]
+            },
+            "instructions": "Ghép nhan đề thẻ với lời giải thích.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-4",
+          "type": "TIMELINE",
+          "title": "Sắp xếp ba bước",
+          "isRequired": true,
+          "displayOrder": 6,
+          "config": {
+            "kind": "ordering",
+            "payload": {
+              "items": [
+                {
+                  "id": "write",
+                  "label": "1773 – 8 tàu"
+                },
+                {
+                  "id": "observe",
+                  "label": "1771 – 16 tàu"
+                },
+                {
+                  "id": "cross",
+                  "label": "1772 – 12 tàu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Thứ tự là 1771 – 16 tàu, rồi 1772 – 12 tàu, rồi 1773 – 8 tàu.",
+              "correctOrder": [
+                "observe",
+                "cross",
+                "write"
+              ]
+            },
+            "instructions": "Xếp thẻ theo trình tự trình bày trong bài.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-5",
+          "type": "MINIGAME",
+          "title": "Phân loại thông tin",
+          "isRequired": true,
+          "displayOrder": 7,
+          "config": {
+            "kind": "classification",
+            "payload": {
+              "items": [
+                {
+                  "id": "shape",
+                  "label": "Tiền thuế ghi nhận 30.800 quan"
+                },
+                {
+                  "id": "untold",
+                  "label": "Độ sâu đo được tại từng đoạn luồng trong ba năm"
+                },
+                {
+                  "id": "stamp",
+                  "label": "Tiền thuế ghi nhận 13.200 quan"
+                }
+              ],
+              "groups": [
+                {
+                  "id": "known",
+                  "label": "Có thể đọc từ nguồn"
+                },
+                {
+                  "id": "unknown",
+                  "label": "Cần thêm tư liệu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ sự kiện đã có trong bài. Dữ liệu định lượng còn lại cần nguồn riêng.",
+              "correctAssignments": [
+                {
+                  "itemId": "shape",
+                  "groupId": "known"
+                },
+                {
+                  "itemId": "untold",
+                  "groupId": "unknown"
+                },
+                {
+                  "itemId": "stamp",
+                  "groupId": "known"
+                }
+              ]
+            },
+            "instructions": "Phân biệt thông tin có trong bài với dữ liệu cần tìm thêm.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-6",
+          "type": "MINIGAME",
+          "title": "Chọn cách kiểm tra nguồn",
+          "isRequired": true,
+          "displayOrder": 8,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "fast",
+                  "label": "Chọn câu trả lời theo độ dài"
+                },
+                {
+                  "id": "check",
+                  "label": "Đọc tập 4, tr. 225 và ghi phần nguồn xác nhận"
+                },
+                {
+                  "id": "merge",
+                  "label": "Chỉ xem biểu tượng của chặng"
+                }
+              ],
+              "question": "Muốn kiểm tra thông tin ở mục “Cảng bên sông Thu Bồn”, em sẽ làm gì?"
+            },
+            "validation": {
+              "explanation": "Đọc tập 4, tr. 225 và ghi phần nguồn xác nhận.",
+              "correctOptionId": "check"
+            },
+            "instructions": "Chọn thao tác giúp kiểm chứng thông tin.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-7",
+          "type": "MINIGAME",
+          "title": "Đặt hai thẻ vào hồ sơ",
+          "isRequired": true,
+          "displayOrder": 9,
+          "config": {
+            "kind": "placement",
+            "payload": {
+              "items": [
+                {
+                  "id": "account",
+                  "label": "Độ sâu đo được tại từng đoạn luồng trong ba năm"
+                },
+                {
+                  "id": "construction",
+                  "label": "Tiền thuế ghi nhận 30.800 quan"
+                }
+              ],
+              "slots": [
+                {
+                  "x": 24,
+                  "y": 50,
+                  "id": "left",
+                  "label": "Có căn cứ trong bài"
+                },
+                {
+                  "x": 76,
+                  "y": 50,
+                  "id": "right",
+                  "label": "Cần tìm thêm tư liệu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ sự kiện đã có trong bài. Dữ liệu định lượng còn lại cần nguồn riêng.",
+              "correctPlacements": [
+                {
+                  "itemId": "account",
+                  "slotId": "right"
+                },
+                {
+                  "itemId": "construction",
+                  "slotId": "left"
+                }
+              ]
+            },
+            "instructions": "Kéo mỗi thẻ đến ngăn phù hợp với thông tin em đã đọc.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-8",
+          "type": "MINIGAME",
+          "title": "Thực hiện từng bước xử lý tư liệu",
+          "isRequired": true,
+          "displayOrder": 10,
+          "config": {
+            "kind": "sequence_action",
+            "payload": {
+              "states": [
+                {
+                  "id": "start",
+                  "label": "Bắt đầu",
+                  "description": "Xác định thông tin cần đối chiếu: 1771 – 16 tàu."
+                },
+                {
+                  "id": "mid1",
+                  "label": "Đã có dữ liệu",
+                  "description": "Tìm nhóm tư liệu tiếp theo về 1772 – 12 tàu."
+                },
+                {
+                  "id": "mid2",
+                  "label": "Đã đối chiếu",
+                  "description": "Đã đối chiếu. Ghi một kết luận trong phạm vi tài liệu."
+                },
+                {
+                  "id": "done",
+                  "label": "Hoàn thành",
+                  "description": "Đã hoàn thành. Nhớ chỉ ra điều cần kiểm chứng thêm."
+                },
+                {
+                  "id": "retry",
+                  "label": "Cần làm lại",
+                  "description": "Đọc trang nguồn trước khi đưa ra kết luận."
+                }
+              ],
+              "actions": [
+                {
+                  "id": "write",
+                  "label": "Viết nhận định kèm căn cứ"
+                },
+                {
+                  "id": "observe",
+                  "label": "Đọc chi tiết và chú thích của từng nguồn"
+                },
+                {
+                  "id": "cross",
+                  "label": "Đối chiếu hai nguồn"
+                },
+                {
+                  "id": "guess",
+                  "label": "Kết luận ngay khi chưa đọc nguồn"
+                }
+              ],
+              "maxActions": 4,
+              "transitions": [
+                {
+                  "actionId": "observe",
+                  "toStateId": "mid1",
+                  "fromStateId": "start"
+                },
+                {
+                  "actionId": "cross",
+                  "toStateId": "mid2",
+                  "fromStateId": "mid1"
+                },
+                {
+                  "actionId": "write",
+                  "toStateId": "done",
+                  "fromStateId": "mid2"
+                },
+                {
+                  "actionId": "guess",
+                  "toStateId": "retry",
+                  "fromStateId": "start"
+                }
+              ],
+              "initialStateId": "start"
+            },
+            "validation": {
+              "explanation": "Kết luận lịch sử cần dựa trên chi tiết đã đọc và đối chiếu.",
+              "goalStateIds": [
+                "done"
+              ]
+            },
+            "instructions": "Mở nguồn, đối chiếu các thẻ rồi ghi nhận định.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-9",
+          "type": "MINIGAME",
+          "title": "Gom hai thẻ trong kho tư liệu",
+          "isRequired": true,
+          "displayOrder": 11,
+          "config": {
+            "kind": "grid_navigation",
+            "payload": {
+              "goal": {
+                "x": 3,
+                "y": 2
+              },
+              "start": {
+                "x": 0,
+                "y": 0
+              },
+              "width": 4,
+              "height": 3,
+              "maxMoves": 12,
+              "obstacles": [
+                {
+                  "x": 1,
+                  "y": 1
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                }
+              ],
+              "collectibles": [
+                {
+                  "x": 2,
+                  "y": 0,
+                  "id": "first",
+                  "label": "1771 – 16 tàu"
+                },
+                {
+                  "x": 0,
+                  "y": 2,
+                  "id": "second",
+                  "label": "1772 – 12 tàu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ đã thu thập giúp kể lại hai phần của bài.",
+              "completionRule": "GOAL_AND_ALL_COLLECTIBLES"
+            },
+            "instructions": "Di chuyển trong phòng minh họa. Thu đủ hai thẻ rồi đến cửa ra.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-10",
+          "type": "MINIGAME",
+          "title": "Phiếu kiểm tra trong 45 giây",
+          "isRequired": true,
+          "displayOrder": 12,
+          "config": {
+            "kind": "timed_interaction",
+            "payload": {
+              "actions": [
+                {
+                  "id": "color",
+                  "label": "Số thương điếm ở Thăng Long năm 1644"
+                },
+                {
+                  "id": "date",
+                  "label": "Tư liệu về độ sâu và việc tàu ra vào cùng giai đoạn"
+                },
+                {
+                  "id": "font",
+                  "label": "Danh sách khoa thi thời Lý"
+                }
+              ],
+              "durationMs": 45000,
+              "targetCount": 1,
+              "minActionIntervalMs": 250
+            },
+            "validation": {
+              "explanation": "Tư liệu về độ sâu và việc tàu ra vào cùng giai đoạn. Đọc mục Giới hạn của một bảng nhỏ.",
+              "acceptedActionIds": [
+                "date"
+              ]
+            },
+            "instructions": "Trong 45 giây, trả lời: Muốn đánh giá vai trò của luồng lạch nên bổ sung gì?",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "hl-expansion01-g08-quang-trung-khuyen-nong-su-hoc",
+      "title": "Quang Trung với khuyến nông và việc học",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "hl-expansion01-g08-hoi-an-so-thue-cang"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Quang Trung với khuyến nông và việc học",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "hl-expansion01-g08-quang-trung-khuyen-nong-su-hoc"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Quang Trung với khuyến nông và việc học",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Quang Trung với khuyến nông và việc học"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "EXPLORATION",
+          "title": "Đọc ba thẻ tư liệu",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "exploration",
+            "payload": {
+              "points": [
+                {
+                  "id": "photo",
+                  "label": "1789 – Chiếu khuyến nông",
+                  "description": "Kêu gọi trở về canh tác ruộng đất"
+                },
+                {
+                  "id": "memo",
+                  "label": "1791 – Viện Sùng chính",
+                  "description": "Nguyễn Thiếp được giao phụ trách"
+                },
+                {
+                  "id": "limits",
+                  "label": "1792 – Sách dịch",
+                  "description": "Một số sách đã dịch được gửi vào Phú Xuân"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Ghi một cụm từ nhớ được từ mỗi thẻ.",
+              "completionRule": "ALL_POINTS"
+            },
+            "instructions": "Mở cả ba thẻ và đọc chú thích.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-2",
+          "type": "IDENTIFICATION",
+          "title": "Nhận diện chi tiết trong bài",
+          "isRequired": true,
+          "displayOrder": 4,
+          "config": {
+            "kind": "identification",
+            "payload": {
+              "options": [
+                {
+                  "id": "book",
+                  "label": "Thiếu nơi cho thương nhân đặt cơ sở"
+                },
+                {
+                  "id": "event",
+                  "label": "Ruộng bỏ hoang và dân lưu tán"
+                },
+                {
+                  "id": "explain",
+                  "label": "Tranh cãi về ngày mở khoa thi"
+                }
+              ],
+              "question": "Vấn đề nào chính sách khuyến nông tìm cách xử lý?"
+            },
+            "validation": {
+              "explanation": "Ruộng bỏ hoang và dân lưu tán. Đối chiếu Lịch sử Việt Nam, tập 4, Trần Thị Vinh (chủ biên), 2017, tr. 417.",
+              "correctOptionId": "event"
+            },
+            "instructions": "Chọn đáp án có căn cứ trong bài học.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-3",
+          "type": "MATCHING",
+          "title": "Nối tư liệu với thông tin",
+          "isRequired": true,
+          "displayOrder": 5,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "photo",
+                  "label": "1789 – Chiếu khuyến nông"
+                },
+                {
+                  "id": "letter",
+                  "label": "1791 – Viện Sùng chính"
+                },
+                {
+                  "id": "study",
+                  "label": "1792 – Sách dịch"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "research",
+                  "label": "Một số sách đã dịch được gửi vào Phú Xuân"
+                },
+                {
+                  "id": "view",
+                  "label": "Kêu gọi trở về canh tác ruộng đất"
+                },
+                {
+                  "id": "account",
+                  "label": "Nguyễn Thiếp được giao phụ trách"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Kiểm tra lại từng cặp với ba thẻ tư liệu.",
+              "correctPairs": [
+                {
+                  "leftId": "photo",
+                  "rightId": "view"
+                },
+                {
+                  "leftId": "letter",
+                  "rightId": "account"
+                },
+                {
+                  "leftId": "study",
+                  "rightId": "research"
+                }
+              ]
+            },
+            "instructions": "Ghép nhan đề thẻ với lời giải thích.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-4",
+          "type": "TIMELINE",
+          "title": "Sắp xếp ba bước",
+          "isRequired": true,
+          "displayOrder": 6,
+          "config": {
+            "kind": "ordering",
+            "payload": {
+              "items": [
+                {
+                  "id": "write",
+                  "label": "1792 – Sách dịch"
+                },
+                {
+                  "id": "observe",
+                  "label": "1789 – Chiếu khuyến nông"
+                },
+                {
+                  "id": "cross",
+                  "label": "1791 – Viện Sùng chính"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Thứ tự là 1789 – Chiếu khuyến nông, rồi 1791 – Viện Sùng chính, rồi 1792 – Sách dịch.",
+              "correctOrder": [
+                "observe",
+                "cross",
+                "write"
+              ]
+            },
+            "instructions": "Xếp thẻ theo trình tự trình bày trong bài.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-5",
+          "type": "MINIGAME",
+          "title": "Phân loại thông tin",
+          "isRequired": true,
+          "displayOrder": 7,
+          "config": {
+            "kind": "classification",
+            "payload": {
+              "items": [
+                {
+                  "id": "shape",
+                  "label": "Kêu gọi trở về canh tác ruộng đất"
+                },
+                {
+                  "id": "untold",
+                  "label": "Tỷ lệ người học dùng bản dịch theo từng địa phương"
+                },
+                {
+                  "id": "stamp",
+                  "label": "Một số sách đã dịch được gửi vào Phú Xuân"
+                }
+              ],
+              "groups": [
+                {
+                  "id": "known",
+                  "label": "Có thể đọc từ nguồn"
+                },
+                {
+                  "id": "unknown",
+                  "label": "Cần thêm tư liệu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ sự kiện đã có trong bài. Dữ liệu định lượng còn lại cần nguồn riêng.",
+              "correctAssignments": [
+                {
+                  "itemId": "shape",
+                  "groupId": "known"
+                },
+                {
+                  "itemId": "untold",
+                  "groupId": "unknown"
+                },
+                {
+                  "itemId": "stamp",
+                  "groupId": "known"
+                }
+              ]
+            },
+            "instructions": "Phân biệt thông tin có trong bài với dữ liệu cần tìm thêm.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-6",
+          "type": "MINIGAME",
+          "title": "Chọn cách kiểm tra nguồn",
+          "isRequired": true,
+          "displayOrder": 8,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "fast",
+                  "label": "Chọn câu trả lời theo độ dài"
+                },
+                {
+                  "id": "check",
+                  "label": "Đọc tập 4, tr. 417 và ghi phần nguồn xác nhận"
+                },
+                {
+                  "id": "merge",
+                  "label": "Chỉ xem biểu tượng của chặng"
+                }
+              ],
+              "question": "Muốn kiểm tra thông tin ở mục “Chiếu khuyến nông năm 1789”, em sẽ làm gì?"
+            },
+            "validation": {
+              "explanation": "Đọc tập 4, tr. 417 và ghi phần nguồn xác nhận.",
+              "correctOptionId": "check"
+            },
+            "instructions": "Chọn thao tác giúp kiểm chứng thông tin.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-7",
+          "type": "MINIGAME",
+          "title": "Đặt hai thẻ vào hồ sơ",
+          "isRequired": true,
+          "displayOrder": 9,
+          "config": {
+            "kind": "placement",
+            "payload": {
+              "items": [
+                {
+                  "id": "account",
+                  "label": "Tỷ lệ người học dùng bản dịch theo từng địa phương"
+                },
+                {
+                  "id": "construction",
+                  "label": "Kêu gọi trở về canh tác ruộng đất"
+                }
+              ],
+              "slots": [
+                {
+                  "x": 24,
+                  "y": 50,
+                  "id": "left",
+                  "label": "Có căn cứ trong bài"
+                },
+                {
+                  "x": 76,
+                  "y": 50,
+                  "id": "right",
+                  "label": "Cần tìm thêm tư liệu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ sự kiện đã có trong bài. Dữ liệu định lượng còn lại cần nguồn riêng.",
+              "correctPlacements": [
+                {
+                  "itemId": "account",
+                  "slotId": "right"
+                },
+                {
+                  "itemId": "construction",
+                  "slotId": "left"
+                }
+              ]
+            },
+            "instructions": "Kéo mỗi thẻ đến ngăn phù hợp với thông tin em đã đọc.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-8",
+          "type": "MINIGAME",
+          "title": "Thực hiện từng bước xử lý tư liệu",
+          "isRequired": true,
+          "displayOrder": 10,
+          "config": {
+            "kind": "sequence_action",
+            "payload": {
+              "states": [
+                {
+                  "id": "start",
+                  "label": "Bắt đầu",
+                  "description": "Xác định thông tin cần đối chiếu: 1789 – Chiếu khuyến nông."
+                },
+                {
+                  "id": "mid1",
+                  "label": "Đã có dữ liệu",
+                  "description": "Tìm nhóm tư liệu tiếp theo về 1791 – Viện Sùng chính."
+                },
+                {
+                  "id": "mid2",
+                  "label": "Đã đối chiếu",
+                  "description": "Đã đối chiếu. Ghi một kết luận trong phạm vi tài liệu."
+                },
+                {
+                  "id": "done",
+                  "label": "Hoàn thành",
+                  "description": "Đã hoàn thành. Nhớ chỉ ra điều cần kiểm chứng thêm."
+                },
+                {
+                  "id": "retry",
+                  "label": "Cần làm lại",
+                  "description": "Đọc trang nguồn trước khi đưa ra kết luận."
+                }
+              ],
+              "actions": [
+                {
+                  "id": "write",
+                  "label": "Viết nhận định kèm căn cứ"
+                },
+                {
+                  "id": "observe",
+                  "label": "Đọc chi tiết và chú thích của từng nguồn"
+                },
+                {
+                  "id": "cross",
+                  "label": "Đối chiếu hai nguồn"
+                },
+                {
+                  "id": "guess",
+                  "label": "Kết luận ngay khi chưa đọc nguồn"
+                }
+              ],
+              "maxActions": 4,
+              "transitions": [
+                {
+                  "actionId": "observe",
+                  "toStateId": "mid1",
+                  "fromStateId": "start"
+                },
+                {
+                  "actionId": "cross",
+                  "toStateId": "mid2",
+                  "fromStateId": "mid1"
+                },
+                {
+                  "actionId": "write",
+                  "toStateId": "done",
+                  "fromStateId": "mid2"
+                },
+                {
+                  "actionId": "guess",
+                  "toStateId": "retry",
+                  "fromStateId": "start"
+                }
+              ],
+              "initialStateId": "start"
+            },
+            "validation": {
+              "explanation": "Kết luận lịch sử cần dựa trên chi tiết đã đọc và đối chiếu.",
+              "goalStateIds": [
+                "done"
+              ]
+            },
+            "instructions": "Mở nguồn, đối chiếu các thẻ rồi ghi nhận định.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-9",
+          "type": "MINIGAME",
+          "title": "Gom hai thẻ trong kho tư liệu",
+          "isRequired": true,
+          "displayOrder": 11,
+          "config": {
+            "kind": "grid_navigation",
+            "payload": {
+              "goal": {
+                "x": 3,
+                "y": 2
+              },
+              "start": {
+                "x": 0,
+                "y": 0
+              },
+              "width": 4,
+              "height": 3,
+              "maxMoves": 12,
+              "obstacles": [
+                {
+                  "x": 1,
+                  "y": 1
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                }
+              ],
+              "collectibles": [
+                {
+                  "x": 2,
+                  "y": 0,
+                  "id": "first",
+                  "label": "1789 – Chiếu khuyến nông"
+                },
+                {
+                  "x": 0,
+                  "y": 2,
+                  "id": "second",
+                  "label": "1791 – Viện Sùng chính"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ đã thu thập giúp kể lại hai phần của bài.",
+              "completionRule": "GOAL_AND_ALL_COLLECTIBLES"
+            },
+            "instructions": "Di chuyển trong phòng minh họa. Thu đủ hai thẻ rồi đến cửa ra.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-10",
+          "type": "MINIGAME",
+          "title": "Phiếu kiểm tra trong 45 giây",
+          "isRequired": true,
+          "displayOrder": 12,
+          "config": {
+            "kind": "timed_interaction",
+            "payload": {
+              "actions": [
+                {
+                  "id": "color",
+                  "label": "1771"
+                },
+                {
+                  "id": "date",
+                  "label": "1789"
+                },
+                {
+                  "id": "font",
+                  "label": "1791"
+                }
+              ],
+              "durationMs": 45000,
+              "targetCount": 1,
+              "minActionIntervalMs": 250
+            },
+            "validation": {
+              "explanation": "1789. Đọc mục Chiếu khuyến nông năm 1789.",
+              "acceptedActionIds": [
+                "date"
+              ]
+            },
+            "instructions": "Trong 45 giây, trả lời: Chiếu khuyến nông gắn với năm nào?",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

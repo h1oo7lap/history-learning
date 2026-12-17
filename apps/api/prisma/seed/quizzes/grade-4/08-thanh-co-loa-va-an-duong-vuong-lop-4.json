@@ -1,56 +1,132 @@
 {
   "title": "Kiểm tra: Thành Cổ Loa và An Dương Vương",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Thành Cổ Loa và An Dương Vương\" (Chủ đề 2. Buổi đầu dựng nước).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Thành Cổ Loa và An Dương Vương\"?",
+      "content": "An Dương Vương đã chọn nơi nào làm kinh đô của nước Âu Lạc?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Thành Cổ Loa và An Dương Vương\".",
+      "explanation": "Sau khi thành lập nước Âu Lạc, An Dương Vương chọn Cổ Loa (thuộc huyện Đông Anh, Hà Nội ngày nay) làm kinh đô.",
       "displayOrder": 1,
       "answers": [
-        {
-          "content": "Phương án đúng (mẫu)",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Phương án nhiễu A (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 2
-        },
-        {
-          "content": "Phương án nhiễu B (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 3
-        },
-        {
-          "content": "Phương án nhiễu C (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 4
-        }
+        { "content": "Cổ Loa", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Thăng Long", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Hoa Lư", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Tây Đô", "isCorrect": false, "displayOrder": 4 }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Thành Cổ Loa và An Dương Vương\" là Đúng hay Sai?",
-      "type": "TRUE_FALSE",
+      "content": "Theo cách mô tả truyền thống, thành Cổ Loa có hình dáng như thế nào?",
+      "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Thành Cổ Loa và An Dương Vương\".",
+      "explanation": "Theo cách mô tả truyền thống, thành Cổ Loa có hình xoáy trôn ốc với ba vòng thành chính.",
       "displayOrder": 2,
       "answers": [
-        {
-          "content": "Đúng",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Sai",
-          "isCorrect": false,
-          "displayOrder": 2
-        }
+        { "content": "Hình xoáy trôn ốc", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Hình tam giác đều", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Hình ngôi sao năm cánh", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chỉ là một bức tường thẳng", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Thành Cổ Loa gồm ba vòng thành chính là thành Nội, thành Trung và thành Ngoại.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Thành Cổ Loa được xây dựng gồm ba vòng thành chính: thành Nội, thành Trung và thành Ngoại.",
+      "displayOrder": 3,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Hệ thống hào bên ngoài các vòng thành Cổ Loa liên kết với yếu tố tự nhiên nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bên ngoài các vòng thành có hệ thống hào liên kết với sông ngòi trong khu vực.",
+      "displayOrder": 4,
+      "answers": [
+        { "content": "Sông ngòi trong khu vực", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Núi lửa đang hoạt động", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Sa mạc cát trắng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Băng hà quanh năm", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Hệ thống thành và hào ở Cổ Loa có vai trò gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thành và hào tạo thành hệ thống phòng thủ vững chắc, đồng thời tận dụng điều kiện sông nước để đi lại.",
+      "displayOrder": 5,
+      "answers": [
+        { "content": "Tạo hệ thống phòng thủ và thuận tiện cho việc đi lại bằng đường thủy", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chỉ dùng để trang trí cho đẹp", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Dùng làm đường ray xe lửa", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Ngăn không cho người dân trồng trọt", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Truyền thuyết Mỵ Châu – Trọng Thủy và chuyện nỏ thần gắn liền với An Dương Vương và thành Cổ Loa.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Đây là những truyền thuyết nổi tiếng gắn liền với An Dương Vương và kinh đô Cổ Loa.",
+      "displayOrder": 6,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Những truyền thuyết về An Dương Vương và nỏ thần gửi gắm bài học gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các truyền thuyết này gửi gắm bài học về tinh thần cảnh giác và đoàn kết trong việc bảo vệ đất nước.",
+      "displayOrder": 7,
+      "answers": [
+        { "content": "Tinh thần cảnh giác và đoàn kết trong bảo vệ đất nước", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Cách làm giàu nhanh chóng", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Cách đi du lịch khắp nơi", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Không cần quan tâm đến việc giữ nước", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Ngày nay, khu di tích Cổ Loa có ý nghĩa như thế nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khu di tích Cổ Loa lưu giữ nhiều dấu tích lịch sử, văn hóa và là nơi nhân dân tưởng nhớ An Dương Vương.",
+      "displayOrder": 8,
+      "answers": [
+        { "content": "Lưu giữ dấu tích lịch sử, văn hóa và là nơi tưởng nhớ An Dương Vương", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Là khu công nghiệp sản xuất ô tô", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Là sân bay quốc tế lớn nhất cả nước", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Không còn dấu tích lịch sử nào", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Đền thờ An Dương Vương nằm trong khu di tích Cổ Loa.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Đền thờ An Dương Vương nằm trong khu di tích Cổ Loa để nhân dân tưởng nhớ vị vua lập nước Âu Lạc.",
+      "displayOrder": 9,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Chúng ta cần có thái độ như thế nào đối với di tích lịch sử thành Cổ Loa?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Mỗi người cần trân trọng, tìm hiểu và góp phần bảo vệ di sản lịch sử dân tộc.",
+      "displayOrder": 10,
+      "answers": [
+        { "content": "Trân trọng, tìm hiểu và có ý thức bảo vệ di tích", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Viết vẽ bậy lên tường đền thờ", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Xả rác bừa bãi khi đến tham quan", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Thờ ơ, không cần biết đến lịch sử dân tộc", "isCorrect": false, "displayOrder": 4 }
       ]
     }
   ]

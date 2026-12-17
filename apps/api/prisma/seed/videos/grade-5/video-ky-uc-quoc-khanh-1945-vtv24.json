@@ -1,0 +1,26 @@
+{
+  "slug": "video-ky-uc-quoc-khanh-1945-vtv24",
+  "kind": "DOCUMENTARY",
+  "title": "Ký ức ngày Quốc khánh 2 tháng 9 năm 1945",
+  "description": "Lắng nghe nhân chứng kể về ngày Quốc khánh tại Quảng trường Ba Đình. Ghi lại một chi tiết của lời kể và đối chiếu với trình tự sự kiện đã học.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_5",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=t64U1YhgHbo",
+  "sourceName": "VTV24",
+  "publisher": "VTV24",
+  "playbackKey": "t64U1YhgHbo",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Kiểm tra bản nhúng chính thức và điều kiện của nhà phát hành trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "primary-g05-sgk-14"
+  ],
+  "transcript": null
+}

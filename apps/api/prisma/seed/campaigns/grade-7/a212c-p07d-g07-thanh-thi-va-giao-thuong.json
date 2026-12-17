@@ -1,0 +1,246 @@
+{
+  "slug": "a212c-p07d-g07-thanh-thi-va-giao-thuong",
+  "grade": "GRADE_7",
+  "status": "ACTIVE",
+  "title": "Thành thị và giao thương qua hai khu vực",
+  "description": "So sánh thành thị Tây Âu, giao thương thời Đường và các tuyến đi biển thời cận đại.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g07-lanh-dia-va-thanh-thi-tay-au",
+      "title": "Lãnh địa và thành thị ở Tây Âu thời trung đại",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Lãnh địa và thành thị ở Tây Âu thời trung đại",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g07-lanh-dia-va-thanh-thi-tay-au"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Lãnh địa và thành thị ở Tây Âu thời trung đại",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Lãnh địa và thành thị ở Tây Âu thời trung đại"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Người thợ nên tìm khách ở đâu?",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "farm",
+                  "label": "Nơi chủ yếu tự sản xuất để dùng"
+                },
+                {
+                  "id": "city",
+                  "label": "Thành thị có chợ và khách qua lại"
+                },
+                {
+                  "id": "empty",
+                  "label": "Một nơi không có người trao đổi"
+                }
+              ],
+              "question": "Một người thợ muốn bán đồ làm ra cho khách từ nhiều vùng. Nơi nào trong bài thuận lợi hơn?"
+            },
+            "validation": {
+              "explanation": "Chợ và xưởng ở thành thị tạo điều kiện để hàng hóa lưu thông rộng hơn.",
+              "correctOptionId": "city"
+            },
+            "instructions": "Chọn nơi phù hợp với mục tiêu bán hàng cho nhiều người.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g07-trung-quoc-thoi-duong-minh-thanh",
+      "title": "Trung Quốc thời Đường và Minh – Thanh qua quản lí, sản xuất và giao thương",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g07-lanh-dia-va-thanh-thi-tay-au"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Trung Quốc thời Đường và Minh – Thanh qua quản lí, sản xuất và giao thương",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g07-trung-quoc-thoi-duong-minh-thanh"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Trung Quốc thời Đường và Minh – Thanh qua quản lí, sản xuất và giao thương",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Trung Quốc thời Đường và Minh – Thanh qua quản lí, sản xuất và giao thương"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MATCHING",
+          "title": "Ghép thành thị và sản phẩm",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "chang",
+                  "label": "Trường An"
+                },
+                {
+                  "id": "silk-road",
+                  "label": "Con đường tơ lụa"
+                },
+                {
+                  "id": "porcelain",
+                  "label": "Đồ sứ"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "craft",
+                  "label": "Sản phẩm thủ công tiêu biểu"
+                },
+                {
+                  "id": "city",
+                  "label": "Thành thị phát triển thời Đường"
+                },
+                {
+                  "id": "route",
+                  "label": "Các tuyến giao thương kết nối khu vực"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Một thành thị, một mạng lưới tuyến đường và một sản phẩm có vai trò khác nhau trong giao thương.",
+              "correctPairs": [
+                {
+                  "leftId": "chang",
+                  "rightId": "city"
+                },
+                {
+                  "leftId": "silk-road",
+                  "rightId": "route"
+                },
+                {
+                  "leftId": "porcelain",
+                  "rightId": "craft"
+                }
+              ]
+            },
+            "instructions": "Nối từng mục với mô tả phù hợp.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g07-phat-kien-dia-li",
+      "title": "Các cuộc phát kiến địa lí và biến đổi ở Tây Âu",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g07-trung-quoc-thoi-duong-minh-thanh"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Các cuộc phát kiến địa lí và biến đổi ở Tây Âu",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g07-phat-kien-dia-li"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Các cuộc phát kiến địa lí và biến đổi ở Tây Âu",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Các cuộc phát kiến địa lí và biến đổi ở Tây Âu"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Mỗi thẻ thuộc hành trình nào?",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "classification",
+            "payload": {
+              "items": [
+                {
+                  "id": "west",
+                  "label": "Vượt Đại Tây Dương theo hướng tây"
+                },
+                {
+                  "id": "america",
+                  "label": "Tới châu Mỹ năm 1492"
+                },
+                {
+                  "id": "india",
+                  "label": "Tới Ấn Độ năm 1498"
+                }
+              ],
+              "groups": [
+                {
+                  "id": "columbus",
+                  "label": "Đoàn Cô-lôm-bô"
+                },
+                {
+                  "id": "gama",
+                  "label": "Đoàn Va-xcô đơ Ga-ma"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Các đoàn đi theo những tuyến khác nhau và tới những khu vực khác nhau.",
+              "correctAssignments": [
+                {
+                  "itemId": "west",
+                  "groupId": "columbus"
+                },
+                {
+                  "itemId": "america",
+                  "groupId": "columbus"
+                },
+                {
+                  "itemId": "india",
+                  "groupId": "gama"
+                }
+              ]
+            },
+            "instructions": "Xếp theo các chuyến đi bạn đã đọc.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

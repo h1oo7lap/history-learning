@@ -3,7 +3,7 @@
   "slug": "07-chien-tranh-lanh-lop-9",
   "chapter": "Chủ đề 2. Thế giới sau năm 1945",
   "summary": "Tìm hiểu nguyên nhân, các biểu hiện đối đầu căng thẳng của Chiến tranh lạnh (1947–1989) giữa hai khối Đông – Tây và hậu quả đối với thế giới.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlinermauer.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 7,
@@ -17,70 +17,37 @@
     "the-gioi-hien-dai"
   ],
   "characters": [],
-  "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Chiến tranh lạnh",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Chiến tranh lạnh\" (Chủ đề 2. Thế giới sau năm 1945).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Chiến tranh lạnh",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Chiến tranh lạnh\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Chiến tranh lạnh",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Chiến tranh lạnh\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Chiến tranh lạnh",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Chiến tranh lạnh\".",
-      "displayOrder": 4
-    }
+  "events": [
+    "chien-tranh-lanh"
   ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được khái niệm và nguyên nhân bùng nổ Chiến tranh lạnh (1947).\n- Kể được các biểu hiện tiêu biểu của Chiến tranh lạnh về kinh tế, quân sự và các cuộc chiến tranh cục bộ.\n- Phân tích được hậu quả của Chiến tranh lạnh đối với nhân loại."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Giải thích được nguyên nhân dẫn đến cuộc Chiến tranh lạnh giữa Mỹ và Liên Xô sau Chiến tranh thế giới thứ hai.\n- Nêu được những biểu hiện chủ yếu của Chiến tranh lạnh trên các lĩnh vực chính trị, kinh tế và quân sự.\n- Phân tích được hậu quả của Chiến tranh lạnh và hoàn cảnh chấm dứt cuộc đối đầu này."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Nguồn gốc và khái niệm\n- **Chiến tranh lạnh** là cuộc đối đầu căng thẳng toàn diện (kinh tế, chính trị, quân sự, tư tưởng) nhưng không nổ ra xung đột quân sự trực tiếp giữa hai siêu cường **Mỹ** và **Liên Xô** (1947–1989).\n- Khởi đầu bằng **Học thuyết Tru-man** (3/1947) của Mỹ coi Liên Xô là mối đe dọa.\n\n### 2. Biểu hiện và hậu quả\n- **Kinh tế**: Mỹ thực hiện **Kế hoạch Mác-san** viện trợ Tây Âu; Liên Xô và Đông Âu lập **Hội đồng Tương trợ kinh tế (SEV)**.\n- **Quân sự**: Mỹ lập khối **NATO (1949)**; Liên Xô và Đông Âu lập khối **Vác-sa-va (1955)**; hai bên chạy đua vũ trang hạt nhân quyết liệt.\n- **Chiến tranh cục bộ**: Chiến tranh Triều Tiên (1950–1953), Chiến tranh xâm lược Việt Nam của Mỹ (1954–1975).\n- **Hậu quả**: Thế giới luôn trong tình trạng căng thẳng, tốn kém nguồn lực khổng lồ cho vũ khí."
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nguyên nhân và sự khởi đầu\n\nSau Chiến tranh thế giới thứ hai, liên minh chống phát xít giữa Mỹ và Liên Xô nhanh chóng rạn nứt do sự đối lập gay gắt về mục tiêu chiến lược và hệ tư tưởng:\n\n- **Mỹ** vươn lên thành nước tư bản giàu mạnh nhất, nắm độc quyền vũ khí hạt nhân (đến năm 1949) và nuôi tham vọng làm bá chủ thế giới, ngăn chặn ảnh hưởng của chủ nghĩa xã hội.\n- **Liên Xô** chủ trương bảo vệ thành quả chủ nghĩa xã hội, giúp đỡ các nước Đông Âu xây dựng chế độ mới và ủng hộ phong trào giải phóng dân tộc.\n- **Sự kiện khởi đầu:** Tháng **3/1947**, Tổng thống Mỹ **H. Tru-man** đọc diễn văn trước Quốc hội Mỹ (Học thuyết Tru-man), khẳng định sự tồn tại của Liên Xô là mối nguy hiểm đối với thế giới tự do và đề nghị viện trợ khẩn cấp cho Hy Lạp, Thổ Nhĩ Kỳ. Sự kiện này đánh dấu sự khởi đầu của **Chiến tranh lạnh** — cuộc đối đầu căng thẳng toàn diện giữa hai phe tư bản chủ nghĩa (do Mỹ đứng đầu) và xã hội chủ nghĩa (do Liên Xô đứng đầu), không xảy ra xung đột quân sự trực tiếp giữa hai siêu cường nhưng luôn ở trong tình trạng chạy đua vũ trang và đối đầu gay gắt.\n\n### 2.2. Những biểu hiện của Chiến tranh lạnh\n\n- **Về kinh tế:** Mỹ thực hiện **Kế hoạch Mác-san** (6/1947) viện trợ kinh tế để phục hồi Tây Âu và lôi kéo các nước này về phe mình. Đáp lại, Liên Xô và các nước Đông Âu thành lập **Hội đồng Tương trợ kinh tế (SEV)** vào năm 1949.\n- **Về quân sự:** Tháng **4/1949**, Mỹ và các nước phương Tây thành lập khối quân sự **Tổ chức Hiệp ước Bắc Đại Tây Dương (NATO)**. Tháng **5/1955**, Liên Xô và các nước Đông Âu thành lập **Tổ chức Hiệp ước Vác-sa-va**. Hai khối quân sự đối đầu trực diện ở châu Âu.\n- **Chạy đua vũ trang và các cuộc chiến tranh cục bộ:** Hai bên ráo riết sản xuất vũ khí hạt nhân, tên lửa đạn đạo và chạy đua chinh phục vũ trụ. Dù không trực tiếp giao chiến với nhau, Mỹ và Liên Xô can dự vào nhiều cuộc chiến tranh cục bộ ở châu Á, châu Phi, Mỹ La-tinh (như Chiến tranh Triều Tiên 1950–1953, Chiến tranh xâm lược Việt Nam của Mỹ 1954–1975).\n\n### 2.3. Hậu quả và sự chấm dứt Chiến tranh lạnh\n\n- **Hậu quả:** Đẩy thế giới vào tình trạng căng thẳng kéo dài suốt hơn 4 thập kỷ, tiêu tốn nguồn lực tài chính khổng lồ cho chạy đua vũ trang trong khi nhiều khu vực vẫn đói nghèo, bệnh tật; làm nhiều quốc gia bị chia cắt (Đức, Triều Tiên, Việt Nam).\n- **Chấm dứt:** Do cuộc chạy đua vũ trang làm suy yếu cả hai phía (nhất là Liên Xô rơi vào khủng hoảng, còn Mỹ bị suy giảm vị thế kinh tế trước sự vươn lên của Tây Âu và Nhật Bản), tháng **12/1989**, tại đảo Man-ta (Địa Trung Hải), Tổng thống Mỹ **G. Bu-sơ** và Tổng Bí thư Đảng Cộng sản Liên Xô **M. Goóc-ba-chốp** chính thức tuyên bố chấm dứt Chiến tranh lạnh."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Chiến tranh lạnh",
-      "caption": "Tư liệu minh họa: Chiến tranh lạnh (Chủ đề 2. Thế giới sau năm 1945) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Chiến tranh lạnh — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlinermauer.jpg",
+      "alt": "Bức tường Béc-lin — biểu tượng của sự chia cắt Đông – Tây trong Chiến tranh lạnh",
+      "caption": "Bức tường Béc-lin, biểu tượng rõ nét của sự đối đầu Đông – Tây thời kỳ Chiến tranh lạnh. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Chiến tranh lạnh là gì và diễn ra trong khoảng thời gian nào? (Gợi ý: Cuộc đối đầu căng thẳng không xung đột trực tiếp giữa hai phe do Mỹ và Liên Xô đứng đầu, từ 1947 đến 1989.)\n2. Hai liên minh quân sự đối đầu trực tiếp trong Chiến tranh lạnh là gì? (Gợi ý: NATO và Tổ chức Hiệp ước Vác-sa-va.)\n3. Việt Nam chịu ảnh hưởng như thế nào từ cục diện Chiến tranh lạnh?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Chiến tranh lạnh là gì và bắt đầu từ sự kiện nào?\n\nGợi ý: Là cuộc đối đầu căng thẳng về chính trị, kinh tế, quân sự giữa hai phe do Mỹ và Liên Xô đứng đầu (không nổ ra chiến tranh trực tiếp giữa hai siêu cường), bắt đầu từ Học thuyết Tru-man tháng 3/1947.\n\n**Câu 2.** Kể tên các tổ chức kinh tế và quân sự đối lập nhau trong thời kỳ Chiến tranh lạnh.\n\nGợi ý: Về kinh tế có Kế hoạch Mác-san (Mỹ – Tây Âu) và Hội đồng Tương trợ kinh tế SEV (Liên Xô – Đông Âu); về quân sự có khối NATO (1949) và Tổ chức Hiệp ước Vác-sa-va (1955).\n\n**Câu 3.** Chiến tranh lạnh đã gây ra những hậu quả gì cho nhân loại?\n\nGợi ý: Thế giới luôn trong tình trạng căng thẳng, đối đầu; tiêu tốn nguồn lực khổng lồ cho chạy đua vũ trang; dẫn đến nhiều cuộc chiến tranh cục bộ và sự chia cắt ở một số quốc gia.\n\n**Câu 4.** Chiến tranh lạnh chính thức chấm dứt vào thời gian nào?\n\nGợi ý: Tháng 12/1989, tại cuộc gặp thượng đỉnh ở đảo Man-ta giữa lãnh đạo Mỹ và Liên Xô."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- **Chiến tranh lạnh (1947–1989)** là cuộc đối đầu toàn diện giữa hai khối Đông – Tây do **Liên Xô** và **Mỹ** đứng đầu.\n- Hai bên thành lập các liên minh kinh tế, quân sự đối lập (**NATO** đối đầu **Vác-sa-va**, **Kế hoạch Mác-san** đối đầu **SEV**) và chạy đua vũ trang gay gắt.\n- Tháng **12/1989**, Mỹ và Liên Xô tuyên bố chấm dứt Chiến tranh lạnh, mở ra xu thế hòa hoãn và hợp tác quốc tế."
     }
   ]
 }

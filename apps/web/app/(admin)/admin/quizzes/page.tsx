@@ -5,79 +5,78 @@ import { toast } from 'sonner';
 import { DataTable, ConfirmDialog, actionButtons } from '@/components/admin-crud';
 import { useAdminResource } from '@/components/admin-crud/useAdminResource';
 import {
-  useAdminQuizzes,
-  useCreateQuiz,
-  useUpdateQuiz,
-  useDeleteQuiz,
-  useSetQuizQuestions,
-  useGradeOptions,
+ useAdminQuizzes,
+ useCreateQuiz,
+ useUpdateQuiz,
+ useDeleteQuiz,
+ useSetQuizQuestions,
+ useGradeOptions,
 } from '@/features/admin/hooks';
 import type {
-  AdminQuiz,
-  QuizStatus,
-  CreateQuizPayload,
-  UpdateQuizPayload,
-  QuestionPayload,
+ AdminQuiz,
+ QuizStatus,
+ CreateQuizPayload,
+ UpdateQuizPayload,
+ QuestionPayload,
 } from '@/features/admin/api';
 import { quizColumns, QuizForm, type QuizTabKey } from './_components';
 import {useAdminScope} from '@/components/admin/AdminScopeProvider';
 import {isOfficialGrade,inScope} from '@/lib/admin-data-scope';
-import { AdminGradeSwitcher } from '@/components/admin/AdminGradeSwitcher';
 
 export default function AdminQuizzesPage() {
-  const resource = useAdminResource<AdminQuiz>();
-  const [initialTab, setInitialTab] = useState<QuizTabKey>('basic');
-  const {scope}=useAdminScope();
-  const { data: allGrades = [] } = useGradeOptions();
-  const gradeOptions=allGrades.filter(g=>inScope(isOfficialGrade(g.code),scope));
-  const [selectedGradeId, setSelectedGradeId] = useState<string | null>(null);
+ const resource = useAdminResource<AdminQuiz>();
+ const [initialTab, setInitialTab] = useState<QuizTabKey>('basic');
+ const {scope}=useAdminScope();
+ const { data: allGrades = [] } = useGradeOptions();
+ const gradeOptions=allGrades.filter(g=>inScope(isOfficialGrade(g.code),scope));
+ const [selectedGradeId, setSelectedGradeId] = useState<string | null>(null);
 
-  // Mặc định lọc theo lớp đầu tiên trong danh sách (vd: Lớp 4)
-  useEffect(() => {
+ // Mặc định lọc theo lớp đầu tiên trong danh sách (vd: Lớp 4)
+ useEffect(() => {
     if (selectedGradeId === null && gradeOptions.length > 0) {
       setSelectedGradeId((gradeOptions.find(g => g.code === 'GRADE_4')?.id ?? 'ALL'));
     }
-  }, [selectedGradeId, gradeOptions]);
+ }, [selectedGradeId, gradeOptions]);
 
-  const activeGradeId = selectedGradeId ?? (gradeOptions.find(g => g.code === 'GRADE_4')?.id ?? 'ALL');
+ const activeGradeId = selectedGradeId ?? (gradeOptions.find(g => g.code === 'GRADE_4')?.id ?? 'ALL');
 
-  const { data, isLoading, isError } = useAdminQuizzes({
+ const { data, isLoading, isError } = useAdminQuizzes({
     ...resource.query,
     scope,
     status: resource.query.status as QuizStatus | '' | undefined,
     gradeId: activeGradeId && activeGradeId !== 'ALL' ? activeGradeId : undefined,
     type: 'LESSON',
-  });
+ });
 
-  const createQuiz = useCreateQuiz();
-  const updateQuiz = useUpdateQuiz();
-  const deleteQuiz = useDeleteQuiz();
-  const setQuizQuestions = useSetQuizQuestions();
+ const createQuiz = useCreateQuiz();
+ const updateQuiz = useUpdateQuiz();
+ const deleteQuiz = useDeleteQuiz();
+ const setQuizQuestions = useSetQuizQuestions();
 
-  const isSaving =
+ const isSaving =
     createQuiz.isPending ||
     updateQuiz.isPending ||
     setQuizQuestions.isPending;
 
-  const handleOpenCreate = () => {
+ const handleOpenCreate = () => {
     setInitialTab('basic');
     resource.openCreate();
-  };
+ };
 
-  const handleOpenEdit = (item: AdminQuiz) => {
+ const handleOpenEdit = (item: AdminQuiz) => {
     setInitialTab('basic');
     resource.openEdit(item);
-  };
+ };
 
-  const handleOpenQuestions = (item: AdminQuiz) => {
+ const handleOpenQuestions = (item: AdminQuiz) => {
     setInitialTab('questions');
     resource.openEdit(item);
-  };
+ };
 
-  const handleSubmit = async (data: {
+ const handleSubmit = async (data: {
     quizDto: CreateQuizPayload | UpdateQuizPayload;
     questions: QuestionPayload[];
-  }) => {
+ }) => {
     try {
       if (resource.editing) {
         // 1. Cập nhật thông tin quiz
@@ -113,9 +112,9 @@ export default function AdminQuizzesPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Đã xảy ra lỗi khi lưu quiz');
     }
-  };
+ };
 
-  const handleDelete = async () => {
+ const handleDelete = async () => {
     if (!resource.deleteTarget) return;
     try {
       await deleteQuiz.mutateAsync(resource.deleteTarget.id);
@@ -124,20 +123,10 @@ export default function AdminQuizzesPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Lỗi khi xoá bài quiz');
     }
-  };
+ };
 
-  return (
+ return (
     <div>
-      <AdminGradeSwitcher
-        grades={gradeOptions}
-        selectedGradeId={activeGradeId}
-        onSelectGrade={(gradeId) => {
-          setSelectedGradeId(gradeId);
-          resource.setPage(1);
-        }}
-        entityName="bài quiz"
-      />
-
       <DataTable<AdminQuiz>
         columns={quizColumns}
         data={data}
@@ -157,8 +146,26 @@ export default function AdminQuizzesPage() {
           { value: 'ARCHIVED', label: 'Lưu trữ' },
         ]}
         entityLabel="Quiz"
-        entityIcon="🧩"
+        entityIcon=""
         searchPlaceholder="Tìm kiếm bài quiz..."
+        extraFilters={
+          <select
+            aria-label="Lọc theo khối lớp"
+            className="a15-control rounded-lg border border-line bg-card p-2 sm:w-48"
+            value={activeGradeId}
+            onChange={(e) => {
+              setSelectedGradeId(e.target.value);
+              resource.setPage(1);
+            }}
+          >
+            <option value="ALL">Tất cả lớp</option>
+            {gradeOptions.map((g) => (
+              <option key={g.id} value={g.id}>
+                {g.name}
+              </option>
+            ))}
+          </select>
+        }
         createLabel="Tạo bài Quiz"
         onCreate={handleOpenCreate}
         renderActions={(item) => (
@@ -178,7 +185,7 @@ export default function AdminQuizzesPage() {
                 borderRadius: 4,
               }}
             >
-              <span>❓</span>
+              <span></span>
               <span>{item._count?.questions ?? item.questions?.length ?? 0} câu</span>
             </button>
             {actionButtons<AdminQuiz>(handleOpenEdit, resource.confirmDelete)(item)}
@@ -207,5 +214,5 @@ export default function AdminQuizzesPage() {
         onCancel={resource.cancelDelete}
       />
     </div>
-  );
+ );
 }

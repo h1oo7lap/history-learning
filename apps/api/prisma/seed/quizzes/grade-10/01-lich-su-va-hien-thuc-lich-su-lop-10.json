@@ -1,45 +1,180 @@
 {
   "title": "Kiểm tra: Lịch sử và hiện thực lịch sử",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Lịch sử và hiện thực lịch sử\" (Chủ đề 1. Lịch sử và Sử học).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Lịch sử và hiện thực lịch sử\"?",
+      "content": "Hiện thực lịch sử là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Lịch sử và hiện thực lịch sử\".",
+      "explanation": "Hiện thực lịch sử là toàn bộ những gì đã diễn ra trong quá khứ, tồn tại một cách khách quan, độc lập với ý muốn chủ quan của con người.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Toàn bộ những gì đã diễn ra trong quá khứ, tồn tại khách quan, độc lập với ý muốn con người",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Những câu chuyện truyền miệng được các thế hệ sau kể lại",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Toàn bộ sách giáo khoa và công trình nghiên cứu lịch sử hiện đại",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Những dự đoán của con người về tương lai của xã hội loài người",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Lịch sử và hiện thực lịch sử\" là Đúng hay Sai?",
+      "content": "Đặc điểm cốt lõi nào sau đây thuộc về hiện thực lịch sử?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hiện thực lịch sử mang tính khách quan, tính duy nhất và không lặp lại; con người không thể quay ngược thời gian để thay đổi quá khứ.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Tính khách quan, duy nhất và không lặp lại",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tính chủ quan, phụ thuộc vào người ghi chép",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tính đa dạng và có thể thay đổi theo thời đại",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Có thể lặp lại y nguyên nếu con người mong muốn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Lịch sử được con người nhận thức là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lịch sử được con người nhận thức là toàn bộ những tri thức, hiểu biết, hình dung của con người về hiện thực lịch sử, được trình bày hoặc tái hiện qua lời kể, sách sử, bảo tàng, phim ảnh hay công trình nghiên cứu.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Những tri thức, hiểu biết, hình dung của con người về hiện thực lịch sử",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Những sự kiện đã xảy ra trong quá khứ mà không ai biết đến",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hiện thực khách quan không phụ thuộc vào trình độ người nghiên cứu",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Các di vật khảo cổ còn nằm nguyên vẹn dưới lòng đất",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Hiện thực lịch sử tồn tại phụ thuộc vào việc con người có biết hay có muốn thừa nhận nó hay không.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Lịch sử và hiện thực lịch sử\".",
-      "displayOrder": 2,
+      "explanation": "Nhận định này Sai. Hiện thực lịch sử mang tính khách quan: sự việc đã xảy ra như thế nào thì tồn tại đúng như vậy, không phụ thuộc vào việc con người có biết hay muốn thừa nhận hay không.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Vì sao cùng một sự kiện lịch sử nhưng có thể tồn tại nhiều cách nhận thức, lí giải khác nhau?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhận thức lịch sử mang tính chủ quan, phụ thuộc vào nguồn sử liệu tiếp cận được, trình độ chuyên môn, phương pháp nghiên cứu, lập trường và bối cảnh thời đại của người viết sử.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Do khác nhau về nguồn sử liệu, trình độ, phương pháp, lập trường và bối cảnh thời đại",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Do hiện thực lịch sử tự thay đổi sau mỗi thế kỉ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Do các sự kiện lịch sử thường xuyên lặp lại giống hệt nhau",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Do lịch sử không cần dựa vào bất kì nguồn tư liệu nào",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong các ví dụ sau, đâu là \"hiện thực lịch sử\"?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo đánh tan quân Nam Hán là sự kiện đã diễn ra trong quá khứ, là hiện thực lịch sử.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Chiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Bộ sách Đại Việt sử kí toàn thư viết về trận Bạch Đằng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bộ phim tài liệu tái hiện chiến thắng Bạch Đằng năm 938",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bài giảng của giáo viên về chiến thắng Bạch Đằng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Khi phát hiện thêm sử liệu mới (như khai quật khảo cổ học, giải mã văn bản cổ), nhận thức của con người về một sự kiện lịch sử có thể được bổ sung hoặc điều chỉnh.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Đúng. Lịch sử được con người nhận thức có tính đa dạng và có thể thay đổi, được bổ sung khi có thêm sử liệu mới.",
+      "displayOrder": 7,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +185,83 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Mối quan hệ giữa hiện thực lịch sử và nhận thức lịch sử được thể hiện như thế nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hiện thực lịch sử là cái có trước, là đối tượng để con người tìm hiểu; nhận thức lịch sử là cái có sau, phản ánh lại hiện thực đó.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Hiện thực lịch sử có trước; nhận thức lịch sử có sau và phản ánh hiện thực đó",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhận thức lịch sử có trước rồi mới tạo ra hiện thực lịch sử",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hai khái niệm này hoàn toàn đồng nhất và không có sự khác biệt",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhận thức lịch sử luôn trùng khít hoàn toàn với hiện thực lịch sử",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhận thức lịch sử có thể trùng khít hoàn toàn 100% với hiện thực lịch sử.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Sai. Nhận thức lịch sử không bao giờ trùng khít hoàn toàn với hiện thực lịch sử vì quá khứ đã trôi qua, tư liệu lưu giữ có giới hạn và mang dấu ấn chủ quan của người ghi chép.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Để nhận thức lịch sử ngày càng tiệm cận với hiện thực lịch sử, cần thực hiện điều nào sau đây?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bằng phương pháp nghiên cứu khoa học, thu thập và đối chiếu đa nguồn sử liệu (chữ viết, hiện vật, truyền miệng...) và giữ thái độ trung thực, khách quan, nhận thức lịch sử sẽ ngày càng tiến gần tới hiện thực lịch sử.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đối chiếu đa nguồn sử liệu, dùng phương pháp khoa học và giữ thái độ khách quan, trung thực",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ tin vào một bộ chính sử duy nhất của triều đại phong kiến",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bỏ qua các hiện vật khảo cổ vì không có chữ viết",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Suy diễn theo ý muốn chủ quan để câu chuyện hấp dẫn hơn",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

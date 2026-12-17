@@ -1,45 +1,161 @@
 {
   "title": "Kiểm tra: Đông Nam Á trong quá trình xâm lược của phương Tây",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Đông Nam Á trong quá trình xâm lược của phương Tây\" (Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Đông Nam Á trong quá trình xâm lược của phương Tây\"?",
+      "content": "Vì sao các nước thực dân phương Tây đẩy mạnh xâm lược Đông Nam Á từ thế kỉ XVI đến cuối thế kỉ XIX?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Đông Nam Á trong quá trình xâm lược của phương Tây\".",
+      "explanation": "Đông Nam Á nằm trên tuyến đường hàng hải huyết mạch nối Ấn Độ Dương và Thái Bình Dương, giàu tài nguyên và có thị trường đông dân.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Vị trí hàng hải huyết mạch, giàu tài nguyên và thị trường đông dân",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Đông Nam Á có nền công nghiệp phát triển vượt trội phương Tây",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Các nước Đông Nam Á tự nguyện xin làm thuộc địa",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Khu vực này không có tài nguyên khoáng sản",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Đông Nam Á trong quá trình xâm lược của phương Tây\" là Đúng hay Sai?",
+      "content": "Quốc gia nào ở Đông Nam Á bị thực dân Hà Lan xâm chiếm hoàn toàn?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "In-đô-nê-xi-a bị thực dân Hà Lan xâm chiếm hoàn toàn.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "In-đô-nê-xi-a",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phi-líp-pin",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Mi-an-ma",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Việt Nam",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Đến năm 1898, Phi-líp-pin chuyển từ ách thống trị của Tây Ban Nha sang ách cai trị của nước nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phi-líp-pin bị Tây Ban Nha thống trị hơn 300 năm; đến năm 1898 chuyển sang ách cai trị của Mỹ.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Mỹ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Anh",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Pháp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hà Lan",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ba nước Việt Nam, Lào và Cam-pu-chia (Đông Dương) bị thực dân nào xâm lược và đặt ách cai trị?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Việt Nam, Lào và Cam-pu-chia (Đông Dương) bị thực dân Pháp xâm lược và đặt ách cai trị.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Thực dân Pháp",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thực dân Anh",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thực dân Hà Lan",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thực dân Tây Ban Nha",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Quốc gia duy nhất ở Đông Nam Á giữ được độc lập về chính trị trước sự xâm lược của phương Tây là nước nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Xiêm (Thái Lan) là quốc gia duy nhất ở Đông Nam Á giữ được độc lập về chính trị nhờ cải cách canh tân và ngoại giao mềm dẻo.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Xiêm (Thái Lan)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Mi-an-ma",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Mã Lai",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phi-líp-pin",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Xiêm giữ được độc lập nhờ chính sách cải cách của vua Ra-ma IV, Ra-ma V và ngoại giao mềm dẻo lợi dụng vị trí \"vùng đệm\" giữa thuộc địa Anh và Pháp.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Đông Nam Á trong quá trình xâm lược của phương Tây\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Chính sách cải cách canh tân và ngoại giao mềm dẻo giúp Xiêm giữ được độc lập.",
+      "displayOrder": 6,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +166,112 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Ở In-đô-nê-xi-a, cuộc khởi nghĩa tiêu biểu chống thực dân Hà Lan trên đảo Gia-va (1825–1830) do ai lãnh đạo?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ở In-đô-nê-xi-a có khởi nghĩa của hoàng tử Đi-pô-nê-gô-rô (1825–1830) trên đảo Gia-va.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Hoàng tử Đi-pô-nê-gô-rô",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hô-xê Ri-dan",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "A-cha Xoa",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ong Kẹo",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cách mạng năm 1896–1898 ở Phi-líp-pin chống Tây Ban Nha gắn với tên tuổi nhân vật và tổ chức nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ở Phi-líp-pin có cách mạng năm 1896–1898 do Hô-xê Ri-dan và tổ chức Ka-ti-pu-nan lãnh đạo.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Hô-xê Ri-dan và tổ chức Ka-ti-pu-nan",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "B. Ti-lắc và Đảng Quốc đại",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tôn Trung Sơn và Đồng minh hội",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Pha-ca-đuốc và Com-ma-đam",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Các cuộc đấu tranh chống thực dân ở Đông Nam Á thế kỉ XIX đều giành thắng lợi và giải phóng hoàn toàn khu vực.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Các cuộc đấu tranh diễn ra anh dũng nhưng đều thất bại do thiếu đường lối đúng đắn, thiếu tổ chức thống nhất và chênh lệch vũ khí.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Nguyên nhân chủ yếu dẫn đến sự thất bại của các cuộc đấu tranh chống thực dân ở Đông Nam Á thế kỉ XIX là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các cuộc đấu tranh thất bại do thiếu đường lối đúng đắn, thiếu tổ chức lãnh đạo thống nhất và chênh lệch về vũ khí.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Thiếu đường lối đúng đắn, thiếu tổ chức thống nhất và chênh lệch vũ khí",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhân dân không tham gia ủng hộ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thực dân phương Tây tự rút quân",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Các nước Đông Nam Á đã có vũ khí hiện đại hơn phương Tây",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

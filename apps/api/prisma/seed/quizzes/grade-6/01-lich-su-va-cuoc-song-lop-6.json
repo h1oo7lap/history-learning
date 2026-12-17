@@ -1,45 +1,74 @@
 {
   "title": "Kiểm tra: Lịch sử và cuộc sống",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Lịch sử và cuộc sống\" (Chủ đề 1. Lịch sử và con người).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Lịch sử và cuộc sống\"?",
+      "content": "Khái niệm \"lịch sử\" (hiện thực lịch sử) được hiểu đúng nhất là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Lịch sử và cuộc sống\".",
+      "explanation": "Lịch sử (hiện thực lịch sử) là tất cả những gì đã xảy ra trong quá khứ, tồn tại khách quan, độc lập và không phụ thuộc vào ý muốn chủ quan của con người.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Tất cả những gì đã diễn ra trong quá khứ, tồn tại khách quan",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Những câu chuyện truyền thuyết do người đời sau sáng tác",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Các dự đoán về sự phát triển của xã hội trong tương lai",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Những sự kiện chỉ liên quan đến các vị vua và triều đại",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Lịch sử và cuộc sống\" là Đúng hay Sai?",
+      "content": "Môn Lịch sử (khoa học lịch sử) có nhiệm vụ chính là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Môn Lịch sử là ngành khoa học tìm hiểu, nghiên cứu và dựng lại toàn bộ những hoạt động của con người và xã hội loài người trong quá khứ dựa trên các nguồn sử liệu đáng tin cậy.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Tìm hiểu, nghiên cứu và dựng lại quá khứ của con người và xã hội loài người",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thay đổi các sự kiện đã xảy ra trong quá khứ theo ý muốn hiện tại",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chỉ ghi nhớ tên nhân vật và mốc thời gian mà không cần giải thích",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nghiên cứu riêng về các hiện tượng tự nhiên không liên quan đến con người",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Hiện thực lịch sử chỉ có một và không thể thay đổi, còn nhận thức về lịch sử qua môn Lịch sử ngày càng đầy đủ hơn.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Lịch sử và cuộc sống\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Quá khứ đã qua là duy nhất và không thể thay đổi, nhưng nhờ những phát hiện mới của khoa học và sử liệu, nhận thức của con người về lịch sử ngày càng chính xác hơn.",
+      "displayOrder": 3,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +79,189 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Giá trị nào sau đây KHÔNG phải là ý nghĩa của việc học lịch sử?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Học lịch sử giúp hiểu biết về cội nguồn, bồi dưỡng lòng biết ơn và tự hào dân tộc, đúc kết bài học kinh nghiệm cho hiện tại và tương lai; không nhằm mục đích xóa bỏ truyền thống.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Giúp quên đi quá khứ và xóa bỏ các giá trị truyền thống",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Giúp hiểu biết về cội nguồn của gia đình, quê hương và dân tộc",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bồi dưỡng lòng biết ơn thế hệ đi trước và tự hào dân tộc",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đúc kết bài học kinh nghiệm cho hiện tại và tương lai",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ví dụ nào sau đây thể hiện hiện thực lịch sử đã diễn ra trong quá khứ ở Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến thắng Bạch Đằng năm 938 và Cách mạng tháng Tám năm 1945 là những sự kiện có thật đã diễn ra trong quá khứ.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Chiến thắng Bạch Đằng năm 938",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Kế hoạch xây dựng một khu đô thị mới vào năm 2035",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Dự báo thời tiết cho tuần tới",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ước mơ du hành vũ trụ trong tương lai",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Học lịch sử chỉ cần thiết khi còn ngồi trên ghế nhà trường, sau khi tốt nghiệp thì không cần tìm hiểu nữa.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Kiến thức lịch sử vô cùng rộng lớn và luôn được bổ sung qua các phát hiện mới, nên học lịch sử là quá trình khám phá suốt đời.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Ngoài việc học trên lớp, học sinh có thể khám phá lịch sử bằng cách nào sau đây?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Con người có thể học lịch sử suốt đời thông qua đọc sách báo, xem phim tài liệu, tham quan bảo tàng, di tích lịch sử – văn hóa và trò chuyện với nhân chứng lịch sử.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Tham quan bảo tàng, di tích lịch sử và đọc sách, xem phim tài liệu",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ học thuộc lòng các con số trong sách giáo khoa",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tự tưởng tượng ra các sự kiện mà không cần sử liệu",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bỏ qua các câu chuyện của ông bà và người lớn tuổi",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Địa danh nào sau đây được nêu trong bài là di tích lịch sử – văn hóa giúp khám phá lịch sử?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bài học nêu các di tích tiêu biểu như Văn Miếu – Quốc Tử Giám, Hoàng thành Thăng Long, Khu di tích Đền Hùng.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Văn Miếu – Quốc Tử Giám",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sa mạc Xa-ha-ra",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Dãy núi An-pơ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đảo Phục Sinh",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Việc tìm hiểu nguyên nhân thành công hay thất bại của người xưa giúp chúng ta ứng xử đúng đắn trong hiện tại và định hướng cho tương lai.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Đây là một trong những giá trị thiết thực của việc học lịch sử: đúc kết bài học kinh nghiệm cho hiện tại và tương lai.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Vì sao nói \"Học lịch sử là học suốt đời\"?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Quá khứ nhân loại rất rộng lớn, luôn có những phát hiện khảo cổ học và tài liệu lưu trữ mới bổ sung tri thức, giúp mỗi người hoàn thiện nhân cách và thích ứng với xã hội hiện đại.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Vì tri thức lịch sử rất rộng lớn và không ngừng được bổ sung qua các phát hiện mới",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vì mỗi năm lịch sử lại thay đổi toàn bộ các sự kiện đã xảy ra",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vì học sinh phải thi môn Lịch sử đến suốt đời",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vì không có sách nào ghi chép đầy đủ về hiện tại",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

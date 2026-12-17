@@ -1,31 +1,31 @@
 import { useState } from 'react';
 
 export interface MultiCheckboxProps {
-  label: string;
-  options: { id: string; name: string }[];
-  selected: string[];
-  onChange: (selected: string[]) => void;
-  isLoading?: boolean;
+ label: string;
+ options: { id: string; name: string }[];
+ selected: string[];
+ onChange: (selected: string[]) => void;
+ isLoading?: boolean;
 }
 
 export function MultiCheckbox({
-  label,
-  options,
-  selected,
-  onChange,
-  isLoading,
+ label,
+ options,
+ selected,
+ onChange,
+ isLoading,
 }: MultiCheckboxProps) {
-  const [searchTerm, setSearchTerm] = useState('');
+ const [searchTerm, setSearchTerm] = useState('');
 
-  const filtered = options.filter((opt) =>
+ const filtered = options.filter((opt) =>
     opt.name.toLowerCase().includes(searchTerm.toLowerCase()),
-  );
+ );
 
-  const toggleItem = (id: string) => {
+ const toggleItem = (id: string) => {
     onChange(selected.includes(id) ? selected.filter((s) => s !== id) : [...selected, id]);
-  };
+ };
 
-  return (
+ return (
     <div>
       <label className="label" style={{ marginBottom: '0.35rem' }}>
         {label}
@@ -101,5 +101,5 @@ export function MultiCheckbox({
         </>
       )}
     </div>
-  );
+ );
 }

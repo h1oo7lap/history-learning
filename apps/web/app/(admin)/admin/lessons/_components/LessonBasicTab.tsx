@@ -4,47 +4,47 @@ import type { ContentBlock } from '@/components/content/BlockEditor';
 import { ImageUploader } from '@/components/admin-crud';
 
 export interface LessonBasicTabProps {
-  title: string;
-  setTitle: Dispatch<SetStateAction<string>>;
-  slug: string;
-  setSlug: Dispatch<SetStateAction<string>>;
-  summary: string;
-  setSummary: Dispatch<SetStateAction<string>>;
-  content: string;
-  setContent: Dispatch<SetStateAction<string>>;
-  contentMode: 'html' | 'blocks';
-  setContentMode: Dispatch<SetStateAction<'html' | 'blocks'>>;
-  blocks: ContentBlock[];
-  setBlocks: Dispatch<SetStateAction<ContentBlock[]>>;
-  thumbnail: string;
-  setThumbnail: Dispatch<SetStateAction<string>>;
-  isFeatured: boolean;
-  setIsFeatured: Dispatch<SetStateAction<boolean>>;
-  errors: Record<string, string>;
-  clearError: (field: string) => void;
+ title: string;
+ setTitle: Dispatch<SetStateAction<string>>;
+ slug: string;
+ setSlug: Dispatch<SetStateAction<string>>;
+ summary: string;
+ setSummary: Dispatch<SetStateAction<string>>;
+ content: string;
+ setContent: Dispatch<SetStateAction<string>>;
+ contentMode: 'html' | 'blocks';
+ setContentMode: Dispatch<SetStateAction<'html' | 'blocks'>>;
+ blocks: ContentBlock[];
+ setBlocks: Dispatch<SetStateAction<ContentBlock[]>>;
+ thumbnail: string;
+ setThumbnail: Dispatch<SetStateAction<string>>;
+ isFeatured: boolean;
+ setIsFeatured: Dispatch<SetStateAction<boolean>>;
+ errors: Record<string, string>;
+ clearError: (field: string) => void;
 }
 
 export function LessonBasicTab({
-  title,
-  setTitle,
-  slug,
-  setSlug,
-  summary,
-  setSummary,
-  content,
-  setContent,
-  contentMode,
-  setContentMode,
-  blocks,
-  setBlocks,
-  thumbnail,
-  setThumbnail,
-  isFeatured,
-  setIsFeatured,
-  errors,
-  clearError,
+ title,
+ setTitle,
+ slug,
+ setSlug,
+ summary,
+ setSummary,
+ content,
+ setContent,
+ contentMode,
+ setContentMode,
+ blocks,
+ setBlocks,
+ thumbnail,
+ setThumbnail,
+ isFeatured,
+ setIsFeatured,
+ errors,
+ clearError,
 }: LessonBasicTabProps) {
-  return (
+ return (
     <>
       {/* Title */}
       <div>
@@ -160,7 +160,7 @@ export function LessonBasicTab({
                 color: contentMode === 'blocks' ? '#fff' : 'var(--muted)',
               }}
             >
-              🧱 Block Editor
+               Block Editor
             </button>
           </div>
         </div>
@@ -207,7 +207,7 @@ export function LessonBasicTab({
                   fontWeight: 500,
                 }}
               >
-                ⚠️ {errors.content}
+                {errors.content}
               </p>
             )}
             <div style={{ fontSize: '0.75rem', color: 'var(--muted)', marginTop: '0.35rem' }}>
@@ -232,5 +232,5 @@ export function LessonBasicTab({
         {errors.thumbnail && <p className="field-error">{errors.thumbnail}</p>}
       </div>
     </>
-  );
+ );
 }

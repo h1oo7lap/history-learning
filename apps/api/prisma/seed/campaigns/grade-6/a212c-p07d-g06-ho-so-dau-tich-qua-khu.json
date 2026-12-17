@@ -1,0 +1,234 @@
+{
+  "slug": "a212c-p07d-g06-ho-so-dau-tich-qua-khu",
+  "grade": "GRADE_6",
+  "status": "ACTIVE",
+  "title": "Hồ sơ dấu tích quá khứ",
+  "description": "Phân loại nguồn, đọc các mốc và tìm hiểu những dấu tích về nguồn gốc loài người.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g06-tu-lieu-lich-su",
+      "title": "Từ tư liệu đến câu chuyện lịch sử",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Từ tư liệu đến câu chuyện lịch sử",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g06-tu-lieu-lich-su"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Từ tư liệu đến câu chuyện lịch sử",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Từ tư liệu đến câu chuyện lịch sử"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Chia tư liệu theo loại",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "classification",
+            "payload": {
+              "items": [
+                {
+                  "id": "pot",
+                  "label": "Bình gốm gốc"
+                },
+                {
+                  "id": "inscription",
+                  "label": "Nội dung chữ khắc trên bia"
+                },
+                {
+                  "id": "story",
+                  "label": "Câu chuyện được kể qua nhiều thế hệ"
+                }
+              ],
+              "groups": [
+                {
+                  "id": "written",
+                  "label": "Chữ viết"
+                },
+                {
+                  "id": "material",
+                  "label": "Hiện vật"
+                },
+                {
+                  "id": "oral",
+                  "label": "Truyền miệng"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Cùng một đồ vật có thể được khai thác theo nhiều cách. Thẻ bia ở đây hỏi về phần chữ khắc.",
+              "correctAssignments": [
+                {
+                  "itemId": "pot",
+                  "groupId": "material"
+                },
+                {
+                  "itemId": "inscription",
+                  "groupId": "written"
+                },
+                {
+                  "itemId": "story",
+                  "groupId": "oral"
+                }
+              ]
+            },
+            "instructions": "Đặt từng thẻ vào nhóm phù hợp.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g06-thoi-gian-trong-lich-su",
+      "title": "Thời gian trong lịch sử",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g06-tu-lieu-lich-su"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Thời gian trong lịch sử",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g06-thoi-gian-trong-lich-su"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Thời gian trong lịch sử",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Thời gian trong lịch sử"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "TIMELINE",
+          "title": "Đọc bốn mốc trước và sau Công nguyên",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "ordering",
+            "payload": {
+              "items": [
+                {
+                  "id": "d",
+                  "label": "Năm 200"
+                },
+                {
+                  "id": "b",
+                  "label": "Năm 50 TCN"
+                },
+                {
+                  "id": "a",
+                  "label": "Năm 150 TCN"
+                },
+                {
+                  "id": "c",
+                  "label": "Năm 100"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai mốc TCN đứng trước, trong đó số lớn hơn là mốc sớm hơn.",
+              "correctOrder": [
+                "a",
+                "b",
+                "c",
+                "d"
+              ]
+            },
+            "instructions": "Xếp các mốc từ sớm đến muộn.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g06-nguon-goc-loai-nguoi",
+      "title": "Nguồn gốc loài người qua hóa thạch, công cụ và lược đồ",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g06-thoi-gian-trong-lich-su"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Nguồn gốc loài người qua hóa thạch, công cụ và lược đồ",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g06-nguon-goc-loai-nguoi"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Nguồn gốc loài người qua hóa thạch, công cụ và lược đồ",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Nguồn gốc loài người qua hóa thạch, công cụ và lược đồ"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "EXPLORATION",
+          "title": "Ba manh mối về người xưa",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "exploration",
+            "payload": {
+              "points": [
+                {
+                  "id": "fossil",
+                  "label": "Hóa thạch",
+                  "description": "Có thể cung cấp dấu vết về cơ thể của sinh vật trong quá khứ."
+                },
+                {
+                  "id": "tool",
+                  "label": "Công cụ",
+                  "description": "Giúp đặt câu hỏi về hoạt động và cách sinh sống."
+                },
+                {
+                  "id": "map",
+                  "label": "Lược đồ",
+                  "description": "Cho thấy nơi phát hiện dấu tích để so sánh theo không gian."
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Các nguồn có thể bổ sung thông tin cho nhau.",
+              "completionRule": "ALL_POINTS"
+            },
+            "instructions": "Mở cả ba thẻ để đọc loại thông tin mà mỗi nguồn cung cấp.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

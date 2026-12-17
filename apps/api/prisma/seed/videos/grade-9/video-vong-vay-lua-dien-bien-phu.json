@@ -1,0 +1,26 @@
+{
+  "slug": "video-vong-vay-lua-dien-bien-phu",
+  "kind": "DOCUMENTARY",
+  "title": "Vòng vây lửa Điện Biên Phủ",
+  "description": "Tư liệu bổ trợ về Chiến dịch Điện Biên Phủ. Trong khi xem, ghi lại các địa danh và mốc thời gian được nhắc đến để đối chiếu với bài học.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_9",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": true,
+  "language": "vi",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=cYTaYyWfoB0",
+  "sourceName": "VTV4",
+  "publisher": "VTV4",
+  "playbackKey": "cYTaYyWfoB0",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "chien-dich-dien-bien-phu-1954"
+  ],
+  "transcript": null
+}

@@ -2,14 +2,14 @@
 
 import { toast } from 'sonner';
 import {
-  DataTable,
-  EntityForm,
-  ConfirmDialog,
-  nameColumn,
-  slugColumn,
-  statusColumn,
-  dateColumn,
-  actionButtons,
+ DataTable,
+ EntityForm,
+ ConfirmDialog,
+ nameColumn,
+ slugColumn,
+ statusColumn,
+ dateColumn,
+ actionButtons,
 } from '@/components/admin-crud';
 import type { FieldDef } from '@/components/admin-crud';
 import { useAdminResource } from '@/components/admin-crud/useAdminResource';
@@ -19,28 +19,28 @@ import type { Topic } from '@/features/admin/api';
 // ─── Field definitions ─────────────────────────────────────────
 
 const FIELDS: FieldDef[] = [
-  {
+ {
     name: 'name',
     label: 'Tên chủ đề',
     type: 'text',
     required: true,
     placeholder: 'Ví dụ: Việt Nam thời kỳ phong kiến',
-  },
-  {
+ },
+ {
     name: 'slug',
     label: 'Slug',
     type: 'text',
     placeholder: 'viet-nam-phong-kien',
     hint: '(để trống = tự động)',
-  },
-  {
+ },
+ {
     name: 'description',
     label: 'Mô tả',
     type: 'textarea',
     placeholder: 'Mô tả ngắn về chủ đề...',
     rows: 3,
-  },
-  {
+ },
+ {
     name: 'status',
     label: 'Trạng thái',
     type: 'select',
@@ -48,28 +48,28 @@ const FIELDS: FieldDef[] = [
       { value: 'ACTIVE', label: 'Hoạt động' },
       { value: 'INACTIVE', label: 'Ẩn' },
     ],
-  },
+ },
 ];
 
 // ─── Column definitions ────────────────────────────────────────
 
 const columns = [
-  nameColumn<Topic>(),
-  slugColumn<Topic>(),
-  statusColumn<Topic>(),
-  dateColumn<Topic>(),
+ nameColumn<Topic>(),
+ slugColumn<Topic>(),
+ statusColumn<Topic>(),
+ dateColumn<Topic>(),
 ];
 
 // ─── Page ──────────────────────────────────────────────────────
 
 export default function AdminTopicsPage() {
-  const resource = useAdminResource<Topic>();
-  const { data, isLoading, isError } = useAdminTopics(resource.query);
-  const createMutation = useCreateTopic();
-  const updateMutation = useUpdateTopic();
-  const deleteMutation = useDeleteTopic();
+ const resource = useAdminResource<Topic>();
+ const { data, isLoading, isError } = useAdminTopics(resource.query);
+ const createMutation = useCreateTopic();
+ const updateMutation = useUpdateTopic();
+ const deleteMutation = useDeleteTopic();
 
-  const handleSubmit = async (formData: Record<string, unknown>) => {
+ const handleSubmit = async (formData: Record<string, unknown>) => {
     const dto = {
       name: formData.name as string,
       ...(formData.slug ? { slug: formData.slug as string } : {}),
@@ -89,9 +89,9 @@ export default function AdminTopicsPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Đã xảy ra lỗi');
     }
-  };
+ };
 
-  const handleDelete = async () => {
+ const handleDelete = async () => {
     if (!resource.deleteTarget) return;
     try {
       await deleteMutation.mutateAsync(resource.deleteTarget.id);
@@ -100,9 +100,9 @@ export default function AdminTopicsPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Xóa thất bại');
     }
-  };
+ };
 
-  return (
+ return (
     <div>
       <DataTable<Topic>
         columns={columns}
@@ -118,7 +118,7 @@ export default function AdminTopicsPage() {
         onSearchChange={resource.setSearch}
         onStatusFilterChange={resource.setStatusFilter}
         entityLabel="Chủ đề"
-        entityIcon="📂"
+        entityIcon=""
         searchPlaceholder="Tìm kiếm chủ đề..."
         onCreate={resource.openCreate}
         renderActions={actionButtons<Topic>(resource.openEdit, resource.confirmDelete)}
@@ -146,5 +146,5 @@ export default function AdminTopicsPage() {
         onCancel={resource.cancelDelete}
       />
     </div>
-  );
+ );
 }

@@ -3,7 +3,7 @@
   "slug": "02-cach-mang-thang-muoi-nga-va-lien-xo-lop-9",
   "chapter": "Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới",
   "summary": "Tìm hiểu Cách mạng tháng Mười Nga năm 1917 do Lê-nin và Đảng Bôn-sê-vích lãnh đạo, sự thành lập Liên Xô (1922) và công cuộc xây dựng chủ nghĩa xã hội.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Vladimir_Lenin_giving_a_speech.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 2,
@@ -16,71 +16,43 @@
   "periods": [
     "the-gioi-hien-dai"
   ],
-  "characters": [],
-  "events": [],
-  "media": [
+  "characters": [
     {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Cách mạng tháng Mười Nga và Liên Xô",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Cách mạng tháng Mười Nga và Liên Xô\" (Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Cách mạng tháng Mười Nga và Liên Xô",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Cách mạng tháng Mười Nga và Liên Xô\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Cách mạng tháng Mười Nga và Liên Xô",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Cách mạng tháng Mười Nga và Liên Xô\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Cách mạng tháng Mười Nga và Liên Xô",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Cách mạng tháng Mười Nga và Liên Xô\".",
-      "displayOrder": 4
+      "slug": "lenin",
+      "role": "Lãnh tụ Cách mạng tháng Mười"
     }
   ],
+  "events": [
+    "cach-mang-thang-muoi-nga-1917"
+  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được ý nghĩa lịch sử của Cách mạng tháng Mười Nga năm 1917.\n- Nêu được quá trình thành lập Liên Xô (1922) và chính sách Kinh tế mới (NEP).\n- Kể được những thành tựu công cuộc xây dựng chủ nghĩa xã hội ở Liên Xô (1925–1941)."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được nguyên nhân, diễn biến chính và ý nghĩa lịch sử của Cách mạng tháng Mười Nga năm 1917.\n- Nêu được hoàn cảnh thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) năm 1922.\n- Tóm tắt được những nét chính về công cuộc xây dựng chủ nghĩa xã hội ở Liên Xô giai đoạn 1921–1941."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Cách mạng tháng Mười Nga năm 1917\n- Sau Cách mạng tháng Hai lật đổ Nga hoàng (tồn tại cục diện hai chính quyền song song), **V. I. Lê-nin** và Đảng Bôn-sê-vích lãnh đạo nhân dân làm **Cách mạng tháng Mười (7/11/1917)** thắng lợi, lập nên Nhà nước Xô viết đầu tiên trên thế giới.\n\n### 2. Liên Xô xây dựng chủ nghĩa xã hội\n- Năm 1921, Lê-nin thực hiện **Chính sách kinh tế mới (NEP)** giúp khôi phục kinh tế. Tháng 12/1922, **Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô)** được thành lập.\n- Qua các kế hoạch 5 năm (1928–1941), Liên Xô từ nước nông nghiệp lạc hậu trở thành **cường quốc công nghiệp đứng đầu châu Âu** (thứ 2 thế giới), có nền văn hóa – giáo dục và quốc phòng hùng mạnh."
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Cách mạng tháng Mười Nga năm 1917\n\n- **Bối cảnh:** Đầu năm 1917, nước Nga rơi vào khủng hoảng trầm trọng do tham gia Chiến tranh thế giới thứ nhất. Sau Cách mạng tháng Hai (2/1917) lật đổ chế độ Nga hoàng, ở Nga tồn tại cục diện hai chính quyền song song: Chính phủ lâm thời tư sản và các Xô viết đại biểu công nhân, nông dân, binh lính. Chính phủ lâm thời tiếp tục theo đuổi chiến tranh, không giải quyết vấn đề ruộng đất và bánh mì cho nhân dân.\n- **Diễn biến chính:** Dưới sự lãnh đạo của **V. I. Lê-nin** và Đảng Bôn-sê-vích, cuộc khởi nghĩa vũ trang nổ ra ở thủ đô Pê-tơ-rô-grát. Đêm 24/10/1917 (theo lịch Nga, tức 6/11), các lực lượng cách mạng làm chủ những vị trí then chốt. Đêm 25/10 (7/11/1917), quân khởi nghĩa đánh chiếm **Cung điện Mùa Đông**, lật đổ Chính phủ lâm thời tư sản. Đầu năm 1918, chính quyền Xô viết được thiết lập trên toàn nước Nga.\n- **Ý nghĩa lịch sử:**\n  - Đối với nước Nga: Mở ra kỷ nguyên mới, đưa nhân dân lao động lên nắm chính quyền, xây dựng nhà nước xã hội chủ nghĩa đầu tiên trên thế giới.\n  - Đối với thế giới: Làm thay đổi cục diện thế giới, cổ vũ mạnh mẽ phong trào công nhân quốc tế và phong trào giải phóng dân tộc ở các nước thuộc địa (trong đó có Việt Nam).\n\n### 2.2. Sự thành lập Liên Xô (1922)\n\nSau thắng lợi của Cách mạng tháng Mười, chính quyền Xô viết phải đối mặt với cuộc nội chiến và sự can thiệp vũ trang của 14 nước đế quốc (1918–1920). Để bảo vệ thành quả cách mạng và khôi phục kinh tế, các nước cộng hòa Xô viết cần liên minh chặt chẽ với nhau.\n\n- **Ngày 30/12/1922:** Đại hội lần thứ nhất các Xô viết toàn Liên bang thông qua Tuyên ngôn và Hiệp ước thành lập **Liên bang Cộng hòa xã hội chủ nghĩa Xô viết** (gọi tắt là **Liên Xô**), ban đầu gồm 4 nước cộng hòa (Nga, U-crai-na, Bê-lô-ru-xi-a và Ngoại Cáp-ca-dơ) trên nguyên tắc tự nguyện và bình đẳng.\n\n### 2.3. Công cuộc xây dựng chủ nghĩa xã hội (1921–1941)\n\n- **Chính sách kinh tế mới (NEP, từ năm 1921):** Do Lê-nin đề xướng, thay thế chế độ trưng thu lương thực bằng thuế lương thực, cho phép tự do buôn bán và khuyến khích tư nhân phát triển kinh tế nhỏ dưới sự kiểm soát của nhà nước. Nhờ NEP, kinh tế Liên Xô nhanh chóng phục hồi vào năm 1925.\n- **Công nghiệp hóa và tập thể hóa nông nghiệp (1928–1941):** Thông qua các kế hoạch 5 năm, Liên Xô tập trung phát triển công nghiệp nặng và hợp tác hóa nông nghiệp. Từ một nước nông nghiệp lạc hậu, Liên Xô vươn lên thành cường quốc công nghiệp đứng đầu châu Âu và thứ hai thế giới (sau Mỹ), đồng thời đạt nhiều thành tựu lớn về xóa mù chữ, giáo dục, khoa học – kỹ thuật."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Cách mạng tháng Mười Nga và Liên Xô",
-      "caption": "Tư liệu minh họa: Cách mạng tháng Mười Nga và Liên Xô (Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Cách mạng tháng Mười Nga và Liên Xô — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vladimir_Lenin_giving_a_speech.jpg",
+      "alt": "V. I. Lê-nin diễn thuyết trước công chúng tại Mát-xcơ-va",
+      "caption": "V. I. Lê-nin diễn thuyết trước công chúng trong thời kỳ Cách mạng Nga. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Cách mạng tháng Mười Nga năm 1917 do ai lãnh đạo và có ý nghĩa gì? (Gợi ý: V. I. Lê-nin và Đảng Bôn-sê-vích; mở ra thời đại mới, lập nhà nước công nông đầu tiên.)\n2. Liên Xô được thành lập vào năm nào? (Gợi ý: Tháng 12/1922.)\n3. Những thành tựu kinh tế nổi bật của Liên Xô trước năm 1941 là gì?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Vì sao sau Cách mạng tháng Hai (1917), nhân dân Nga tiếp tục tiến hành Cách mạng tháng Mười?\n\nGợi ý: Vì Chính phủ lâm thời tư sản tiếp tục theo đuổi chiến tranh thế giới, không đáp ứng nguyện vọng hòa bình, ruộng đất và bánh mì của nhân dân.\n\n**Câu 2.** Hãy nêu mốc thời gian và sự kiện đánh dấu thắng lợi của Cách mạng tháng Mười Nga.\n\nGợi ý: Đêm 25/10/1917 theo lịch Nga (7/11/1917), quân khởi nghĩa đánh chiếm Cung điện Mùa Đông, lật đổ Chính phủ lâm thời tư sản.\n\n**Câu 3.** Liên Xô được thành lập vào thời gian nào và dựa trên nguyên tắc gì?\n\nGợi ý: Thành lập ngày 30/12/1922 dựa trên nguyên tắc tự nguyện và bình đẳng giữa các nước cộng hòa Xô viết.\n\n**Câu 4.** Chính sách kinh tế mới (NEP) năm 1921 có ý nghĩa như thế nào đối với nước Nga Xô viết?\n\nGợi ý: Giúp tháo gỡ khó khăn sau chiến tranh, khuyến khích sản xuất và lưu thông hàng hóa, nhanh chóng khôi phục nền kinh tế quốc dân."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- **Cách mạng tháng Mười Nga (7/11/1917)** do Lê-nin và Đảng Bôn-sê-vích lãnh đạo đã thành lập Nhà nước Xô viết đầu tiên trên thế giới.\n- **Ngày 30/12/1922**, Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (**Liên Xô**) chính thức ra đời.\n- Nhờ **Chính sách kinh tế mới (NEP)** và các kế hoạch 5 năm, Liên Xô trở thành cường quốc công nghiệp hàng đầu thế giới trước Chiến tranh thế giới thứ hai."
     }
   ]
 }

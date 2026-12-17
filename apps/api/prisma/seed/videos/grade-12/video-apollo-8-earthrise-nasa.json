@@ -1,0 +1,45 @@
+{
+  "slug": "video-apollo-8-earthrise-nasa",
+  "kind": "RECONSTRUCTION",
+  "title": "Apollo 8 và khoảnh khắc Trái Đất mọc",
+  "description": "Tìm hiểu cách NASA kết hợp ảnh tư liệu và dữ liệu bản đồ để tái hiện một sự kiện của thời kỳ khám phá không gian. Có đoạn diễn giải tiếng Việt đối chiếu phụ đề gốc.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_12",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "en",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://svs.gsfc.nasa.gov/4593/",
+  "sourceName": "NASA Goddard Space Flight Center",
+  "publisher": "NASA Goddard Space Flight Center",
+  "playbackKey": "LHbFIieK-uo",
+  "thumbnailUrl": null,
+  "durationSeconds": 406,
+  "rightsNote": "Ghi nguồn NASA Goddard. Kiểm tra tín dụng thành phần của video và điều kiện nhúng trước khi xuất bản.",
+  "embedReviewed": true,
+  "publishedAt": "2026-12-02T07:08:18.183",
+  "lessonSlugs": [],
+  "transcript": {
+    "sourceUrl": "https://svs.gsfc.nasa.gov/vis/a000000/a004500/a004593/G2018_Earthrise_Master_Output.en_US.srt",
+    "verifiedAt": "2026-12-02T07:01:12.116",
+    "segments": [
+      {
+        "at": 8,
+        "text": "Ngày 24 tháng 12 năm 1968, phi hành đoàn Apollo 8 gồm Frank Borman, Jim Lovell và Bill Anders. Họ là những người đầu tiên bay quanh Mặt Trăng và quan sát cảnh Trái Đất mọc từ quỹ đạo Mặt Trăng."
+      },
+      {
+        "at": 26,
+        "text": "NASA dùng bản đồ Mặt Trăng của tàu LRO cùng ảnh do phi hành đoàn chụp để xác định vị trí và hướng tàu Apollo 8 khi Trái Đất vừa xuất hiện."
+      },
+      {
+        "at": 52,
+        "text": "Khoảnh khắc quan sát Trái Đất mọc diễn ra ít phút sau 10 giờ 30 theo giờ Houston, khi Apollo 8 vòng ra từ phía xa của Mặt Trăng lần thứ tư."
+      },
+      {
+        "at": 104,
+        "text": "Ảnh chụp từ tàu, khi kết hợp với bản đồ địa hình của LRO, cho thấy Frank Borman vẫn đang xoay Apollo 8 lúc Trái Đất hiện ra."
+      }
+    ]
+  }
+}

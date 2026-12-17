@@ -4,29 +4,29 @@ import { useMemo } from 'react';
 import type { QuestionPayload } from '@/features/admin/api';
 
 export interface QuizSettingsTabProps {
-  timeLimit: string; // stored as seconds in string form, '' means unlimited
-  setTimeLimit: (val: string) => void;
-  passScore: string; // 0..100
-  setPassScore: (val: string) => void;
-  questions: QuestionPayload[];
-  errors: Record<string, string>;
-  clearError: (field: string) => void;
+ timeLimit: string; // stored as seconds in string form, '' means unlimited
+ setTimeLimit: (val: string) => void;
+ passScore: string; // 0..100
+ setPassScore: (val: string) => void;
+ questions: QuestionPayload[];
+ errors: Record<string, string>;
+ clearError: (field: string) => void;
 }
 
 export function QuizSettingsTab({
-  timeLimit,
-  setTimeLimit,
-  passScore,
-  setPassScore,
-  questions,
-  errors,
-  clearError,
+ timeLimit,
+ setTimeLimit,
+ passScore,
+ setPassScore,
+ questions,
+ errors,
+ clearError,
 }: QuizSettingsTabProps) {
-  const timeLimitNum = Number(timeLimit) || 0;
-  const passScoreNum = Number(passScore) || 60;
+ const timeLimitNum = Number(timeLimit) || 0;
+ const passScoreNum = Number(passScore) || 60;
 
-  // Presets for time limit (in seconds)
-  const timePresets = [
+ // Presets for time limit (in seconds)
+ const timePresets = [
     { label: 'Không giới hạn', value: '' },
     { label: '5 phút', value: '300' },
     { label: '10 phút', value: '600' },
@@ -34,13 +34,13 @@ export function QuizSettingsTab({
     { label: '20 phút', value: '1200' },
     { label: '30 phút', value: '1800' },
     { label: '45 phút', value: '2700' },
-  ];
+ ];
 
-  // Presets for pass score
-  const scorePresets = ['50', '60', '70', '80', '100'];
+ // Presets for pass score
+ const scorePresets = ['50', '60', '70', '80', '100'];
 
-  // Calculations
-  const stats = useMemo(() => {
+ // Calculations
+ const stats = useMemo(() => {
     const totalQuestions = questions.length;
     const totalPoints = questions.reduce((sum, q) => sum + (Number(q.points) || 1), 0);
     const avgPointsPerQ = totalQuestions > 0 ? (totalPoints / totalQuestions).toFixed(1) : '1.0';
@@ -52,9 +52,9 @@ export function QuizSettingsTab({
       avgPointsPerQ,
       minPassQuestions,
     };
-  }, [questions, passScoreNum]);
+ }, [questions, passScoreNum]);
 
-  return (
+ return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
       {/* ─── 1. Thời gian làm bài ─── */}
       <div
@@ -72,7 +72,7 @@ export function QuizSettingsTab({
               htmlFor="quiz-time-limit"
               style={{ fontWeight: 600, fontSize: '0.92rem', margin: 0 }}
             >
-              ⏱️ Thời gian làm bài (giây)
+              Thời gian làm bài (giây)
             </label>
             <p style={{ fontSize: '0.78rem', color: 'var(--muted)', margin: '0.2rem 0 0 0' }}>
               Học sinh sẽ có bộ đếm ngược. Để trống hoặc chọn &ldquo;Không giới hạn&rdquo; nếu không muốn giới hạn thời gian.
@@ -160,7 +160,7 @@ export function QuizSettingsTab({
               htmlFor="quiz-pass-score"
               style={{ fontWeight: 600, fontSize: '0.92rem', margin: 0 }}
             >
-              🎯 Điểm đạt tối thiểu (%) <span style={{ color: '#dc2626' }}>*</span>
+              Điểm đạt tối thiểu (%) <span style={{ color: '#dc2626' }}>*</span>
             </label>
             <p style={{ fontSize: '0.78rem', color: 'var(--muted)', margin: '0.2rem 0 0 0' }}>
               Tỷ lệ phần trăm điểm số học sinh cần đạt được để được tính là &ldquo;Hoàn thành&rdquo; bài quiz.
@@ -261,7 +261,7 @@ export function QuizSettingsTab({
         }}
       >
         <h4 style={{ margin: '0 0 0.75rem 0', fontSize: '0.86rem', fontWeight: 600, color: 'var(--muted)' }}>
-          📊 THỐNG KÊ TỰ ĐỘNG CỦA BÀI THI
+           THỐNG KÊ TỰ ĐỘNG CỦA BÀI THI
         </h4>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: '0.75rem' }}>
           <div style={{ padding: '0.6rem 0.8rem', background: 'var(--surface-2)', borderRadius: 6 }}>
@@ -294,5 +294,5 @@ export function QuizSettingsTab({
         </div>
       </div>
     </div>
-  );
+ );
 }

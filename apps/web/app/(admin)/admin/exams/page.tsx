@@ -1,77 +1,78 @@
 'use client';
 
+import { FileText } from 'lucide-react';
+
 import { useState, useEffect } from 'react';
 import { toast } from 'sonner';
 import { DataTable, ConfirmDialog, actionButtons } from '@/components/admin-crud';
 import { useAdminResource } from '@/components/admin-crud/useAdminResource';
 import {
-  useAdminExams,
-  useCreateExam,
-  useUpdateExam,
-  useDeleteExam,
-  useSetExamQuestions,
-  useGradeOptions,
+ useAdminExams,
+ useCreateExam,
+ useUpdateExam,
+ useDeleteExam,
+ useSetExamQuestions,
+ useGradeOptions,
 } from '@/features/admin/hooks';
 import type {
-  AdminExam,
-  QuizStatus,
-  CreateExamPayload,
-  UpdateExamPayload,
-  QuestionPayload,
+ AdminExam,
+ QuizStatus,
+ CreateExamPayload,
+ UpdateExamPayload,
+ QuestionPayload,
 } from '@/features/admin/api';
 import type { QuizTabKey } from '@/app/(admin)/admin/quizzes/_components/types';
 import { examColumns, ExamForm } from './_components';
-import { AdminGradeSwitcher } from '@/components/admin/AdminGradeSwitcher';
 
 export default function AdminExamsPage() {
-  const resource = useAdminResource<AdminExam>();
-  const [initialTab, setInitialTab] = useState<QuizTabKey>('basic');
-  const { data: gradeOptions = [] } = useGradeOptions();
-  const [selectedGradeId, setSelectedGradeId] = useState<string | null>(null);
+ const resource = useAdminResource<AdminExam>();
+ const [initialTab, setInitialTab] = useState<QuizTabKey>('basic');
+ const { data: gradeOptions = [] } = useGradeOptions();
+ const [selectedGradeId, setSelectedGradeId] = useState<string | null>(null);
 
-  useEffect(() => {
+ useEffect(() => {
     if (selectedGradeId === null && gradeOptions.length > 0) {
       setSelectedGradeId(gradeOptions[0].id);
     }
-  }, [selectedGradeId, gradeOptions]);
+ }, [selectedGradeId, gradeOptions]);
 
-  const activeGradeId = selectedGradeId ?? (gradeOptions[0]?.id || '');
+ const activeGradeId = selectedGradeId ?? (gradeOptions[0]?.id || '');
 
-  const { data, isLoading, isError } = useAdminExams({
+ const { data, isLoading, isError } = useAdminExams({
     ...resource.query,
     status: resource.query.status as QuizStatus | '' | undefined,
     gradeId: activeGradeId && activeGradeId !== 'ALL' ? activeGradeId : undefined,
-  });
+ });
 
-  const createExam = useCreateExam();
-  const updateExam = useUpdateExam();
-  const deleteExam = useDeleteExam();
-  const setExamQuestions = useSetExamQuestions();
+ const createExam = useCreateExam();
+ const updateExam = useUpdateExam();
+ const deleteExam = useDeleteExam();
+ const setExamQuestions = useSetExamQuestions();
 
-  const isSaving =
+ const isSaving =
     createExam.isPending ||
     updateExam.isPending ||
     setExamQuestions.isPending;
 
-  const handleOpenCreate = () => {
+ const handleOpenCreate = () => {
     setInitialTab('basic');
     resource.openCreate();
-  };
+ };
 
-  const handleOpenEdit = (item: AdminExam) => {
+ const handleOpenEdit = (item: AdminExam) => {
     setInitialTab('basic');
     resource.openEdit(item);
-  };
+ };
 
-  const handleOpenQuestions = (item: AdminExam) => {
+ const handleOpenQuestions = (item: AdminExam) => {
     setInitialTab('questions');
     resource.openEdit(item);
-  };
+ };
 
-  const handleSubmit = async (data: {
+ const handleSubmit = async (data: {
     examDto: CreateExamPayload | UpdateExamPayload;
     questions: QuestionPayload[];
-  }) => {
+ }) => {
     try {
       if (resource.editing) {
         await updateExam.mutateAsync({
@@ -103,9 +104,9 @@ export default function AdminExamsPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Đã xảy ra lỗi khi lưu đề luyện thi');
     }
-  };
+ };
 
-  const handleDelete = async () => {
+ const handleDelete = async () => {
     if (!resource.deleteTarget) return;
     try {
       await deleteExam.mutateAsync(resource.deleteTarget.id);
@@ -114,20 +115,10 @@ export default function AdminExamsPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Lỗi khi xoá đề luyện thi');
     }
-  };
+ };
 
-  return (
+ return (
     <div>
-      <AdminGradeSwitcher
-        grades={gradeOptions}
-        selectedGradeId={activeGradeId}
-        onSelectGrade={(gradeId) => {
-          setSelectedGradeId(gradeId);
-          resource.setPage(1);
-        }}
-        entityName="đề luyện thi"
-      />
-
       <DataTable<AdminExam>
         columns={examColumns}
         data={data}
@@ -147,8 +138,26 @@ export default function AdminExamsPage() {
           { value: 'ARCHIVED', label: 'Lưu trữ' },
         ]}
         entityLabel="Đề luyện thi"
-        entityIcon="📝"
+        entityIcon={<FileText size={18} aria-hidden="true" />}
         searchPlaceholder="Tìm kiếm đề luyện thi..."
+        extraFilters={
+          <select
+            aria-label="Lọc theo khối lớp"
+            className="a15-control rounded-lg border border-line bg-card p-2 sm:w-48"
+            value={activeGradeId}
+            onChange={(e) => {
+              setSelectedGradeId(e.target.value);
+              resource.setPage(1);
+            }}
+          >
+            <option value="ALL">Tất cả lớp</option>
+            {gradeOptions.map((g) => (
+              <option key={g.id} value={g.id}>
+                {g.name}
+              </option>
+            ))}
+          </select>
+        }
         createLabel="Tạo đề luyện thi"
         onCreate={handleOpenCreate}
         renderActions={(item) => (
@@ -168,7 +177,7 @@ export default function AdminExamsPage() {
                 borderRadius: 4,
               }}
             >
-              <span>❓</span>
+              <span></span>
               <span>{item._count?.questions ?? item.questions?.length ?? 0} câu</span>
             </button>
             {actionButtons<AdminExam>(handleOpenEdit, resource.confirmDelete)(item)}
@@ -197,5 +206,5 @@ export default function AdminExamsPage() {
         onCancel={resource.cancelDelete}
       />
     </div>
-  );
+ );
 }

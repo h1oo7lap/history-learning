@@ -1,45 +1,257 @@
 {
   "title": "Kiểm tra: Các nguồn sử liệu",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Các nguồn sử liệu\" (Chủ đề 1. Lịch sử và Sử học).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Các nguồn sử liệu\"?",
+      "content": "Sử liệu là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Các nguồn sử liệu\".",
+      "explanation": "Sử liệu là toàn bộ những dấu tích của quá khứ được lưu giữ lại dưới nhiều hình thức khác nhau, là cơ sở để nhà sử học tái hiện hiện thực lịch sử.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Toàn bộ những dấu tích của quá khứ được lưu giữ lại dưới nhiều hình thức khác nhau",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Chỉ những bộ sách giáo khoa Lịch sử được xuất bản gần đây",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Những giả thuyết chưa được kiểm chứng của người nghiên cứu",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Các tác phẩm văn học hư cấu về đề tài tương lai",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Các nguồn sử liệu\" là Đúng hay Sai?",
+      "content": "Nhóm nào sau đây liệt kê đúng bốn nguồn sử liệu chủ yếu trong nghiên cứu lịch sử?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các nguồn sử liệu chủ yếu gồm: sử liệu chữ viết (thành văn), sử liệu hiện vật, sử liệu truyền miệng và sử liệu nghe – nhìn (hình ảnh, âm thanh).",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Chữ viết, hiện vật, truyền miệng, nghe – nhìn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chữ viết, toán học, vật lí, hóa học",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hiện vật, địa lí, thiên văn, sinh học",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Truyền miệng, giả tưởng, hội họa, âm nhạc hiện đại",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trống đồng Ngọc Lũ và cọc gỗ bãi cọc Bạch Đằng thuộc loại nguồn sử liệu nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các di tích kiến trúc, công cụ lao động, đồ gốm, tiền tệ, vũ khí, trống đồng Ngọc Lũ, cọc gỗ Bạch Đằng thuộc nhóm sử liệu hiện vật.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Sử liệu hiện vật",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sử liệu truyền miệng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sử liệu chữ viết",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sử liệu nghe – nhìn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "\"Bình Ngô đại cáo\" và văn bia Văn Miếu – Quốc Tử Giám thuộc loại sử liệu truyền miệng.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Các nguồn sử liệu\".",
-      "displayOrder": 2,
+      "explanation": "Nhận định này Sai. \"Bình Ngô đại cáo\" và văn bia Văn Miếu – Quốc Tử Giám thuộc nhóm sử liệu chữ viết (thành văn).",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Sử liệu sơ cấp (sử liệu gốc) là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sử liệu sơ cấp (sử liệu gốc) là tư liệu được tạo ra ngay trong thời điểm sự kiện diễn ra bởi người trực tiếp tham gia hoặc chứng kiến.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Tư liệu được tạo ra ngay trong thời điểm sự kiện diễn ra bởi người trực tiếp tham gia hoặc chứng kiến",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tư liệu được biên soạn, tổng hợp lại sau này bởi các nhà nghiên cứu",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sách giáo khoa Lịch sử dùng trong nhà trường phổ thông",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Các bộ phim điện ảnh được sản xuất ở thế kỉ XXI về thời cổ đại",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong các tư liệu sau, đâu là ví dụ về sử liệu thứ cấp?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sách giáo khoa Lịch sử lớp 10 được các tác giả tổng hợp, biên soạn lại dựa trên nhiều nguồn sử liệu sơ cấp và công trình nghiên cứu, nên thuộc sử liệu thứ cấp.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Sách giáo khoa Lịch sử lớp 10",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Bản gốc Tuyên ngôn Độc lập năm 1945",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ảnh chụp tại hiện trường một sự kiện lịch sử",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hiện vật khảo cổ khai quật từ di chỉ cổ đại",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sử liệu sơ cấp (sử liệu gốc) là nguồn tư liệu có giá trị xác thực cao nhất.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Đúng. Vì sử liệu sơ cấp ra đời trực tiếp cùng thời điểm sự kiện diễn ra nên có giá trị xác thực cao nhất.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Bước đầu tiên trong quy trình thu thập và xử lí sử liệu là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bước 1 của quy trình là sưu tầm và phân loại: tìm kiếm tối đa các nguồn tư liệu liên quan và phân nhóm theo loại hình, niên đại.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Sưu tầm và phân loại",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Xuất bản sách ngay lập tức",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Loại bỏ toàn bộ sử liệu truyền miệng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Viết kết luận trước khi đọc tư liệu",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Mục đích của bước \"giám định và phê phán sử liệu\" là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bước 2 – Giám định và phê phán sử liệu nhằm kiểm tra tính xác thực (thật hay giả, có bị sửa chữa hay không) và đánh giá độ tin cậy của thông tin, tránh thiên kiến của người ghi chép.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Kiểm tra tính xác thực và đánh giá độ tin cậy của thông tin, tránh thiên kiến",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tìm kiếm thêm thật nhiều tranh ảnh minh họa đẹp mắt",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Định giá bán các cổ vật trên thị trường",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Dịch toàn bộ văn bản sang một ngôn ngữ mới",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhà sử học cần đối chiếu thông tin từ nhiều nguồn độc lập (chữ viết, hiện vật, nhân chứng...) để rút ra kết luận khách quan nhất.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Đúng. Bước 3 – Đối chiếu và tổng hợp giúp so sánh thông tin từ nhiều nguồn độc lập để loại bỏ sai lệch và rút ra kết luận khách quan nhất.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

@@ -3,7 +3,7 @@
   "slug": "09-su-phat-trien-cua-nhat-ban-va-tay-au-lop-9",
   "chapter": "Chủ đề 2. Thế giới sau năm 1945",
   "summary": "Tìm hiểu sự phục hồi và vươn lên thành các trung tâm kinh tế – tài chính hàng đầu thế giới của Nhật Bản và Tây Âu sau năm 1945.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 9,
@@ -16,69 +16,27 @@
   "periods": [],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Sự phát triển của Nhật Bản và Tây Âu",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Sự phát triển của Nhật Bản và Tây Âu\" (Chủ đề 2. Thế giới sau năm 1945).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Sự phát triển của Nhật Bản và Tây Âu",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Sự phát triển của Nhật Bản và Tây Âu\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Sự phát triển của Nhật Bản và Tây Âu",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Sự phát triển của Nhật Bản và Tây Âu\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Sự phát triển của Nhật Bản và Tây Âu",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Sự phát triển của Nhật Bản và Tây Âu\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Giải thích được nguyên nhân \"sự phát triển thần kì\" của kinh tế Nhật Bản sau 1945.\n- Nêu được quá trình liên kết khu vực ở Tây Âu từ Cộng đồng Than – Thép đến Liên minh châu Âu (EU).\n- Rút ra được bài học kinh nghiệm từ sự phát triển của Nhật Bản và Tây Âu."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Nêu được những nét chính về sự phục hồi và phát triển \"thần kỳ\" của kinh tế Nhật Bản sau Chiến tranh thế giới thứ hai.\n- Trình bày được quá trình khôi phục kinh tế và xu hướng liên kết khu vực của các nước Tây Âu (từ Cộng đồng kinh tế châu Âu đến Liên minh châu Âu – EU).\n- Giải thích được các nguyên nhân giúp Nhật Bản và Tây Âu vươn lên thành hai trung tâm kinh tế – tài chính lớn của thế giới."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Nhật Bản: \"Sự phát triển thần kì\"\n- Từ đống tro tàn sau 1945, nhờ cải cách dân chủ, chú trọng **giáo dục – khoa học kĩ thuật**, chi phí quốc phòng thấp (dựa vào ô bảo trợ an ninh của Mỹ) và truyền thống con người Nhật Bản, từ thập niên 1960–1970 Nhật Bản vươn lên thành **siêu cường kinh tế thứ hai thế giới** (sau Mỹ).\n\n### 2. Tây Âu và quá trình liên kết khu vực\n- Nhờ nguồn vốn viện trợ của Kế hoạch Mác-san và áp dụng tiến bộ khoa học – kĩ thuật, Tây Âu nhanh chóng phục hồi.\n- Xu hướng liên kết phát triển mạnh: từ Cộng đồng Than – Thép châu Âu (1951), Cộng đồng Kinh tế châu Âu EEC (1957) tiến tới thành lập **Liên minh châu Âu (EU)** (1993) với đồng tiền chung Ơ-rô."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Sự phát triển của Nhật Bản và Tây Âu",
-      "caption": "Tư liệu minh họa: Sự phát triển của Nhật Bản và Tây Âu (Chủ đề 2. Thế giới sau năm 1945) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Sự phát triển của Nhật Bản và Tây Âu — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nhật Bản từ sau năm 1945\n\nSau thất bại trong Chiến tranh thế giới thứ hai, Nhật Bản bị tàn phá nặng nề, mất hết thuộc địa và đặt dưới sự chiếm đóng của quân đội Mỹ (1945–1952). Nhờ những cải cách dân chủ (ban hành Hiến pháp mới, cải cách ruộng đất, giải thể các tập đoàn quân phiệt) cùng nỗ lực tự cường, Nhật Bản đã nhanh chóng phục hồi:\n\n- **Giai đoạn phát triển \"thần kỳ\" (1952–1973):** Kinh tế Nhật Bản tăng trưởng với tốc độ cao hàng đầu thế giới. Từ cuối thập niên 1960, Nhật Bản vượt qua các nước Tây Âu, vươn lên trở thành **nền kinh tế lớn thứ hai** trong thế giới tư bản (chỉ sau Mỹ) và là một trong ba trung tâm kinh tế – tài chính lớn của thế giới (cùng Mỹ và Tây Âu).\n- **Nguyên nhân phát triển:**\n  - Truyền thống văn hóa, ý chí vươn lên, tính kỷ luật và tinh thần tiết kiệm của người Nhật; coi trọng giáo dục và đào tạo nhân lực chất lượng cao.\n  - Áp dụng thành tựu khoa học – kỹ thuật hiện đại (mua bằng phát minh sáng chế rồi cải tiến nhanh chóng).\n  - Vai trò điều tiết hiệu quả của Nhà nước và các tập đoàn kinh tế lớn.\n  - Chi phí quốc phòng thấp (không quá 1% GDP) nhờ Hiệp ước an ninh Mỹ – Nhật, giúp tập trung vốn đầu tư cho phát triển kinh tế.\n\n### 2.2. Các nước Tây Âu và quá trình liên kết khu vực\n\nSau Chiến tranh thế giới thứ hai, nền kinh tế Tây Âu kiệt quệ. Nhờ sự nỗ lực của từng quốc gia và nguồn viện trợ từ **Kế hoạch Mác-san** của Mỹ, đến đầu thập niên 1950, kinh tế Tây Âu cơ bản được phục hồi. Từ thập niên 1950 đến đầu thập niên 1970, các nước như Cộng hòa Liên bang Đức, Pháp, Anh, I-ta-li-a phát triển nhanh, đưa Tây Âu trở thành một trong ba trung tâm kinh tế – tài chính hàng đầu thế giới.\n\n**Xu hướng liên kết khu vực (Liên minh châu Âu – EU):**\n\nNhằm hợp tác phát triển kinh tế và giảm bớt sự phụ thuộc vào Mỹ, các nước Tây Âu đã từng bước liên kết chặt chẽ:\n\n- **Năm 1951:** 6 nước (Pháp, CHLB Đức, I-ta-li-a, Bỉ, Hà Lan, Lúc-xăm-bua) thành lập Cộng đồng Than – Thép châu Âu.\n- **Năm 1957:** Ký Hiệp ước Rô-ma thành lập **Cộng đồng Kinh tế châu Âu (EEC)**.\n- **Năm 1967:** Hợp nhất các tổ chức trên thành **Cộng đồng châu Âu (EC)**.\n- **Năm 1993 (theo Hiệp ước Ma-a-xtơ-rích năm 1991):** Đổi tên thành **Liên minh châu Âu (EU)**, hướng tới thị trường chung thống nhất, đồng tiền chung châu Âu (đồng Euro lưu hành từ năm 1999/2002) và hợp tác chặt chẽ về chính trị, đối ngoại."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Nguyên nhân quan trọng nhất giúp kinh tế Nhật Bản phát triển \"thần kì\" trong giai đoạn 1952–1973 là gì? (Gợi ý: Nhân tố con người, đầu tư giáo dục – khoa học kĩ thuật, vai trò điều tiết của Nhà nước.)\n2. Tổ chức liên kết khu vực thành công nhất ở Tây Âu hiện nay tên là gì? (Gợi ý: Liên minh châu Âu – EU.)\n3. Việt Nam có thể học hỏi bài học gì từ sự phát triển của Nhật Bản?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Nền kinh tế Nhật Bản đạt tốc độ tăng trưởng \"thần kỳ\" trong giai đoạn nào và đạt vị trí gì trong thế giới tư bản?\n\nGợi ý: Trong giai đoạn 1952–1973 (nhất là 1960–1973), Nhật Bản vươn lên thành nền kinh tế lớn thứ hai trong thế giới tư bản, chỉ sau Mỹ.\n\n**Câu 2.** Hãy nêu những nguyên nhân quan trọng nhất giúp kinh tế Nhật Bản phát triển nhanh chóng sau Chiến tranh thế giới thứ hai.\n\nGợi ý: Con người Nhật Bản có ý chí và trình độ cao; chú trọng ứng dụng khoa học – kỹ thuật; vai trò điều tiết của Nhà nước; chi phí quốc phòng thấp nên tập trung vốn cho kinh tế.\n\n**Câu 3.** Mục đích của việc các nước Tây Âu đẩy mạnh liên kết khu vực sau năm 1945 là gì?\n\nGợi ý: Để hợp tác, mở rộng thị trường, tăng sức cạnh tranh kinh tế và giảm bớt sự lệ thuộc vào Mỹ.\n\n**Câu 4.** Kể tên các mốc chính dẫn tới sự ra đời của Liên minh châu Âu (EU).\n\nGợi ý: Cộng đồng Than – Thép châu Âu (1951) -> Cộng đồng Kinh tế châu Âu EEC (1957) -> Cộng đồng châu Âu EC (1967) -> Liên minh châu Âu EU (1993)."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Sau Chiến tranh thế giới thứ hai, **Nhật Bản** đạt tốc độ tăng trưởng \"thần kỳ\", trở thành nền kinh tế lớn thứ hai trong thế giới tư bản.\n- Các nước **Tây Âu** nhanh chóng phục hồi nhờ nỗ lực nội tại và Kế hoạch Mác-san, đồng thời đẩy mạnh liên kết khu vực hình thành **Liên minh châu Âu (EU)**.\n- Đến thập niên 1970, **Mỹ, Tây Âu và Nhật Bản** trở thành ba trung tâm kinh tế – tài chính lớn của thế giới."
     }
   ]
 }

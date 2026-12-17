@@ -3,7 +3,7 @@
   "slug": "09-kinh-te-xa-hoi-va-van-hoa-trung-quoc-lop-7",
   "chapter": "Chủ đề 2. Trung Quốc thời phong kiến",
   "summary": "Tìm hiểu những thành tựu nổi bật về kinh tế, tư tưởng, văn học, sử học, khoa học kĩ thuật và kiến trúc của Trung Quốc thời phong kiến.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 9,
@@ -19,69 +19,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Kinh tế, xã hội và văn hóa Trung Quốc",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Kinh tế, xã hội và văn hóa Trung Quốc\" (Chủ đề 2. Trung Quốc thời phong kiến).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Kinh tế, xã hội và văn hóa Trung Quốc",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Kinh tế, xã hội và văn hóa Trung Quốc\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Kinh tế, xã hội và văn hóa Trung Quốc",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Kinh tế, xã hội và văn hóa Trung Quốc\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Kinh tế, xã hội và văn hóa Trung Quốc",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Kinh tế, xã hội và văn hóa Trung Quốc\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được những bước phát triển chính về nông nghiệp, thủ công nghiệp và thương nghiệp Trung Quốc thời phong kiến.\n- Kể được 4 phát minh kĩ thuật vĩ đại của người Trung Quốc.\n- Trình bày được các thành tựu tiêu biểu về văn học, sử học, kiến trúc."
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được những nét chính về sự phát triển kinh tế (nông nghiệp, thủ công nghiệp, thương nghiệp) của Trung Quốc từ thế kỉ VII đến XIX.\n- Trình bày được các thành tựu tiêu biểu về tư tưởng, văn học, sử học, kiến trúc và điêu khắc.\n- Kể được tên và nêu ý nghĩa của \"Tứ đại phát minh\" kĩ thuật của người Trung Quốc đối với văn minh nhân loại."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Kinh tế và xã hội\n- Nông nghiệp phát triển nhờ thủy lợi và giống lúa mới; thủ công nghiệp nổi tiếng với **gốm sứ Cảnh Đức Trấn**, tơ lụa; thương nghiệp sầm uất qua Con đường Tơ lụa trên bộ và trên biển.\n\n### 2. Thành tựu văn hóa, khoa học – kĩ thuật\n- **Tứ đại phát minh**: **Giấy viết, nghề in, la bàn và thuốc súng** – góp phần làm thay đổi lịch sử văn minh thế giới.\n- **Văn học – Sử học**: **Thơ Đường** đạt đỉnh cao (Lý Bạch, Đỗ Phủ, Bạch Cư Dị); **tiểu thuyết Minh – Thanh** đồ sộ (*Tam quốc diễn nghĩa*, *Thủy hử*, *Tây du kí*, *Hồng lâu mộng*).\n- **Kiến trúc**: Vạn Lý Trường Thành, **Tử Cấm Thành** (Bắc Kinh), các chùa tháp và lăng tẩm nguy nga."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Kinh tế, xã hội và văn hóa Trung Quốc",
-      "caption": "Tư liệu minh họa: Kinh tế, xã hội và văn hóa Trung Quốc (Chủ đề 2. Trung Quốc thời phong kiến) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Kinh tế, xã hội và văn hóa Trung Quốc — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Kinh tế và xã hội\n\n- **Nông nghiệp**: Phát triển mạnh qua các thời Đường, Tống, Minh, Thanh nhờ mở rộng diện tích canh tác, xây dựng hệ thống thủy lợi, đắp đê và du nhập nhiều giống cây trồng mới (như lúa Chiêm chín sớm, ngô, khoai lang).\n- **Thủ công nghiệp**: Nhiều ngành nghề đạt trình độ tinh xảo như **làm gốm sứ** (nổi tiếng nhất là lò gốm **Cảnh Đức Trấn**), **dệt tơ lụa**, đóng tàu, luyện sắt và làm giấy. Đến cuối thời Minh đã xuất hiện các **công trường thủ công** quy mô lớn.\n- **Thương nghiệp**: Buôn bán trong và ngoài nước phát triển qua **Con đường Tơ lụa** trên bộ và trên biển. Các đô thị lớn như Trường An, Lạc Dương, Biện Kinh, Hàng Châu, Bắc Kinh trở thành trung tâm giao thương sầm uất. Tiền giấy (*giao tử*) xuất hiện từ thời Tống.\n\n### 2.2. Thành tựu văn hóa: Tư tưởng, văn học, sử học, kiến trúc\n\n- **Tư tưởng – Tôn giáo**: **Nho giáo** tiếp tục giữ vai trò hệ tư tưởng chính thống phục vụ chế độ phong kiến; **Phật giáo** và **Đạo giáo** phát triển mạnh mẽ (thời Đường có nhà sư Huyền Trang sang Ấn Độ thỉnh kinh).\n- **Văn học**:\n  - **Thơ Đường** đạt đến đỉnh cao nghệ thuật với hàng vạn bài thơ bất hủ của các thi nhân lớn: **Lý Bạch** (\"Thi tiên\"), **Đỗ Phủ** (\"Thi thánh\"), **Bạch Cư Dị**.\n  - **Tiểu thuyết chương hồi Minh – Thanh** phát triển rực rỡ với \"Tứ đại danh tác\": *Tam quốc diễn nghĩa* (La Quán Trung), *Thủy hử* (Thi Nại Am), *Tây du kí* (Ngô Thừa Ân), *Hồng lâu mộng* (Tào Tuyết Cần).\n- **Sử học**: Nhiều bộ thông sử, sử kí lớn được biên soạn như *Tư trị thông giám* (Tư Mã Quang thời Tống), *Minh sử*, *Thanh sử*…\n- **Kiến trúc – Điêu khắc**: Nhiều công trình đồ sộ, mang giá trị nghệ thuật cao như **Tử Cấm Thành** (Bắc Kinh, xây dựng thời Minh), **Vạn Lý Trường Thành** (được tu bổ và nối dài kiên cố thời Minh), **Thiên Đàn**, các hang động Phật giáo (Long Môn, Đôn Hoàng).\n\n### 2.3. Khoa học – Kĩ thuật: \"Tứ đại phát minh\"\n\nNgười Trung Quốc có nhiều phát minh khoa học – kĩ thuật quan trọng, trong đó nổi tiếng nhất là **Tứ đại phát minh** (được hoàn thiện và truyền sang phương Tây trong thời trung đại):\n- **Kĩ thuật làm giấy** (khởi đầu từ thời Hán, cải tiến qua các triều đại): Giúp lưu giữ và truyền bá tri thức thuận lợi.\n- **Nghề in** (in khắc bản thời Đường và in chữ rời bằng đất nung của Tất Thăng thời Tống): Thúc đẩy xuất bản sách và phát triển giáo dục.\n- **La bàn** (kim chỉ nam): Hỗ trợ đắc lực cho ngành hàng hải và các cuộc phát kiến địa lí.\n- **Thuốc súng**: Ban đầu dùng làm pháo hoa, sau ứng dụng trong quân sự, làm thay đổi kĩ thuật chiến tranh thế giới."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Kể tên \"Tứ đại phát minh\" của người Trung Quốc thời phong kiến. (Gợi ý: Giấy, kĩ thuật in, la bàn, thuốc súng.)\n2. Ba nhà thơ lớn nhất thời Đường là những ai? (Gợi ý: Lý Bạch, Đỗ Phủ, Bạch Cư Dị.)\n3. Kể tên các bộ tiểu thuyết nổi tiếng thời Minh – Thanh mà em biết."
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Kể tên những ngành thủ công nghiệp nổi tiếng nhất của Trung Quốc thời phong kiến.\n   - Gợi ý: Làm gốm sứ (như gốm sứ Cảnh Đức Trấn), dệt tơ lụa, luyện kim, đóng tàu, làm giấy.\n2. Vì sao thơ Đường được xem là đỉnh cao của văn học Trung Quốc thời phong kiến? Kể tên 3 nhà thơ tiêu biểu.\n   - Gợi ý: Vì nội dung phong phú, phản ánh sâu sắc hiện thực xã hội và nghệ thuật điêu luyện; 3 nhà thơ tiêu biểu là Lý Bạch, Đỗ Phủ, Bạch Cư Dị.\n3. Kể tên 4 bộ tiểu thuyết nổi tiếng nhất thời Minh – Thanh và tác giả của chúng.\n   - Gợi ý: *Tam quốc diễn nghĩa* (La Quán Trung), *Thủy hử* (Thi Nại Am), *Tây du kí* (Ngô Thừa Ân), *Hồng lâu mộng* (Tào Tuyết Cần).\n4. \"Tứ đại phát minh\" của Trung Quốc gồm những phát minh nào? Phát minh nào giúp thúc đẩy trực tiếp các cuộc phát kiến địa lí?\n   - Gợi ý: Giấy, kĩ thuật in, la bàn, thuốc súng; trong đó la bàn giúp các nhà hàng hải định hướng khi vượt đại dương.\n5. Kể tên một số công trình kiến trúc tiêu biểu của Trung Quốc từ thế kỉ VII đến XIX.\n   - Gợi ý: Tử Cấm Thành (Bắc Kinh), Vạn Lý Trường Thành (được tu bổ kiên cố thời Minh), Thiên Đàn, hệ thống chùa tháp và hang đá Phật giáo."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Kinh tế Trung Quốc thời phong kiến phát triển toàn diện về nông nghiệp, thủ công nghiệp (**gốm sứ, tơ lụa**) và thương nghiệp (**Con đường Tơ lụa**).\n- Văn học rực rỡ với **Thơ Đường** (Lý Bạch, Đỗ Phủ, Bạch Cư Dị) và **tiểu thuyết Minh – Thanh** (*Tam quốc diễn nghĩa, Thủy hử, Tây du kí, Hồng lâu mộng*).\n- Kiến trúc tiêu biểu có **Tử Cấm Thành**, **Vạn Lý Trường Thành**.\n- **Tứ đại phát minh** (**giấy, nghề in, la bàn, thuốc súng**) là đóng góp vĩ đại của Trung Quốc cho văn minh nhân loại."
     }
   ]
 }

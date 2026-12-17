@@ -1,45 +1,161 @@
 {
   "title": "Kiểm tra: Sự phát triển của chủ nghĩa tư bản",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Sự phát triển của chủ nghĩa tư bản\" (Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Sự phát triển của chủ nghĩa tư bản\"?",
+      "content": "Quá trình thống nhất I-ta-li-a (1859–1870) gắn liền với tên tuổi của những nhân vật tiêu biểu nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Sự phát triển của chủ nghĩa tư bản\".",
+      "explanation": "Dưới sự lãnh đạo của Thủ tướng Ca-vua và người anh hùng dân tộc G. Ga-ri-ban-đi cùng đội quân \"Áo đỏ\", I-ta-li-a thống nhất năm 1870.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Ca-vua và G. Ga-ri-ban-đi",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Ô-tô Phôn Bi-xmác và Lu-i XVI",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "A. Lin-côn và G. Oa-sinh-tơn",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "A-lếch-xan-đơ II và T. Ê-đi-xơn",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Sự phát triển của chủ nghĩa tư bản\" là Đúng hay Sai?",
+      "content": "Thủ tướng Phổ Ô-tô Phôn Bi-xmác đã dùng chính sách nào để thống nhất nước Đức (1864–1871)?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ô-tô Phôn Bi-xmác dùng chính sách \"sắt và máu\" (tiến hành chiến tranh với Đan Mạch, Áo và Pháp) để thống nhất nước Đức.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Chính sách \"sắt và máu\"",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chính sách \"bế quan tỏa cảng\"",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chính sách \"chia để trị\"",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chính sách cải cách ôn hòa",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nguyên nhân trực tiếp dẫn tới cuộc Nội chiến ở Mỹ (1861–1865) là mâu thuẫn giữa hai miền nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Mâu thuẫn giữa miền Bắc (công nghiệp tư bản, dùng lao động tự do) và miền Nam (kinh tế đồn điền dựa trên lao động nô lệ da đen) dẫn tới nội chiến.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Miền Bắc (công nghiệp tư bản) và miền Nam (kinh tế đồn điền nô lệ)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Miền Đông và miền Tây nước Mỹ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nước Mỹ và thực dân Anh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nước Mỹ và Tây Ban Nha",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1863, Tổng thống Mỹ Áp-ra-ham Lin-côn đã ban hành sắc lệnh quan trọng nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tổng thống Áp-ra-ham Lin-côn ban hành Sắc lệnh giải phóng nô lệ (1863) và đánh bại phe chủ nô miền Nam năm 1865.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Sắc lệnh giải phóng nô lệ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sắc lệnh giải phóng nông nô",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đạo luật Quyền lực",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hiệp ước Véc-xai",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1861, Nga hoàng A-lếch-xan-đơ II ban hành sắc lệnh gì để tạo nguồn nhân công cho công nghiệp tư bản Nga?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trước nguy cơ bùng nổ cách mạng, Nga hoàng A-lếch-xan-đơ II ban hành sắc lệnh giải phóng nông nô năm 1861.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Sắc lệnh giải phóng nông nô",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sắc lệnh cấm buôn bán với phương Tây",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hiến pháp quân chủ lập hiến",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sắc lệnh chia ruộng đất công",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tháng 1/1871, Đế chế Đức ra đời, mở đường cho Đức nhanh chóng vươn lên thành cường quốc công nghiệp hàng đầu châu Âu.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Sự phát triển của chủ nghĩa tư bản\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Tháng 1/1871, Đế chế Đức ra đời sau quá trình thống nhất.",
+      "displayOrder": 6,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +166,112 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Trọng tâm của Cách mạng công nghiệp lần thứ hai (từ thập niên 70 của thế kỉ XIX) là những lĩnh vực nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cách mạng công nghiệp lần thứ hai có trọng tâm là điện năng, luyện kim, hóa chất và động cơ đốt trong.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Điện năng, luyện kim, hóa chất và động cơ đốt trong",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Dệt vải, đóng tàu gỗ và máy kéo sợi",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nông nghiệp truyền thống và thủ công nghiệp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "In ấn bằng bản khắc gỗ và la bàn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phát minh bóng đèn điện trong Cách mạng công nghiệp lần thứ hai gắn với tên tuổi nhà phát minh nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phát minh máy phát điện, động cơ điện và bóng đèn điện tiêu biểu là T. Ê-đi-xơn.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "T. Ê-đi-xơn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "A. G. Ben",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "H. Pho",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Giêm Oát",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Anh em nhà Rai đã chế tạo thành công máy bay vào năm 1903.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Động cơ đốt trong ra đời thúc đẩy ngành sản xuất ô tô (C. Ben, H. Pho) và máy bay (anh em nhà Rai, 1903).",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Hệ quả kinh tế nổi bật của Cách mạng công nghiệp lần thứ hai là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sản lượng công nghiệp thế giới tăng vọt, đồng thời thúc đẩy sự ra đời của các công ty độc quyền khổng lồ.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Sản lượng công nghiệp tăng vọt, thúc đẩy sự ra đời của các công ty độc quyền khổng lồ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nền sản xuất quay trở lại lao động thủ công",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Xóa bỏ hoàn toàn sự cạnh tranh giữa các nước tư bản",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Làm suy giảm vai trò của ngành điện và giao thông",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

@@ -1,45 +1,74 @@
 {
   "title": "Kiểm tra: Quá trình tiến hóa của loài người",
-  "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Quá trình tiến hóa của loài người\" (Chủ đề 2. Nguồn gốc loài người).",
-  "timeLimit": 300,
+  "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Quá trình tiến hóa của loài người\" (Chủ đề 2. Thời kì nguyên thủy).",
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Quá trình tiến hóa của loài người\"?",
+      "content": "Quá trình tiến hóa của loài người trải qua 3 giai đoạn chính theo trình tự nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Quá trình tiến hóa của loài người\".",
+      "explanation": "Loài người tiến hóa qua 3 giai đoạn lớn: Vượn người (khoảng 6–5 triệu năm trước) -> Người tối cổ (khoảng 4 triệu năm trước) -> Người tinh khôn (khoảng 15 vạn năm trước).",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Vượn người -> Người tối cổ -> Người tinh khôn",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Người tối cổ -> Vượn người -> Người tinh khôn",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Vượn người -> Người tinh khôn -> Người tối cổ",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Người tinh khôn -> Người tối cổ -> Vượn người",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Quá trình tiến hóa của loài người\" là Đúng hay Sai?",
+      "content": "Người tối cổ xuất hiện cách đây khoảng bao nhiêu năm?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người tối cổ xuất hiện cách đây khoảng 4 triệu năm, đánh dấu bước nhảy vọt đầu tiên từ động vật thành người.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Khoảng 4 triệu năm trước",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Khoảng 15 vạn năm trước",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Khoảng 1 vạn năm trước",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Khoảng 100 triệu năm trước",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Người tối cổ đã hoàn toàn đi thẳng bằng hai chân, biết chế tạo công cụ đá thô sơ và biết sử dụng lửa.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Quá trình tiến hóa của loài người\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. So với Vượn người, Người tối cổ đã đi thẳng bằng hai chân, giải phóng hai tay để chế tạo công cụ đá ghè đẽo và biết dùng lửa để sưởi ấm, nướng thức ăn, xua đuổi thú dữ.",
+      "displayOrder": 3,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +79,189 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Đặc điểm nổi bật của Người tinh khôn (Homo sapiens) so với Người tối cổ là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người tinh khôn có cấu tạo cơ thể hoàn chỉnh như người ngày nay (trán cao, hộp sọ lớn, bàn tay khéo léo), chế tạo công cụ tinh xảo và có ngôn ngữ phát triển.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Cơ thể hoàn chỉnh như người ngày nay, hộp sọ lớn, trán cao, công cụ tinh xảo",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Di chuyển hoàn toàn bằng bốn chi và sống trên cây",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trán thấp, bợt ra sau và chưa biết sử dụng lửa",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chỉ biết dùng cành cây, hòn đá có sẵn chứ chưa biết chế tác",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Yếu tố nào đóng vai trò quyết định trong quá trình tiến hóa từ Vượn người thành Người?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lao động đóng vai trò quyết định giúp đôi tay ngày càng khéo léo, bộ não phát triển và hình thành ngôn ngữ.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Lao động",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sự thay đổi khí hậu ngẫu nhiên",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Việc di chuyển bằng bốn chi",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sự xuất hiện của chữ viết",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ở Đông Nam Á, dấu tích hóa thạch xương sọ, răng của Người tối cổ được tìm thấy trên đảo Gia-va (In-đô-nê-xi-a) và vùng Pôn-đa-ung (Mi-an-ma).",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Các nhà khảo cổ đã tìm thấy hóa thạch của Người tối cổ tại Gia-va (In-đô-nê-xi-a) và Pôn-đa-ung (Mi-an-ma).",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Di tích nào ở Việt Nam đã phát hiện răng hóa thạch của Người tối cổ có niên đại khoảng 40 – 50 vạn năm trước?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hang Thẩm Khuyên, Thẩm Hai (Lạng Sơn) đã phát hiện răng hóa thạch của Người tối cổ có niên đại khoảng 40 – 50 vạn năm trước.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Hang Thẩm Khuyên, Thẩm Hai (Lạng Sơn)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Mái đá Ngườm (Thái Nguyên)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hoàng thành Thăng Long (Hà Nội)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Văn hóa Đông Sơn (Thanh Hóa)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Công cụ đá ghè đẽo thô sơ của Người tối cổ có niên đại lên tới khoảng 80 vạn năm trước được tìm thấy ở di tích nào của Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Di tích An Khê (Gia Lai) phát hiện nhiều công cụ đá ghè đẽo thô sơ của Người tối cổ với niên đại lên tới khoảng 80 vạn năm trước.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "An Khê (Gia Lai)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sơn Vi (Phú Thọ)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đồng Nội (Hòa Bình)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phùng Nguyên (Phú Thọ)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Người tinh khôn xuất hiện cách đây khoảng 15 vạn năm và biết sáng tạo ra cung tên, làm đồ trang sức.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Người tinh khôn xuất hiện khoảng 15 vạn năm trước, biết chế tạo công cụ tinh xảo, sáng tạo cung tên và làm đồ trang sức.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Dấu tích của Người tinh khôn ở Việt Nam được tìm thấy tại những địa điểm tiêu biểu nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Dấu tích Người tinh khôn ở Việt Nam được tìm thấy rộng khắp ở mái đá Ngườm (Thái Nguyên), Sơn Vi (Phú Thọ) và nhiều hang động miền núi phía Bắc, Bắc Trung Bộ.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Mái đá Ngườm (Thái Nguyên) và Sơn Vi (Phú Thọ)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đảo Gia-va (In-đô-nê-xi-a)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vùng Pôn-đa-ung (Mi-an-ma)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Quần thể Kim tự tháp Ghi-da",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

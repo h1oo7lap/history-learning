@@ -2,8 +2,9 @@
 
 import '@/components/ui/heritage-adventure.css';
 
-import { useParams } from 'next/navigation';
+import { useParams, useRouter } from 'next/navigation';
 import { useState, useEffect } from 'react';
+import { api } from '@/lib/api-client';
 import { BannerParticles } from '@/components/ui/BannerParticles';
 import type { CSSProperties } from 'react';
 import { ui14Art } from '@/lib/ui14Art';
@@ -16,7 +17,7 @@ import { toast } from 'sonner';
 import {
   ArrowLeft, ArrowRight, BookOpen, Check, CheckCircle2,
   ChevronDown, ChevronUp, Compass, Flag, LockKeyhole,
-  Map, Play, RefreshCw, ScrollText, Shield, Sparkles, Trophy, Landmark, Swords, Castle,
+  Map, Play, RefreshCw, ScrollText, Shield, Sparkles, Trophy, Landmark, Swords, Castle, Lock, X,
 } from 'lucide-react';
 
 import {
@@ -36,7 +37,7 @@ import type { CampaignProgressNode } from '@/features/campaigns/types';
 const paper = 'border-[#d9c7a6] bg-[#fffdf8]';
 
 function NodeStage({
-  campaignId, node, index, expanded, onToggle, onStart, onSync, onClaim, busy, enrollmentStatus, releaseStatus,
+  campaignId, node, index, expanded, onToggle, onStart, onSync, onClaim, onLessonClick, busy, enrollmentStatus, releaseStatus,
 }: {
   campaignId: string;
   node: CampaignProgressNode;
@@ -46,6 +47,7 @@ function NodeStage({
   onStart: (id: string) => void;
   onSync: (id: string) => void;
   onClaim: (id: string) => void;
+  onLessonClick?: (lessonSlug: string, href: string, title: string) => void;
   busy: boolean;
   enrollmentStatus: string;
   releaseStatus: string;
@@ -128,9 +130,19 @@ function NodeStage({
                         <p className="mt-0.5 text-xs text-stone-500">{isLesson ? 'Bài học' : activity.type === 'QUIZ' ? 'Bài kiểm tra' : isVideo ? 'Video lịch sử' : activity.type} · {activity.isRequired ? 'Bắt buộc' : 'Tùy chọn'}{done ? ' · Đã hoàn thành' : ''}</p>
                       </div>
                       {!locked && canRead && href && ((done && (started || completed)) || (isVideo && completed) || (!done && canExecute && started && (isLesson || lessonsDone))) && (
-                        <Link href={href} className="inline-flex w-full shrink-0 items-center justify-center gap-1.5 rounded-lg bg-[#8a5429] px-3 py-2.5 text-xs font-semibold text-white transition hover:bg-[#683d1d] sm:w-auto">
-                          {isVideo ? (done ? 'Xem lại video' : 'Xem video') : done ? (isLesson ? 'Xem lại' : 'Xem kết quả') : isLesson ? 'Học ngay' : interactive ? 'Thực hiện' : 'Làm Quiz'} <ArrowRight size={13} />
-                        </Link>
+                        isLesson && activity.lessonSlug && onLessonClick ? (
+                          <button
+                            type="button"
+                            onClick={() => onLessonClick(activity.lessonSlug!, href, activity.title)}
+                            className="inline-flex w-full shrink-0 items-center justify-center gap-1.5 rounded-lg bg-[#8a5429] px-3 py-2.5 text-xs font-semibold text-white transition hover:bg-[#683d1d] sm:w-auto"
+                          >
+                            {done ? 'Xem lại' : 'Học ngay'} <ArrowRight size={13} />
+                          </button>
+                        ) : (
+                          <Link href={href} className="inline-flex w-full shrink-0 items-center justify-center gap-1.5 rounded-lg bg-[#8a5429] px-3 py-2.5 text-xs font-semibold text-white transition hover:bg-[#683d1d] sm:w-auto">
+                            {isVideo ? (done ? 'Xem lại video' : 'Xem video') : done ? (isLesson ? 'Xem lại' : 'Xem kết quả') : isLesson ? 'Học ngay' : interactive ? 'Thực hiện' : 'Làm Quiz'} <ArrowRight size={13} />
+                          </Link>
+                        )
                       )}
                     </div>
                   );
@@ -184,6 +196,21 @@ export default function CampaignDetailPage() {
   const nodeRewardMutation = useClaimNodeReward();
   const campaignRewardMutation = useClaimCampaignReward();
   const busy = enrollMutation.isPending || startMutation.isPending || syncMutation.isPending || nodeRewardMutation.isPending || campaignRewardMutation.isPending;
+  const router = useRouter();
+  const [lockedLessonModal, setLockedLessonModal] = useState<{ title: string; message: string } | null>(null);
+
+  const handleLessonClick = async (lessonSlug: string, href: string, title: string) => {
+    try {
+      await api.get(`/api/lessons/${encodeURIComponent(lessonSlug)}`);
+      router.push(href);
+    } catch (err) {
+      const message =
+        err instanceof Error && err.message
+          ? err.message
+          : 'Bài học này hiện đang bị khóa. Vui lòng hoàn thành các bài học hoặc khối lớp trước đó để mở khóa.';
+      setLockedLessonModal({ title, message });
+    }
+  };
 
   const campaign = campaignQuery.data;
   const release = campaign?.releases[0];
@@ -337,7 +364,7 @@ export default function CampaignDetailPage() {
                 {nodes.length === 0 ? <p className="relative z-10 py-8 text-center text-[#806a50]">Chiến dịch chưa có chặng học tập.</p> : (
                   <div className="relative z-10 space-y-10 md:space-y-10">
                     {nodes.map((node, index) => (
-                      <NodeStage key={node.id} campaignId={campaignId} node={node} enrollmentStatus={progress.status} releaseStatus={enrollment?.release.status ?? 'DRAFT'} index={index} expanded={activeNodeId === node.id} onToggle={() => setSelectedNodeId(activeNodeId === node.id ? '' : node.id)} busy={busy} onStart={(id) => execute(() => startMutation.mutateAsync(id), 'Đã bắt đầu Node!')} onSync={(id) => execute(() => syncMutation.mutateAsync(id), 'Đã đồng bộ tiến độ!')} onClaim={claimNode} />
+                      <NodeStage key={node.id} campaignId={campaignId} node={node} enrollmentStatus={progress.status} releaseStatus={enrollment?.release.status ?? 'DRAFT'} index={index} expanded={activeNodeId === node.id} onToggle={() => setSelectedNodeId(activeNodeId === node.id ? '' : node.id)} busy={busy} onStart={(id) => execute(() => startMutation.mutateAsync(id), 'Đã bắt đầu Node!')} onSync={(id) => execute(() => syncMutation.mutateAsync(id), 'Đã đồng bộ tiến độ!')} onClaim={claimNode} onLessonClick={handleLessonClick} />
                     ))}
                   </div>
                 )}
@@ -353,6 +380,62 @@ export default function CampaignDetailPage() {
         )}
       </div>
       {reveal && <RewardReveal reward={reveal} onClose={() => setReveal(null)} />}
+      {lockedLessonModal && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
+          onClick={() => setLockedLessonModal(null)}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            className="w-full max-w-md rounded-2xl border border-[#dccbad] bg-[#fffaf0] p-5 sm:p-6 shadow-xl space-y-4"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-start justify-between gap-3">
+              <div className="flex items-center gap-2.5">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-amber-100 text-amber-800">
+                  <Lock size={18} aria-hidden="true" />
+                </div>
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-wide text-[#806a50]">
+                    Bài học chưa mở khóa
+                  </p>
+                  <h3 className="font-serif text-base sm:text-lg font-bold text-[#392b20] leading-snug">
+                    {lockedLessonModal.title}
+                  </h3>
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => setLockedLessonModal(null)}
+                aria-label="Đóng thông báo"
+                className="rounded-md p-1 text-[#806a50] hover:bg-stone-200/60"
+              >
+                <X size={18} aria-hidden="true" />
+              </button>
+            </div>
+            <div className="rounded-xl border border-[#e8ddc9] bg-white/90 p-3.5 text-sm text-[#49382a] leading-relaxed">
+              <p>{lockedLessonModal.message}</p>
+            </div>
+            <div className="flex flex-wrap items-center justify-end gap-2 pt-1">
+              <button
+                type="button"
+                onClick={() => setLockedLessonModal(null)}
+                className="rounded-lg border border-[#dccbad] bg-white px-3.5 py-2 text-xs font-semibold text-[#392b20] hover:bg-stone-50"
+              >
+                Đóng
+              </button>
+              <Link
+                href="/lessons"
+                className="inline-flex items-center gap-1.5 rounded-lg bg-[#8a5429] px-3.5 py-2 text-xs font-semibold text-white hover:bg-[#683d1d]"
+              >
+                <span>Về danh sách bài học</span>
+                <ArrowRight size={13} aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+        </div>
+      )}
     </main>
   );
 }

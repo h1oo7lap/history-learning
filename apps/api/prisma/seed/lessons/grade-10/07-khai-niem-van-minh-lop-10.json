@@ -3,7 +3,7 @@
   "slug": "07-khai-niem-van-minh-lop-10",
   "chapter": "Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại",
   "summary": "Phân biệt khái niệm \"văn hóa\" và \"văn minh\", nhận diện các tiêu chuẩn đánh giá một nền văn minh và khái quát tiến trình văn minh nhân loại.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 7,
@@ -19,69 +19,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Khái niệm văn minh",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Khái niệm văn minh\" (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Khái niệm văn minh",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Khái niệm văn minh\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Khái niệm văn minh",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Khái niệm văn minh\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Khái niệm văn minh",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Khái niệm văn minh\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Phân biệt được sự khác nhau và mối liên hệ giữa văn hóa và văn minh.\n- Nêu được những tiêu chí cơ bản đánh giá sự ra đời của một nền văn minh.\n- Khái quát được các nền văn minh lớn thời cổ – trung đại ở phương Đông và phương Tây."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, học sinh có thể:\n\n- Giải thích được khái niệm văn hóa và khái niệm văn minh.\n- Phân biệt được sự khác nhau và mối liên hệ giữa văn hóa với văn minh.\n- Nêu được các tiêu chuẩn cơ bản đánh giá sự ra đời của một nền văn minh.\n- Khái quát được các trung tâm văn minh lớn thời cổ – trung đại ở phương Đông và phương Tây."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Phân biệt \"Văn hóa\" và \"Văn minh\"\n- **Văn hóa**: Tổng thể những giá trị vật chất và tinh thần do con người sáng tạo ra trong lịch sử (xuất hiện cùng loài người).\n- **Văn minh**: Là trạng thái phát triển **cao** của văn hóa, gắn với sự xuất hiện của **nhà nước**, **chữ viết**, **đô thị** và trình độ tổ chức xã hội tiến bộ (hình thành từ thời cổ đại).\n\n### 2. Tiến trình văn minh cổ – trung đại\n- **Phương Đông**: Ra đời sớm bên các dòng sông lớn (Ai Cập, Lưỡng Hà, Ấn Độ, Trung Hoa).\n- **Phương Tây**: Gắn với biển Địa Trung Hải, phát triển rực rỡ ở Hy Lạp – Rô-ma cổ đại và thời kì Văn hóa Phục hưng."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Khái niệm văn minh",
-      "caption": "Tư liệu minh họa: Khái niệm văn minh (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Khái niệm văn minh — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Khái niệm văn hóa và văn minh\n\n- **Văn hóa:** Là tổng thể những giá trị vật chất và tinh thần do con người sáng tạo ra trong quá trình lịch sử (ngôn ngữ, phong tục, tín ngưỡng, công cụ, nghệ thuật...). Văn hóa xuất hiện **cùng với sự ra đời của loài người**.\n- **Văn minh:** Là trạng thái tiến bộ cả về vật chất và tinh thần của xã hội loài người; là bước phát triển **cao** của văn hóa khi xã hội đạt tới trình độ tổ chức chặt chẽ. Văn minh chỉ xuất hiện khi loài người bước vào **xã hội có giai cấp và nhà nước**.\n\n### 2.2. Phân biệt và liên hệ giữa văn hóa và văn minh\n\n- **Về thời điểm ra đời:** Văn hóa có từ thời nguyên thủy; văn minh hình thành từ thời cổ đại (khoảng thiên niên kỉ IV TCN).\n- **Về phạm vi và tính chất:** Văn hóa mang đậm bản sắc riêng của từng dân tộc, vùng miền; văn minh thường có tính chất phổ quát, liên khu vực và gắn liền với trình độ phát triển kĩ thuật, tổ chức xã hội.\n- **Về tiêu chuẩn nhận diện văn minh:** Một cộng đồng bước vào thời kì văn minh khi có các dấu hiệu cơ bản như **nhà nước**, **chữ viết**, **đô thị**, **pháp luật** và sự phát triển của khoa học, nghệ thuật, công cụ kim loại.\n- **Mối liên hệ:** Văn minh bắt nguồn từ nền tảng văn hóa và là trình độ phát triển cao của văn hóa.\n\n### 2.3. Khái quát tiến trình văn minh thế giới thời cổ – trung đại\n\n- **Ở phương Đông:** Các nền văn minh ra đời sớm (khoảng thiên niên kỉ IV – III TCN) trên lưu vực các dòng sông lớn có đất đai phì nhiêu, thuận lợi cho nông nghiệp tưới tiêu: **Ai Cập** (sông Nin), **Lưỡng Hà** (sông Ti-grơ và Ơ-phơ-rát), **Ấn Độ** (sông Ấn, sông Hằng) và **Trung Hoa** (Hoàng Hà, Trường Giang).\n- **Ở phương Tây:** Hình thành muộn hơn (khoảng thiên niên kỉ I TCN) bên bờ biển Địa Trung Hải, gắn với kinh tế thủ công nghiệp và thương mại hàng hải: **Hy Lạp – La Mã cổ đại**, và sau này là phong trào **Văn hóa Phục hưng** ở Tây Âu (thế kỉ XIV – XVII)."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Điểm khác biệt cơ bản nhất giữa \"văn hóa\" và \"văn minh\" là gì? (Gợi ý: Văn hóa có từ khi loài người xuất hiện, còn văn minh chỉ trình độ phát triển cao gắn với nhà nước và chữ viết.)\n2. Những dấu hiệu nào chứng tỏ một cộng đồng đã bước vào thời kì văn minh? (Gợi ý: Xuất hiện nhà nước, chữ viết, đô thị, công cụ kim loại.)\n3. Kể tên các nền văn minh lớn ở phương Đông thời cổ đại."
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Nêu điểm khác nhau cơ bản giữa \"văn hóa\" và \"văn minh\".\n\nGợi ý: Văn hóa xuất hiện cùng loài người, bao gồm toàn bộ giá trị vật chất và tinh thần mang bản sắc riêng của từng cộng đồng; văn minh là trình độ phát triển cao của văn hóa, chỉ xuất hiện khi có nhà nước, chữ viết và đô thị.\n\n**Câu 2.** Những tiêu chuẩn cơ bản nào đánh dấu một xã hội đã bước vào thời kì văn minh?\n\nGợi ý: Sự ra đời của nhà nước, chữ viết, các đô thị cổ, công cụ kim loại và trình độ tổ chức xã hội – khoa học phát triển.\n\n**Câu 3.** Kể tên các nền văn minh lớn ở phương Đông thời cổ – trung đại và các dòng sông gắn liền với chúng.\n\nGợi ý: Văn minh Ai Cập (sông Nin), Lưỡng Hà (sông Ti-grơ và Ơ-phơ-rát), Ấn Độ (sông Ấn và sông Hằng), Trung Hoa (sông Hoàng Hà và Trường Giang).\n\n**Câu 4.** Vì sao các nền văn minh phương Đông cổ đại lại hình thành sớm bên các dòng sông lớn?\n\nGợi ý: Vì lưu vực sông lớn có đất phù sa màu mỡ, nguồn nước dồi dào thuận lợi cho nông nghiệp trồng trọt và chăn nuôi phát triển sớm, thúc đẩy nhu cầu liên kết trị thủy và hình thành nhà nước."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- **Văn hóa** ra đời cùng loài người; **văn minh** là trạng thái phát triển cao của văn hóa gắn với **nhà nước, chữ viết và đô thị**.\n- Thời cổ – trung đại hình thành hai khu vực văn minh lớn: **phương Đông** (Ai Cập, Lưỡng Hà, Ấn Độ, Trung Hoa) bên các dòng sông lớn và **phương Tây** (Hy Lạp – La Mã, Phục hưng) gắn với Địa Trung Hải và Tây Âu."
     }
   ]
 }

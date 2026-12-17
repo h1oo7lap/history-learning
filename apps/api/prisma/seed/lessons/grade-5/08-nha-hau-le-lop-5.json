@@ -2,8 +2,8 @@
   "title": "Nhà Hậu Lê",
   "slug": "08-nha-hau-le-lop-5",
   "chapter": "Chủ đề 2. Đại Việt thời Hậu Lê",
-  "summary": "Tìm hiểu tổ chức bộ máy nhà nước quân chủ chuyên chế thời Hậu Lê (nhà Lê sơ) phát triển chặt chẽ từ trung ương đến địa phương.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "summary": "Tìm hiểu sự ra đời và quá trình củng cố nhà nước thời Lê sơ, đặc biệt là cải cách hành chính, tổ chức bộ máy chính quyền và pháp luật dưới thời vua Lê Thánh Tông.",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/2b/An_Nam_qu%E1%BB%91c_%C4%91%E1%BB%93.png",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 8,
@@ -16,71 +16,56 @@
   "periods": [
     "trieu-le-so"
   ],
-  "characters": [],
-  "events": [],
-  "media": [
+  "characters": [
     {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Nhà Hậu Lê",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Nhà Hậu Lê\" (Chủ đề 2. Đại Việt thời Hậu Lê).",
-      "displayOrder": 1
+      "slug": "le-loi",
+      "role": "Người lập triều Hậu Lê"
     },
     {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Nhà Hậu Lê",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Nhà Hậu Lê\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Nhà Hậu Lê",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Nhà Hậu Lê\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Nhà Hậu Lê",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Nhà Hậu Lê\".",
-      "displayOrder": 4
+      "slug": "le-thanh-tong",
+      "role": "Vị vua anh minh"
     }
   ],
+  "events": [],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Biết hoàn cảnh ra đời của nhà Hậu Lê (1428).\n- Trình bày được cách tổ chức bộ máy nhà nước và hệ thống luật pháp thời Hậu Lê.\n- Nhận xét được sự phát triển ổn định của đất nước dưới triều Hậu Lê."
+      "text": "## 1. Mục tiêu bài học\n\n- Biết nhà Lê sơ được thành lập năm 1428 sau thắng lợi của khởi nghĩa Lam Sơn.\n- Nêu được những nét chính trong tổ chức bộ máy nhà nước thời Lê sơ.\n- Biết một số nội dung về cải cách hành chính và pháp luật dưới thời vua Lê Thánh Tông.\n- Hiểu được vai trò của nhà nước trong việc quản lí đất nước và phát triển đời sống nhân dân."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### Nhà Hậu Lê ra đời và củng cố chính quyền\n- Năm **1428**, Lê Lợi lên ngôi hoàng đế, khôi phục quốc hiệu **Đại Việt**, mở đầu triều đại **Hậu Lê** (thời kì phát triển rực rỡ nhất là thế kỉ XV).\n\n### Tổ chức bộ máy nhà nước chặt chẽ\n- Quyền lực tập trung cao độ vào tay **nhà vua**, bỏ chức Tể tướng để vua trực tiếp điều hành 6 bộ (Lại, Hộ, Lễ, Binh, Hình, Công).\n- Cả nước được chia thành các **đạo** (sau là 13 đạo thừa tuyên), dưới đạo có phủ, huyện, châu, xã.\n- Quân đội được xây dựng vững mạnh, kết hợp chặt chẽ giữa bảo vệ biên cương và sản xuất nông nghiệp (chính sách *lộc điền*, *quân điền*)."
+      "text": "## 2. Kiến thức trọng tâm\n\n### Sự ra đời của nhà Hậu Lê\n\n- Năm **1428**, sau thắng lợi của khởi nghĩa Lam Sơn, Lê Lợi lên ngôi hoàng đế, lấy niên hiệu Thuận Thiên và mở đầu triều **Lê sơ**.\n- Nhà nước Đại Việt từng bước được củng cố, đất nước bước vào giai đoạn phát triển mới.\n- Thời Lê sơ, đặc biệt dưới triều vua Lê Thánh Tông (1460–1497), bộ máy nhà nước được tổ chức chặt chẽ và hoàn thiện hơn.\n\n### Tổ chức bộ máy nhà nước\n\n- **Ở trung ương:** Nhà vua đứng đầu và nắm quyền lực cao nhất. Dưới thời Lê Thánh Tông, hệ thống **Lục bộ** được hoàn thiện, gồm: Bộ Lại, Bộ Hộ, Bộ Lễ, Bộ Binh, Bộ Hình và Bộ Công.\n- Bên cạnh đó, triều đình có các cơ quan giúp việc và giám sát hoạt động của quan lại, góp phần tăng cường quản lí đất nước.\n- **Ở địa phương:** Năm 1466, Lê Thánh Tông tổ chức lại đơn vị hành chính, chia cả nước thành 12 đạo thừa tuyên và phủ Trung Đô. Năm 1471, lập thêm thừa tuyên Quảng Nam, hình thành hệ thống 13 thừa tuyên.\n- Dưới thừa tuyên là phủ, huyện, châu và xã. Chính quyền được tổ chức theo nhiều cấp từ trung ương đến địa phương.\n\n### Pháp luật và quản lí đất nước\n\n- Nhà Lê chú trọng xây dựng pháp luật để quản lí xã hội. Bộ **Quốc triều hình luật**, thường gọi là **Luật Hồng Đức**, được bổ sung và hoàn thiện dưới thời Lê Thánh Tông.\n- Bộ luật có những quy định về tổ chức nhà nước, quan hệ gia đình, tài sản và trật tự xã hội; trong đó có một số quy định bảo vệ quyền lợi của phụ nữ và những người yếu thế.\n- Nhà nước chú trọng tuyển chọn người tài thông qua thi cử và kiểm tra hoạt động của quan lại.\n- Chính sách **quân điền** được hoàn thiện dưới thời Lê Thánh Tông, nhằm phân chia ruộng đất công theo quy định cho các đối tượng trong xã hội. Chính sách này góp phần ổn định sản xuất nông nghiệp và đời sống ở các địa phương."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Nhà Hậu Lê",
-      "caption": "Tư liệu minh họa: Nhà Hậu Lê (Chủ đề 2. Đại Việt thời Hậu Lê) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/An_Nam_qu%E1%BB%91c_%C4%91%E1%BB%93.png",
+      "alt": "Bản đồ An Nam quốc đồ, thể hiện Đại Việt thời Hồng Đức năm 1490",
+      "caption": "An Nam quốc đồ – bản đồ Đại Việt thời Hồng Đức năm 1490. Tư liệu bản đồ do Capon thực hiện, được Wikimedia Commons ghi nhận thuộc phạm vi công cộng tại Việt Nam."
     },
     {
       "id": "blk-aud-1",
       "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Nhà Hậu Lê — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://res.cloudinary.com/dshyrky7d/video/upload/v1797495884/d3m8evoitzbtoyrphd2m.mp3",
+      "title": "Audio bài học: Nhà Hậu Lê"
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Nhà Hậu Lê được thành lập vào năm nào? (Gợi ý: Năm 1428.)\n2. Bộ máy nhà nước thời Hậu Lê có điểm gì khác so với các triều đại trước? (Gợi ý: Quyền lực tập trung trực tiếp vào vua qua 6 bộ, quản lí chặt chẽ đến tận cấp xã.)\n3. Chính sách chia ruộng đất công (quân điền) giúp ích gì cho người nông dân?"
+      "text": "## 3. Những mốc thời gian cần nhớ\n\n- **1428:** Lê Lợi lên ngôi hoàng đế, mở đầu triều Lê sơ.\n- **1465:** Lục bộ được hoàn thiện và trở thành hệ thống cơ quan quan trọng ở trung ương dưới thời Lê Thánh Tông.\n- **1466:** Tổ chức lại đơn vị hành chính địa phương, lập 12 đạo thừa tuyên và phủ Trung Đô.\n- **1471:** Thành lập thừa tuyên Quảng Nam, nâng số thừa tuyên lên 13.\n- **1483:** Quốc triều hình luật được ghi nhận trong hệ thống pháp luật thời Lê Thánh Tông.\n- **1490:** Hoàn thành bản đồ Hồng Đức, thể hiện phạm vi lãnh thổ và các đơn vị hành chính của Đại Việt."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Câu hỏi ôn tập\n\n1. Nhà Lê sơ được thành lập vào năm nào?\n   - Gợi ý: Năm 1428, sau thắng lợi của khởi nghĩa Lam Sơn.\n\n2. Lục bộ gồm những cơ quan nào?\n   - Gợi ý: Bộ Lại, Bộ Hộ, Bộ Lễ, Bộ Binh, Bộ Hình và Bộ Công.\n\n3. Dưới thời Lê Thánh Tông, cả nước được tổ chức thành bao nhiêu đạo thừa tuyên?\n   - Gợi ý: 13 đạo thừa tuyên sau khi thành lập thêm thừa tuyên Quảng Nam năm 1471.\n\n4. Luật Hồng Đức có vai trò gì trong việc quản lí đất nước?\n   - Gợi ý: Đưa ra các quy định về tổ chức nhà nước và trật tự xã hội, góp phần củng cố việc quản lí đất nước.\n\n5. Chính sách quân điền nhằm mục đích gì?\n   - Gợi ý: Phân chia ruộng đất công theo quy định, góp phần ổn định sản xuất và đời sống."
+    },
+    {
+      "id": "blk-5",
+      "type": "text",
+      "text": "## 5. Ghi nhớ\n\nNăm 1428, nhà Lê sơ được thành lập sau thắng lợi của khởi nghĩa Lam Sơn. Dưới thời vua Lê Thánh Tông, bộ máy nhà nước được tổ chức chặt chẽ từ trung ương đến địa phương. Pháp luật, thi cử và chính sách quản lí ruộng đất cũng được chú trọng. Những cải cách này góp phần củng cố nhà nước Đại Việt và đưa đất nước phát triển mạnh mẽ trong thế kỉ XV."
     }
   ]
 }

@@ -1,45 +1,247 @@
 {
   "title": "Kiểm tra: Chiến tranh lạnh",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Chiến tranh lạnh\" (Chủ đề 2. Thế giới sau năm 1945).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Chiến tranh lạnh\"?",
+      "content": "Sự kiện nào vào tháng 3/1947 đánh dấu sự khởi đầu của Chiến tranh lạnh?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Chiến tranh lạnh\".",
+      "explanation": "Tháng 3/1947, Tổng thống Mỹ H. Tru-man đọc diễn văn trước Quốc hội Mỹ (Học thuyết Tru-man), khẳng định sự tồn tại của Liên Xô là mối nguy hiểm và đề nghị viện trợ cho Hy Lạp, Thổ Nhĩ Kỳ.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Học thuyết Tru-man của Tổng thống Mỹ H. Tru-man",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Hội nghị I-an-ta tại Liên Xô",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Sự ra đời của Tổ chức Hiệp ước Vác-sa-va",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Cuộc gặp thượng đỉnh tại đảo Man-ta",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Chiến tranh lạnh\" là Đúng hay Sai?",
+      "content": "Tháng 6/1947, Mỹ thực hiện kế hoạch nào nhằm viện trợ kinh tế để phục hồi Tây Âu và lôi kéo các nước này về phe mình?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Về kinh tế, Mỹ thực hiện Kế hoạch Mác-san (6/1947) viện trợ kinh tế để phục hồi Tây Âu và tập hợp lực lượng đối đầu với Liên Xô.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Kế hoạch Mác-san",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chính sách mới (New Deal)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hội đồng Tương trợ kinh tế (SEV)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chính sách kinh tế mới (NEP)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Khối quân sự nào được Mỹ và các nước phương Tây thành lập vào tháng 4/1949?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 4/1949, Mỹ và các nước phương Tây thành lập khối quân sự Tổ chức Hiệp ước Bắc Đại Tây Dương (NATO).",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Tổ chức Hiệp ước Bắc Đại Tây Dương (NATO)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tổ chức Hiệp ước Vác-sa-va",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hội đồng Tương trợ kinh tế (SEV)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hội Quốc liên",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Để đối trọng với khối NATO, tháng 5/1955 Liên Xô và các nước Đông Âu đã thành lập tổ chức quân sự nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 5/1955, Liên Xô và các nước Đông Âu thành lập Tổ chức Hiệp ước Vác-sa-va, tạo thế đối đầu trực diện về quân sự ở châu Âu.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Tổ chức Hiệp ước Vác-sa-va",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hội đồng Tương trợ kinh tế (SEV)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Mặt trận Đồng minh chống phát xít",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Liên hợp quốc",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1949, Liên Xô và các nước Đông Âu đã thành lập tổ chức kinh tế nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đáp lại Kế hoạch Mác-san của Mỹ, năm 1949 Liên Xô và các nước Đông Âu thành lập Hội đồng Tương trợ kinh tế (SEV).",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Hội đồng Tương trợ kinh tế (SEV)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Kế hoạch Mác-san",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Liên minh châu Âu (EU)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tổ chức Thương mại Thế giới (WTO)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Chiến tranh lạnh chính thức chấm dứt vào thời gian nào và tại đâu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 12/1989, tại đảo Man-ta (Địa Trung Hải), Tổng thống Mỹ G. Bu-sơ và Tổng Bí thư Đảng Cộng sản Liên Xô M. Goóc-ba-chốp chính thức tuyên bố chấm dứt Chiến tranh lạnh.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Tháng 12/1989 tại đảo Man-ta (Địa Trung Hải)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tháng 2/1945 tại I-an-ta (Liên Xô)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tháng 5/1975 tại Pa-ri (Pháp)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tháng 10/1991 tại Niu Oóc (Mỹ)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong suốt thời kỳ Chiến tranh lạnh, Mỹ và Liên Xô đã trực tiếp nổ súng giao chiến quân sự với nhau trên lãnh thổ của hai nước.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Chiến tranh lạnh\".",
-      "displayOrder": 2,
+      "explanation": "Sai. Chiến tranh lạnh là cuộc đối đầu căng thẳng toàn diện nhưng không xảy ra xung đột quân sự trực tiếp giữa hai siêu cường Mỹ và Liên Xô, mà chủ yếu qua chạy đua vũ trang và các cuộc chiến tranh cục bộ.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Mỹ và Liên Xô đã can dự vào nhiều cuộc chiến tranh cục bộ ở châu Á, châu Phi, Mỹ La-tinh như Chiến tranh Triều Tiên và Chiến tranh Việt Nam.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Dù không trực tiếp giao chiến với nhau, hai siêu cường đã can dự sâu vào nhiều cuộc chiến tranh cục bộ.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Chiến tranh lạnh đã đẩy thế giới vào tình trạng căng thẳng kéo dài hơn 4 thập kỷ và tiêu tốn nguồn lực tài chính khổng lồ cho chạy đua vũ trang.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Cuộc chạy đua vũ trang làm tiêu tốn nguồn lực khổng lồ trong khi nhiều khu vực vẫn đói nghèo, bệnh tật, đồng thời làm nhiều quốc gia bị chia cắt.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Việc chấm dứt Chiến tranh lạnh năm 1989 đã mở ra xu thế hòa hoãn và hợp tác quốc tế.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Tuyên bố chấm dứt Chiến tranh lạnh tại đảo Man-ta (12/1989) đã khép lại hơn 4 thập kỷ đối đầu căng thẳng Đông – Tây.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

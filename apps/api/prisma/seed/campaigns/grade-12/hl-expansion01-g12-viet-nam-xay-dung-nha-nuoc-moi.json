@@ -1,0 +1,1542 @@
+{
+  "slug": "hl-expansion01-g12-viet-nam-xay-dung-nha-nuoc-moi",
+  "grade": "GRADE_12",
+  "status": "ACTIVE",
+  "title": "Việt Nam xây dựng nhà nước mới, 1945–1950",
+  "description": "Đối chiếu thể lệ bầu cử, cách tổ chức xóa mù chữ và những bước mở rộng quan hệ ngoại giao.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "hl-expansion01-g12-tong-tuyen-cu-1946",
+      "title": "Tổng tuyển cử 1946: từ thể lệ đến Quốc hội khóa I",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Tổng tuyển cử 1946: từ thể lệ đến Quốc hội khóa I",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "hl-expansion01-g12-tong-tuyen-cu-1946"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Tổng tuyển cử 1946: từ thể lệ đến Quốc hội khóa I",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Tổng tuyển cử 1946: từ thể lệ đến Quốc hội khóa I"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "EXPLORATION",
+          "title": "Đọc ba thẻ tư liệu",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "exploration",
+            "payload": {
+              "points": [
+                {
+                  "id": "photo",
+                  "label": "1945 – Chuẩn bị",
+                  "description": "Ban hành sắc lệnh tổ chức và thể lệ bầu cử"
+                },
+                {
+                  "id": "memo",
+                  "label": "6/1/1946 – Tổng tuyển cử",
+                  "description": "Cử tri bầu đại biểu Quốc hội khóa I"
+                },
+                {
+                  "id": "limits",
+                  "label": "2/3/1946 – Kỳ họp đầu",
+                  "description": "Quốc hội khóa I tiến hành kỳ họp thứ nhất"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Ghi một cụm từ nhớ được từ mỗi thẻ.",
+              "completionRule": "ALL_POINTS"
+            },
+            "instructions": "Mở cả ba thẻ và đọc chú thích.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-2",
+          "type": "IDENTIFICATION",
+          "title": "Nhận diện chi tiết trong bài",
+          "isRequired": true,
+          "displayOrder": 4,
+          "config": {
+            "kind": "identification",
+            "payload": {
+              "options": [
+                {
+                  "id": "book",
+                  "label": "Triệu tập kỳ họp ngày 2/3/1946"
+                },
+                {
+                  "id": "event",
+                  "label": "Quy định việc tổ chức Tổng tuyển cử"
+                },
+                {
+                  "id": "explain",
+                  "label": "Thành lập Nha Bình dân học vụ"
+                }
+              ],
+              "question": "Sắc lệnh 14-SL gắn với việc gì?"
+            },
+            "validation": {
+              "explanation": "Quy định việc tổ chức Tổng tuyển cử. Đối chiếu Lịch sử Việt Nam, tập 10, Đinh Thị Thu Cúc (chủ biên), 2017, tr. 76.",
+              "correctOptionId": "event"
+            },
+            "instructions": "Chọn đáp án có căn cứ trong bài học.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-3",
+          "type": "MATCHING",
+          "title": "Nối tư liệu với thông tin",
+          "isRequired": true,
+          "displayOrder": 5,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "photo",
+                  "label": "1945 – Chuẩn bị"
+                },
+                {
+                  "id": "letter",
+                  "label": "6/1/1946 – Tổng tuyển cử"
+                },
+                {
+                  "id": "study",
+                  "label": "2/3/1946 – Kỳ họp đầu"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "research",
+                  "label": "Quốc hội khóa I tiến hành kỳ họp thứ nhất"
+                },
+                {
+                  "id": "view",
+                  "label": "Ban hành sắc lệnh tổ chức và thể lệ bầu cử"
+                },
+                {
+                  "id": "account",
+                  "label": "Cử tri bầu đại biểu Quốc hội khóa I"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Kiểm tra lại từng cặp với ba thẻ tư liệu.",
+              "correctPairs": [
+                {
+                  "leftId": "photo",
+                  "rightId": "view"
+                },
+                {
+                  "leftId": "letter",
+                  "rightId": "account"
+                },
+                {
+                  "leftId": "study",
+                  "rightId": "research"
+                }
+              ]
+            },
+            "instructions": "Ghép nhan đề thẻ với lời giải thích.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-4",
+          "type": "TIMELINE",
+          "title": "Sắp xếp ba bước",
+          "isRequired": true,
+          "displayOrder": 6,
+          "config": {
+            "kind": "ordering",
+            "payload": {
+              "items": [
+                {
+                  "id": "write",
+                  "label": "2/3/1946 – Kỳ họp đầu"
+                },
+                {
+                  "id": "observe",
+                  "label": "1945 – Chuẩn bị"
+                },
+                {
+                  "id": "cross",
+                  "label": "6/1/1946 – Tổng tuyển cử"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Thứ tự là 1945 – Chuẩn bị, rồi 6/1/1946 – Tổng tuyển cử, rồi 2/3/1946 – Kỳ họp đầu.",
+              "correctOrder": [
+                "observe",
+                "cross",
+                "write"
+              ]
+            },
+            "instructions": "Xếp thẻ theo trình tự trình bày trong bài.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-5",
+          "type": "MINIGAME",
+          "title": "Phân loại thông tin",
+          "isRequired": true,
+          "displayOrder": 7,
+          "config": {
+            "kind": "classification",
+            "payload": {
+              "items": [
+                {
+                  "id": "shape",
+                  "label": "Ban hành sắc lệnh tổ chức và thể lệ bầu cử"
+                },
+                {
+                  "id": "untold",
+                  "label": "Tỷ lệ đi bầu chính xác ở từng địa phương"
+                },
+                {
+                  "id": "stamp",
+                  "label": "Quốc hội khóa I tiến hành kỳ họp thứ nhất"
+                }
+              ],
+              "groups": [
+                {
+                  "id": "known",
+                  "label": "Có thể đọc từ nguồn"
+                },
+                {
+                  "id": "unknown",
+                  "label": "Cần thêm tư liệu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ sự kiện đã có trong bài. Dữ liệu định lượng còn lại cần nguồn riêng.",
+              "correctAssignments": [
+                {
+                  "itemId": "shape",
+                  "groupId": "known"
+                },
+                {
+                  "itemId": "untold",
+                  "groupId": "unknown"
+                },
+                {
+                  "itemId": "stamp",
+                  "groupId": "known"
+                }
+              ]
+            },
+            "instructions": "Phân biệt thông tin có trong bài với dữ liệu cần tìm thêm.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-6",
+          "type": "MINIGAME",
+          "title": "Chọn cách kiểm tra nguồn",
+          "isRequired": true,
+          "displayOrder": 8,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "fast",
+                  "label": "Chọn câu trả lời theo độ dài"
+                },
+                {
+                  "id": "check",
+                  "label": "Đọc tập 10, tr. 75–76 và ghi phần nguồn xác nhận"
+                },
+                {
+                  "id": "merge",
+                  "label": "Chỉ xem biểu tượng của chặng"
+                }
+              ],
+              "question": "Muốn kiểm tra thông tin ở mục “Bài toán xây dựng thể chế”, em sẽ làm gì?"
+            },
+            "validation": {
+              "explanation": "Đọc tập 10, tr. 75–76 và ghi phần nguồn xác nhận.",
+              "correctOptionId": "check"
+            },
+            "instructions": "Chọn thao tác giúp kiểm chứng thông tin.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-7",
+          "type": "MINIGAME",
+          "title": "Đặt hai thẻ vào hồ sơ",
+          "isRequired": true,
+          "displayOrder": 9,
+          "config": {
+            "kind": "placement",
+            "payload": {
+              "items": [
+                {
+                  "id": "account",
+                  "label": "Tỷ lệ đi bầu chính xác ở từng địa phương"
+                },
+                {
+                  "id": "construction",
+                  "label": "Ban hành sắc lệnh tổ chức và thể lệ bầu cử"
+                }
+              ],
+              "slots": [
+                {
+                  "x": 24,
+                  "y": 50,
+                  "id": "left",
+                  "label": "Có căn cứ trong bài"
+                },
+                {
+                  "x": 76,
+                  "y": 50,
+                  "id": "right",
+                  "label": "Cần tìm thêm tư liệu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ sự kiện đã có trong bài. Dữ liệu định lượng còn lại cần nguồn riêng.",
+              "correctPlacements": [
+                {
+                  "itemId": "account",
+                  "slotId": "right"
+                },
+                {
+                  "itemId": "construction",
+                  "slotId": "left"
+                }
+              ]
+            },
+            "instructions": "Kéo mỗi thẻ đến ngăn phù hợp với thông tin em đã đọc.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-8",
+          "type": "MINIGAME",
+          "title": "Thực hiện từng bước xử lý tư liệu",
+          "isRequired": true,
+          "displayOrder": 10,
+          "config": {
+            "kind": "sequence_action",
+            "payload": {
+              "states": [
+                {
+                  "id": "start",
+                  "label": "Bắt đầu",
+                  "description": "Xác định thông tin cần đối chiếu: 1945 – Chuẩn bị."
+                },
+                {
+                  "id": "mid1",
+                  "label": "Đã có dữ liệu",
+                  "description": "Tìm nhóm tư liệu tiếp theo về 6/1/1946 – Tổng tuyển cử."
+                },
+                {
+                  "id": "mid2",
+                  "label": "Đã đối chiếu",
+                  "description": "Đã đối chiếu. Ghi một kết luận trong phạm vi tài liệu."
+                },
+                {
+                  "id": "done",
+                  "label": "Hoàn thành",
+                  "description": "Đã hoàn thành. Nhớ chỉ ra điều cần kiểm chứng thêm."
+                },
+                {
+                  "id": "retry",
+                  "label": "Cần làm lại",
+                  "description": "Đọc trang nguồn trước khi đưa ra kết luận."
+                }
+              ],
+              "actions": [
+                {
+                  "id": "write",
+                  "label": "Viết nhận định kèm căn cứ"
+                },
+                {
+                  "id": "observe",
+                  "label": "Đọc chi tiết và chú thích của từng nguồn"
+                },
+                {
+                  "id": "cross",
+                  "label": "Đối chiếu hai nguồn"
+                },
+                {
+                  "id": "guess",
+                  "label": "Kết luận ngay khi chưa đọc nguồn"
+                }
+              ],
+              "maxActions": 4,
+              "transitions": [
+                {
+                  "actionId": "observe",
+                  "toStateId": "mid1",
+                  "fromStateId": "start"
+                },
+                {
+                  "actionId": "cross",
+                  "toStateId": "mid2",
+                  "fromStateId": "mid1"
+                },
+                {
+                  "actionId": "write",
+                  "toStateId": "done",
+                  "fromStateId": "mid2"
+                },
+                {
+                  "actionId": "guess",
+                  "toStateId": "retry",
+                  "fromStateId": "start"
+                }
+              ],
+              "initialStateId": "start"
+            },
+            "validation": {
+              "explanation": "Kết luận lịch sử cần dựa trên chi tiết đã đọc và đối chiếu.",
+              "goalStateIds": [
+                "done"
+              ]
+            },
+            "instructions": "Mở nguồn, đối chiếu các thẻ rồi ghi nhận định.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-9",
+          "type": "MINIGAME",
+          "title": "Gom hai thẻ trong kho tư liệu",
+          "isRequired": true,
+          "displayOrder": 11,
+          "config": {
+            "kind": "grid_navigation",
+            "payload": {
+              "goal": {
+                "x": 3,
+                "y": 2
+              },
+              "start": {
+                "x": 0,
+                "y": 0
+              },
+              "width": 4,
+              "height": 3,
+              "maxMoves": 12,
+              "obstacles": [
+                {
+                  "x": 1,
+                  "y": 1
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                }
+              ],
+              "collectibles": [
+                {
+                  "x": 2,
+                  "y": 0,
+                  "id": "first",
+                  "label": "1945 – Chuẩn bị"
+                },
+                {
+                  "x": 0,
+                  "y": 2,
+                  "id": "second",
+                  "label": "6/1/1946 – Tổng tuyển cử"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ đã thu thập giúp kể lại hai phần của bài.",
+              "completionRule": "GOAL_AND_ALL_COLLECTIBLES"
+            },
+            "instructions": "Di chuyển trong phòng minh họa. Thu đủ hai thẻ rồi đến cửa ra.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-10",
+          "type": "MINIGAME",
+          "title": "Phiếu kiểm tra trong 45 giây",
+          "isRequired": true,
+          "displayOrder": 12,
+          "config": {
+            "kind": "timed_interaction",
+            "payload": {
+              "actions": [
+                {
+                  "id": "color",
+                  "label": "Chỉ áp dụng cho nam công chức"
+                },
+                {
+                  "id": "date",
+                  "label": "Áp dụng cho công dân nam và nữ đủ tuổi"
+                },
+                {
+                  "id": "font",
+                  "label": "Chỉ áp dụng cho người đã là đại biểu"
+                }
+              ],
+              "durationMs": 45000,
+              "targetCount": 1,
+              "minActionIntervalMs": 250
+            },
+            "validation": {
+              "explanation": "Áp dụng cho công dân nam và nữ đủ tuổi. Đọc mục Bài toán xây dựng thể chế.",
+              "acceptedActionIds": [
+                "date"
+              ]
+            },
+            "instructions": "Trong 45 giây, trả lời: Đề xuất về quyền ứng cử và bầu cử được trình bày như thế nào?",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "hl-expansion01-g12-binh-dan-hoc-vu-1945",
+      "title": "Bình dân học vụ: tổ chức lớp học sau năm 1945",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "hl-expansion01-g12-tong-tuyen-cu-1946"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Bình dân học vụ: tổ chức lớp học sau năm 1945",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "hl-expansion01-g12-binh-dan-hoc-vu-1945"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Bình dân học vụ: tổ chức lớp học sau năm 1945",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Bình dân học vụ: tổ chức lớp học sau năm 1945"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "EXPLORATION",
+          "title": "Đọc ba thẻ tư liệu",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "exploration",
+            "payload": {
+              "points": [
+                {
+                  "id": "photo",
+                  "label": "Vấn đề trước khi mở lớp",
+                  "description": "Nạn mù chữ phổ biến đặt ra nhu cầu tổ chức dạy đọc, viết"
+                },
+                {
+                  "id": "memo",
+                  "label": "8/9/1945 – Lập Nha",
+                  "description": "Sắc lệnh 17/SL xác lập cơ quan phụ trách"
+                },
+                {
+                  "id": "limits",
+                  "label": "Triển khai tại làng",
+                  "description": "Huy động người biết chữ và dùng địa điểm sẵn có"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Ghi một cụm từ nhớ được từ mỗi thẻ.",
+              "completionRule": "ALL_POINTS"
+            },
+            "instructions": "Mở cả ba thẻ và đọc chú thích.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-2",
+          "type": "IDENTIFICATION",
+          "title": "Nhận diện chi tiết trong bài",
+          "isRequired": true,
+          "displayOrder": 4,
+          "config": {
+            "kind": "identification",
+            "payload": {
+              "options": [
+                {
+                  "id": "book",
+                  "label": "14/9/1945"
+                },
+                {
+                  "id": "event",
+                  "label": "8/9/1945"
+                },
+                {
+                  "id": "explain",
+                  "label": "6/1/1946"
+                }
+              ],
+              "question": "Nha Bình dân học vụ được thành lập ngày nào?"
+            },
+            "validation": {
+              "explanation": "8/9/1945. Đối chiếu Lịch sử Việt Nam, tập 10, Đinh Thị Thu Cúc (chủ biên), 2017, tr. 92.",
+              "correctOptionId": "event"
+            },
+            "instructions": "Chọn đáp án có căn cứ trong bài học.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-3",
+          "type": "MATCHING",
+          "title": "Nối tư liệu với thông tin",
+          "isRequired": true,
+          "displayOrder": 5,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "photo",
+                  "label": "Vấn đề trước khi mở lớp"
+                },
+                {
+                  "id": "letter",
+                  "label": "8/9/1945 – Lập Nha"
+                },
+                {
+                  "id": "study",
+                  "label": "Triển khai tại làng"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "research",
+                  "label": "Huy động người biết chữ và dùng địa điểm sẵn có"
+                },
+                {
+                  "id": "view",
+                  "label": "Nạn mù chữ phổ biến đặt ra nhu cầu tổ chức dạy đọc, viết"
+                },
+                {
+                  "id": "account",
+                  "label": "Sắc lệnh 17/SL xác lập cơ quan phụ trách"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Kiểm tra lại từng cặp với ba thẻ tư liệu.",
+              "correctPairs": [
+                {
+                  "leftId": "photo",
+                  "rightId": "view"
+                },
+                {
+                  "leftId": "letter",
+                  "rightId": "account"
+                },
+                {
+                  "leftId": "study",
+                  "rightId": "research"
+                }
+              ]
+            },
+            "instructions": "Ghép nhan đề thẻ với lời giải thích.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-4",
+          "type": "TIMELINE",
+          "title": "Sắp xếp ba bước",
+          "isRequired": true,
+          "displayOrder": 6,
+          "config": {
+            "kind": "ordering",
+            "payload": {
+              "items": [
+                {
+                  "id": "write",
+                  "label": "Triển khai tại làng"
+                },
+                {
+                  "id": "observe",
+                  "label": "Vấn đề trước khi mở lớp"
+                },
+                {
+                  "id": "cross",
+                  "label": "8/9/1945 – Lập Nha"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Thứ tự là Vấn đề trước khi mở lớp, rồi 8/9/1945 – Lập Nha, rồi Triển khai tại làng.",
+              "correctOrder": [
+                "observe",
+                "cross",
+                "write"
+              ]
+            },
+            "instructions": "Xếp thẻ theo trình tự trình bày trong bài.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-5",
+          "type": "MINIGAME",
+          "title": "Phân loại thông tin",
+          "isRequired": true,
+          "displayOrder": 7,
+          "config": {
+            "kind": "classification",
+            "payload": {
+              "items": [
+                {
+                  "id": "shape",
+                  "label": "Nạn mù chữ phổ biến đặt ra nhu cầu tổ chức dạy đọc, viết"
+                },
+                {
+                  "id": "untold",
+                  "label": "Số người đạt chuẩn đọc viết ở từng làng"
+                },
+                {
+                  "id": "stamp",
+                  "label": "Huy động người biết chữ và dùng địa điểm sẵn có"
+                }
+              ],
+              "groups": [
+                {
+                  "id": "known",
+                  "label": "Có thể đọc từ nguồn"
+                },
+                {
+                  "id": "unknown",
+                  "label": "Cần thêm tư liệu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ sự kiện đã có trong bài. Dữ liệu định lượng còn lại cần nguồn riêng.",
+              "correctAssignments": [
+                {
+                  "itemId": "shape",
+                  "groupId": "known"
+                },
+                {
+                  "itemId": "untold",
+                  "groupId": "unknown"
+                },
+                {
+                  "itemId": "stamp",
+                  "groupId": "known"
+                }
+              ]
+            },
+            "instructions": "Phân biệt thông tin có trong bài với dữ liệu cần tìm thêm.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-6",
+          "type": "MINIGAME",
+          "title": "Chọn cách kiểm tra nguồn",
+          "isRequired": true,
+          "displayOrder": 8,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "fast",
+                  "label": "Chọn câu trả lời theo độ dài"
+                },
+                {
+                  "id": "check",
+                  "label": "Đọc tập 10, tr. 92 và ghi phần nguồn xác nhận"
+                },
+                {
+                  "id": "merge",
+                  "label": "Chỉ xem biểu tượng của chặng"
+                }
+              ],
+              "question": "Muốn kiểm tra thông tin ở mục “Vấn đề biết chữ sau độc lập”, em sẽ làm gì?"
+            },
+            "validation": {
+              "explanation": "Đọc tập 10, tr. 92 và ghi phần nguồn xác nhận.",
+              "correctOptionId": "check"
+            },
+            "instructions": "Chọn thao tác giúp kiểm chứng thông tin.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-7",
+          "type": "MINIGAME",
+          "title": "Đặt hai thẻ vào hồ sơ",
+          "isRequired": true,
+          "displayOrder": 9,
+          "config": {
+            "kind": "placement",
+            "payload": {
+              "items": [
+                {
+                  "id": "account",
+                  "label": "Số người đạt chuẩn đọc viết ở từng làng"
+                },
+                {
+                  "id": "construction",
+                  "label": "Nạn mù chữ phổ biến đặt ra nhu cầu tổ chức dạy đọc, viết"
+                }
+              ],
+              "slots": [
+                {
+                  "x": 24,
+                  "y": 50,
+                  "id": "left",
+                  "label": "Có căn cứ trong bài"
+                },
+                {
+                  "x": 76,
+                  "y": 50,
+                  "id": "right",
+                  "label": "Cần tìm thêm tư liệu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ sự kiện đã có trong bài. Dữ liệu định lượng còn lại cần nguồn riêng.",
+              "correctPlacements": [
+                {
+                  "itemId": "account",
+                  "slotId": "right"
+                },
+                {
+                  "itemId": "construction",
+                  "slotId": "left"
+                }
+              ]
+            },
+            "instructions": "Kéo mỗi thẻ đến ngăn phù hợp với thông tin em đã đọc.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-8",
+          "type": "MINIGAME",
+          "title": "Thực hiện từng bước xử lý tư liệu",
+          "isRequired": true,
+          "displayOrder": 10,
+          "config": {
+            "kind": "sequence_action",
+            "payload": {
+              "states": [
+                {
+                  "id": "start",
+                  "label": "Bắt đầu",
+                  "description": "Xác định thông tin cần đối chiếu: Vấn đề trước khi mở lớp."
+                },
+                {
+                  "id": "mid1",
+                  "label": "Đã có dữ liệu",
+                  "description": "Tìm nhóm tư liệu tiếp theo về 8/9/1945 – Lập Nha."
+                },
+                {
+                  "id": "mid2",
+                  "label": "Đã đối chiếu",
+                  "description": "Đã đối chiếu. Ghi một kết luận trong phạm vi tài liệu."
+                },
+                {
+                  "id": "done",
+                  "label": "Hoàn thành",
+                  "description": "Đã hoàn thành. Nhớ chỉ ra điều cần kiểm chứng thêm."
+                },
+                {
+                  "id": "retry",
+                  "label": "Cần làm lại",
+                  "description": "Đọc trang nguồn trước khi đưa ra kết luận."
+                }
+              ],
+              "actions": [
+                {
+                  "id": "write",
+                  "label": "Viết nhận định kèm căn cứ"
+                },
+                {
+                  "id": "observe",
+                  "label": "Đọc chi tiết và chú thích của từng nguồn"
+                },
+                {
+                  "id": "cross",
+                  "label": "Đối chiếu hai nguồn"
+                },
+                {
+                  "id": "guess",
+                  "label": "Kết luận ngay khi chưa đọc nguồn"
+                }
+              ],
+              "maxActions": 4,
+              "transitions": [
+                {
+                  "actionId": "observe",
+                  "toStateId": "mid1",
+                  "fromStateId": "start"
+                },
+                {
+                  "actionId": "cross",
+                  "toStateId": "mid2",
+                  "fromStateId": "mid1"
+                },
+                {
+                  "actionId": "write",
+                  "toStateId": "done",
+                  "fromStateId": "mid2"
+                },
+                {
+                  "actionId": "guess",
+                  "toStateId": "retry",
+                  "fromStateId": "start"
+                }
+              ],
+              "initialStateId": "start"
+            },
+            "validation": {
+              "explanation": "Kết luận lịch sử cần dựa trên chi tiết đã đọc và đối chiếu.",
+              "goalStateIds": [
+                "done"
+              ]
+            },
+            "instructions": "Mở nguồn, đối chiếu các thẻ rồi ghi nhận định.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-9",
+          "type": "MINIGAME",
+          "title": "Gom hai thẻ trong kho tư liệu",
+          "isRequired": true,
+          "displayOrder": 11,
+          "config": {
+            "kind": "grid_navigation",
+            "payload": {
+              "goal": {
+                "x": 3,
+                "y": 2
+              },
+              "start": {
+                "x": 0,
+                "y": 0
+              },
+              "width": 4,
+              "height": 3,
+              "maxMoves": 12,
+              "obstacles": [
+                {
+                  "x": 1,
+                  "y": 1
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                }
+              ],
+              "collectibles": [
+                {
+                  "x": 2,
+                  "y": 0,
+                  "id": "first",
+                  "label": "Vấn đề trước khi mở lớp"
+                },
+                {
+                  "x": 0,
+                  "y": 2,
+                  "id": "second",
+                  "label": "8/9/1945 – Lập Nha"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ đã thu thập giúp kể lại hai phần của bài.",
+              "completionRule": "GOAL_AND_ALL_COLLECTIBLES"
+            },
+            "instructions": "Di chuyển trong phòng minh họa. Thu đủ hai thẻ rồi đến cửa ra.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-10",
+          "type": "MINIGAME",
+          "title": "Phiếu kiểm tra trong 45 giây",
+          "isRequired": true,
+          "displayOrder": 12,
+          "config": {
+            "kind": "timed_interaction",
+            "payload": {
+              "actions": [
+                {
+                  "id": "color",
+                  "label": "14-SL"
+                },
+                {
+                  "id": "date",
+                  "label": "17/SL"
+                },
+                {
+                  "id": "font",
+                  "label": "51-SL"
+                }
+              ],
+              "durationMs": 45000,
+              "targetCount": 1,
+              "minActionIntervalMs": 250
+            },
+            "validation": {
+              "explanation": "17/SL. Đọc mục Một đầu mối tổ chức và yêu cầu đối với làng.",
+              "acceptedActionIds": [
+                "date"
+              ]
+            },
+            "instructions": "Trong 45 giây, trả lời: Sắc lệnh nào thành lập Nha Bình dân học vụ?",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "hl-expansion01-g12-cong-nhan-ngoai-giao-1950",
+      "title": "Việt Nam Dân chủ Cộng hòa và các mốc ngoại giao năm 1950",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "hl-expansion01-g12-binh-dan-hoc-vu-1945"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Việt Nam Dân chủ Cộng hòa và các mốc ngoại giao năm 1950",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "hl-expansion01-g12-cong-nhan-ngoai-giao-1950"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Việt Nam Dân chủ Cộng hòa và các mốc ngoại giao năm 1950",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Việt Nam Dân chủ Cộng hòa và các mốc ngoại giao năm 1950"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "EXPLORATION",
+          "title": "Đọc ba thẻ tư liệu",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "exploration",
+            "payload": {
+              "points": [
+                {
+                  "id": "photo",
+                  "label": "14/1/1950 – Tuyên bố",
+                  "description": "Việt Nam công bố nguyên tắc sẵn sàng đặt quan hệ"
+                },
+                {
+                  "id": "memo",
+                  "label": "18/1/1950 – Trung Quốc",
+                  "description": "Công nhận Việt Nam Dân chủ Cộng hòa"
+                },
+                {
+                  "id": "limits",
+                  "label": "30/1/1950 – Liên Xô",
+                  "description": "Tuyên bố công nhận Việt Nam Dân chủ Cộng hòa"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Ghi một cụm từ nhớ được từ mỗi thẻ.",
+              "completionRule": "ALL_POINTS"
+            },
+            "instructions": "Mở cả ba thẻ và đọc chú thích.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-2",
+          "type": "IDENTIFICATION",
+          "title": "Nhận diện chi tiết trong bài",
+          "isRequired": true,
+          "displayOrder": 4,
+          "config": {
+            "kind": "identification",
+            "payload": {
+              "options": [
+                {
+                  "id": "book",
+                  "label": "Việt Nam Dân chủ Cộng hòa được Liên Xô công nhận"
+                },
+                {
+                  "id": "event",
+                  "label": "Thành lập nước Cộng hòa Nhân dân Trung Hoa"
+                },
+                {
+                  "id": "explain",
+                  "label": "Phái đoàn Việt Nam đến Mátxcơva"
+                }
+              ],
+              "question": "Sự kiện ngày 1/10/1949 thuộc bối cảnh nào?"
+            },
+            "validation": {
+              "explanation": "Thành lập nước Cộng hòa Nhân dân Trung Hoa. Đối chiếu Lịch sử Việt Nam, tập 10, Đinh Thị Thu Cúc (chủ biên), 2017, tr. 541–542.",
+              "correctOptionId": "event"
+            },
+            "instructions": "Chọn đáp án có căn cứ trong bài học.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-3",
+          "type": "MATCHING",
+          "title": "Nối tư liệu với thông tin",
+          "isRequired": true,
+          "displayOrder": 5,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "photo",
+                  "label": "14/1/1950 – Tuyên bố"
+                },
+                {
+                  "id": "letter",
+                  "label": "18/1/1950 – Trung Quốc"
+                },
+                {
+                  "id": "study",
+                  "label": "30/1/1950 – Liên Xô"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "research",
+                  "label": "Tuyên bố công nhận Việt Nam Dân chủ Cộng hòa"
+                },
+                {
+                  "id": "view",
+                  "label": "Việt Nam công bố nguyên tắc sẵn sàng đặt quan hệ"
+                },
+                {
+                  "id": "account",
+                  "label": "Công nhận Việt Nam Dân chủ Cộng hòa"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Kiểm tra lại từng cặp với ba thẻ tư liệu.",
+              "correctPairs": [
+                {
+                  "leftId": "photo",
+                  "rightId": "view"
+                },
+                {
+                  "leftId": "letter",
+                  "rightId": "account"
+                },
+                {
+                  "leftId": "study",
+                  "rightId": "research"
+                }
+              ]
+            },
+            "instructions": "Ghép nhan đề thẻ với lời giải thích.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-4",
+          "type": "TIMELINE",
+          "title": "Sắp xếp ba bước",
+          "isRequired": true,
+          "displayOrder": 6,
+          "config": {
+            "kind": "ordering",
+            "payload": {
+              "items": [
+                {
+                  "id": "write",
+                  "label": "30/1/1950 – Liên Xô"
+                },
+                {
+                  "id": "observe",
+                  "label": "14/1/1950 – Tuyên bố"
+                },
+                {
+                  "id": "cross",
+                  "label": "18/1/1950 – Trung Quốc"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Thứ tự là 14/1/1950 – Tuyên bố, rồi 18/1/1950 – Trung Quốc, rồi 30/1/1950 – Liên Xô.",
+              "correctOrder": [
+                "observe",
+                "cross",
+                "write"
+              ]
+            },
+            "instructions": "Xếp thẻ theo trình tự trình bày trong bài.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-5",
+          "type": "MINIGAME",
+          "title": "Phân loại thông tin",
+          "isRequired": true,
+          "displayOrder": 7,
+          "config": {
+            "kind": "classification",
+            "payload": {
+              "items": [
+                {
+                  "id": "shape",
+                  "label": "Việt Nam công bố nguyên tắc sẵn sàng đặt quan hệ"
+                },
+                {
+                  "id": "untold",
+                  "label": "Quy mô viện trợ thực tế sau mỗi mốc công nhận"
+                },
+                {
+                  "id": "stamp",
+                  "label": "Tuyên bố công nhận Việt Nam Dân chủ Cộng hòa"
+                }
+              ],
+              "groups": [
+                {
+                  "id": "known",
+                  "label": "Có thể đọc từ nguồn"
+                },
+                {
+                  "id": "unknown",
+                  "label": "Cần thêm tư liệu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ sự kiện đã có trong bài. Dữ liệu định lượng còn lại cần nguồn riêng.",
+              "correctAssignments": [
+                {
+                  "itemId": "shape",
+                  "groupId": "known"
+                },
+                {
+                  "itemId": "untold",
+                  "groupId": "unknown"
+                },
+                {
+                  "itemId": "stamp",
+                  "groupId": "known"
+                }
+              ]
+            },
+            "instructions": "Phân biệt thông tin có trong bài với dữ liệu cần tìm thêm.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-6",
+          "type": "MINIGAME",
+          "title": "Chọn cách kiểm tra nguồn",
+          "isRequired": true,
+          "displayOrder": 8,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "fast",
+                  "label": "Chọn câu trả lời theo độ dài"
+                },
+                {
+                  "id": "check",
+                  "label": "Đọc tập 10, tr. 541–542 và ghi phần nguồn xác nhận"
+                },
+                {
+                  "id": "merge",
+                  "label": "Chỉ xem biểu tượng của chặng"
+                }
+              ],
+              "question": "Muốn kiểm tra thông tin ở mục “Bối cảnh trước những mốc tháng 1”, em sẽ làm gì?"
+            },
+            "validation": {
+              "explanation": "Đọc tập 10, tr. 541–542 và ghi phần nguồn xác nhận.",
+              "correctOptionId": "check"
+            },
+            "instructions": "Chọn thao tác giúp kiểm chứng thông tin.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-7",
+          "type": "MINIGAME",
+          "title": "Đặt hai thẻ vào hồ sơ",
+          "isRequired": true,
+          "displayOrder": 9,
+          "config": {
+            "kind": "placement",
+            "payload": {
+              "items": [
+                {
+                  "id": "account",
+                  "label": "Quy mô viện trợ thực tế sau mỗi mốc công nhận"
+                },
+                {
+                  "id": "construction",
+                  "label": "Việt Nam công bố nguyên tắc sẵn sàng đặt quan hệ"
+                }
+              ],
+              "slots": [
+                {
+                  "x": 24,
+                  "y": 50,
+                  "id": "left",
+                  "label": "Có căn cứ trong bài"
+                },
+                {
+                  "x": 76,
+                  "y": 50,
+                  "id": "right",
+                  "label": "Cần tìm thêm tư liệu"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ sự kiện đã có trong bài. Dữ liệu định lượng còn lại cần nguồn riêng.",
+              "correctPlacements": [
+                {
+                  "itemId": "account",
+                  "slotId": "right"
+                },
+                {
+                  "itemId": "construction",
+                  "slotId": "left"
+                }
+              ]
+            },
+            "instructions": "Kéo mỗi thẻ đến ngăn phù hợp với thông tin em đã đọc.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-8",
+          "type": "MINIGAME",
+          "title": "Thực hiện từng bước xử lý tư liệu",
+          "isRequired": true,
+          "displayOrder": 10,
+          "config": {
+            "kind": "sequence_action",
+            "payload": {
+              "states": [
+                {
+                  "id": "start",
+                  "label": "Bắt đầu",
+                  "description": "Xác định thông tin cần đối chiếu: 14/1/1950 – Tuyên bố."
+                },
+                {
+                  "id": "mid1",
+                  "label": "Đã có dữ liệu",
+                  "description": "Tìm nhóm tư liệu tiếp theo về 18/1/1950 – Trung Quốc."
+                },
+                {
+                  "id": "mid2",
+                  "label": "Đã đối chiếu",
+                  "description": "Đã đối chiếu. Ghi một kết luận trong phạm vi tài liệu."
+                },
+                {
+                  "id": "done",
+                  "label": "Hoàn thành",
+                  "description": "Đã hoàn thành. Nhớ chỉ ra điều cần kiểm chứng thêm."
+                },
+                {
+                  "id": "retry",
+                  "label": "Cần làm lại",
+                  "description": "Đọc trang nguồn trước khi đưa ra kết luận."
+                }
+              ],
+              "actions": [
+                {
+                  "id": "write",
+                  "label": "Viết nhận định kèm căn cứ"
+                },
+                {
+                  "id": "observe",
+                  "label": "Đọc chi tiết và chú thích của từng nguồn"
+                },
+                {
+                  "id": "cross",
+                  "label": "Đối chiếu hai nguồn"
+                },
+                {
+                  "id": "guess",
+                  "label": "Kết luận ngay khi chưa đọc nguồn"
+                }
+              ],
+              "maxActions": 4,
+              "transitions": [
+                {
+                  "actionId": "observe",
+                  "toStateId": "mid1",
+                  "fromStateId": "start"
+                },
+                {
+                  "actionId": "cross",
+                  "toStateId": "mid2",
+                  "fromStateId": "mid1"
+                },
+                {
+                  "actionId": "write",
+                  "toStateId": "done",
+                  "fromStateId": "mid2"
+                },
+                {
+                  "actionId": "guess",
+                  "toStateId": "retry",
+                  "fromStateId": "start"
+                }
+              ],
+              "initialStateId": "start"
+            },
+            "validation": {
+              "explanation": "Kết luận lịch sử cần dựa trên chi tiết đã đọc và đối chiếu.",
+              "goalStateIds": [
+                "done"
+              ]
+            },
+            "instructions": "Mở nguồn, đối chiếu các thẻ rồi ghi nhận định.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-9",
+          "type": "MINIGAME",
+          "title": "Gom hai thẻ trong kho tư liệu",
+          "isRequired": true,
+          "displayOrder": 11,
+          "config": {
+            "kind": "grid_navigation",
+            "payload": {
+              "goal": {
+                "x": 3,
+                "y": 2
+              },
+              "start": {
+                "x": 0,
+                "y": 0
+              },
+              "width": 4,
+              "height": 3,
+              "maxMoves": 12,
+              "obstacles": [
+                {
+                  "x": 1,
+                  "y": 1
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                }
+              ],
+              "collectibles": [
+                {
+                  "x": 2,
+                  "y": 0,
+                  "id": "first",
+                  "label": "14/1/1950 – Tuyên bố"
+                },
+                {
+                  "x": 0,
+                  "y": 2,
+                  "id": "second",
+                  "label": "18/1/1950 – Trung Quốc"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai thẻ đã thu thập giúp kể lại hai phần của bài.",
+              "completionRule": "GOAL_AND_ALL_COLLECTIBLES"
+            },
+            "instructions": "Di chuyển trong phòng minh họa. Thu đủ hai thẻ rồi đến cửa ra.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-10",
+          "type": "MINIGAME",
+          "title": "Phiếu kiểm tra trong 45 giây",
+          "isRequired": true,
+          "displayOrder": 12,
+          "config": {
+            "kind": "timed_interaction",
+            "payload": {
+              "actions": [
+                {
+                  "id": "color",
+                  "label": "Liên Xô công nhận Việt Nam Dân chủ Cộng hòa"
+                },
+                {
+                  "id": "date",
+                  "label": "Trung Quốc công nhận Việt Nam Dân chủ Cộng hòa"
+                },
+                {
+                  "id": "font",
+                  "label": "Phái đoàn tới Mátxcơva"
+                }
+              ],
+              "durationMs": 45000,
+              "targetCount": 1,
+              "minActionIntervalMs": 250
+            },
+            "validation": {
+              "explanation": "Trung Quốc công nhận Việt Nam Dân chủ Cộng hòa. Đọc mục Hai chiều công nhận Việt Nam – Trung Quốc.",
+              "acceptedActionIds": [
+                "date"
+              ]
+            },
+            "instructions": "Trong 45 giây, trả lời: Ngày 18/1/1950 ghi nhận việc gì?",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

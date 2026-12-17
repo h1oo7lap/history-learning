@@ -1,0 +1,26 @@
+{
+  "slug": "video-dien-bien-phu-goc-nhin-phap-vtv4",
+  "kind": "DOCUMENTARY",
+  "title": "Điện Biên Phủ qua góc nhìn từ nước Pháp",
+  "description": "Tư liệu truyền hình giúp học sinh làm quen với việc đối chiếu góc nhìn về cùng sự kiện. Sau khi xem, chọn một chi tiết để so với bài Chiến dịch Điện Biên Phủ.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_9",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=OraI2rKcJC4",
+  "sourceName": "VTV4",
+  "publisher": "VTV4",
+  "playbackKey": "OraI2rKcJC4",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Kiểm tra bản nhúng chính thức và điều kiện của nhà phát hành trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "chien-dich-dien-bien-phu-1954"
+  ],
+  "transcript": null
+}

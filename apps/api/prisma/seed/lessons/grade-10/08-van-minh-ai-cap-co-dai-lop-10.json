@@ -3,7 +3,7 @@
   "slug": "08-van-minh-ai-cap-co-dai-lop-10",
   "chapter": "Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại",
   "summary": "Phân tích cơ sở hình thành và những thành tựu tiêu biểu, ý nghĩa của văn minh Ai Cập cổ đại đối với di sản văn minh nhân loại.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 8,
@@ -21,69 +21,34 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Văn minh Ai Cập cổ đại",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Văn minh Ai Cập cổ đại\" (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Văn minh Ai Cập cổ đại",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Văn minh Ai Cập cổ đại\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Văn minh Ai Cập cổ đại",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Văn minh Ai Cập cổ đại\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Văn minh Ai Cập cổ đại",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Văn minh Ai Cập cổ đại\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Phân tích được các cơ sở tự nhiên, kinh tế, xã hội hình thành văn minh Ai Cập cổ đại.\n- Trình bày được các thành tựu tiêu biểu về chữ viết, khoa học tự nhiên, kiến trúc, điêu khắc.\n- Đánh giá được giá trị và sức ảnh hưởng của văn minh Ai Cập cổ đại."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, học sinh có thể:\n\n- Phân tích được cơ sở hình thành (tự nhiên, kinh tế, chính trị – xã hội) của văn minh Ai Cập cổ đại.\n- Trình bày được những thành tựu tiêu biểu của văn minh Ai Cập cổ đại về chữ viết, khoa học tự nhiên, kiến trúc và điêu khắc.\n- Đánh giá được giá trị và sức ảnh hưởng lâu dài của văn minh Ai Cập cổ đại đối với nhân loại."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Cơ sở hình thành\n- **Tự nhiên**: Thung lũng sông Nin hẹp nhưng phì nhiêu, địa hình tương đối khép kín giúp Ai Cập phát triển ổn định lâu dài.\n- **Kinh tế – Xã hội**: Nông nghiệp tưới tiêu phát triển sớm, đòi hỏi tập trung quyền lực trị thủy dưới sự cai trị của **Pha-ra-ông**.\n\n### 2. Thành tựu tiêu biểu\n- **Chữ viết**: Chữ tượng hình (Hieroglyphs) viết trên giấy Pa-pi-rút và khắc trên đá.\n- **Khoa học tự nhiên**: Lịch 365 ngày/năm chia 12 tháng; toán học giỏi hình học và số học thập phân; y học hiểu biết sâu về giải phẫu người nhờ kĩ thuật **ướp xác**.\n- **Kiến trúc – Điêu khắc**: Hệ thống **Kim tự tháp** (Ghi-za), đền Các-nắc, tượng Nhân sư thể hiện trình độ tính toán và xây dựng siêu việt."
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Cơ sở hình thành văn minh Ai Cập cổ đại\n\n- **Điều kiện tự nhiên:** Nằm ở vùng Đông Bắc châu Phi, dọc lưu vực **sông Nin**. Hằng năm nước sông Nin dâng lên bồi đắp lớp phù sa màu mỡ, tạo điều kiện cho nông nghiệp phát triển sớm (như sử gia Hê-rô-đốt từng viết: *\"Ai Cập là tặng phẩm của sông Nin\"*). Địa hình có sa mạc và biển bao bọc giúp Ai Cập tương đối khép kín và ổn định.\n- **Kinh tế – Xã hội:** Kinh tế nông nghiệp giữ vai trò chủ đạo, kết hợp với thủ công nghiệp (làm giấy pa-pi-rút, dệt vải, luyện đồng) và thương nghiệp. Nhu cầu trị thủy, đắp đê, đào kênh dẫn nước thúc đẩy sự ra đời của nhà nước thống nhất (khoảng năm 3200 TCN) đứng đầu là **Pha-ra-ông** – người nắm quyền tối cao về chính trị và tôn giáo.\n\n### 2.2. Những thành tựu tiêu biểu\n\n- **Chữ viết:** Người Ai Cập sáng tạo ra **chữ tượng hình** (khoảng hơn 3000 năm TCN), ban đầu khắc trên đá, sau viết trên vỏ cây **pa-pi-rút** (nguồn gốc của từ *paper*). Chữ viết giúp ghi chép văn bản hành chính, tôn giáo và truyền lại tri thức.\n- **Thiên văn học và lịch pháp:** Dựa vào chu kì dâng nước của sông Nin và sự vận động của Mặt Trời, họ sáng tạo ra **Dương lịch** với 1 năm có 365 ngày, chia thành 12 tháng, mỗi tháng 30 ngày và 5 ngày lễ cuối năm.\n- **Toán học:** Sử dụng hệ đếm thập phân, biết thực hiện các phép tính cộng trừ, tính diện tích hình tam giác, hình chữ nhật, hình tròn (xấp xỉ số pi là 3,16) và thể tích hình chóp cụt để phục vụ đo đạc ruộng đất và xây dựng.\n- **Y học:** Do tục **ướp xác** để bảo tồn thi thể, người Ai Cập có hiểu biết sâu sắc về giải phẫu cơ thể người, các cơ quan nội tạng và kĩ thuật bào chế thuốc chữa bệnh.\n- **Kiến trúc và điêu khắc:** Tiêu biểu nhất là hệ thống **Kim tự tháp** (nổi bật là quần thể Kim tự tháp Ghi-za của Pha-ra-ông Khê-ốp), tượng **Nhân sư (Sphinx)**, đền Các-nắc và các bức phù điêu tinh xảo.\n\n### 2.3. Ý nghĩa của văn minh Ai Cập cổ đại\n\nVăn minh Ai Cập cổ đại là một trong những cái nôi đầu tiên của văn minh nhân loại. Những thành tựu về lịch pháp, toán học, y học và kĩ thuật xây dựng của người Ai Cập đã đặt nền móng quan trọng cho sự phát triển của khoa học và nghệ thuật thế giới cổ đại (đặc biệt ảnh hưởng mạnh tới Hy Lạp – La Mã)."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Văn minh Ai Cập cổ đại",
-      "caption": "Tư liệu minh họa: Văn minh Ai Cập cổ đại (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Văn minh Ai Cập cổ đại — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg",
+      "alt": "Quần thể Kim tự tháp Ghi-za ở Ai Cập",
+      "caption": "Quần thể Kim tự tháp Ghi-za – công trình kiến trúc tiêu biểu của văn minh Ai Cập cổ đại. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Điều kiện tự nhiên nào giúp văn minh Ai Cập cổ đại hình thành và tồn tại bền vững hàng nghìn năm? (Gợi ý: Sông Nin bồi đắp phù sa và địa hình sa mạc, biển bao bọc ít bị ngoại xâm.)\n2. Vì sao y học Ai Cập cổ đại lại phát triển sớm về giải phẫu? (Gợi ý: Gắn liền với tục ướp xác.)\n3. Ý nghĩa của các thành tựu toán học và thiên văn Ai Cập cổ đại là gì?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Giải thích vì sao sử gia cổ đại Hê-rô-đốt lại nhận xét: \"Ai Cập là tặng phẩm của sông Nin\"?\n\nGợi ý: Vì sông Nin cung cấp nguồn nước tưới tiêu, bồi đắp phù sa màu mỡ cho nông nghiệp, là tuyến giao thông huyết mạch và tạo điều kiện cho cư dân Ai Cập cổ đại tụ cư, lập nên nhà nước và nền văn minh rực rỡ giữa vùng sa mạc Bắc Phi.\n\n**Câu 2.** Kể tên các thành tựu tiêu biểu về khoa học tự nhiên của người Ai Cập cổ đại.\n\nGợi ý: Sáng tạo ra Dương lịch (365 ngày/năm), phát triển hệ đếm thập phân và hình học phục vụ đo đạc, xây dựng; đạt trình độ cao về giải phẫu học và y học gắn với kĩ thuật ướp xác.\n\n**Câu 3.** Tục ướp xác của người Ai Cập cổ đại bắt nguồn từ quan niệm nào và đã thúc đẩy lĩnh vực khoa học nào phát triển?\n\nGợi ý: Bắt nguồn từ niềm tin vào sự bất tử của linh hồn và cuộc sống ở thế giới bên kia; tục này đã thúc đẩy y học (đặc biệt là giải phẫu học) và hóa học bảo quản phát triển.\n\n**Câu 4.** Ý nghĩa của chữ tượng hình và giấy pa-pi-rút đối với lịch sử nhân loại là gì?\n\nGợi ý: Giúp lưu giữ, truyền bá tri thức qua nhiều thế hệ một cách thuận tiện và đặt nền móng cho sự phát triển của chữ viết và nghề làm giấy sau này."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Văn minh Ai Cập cổ đại hình thành trên lưu vực **sông Nin**, gắn với nền kinh tế nông nghiệp tưới tiêu và nhà nước chuyên chế của **Pha-ra-ông**.\n- Các thành tựu nổi bật: **chữ tượng hình** trên giấy pa-pi-rút, **Dương lịch** 365 ngày, **toán học** (hình học, thập phân), **y học** (giải phẫu, ướp xác) và kiến trúc **Kim tự tháp**, tượng Nhân sư.\n- Đây là một trong những nền văn minh ra đời sớm nhất và có đóng góp to lớn cho kho tàng tri thức nhân loại."
     }
   ]
 }

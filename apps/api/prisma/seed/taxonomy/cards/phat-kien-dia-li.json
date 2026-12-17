@@ -1,0 +1,9 @@
+{
+  "name": "Phát kiến địa lí",
+  "slug": "phat-kien-dia-li",
+  "type": "EVENT",
+  "rarity": "EPIC",
+  "shortDescription": "Những chuyến hải trình mở ra giao lưu giữa các châu lục thế kỉ XV-XVI",
+  "unlockType": "LESSON_COMPLETE",
+  "unlockRefSlug": "04-cac-cuoc-phat-kien-dia-li-lop-7"
+}

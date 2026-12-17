@@ -1,0 +1,75 @@
+{
+  "slug": "campaign-e2e-smoke-v1",
+  "grade": "GRADE_7",
+  "status": "ACTIVE",
+  "title": "Campaign kiểm thử hành trình lịch sử",
+  "description": "Dữ liệu thử nghiệm cho Enrollment, Node, Activity và Reward",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "smoke-node-1",
+      "title": "Đinh Bộ Lĩnh dẹp loạn 12 sứ quân – Thống nhất giang sơn",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Đọc: Đinh Bộ Lĩnh dẹp loạn 12 sứ quân – Thống nhất giang sơn",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "dinh-bo-linh-dep-loan-12-su-quan"
+        }
+      ]
+    },
+    {
+      "stableKey": "smoke-node-2",
+      "title": "Hào khí Đông A: Ba lần đại thắng quân xâm lược Mông - Nguyên",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "smoke-node-1"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Đọc: Hào khí Đông A: Ba lần đại thắng quân xâm lược Mông - Nguyên",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "hao-khi-dong-a-ba-lan-dai-thang-nguyen-mong"
+        }
+      ]
+    },
+    {
+      "stableKey": "smoke-node-3",
+      "title": "Khởi nghĩa Lam Sơn và khúc ca khải hoàn Bình Ngô Đại Cáo",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "smoke-node-2"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Đọc: Khởi nghĩa Lam Sơn và khúc ca khải hoàn Bình Ngô Đại Cáo",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "khoi-nghia-lam-son-va-binh-ngo-dai-cao"
+        }
+      ]
+    }
+  ]
+}

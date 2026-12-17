@@ -3,7 +3,7 @@
   "slug": "03-khung-hoang-kinh-te-the-gioi-nam-1929-1933-lop-9",
   "chapter": "Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới",
   "summary": "Tìm hiểu nguyên nhân, biểu hiện và hậu quả nghiêm trọng của cuộc Đại khủng hoảng kinh tế 1929–1933 cùng hai con đường thoát khỏi khủng hoảng.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Crowds_gathering_outside_New_York_Stock_Exchange.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 3,
@@ -18,69 +18,34 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Khủng hoảng kinh tế thế giới năm 1929–1933",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Khủng hoảng kinh tế thế giới năm 1929–1933\" (Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Khủng hoảng kinh tế thế giới năm 1929–1933",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Khủng hoảng kinh tế thế giới năm 1929–1933\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Khủng hoảng kinh tế thế giới năm 1929–1933",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Khủng hoảng kinh tế thế giới năm 1929–1933\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Khủng hoảng kinh tế thế giới năm 1929–1933",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Khủng hoảng kinh tế thế giới năm 1929–1933\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được nguyên nhân và quy mô của cuộc khủng hoảng kinh tế 1929–1933.\n- Phân tích được hậu quả kinh tế, xã hội và chính trị của cuộc khủng hoảng.\n- So sánh được hai con đường thoát khủng hoảng: cải cách (Mỹ – Chính sách mới) và phát xít hóa (Đức, Ý, Nhật)."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Giải thích được nguyên nhân dẫn đến cuộc Đại khủng hoảng kinh tế thế giới năm 1929–1933.\n- Nêu được những biểu hiện và hậu quả nghiêm trọng của cuộc khủng hoảng đối với thế giới tư bản.\n- Phân biệt được hai con đường thoát khỏi khủng hoảng của các nước tư bản lớn."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Nguyên nhân và diễn biến\n- Do sản xuất ồ ạt chạy theo lợi nhuận vượt quá sức mua của người dân (\"khủng hoảng thừa\").\n- Tháng **10/1929**, khủng hoảng bùng nổ ở **Mỹ** rồi nhanh chóng lan rộng toàn bộ thế giới tư bản, kéo dài tới năm **1933**.\n\n### 2. Hậu quả và hai lối thoát đối lập\n- Hàng chục nghìn ngân hàng, nhà máy phá sản; hàng chục triệu công nhân thất nghiệp; mâu thuẫn xã hội gay gắt.\n- **Lối thoát 1 (Cải cách dân chủ)**: Mỹ (Chính sách mới của Tổng thống **Ph. Ru-dơ-ven**), Anh, Pháp tiến hành cải cách kinh tế – xã hội, nhà nước can thiệp điều tiết kinh tế và duy trì chế độ dân chủ tư sản.\n- **Lối thoát 2 (Phát xít hóa)**: Đức, I-ta-li-a, Nhật Bản thiết lập chế độ độc tài phát xít, quân sự hóa nền kinh tế và chuẩn bị chiến tranh chia lại thế giới."
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nguyên nhân và sự bùng nổ\n\nTrong những năm 1924–1929, nền kinh tế các nước tư bản tăng trưởng nhanh nhờ cải tiến kỹ thuật và mở rộng sản xuất. Tuy nhiên, sự tăng trưởng này diễn ra ồ ạt, chạy theo lợi nhuận, trong khi thu nhập và sức mua của đại đa số người lao động lại tăng chậm.\n\n- **Nguyên nhân sâu xa:** Mâu thuẫn giữa sản xuất ồ ạt, vô tổ chức với sức mua hạn chế của người tiêu dùng (khủng hoảng \"sản xuất thừa\").\n- **Sự bùng nổ:** Tháng **10/1929**, thị trường chứng khoán Niu Oóc (Mỹ) sụp đổ (sự kiện \"Thứ Ba đen tối\" ngày 29/10/1929). Từ Mỹ, khủng hoảng nhanh chóng lan rộng sang lĩnh vực tài chính, công nghiệp, nông nghiệp và bao trùm toàn bộ thế giới tư bản.\n\n### 2.2. Hậu quả của cuộc khủng hoảng (1929–1933)\n\nĐây là cuộc khủng hoảng kinh tế trầm trọng và kéo dài nhất trong lịch sử chủ nghĩa tư bản cho đến thời điểm đó:\n\n- **Về kinh tế:** Hàng nghìn ngân hàng và hàng chục nghìn xí nghiệp phá sản; sản lượng công nghiệp toàn thế giới tư bản giảm mạnh (ở Mỹ sản lượng công nghiệp giảm gần một nửa); thương mại quốc tế đình trệ; nông dân mất đất, hàng hóa dư thừa bị tiêu hủy trong khi người nghèo thiếu đói.\n- **Về xã hội:** Hàng chục triệu công nhân rơi vào cảnh thất nghiệp (tại Mỹ có lúc lên tới khoảng 12–13 triệu người thất nghiệp), đời sống nhân dân lao động vô cùng khốn khổ, dẫn tới nhiều cuộc bãi công và đấu tranh.\n- **Về chính trị và quan hệ quốc tế:** Làm sâu sắc thêm mâu thuẫn giữa các nước đế quốc trong việc tranh giành thị trường và thuộc địa, đe dọa nghiêm trọng nền hòa bình thế giới.\n\n### 2.3. Hai con đường thoát khỏi khủng hoảng\n\nTrước tác động dữ dội của cuộc khủng hoảng, các nước tư bản đã lựa chọn hai lối thoát trái ngược nhau:\n\n- **Con đường cải cách kinh tế – xã hội:** Điển hình là **Mỹ** (cùng Anh, Pháp). Tổng thống Mỹ **Ph. Ru-dơ-ven** thực hiện **Chính sách mới** (New Deal, từ năm 1933): tăng cường vai trò điều tiết của Nhà nước đối với nền kinh tế, cứu trợ ngân hàng, tổ chức các công trình công cộng để tạo việc làm cho người thất nghiệp và ban hành luật lao động.\n- **Con đường phát xít hóa chế độ chính trị:** Điển hình là **Đức, I-ta-li-a và Nhật Bản**. Các nước này ít thuộc địa và chịu ảnh hưởng nặng nề nên đã thiết lập chế độ độc tài phát xít, quân phiệt hóa bộ máy nhà nước và chuẩn bị chiến tranh để chia lại thị trường thế giới."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Khủng hoảng kinh tế thế giới năm 1929–1933",
-      "caption": "Tư liệu minh họa: Khủng hoảng kinh tế thế giới năm 1929–1933 (Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Khủng hoảng kinh tế thế giới năm 1929–1933 — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crowds_gathering_outside_New_York_Stock_Exchange.jpg",
+      "alt": "Đám đông tụ tập bên ngoài Sở Giao dịch Chứng khoán New York tháng 10/1929",
+      "caption": "Đám đông tụ tập bên ngoài Sở Giao dịch Chứng khoán New York khi thị trường chứng khoán sụp đổ năm 1929. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Cuộc khủng hoảng kinh tế 1929–1933 bắt đầu từ nước nào và vì sao? (Gợi ý: Bắt đầu từ Mỹ do sản xuất ồ ạt vượt quá sức mua.)\n2. Tổng thống Mỹ Ph. Ru-dơ-ven đã làm gì để đưa nước Mỹ thoát khỏi khủng hoảng? (Gợi ý: Thực hiện \"Chính sách mới\" tăng cường vai trò điều tiết của Nhà nước.)\n3. Các nước Đức, Ý, Nhật đã chọn con đường nào để thoát khủng hoảng?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Nguyên nhân chủ yếu dẫn đến cuộc khủng hoảng kinh tế thế giới 1929–1933 là gì?\n\nGợi ý: Do sản xuất phát triển ồ ạt, chạy theo lợi nhuận vượt quá sức mua thực tế của người dân (khủng hoảng \"sản xuất thừa\").\n\n**Câu 2.** Cuộc khủng hoảng bắt đầu từ đâu và vào thời gian nào?\n\nGợi ý: Bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc (Mỹ) vào tháng 10/1929.\n\n**Câu 3.** Nêu những hậu quả lớn nhất về kinh tế và xã hội của cuộc khủng hoảng 1929–1933.\n\nGợi ý: Hàng nghìn ngân hàng, nhà máy phá sản; sản xuất đình trệ; hàng chục triệu người thất nghiệp và đời sống nhân dân lao động cực khổ.\n\n**Câu 4.** So sánh hai con đường thoát khỏi khủng hoảng của Mỹ và Đức.\n\nGợi ý: Mỹ chọn con đường cải cách thông qua Chính sách mới của Tổng thống Ru-dơ-ven (duy trì dân chủ tư sản, Nhà nước điều tiết kinh tế); Đức chọn phát xít hóa bộ máy nhà nước và chuẩn bị chiến tranh xâm lược."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Cuộc **Đại khủng hoảng 1929–1933** khởi phát từ Mỹ (10/1929) và lan ra toàn thế giới tư bản.\n- Khủng hoảng gây thiệt hại nặng nề về kinh tế, tạo ra làn sóng thất nghiệp khổng lồ và làm gia tăng bất ổn chính trị.\n- Các nước tư bản thoát khỏi khủng hoảng theo hai hướng: **cải cách dân chủ** (Mỹ, Anh, Pháp) hoặc **phát xít hóa, gây chiến tranh** (Đức, I-ta-li-a, Nhật Bản)."
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "slug": "video-viet-nam-tham-gia-lien-hop-quoc-vtv4",
+  "kind": "DOCUMENTARY",
+  "title": "Việt Nam và hành trình tham gia Liên Hợp Quốc",
+  "description": "Đọc lại bài học về việc gia nhập Liên Hợp Quốc. Khi xem, tách mốc gia nhập khỏi các ví dụ về đóng góp hoặc hợp tác ở giai đoạn sau.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_12",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "en",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=95HWnFZ_dKI",
+  "sourceName": "VTV4",
+  "publisher": "VTV4",
+  "playbackKey": "95HWnFZ_dKI",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Đối chiếu điều kiện sử dụng và thử phát bản nhúng của nguồn chính thức trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "a212c-g12-lien-hop-quoc-va-viet-nam"
+  ],
+  "transcript": null
+}

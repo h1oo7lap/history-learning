@@ -1,45 +1,74 @@
 {
   "title": "Kiểm tra: Đời sống người nguyên thủy",
-  "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Đời sống người nguyên thủy\" (Chủ đề 2. Nguồn gốc loài người).",
-  "timeLimit": 300,
+  "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Đời sống người nguyên thủy\" (Chủ đề 2. Thời kì nguyên thủy).",
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Đời sống người nguyên thủy\"?",
+      "content": "Trong thời kì Đá cũ, người nguyên thủy kiếm sống chủ yếu bằng cách nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Đời sống người nguyên thủy\".",
+      "explanation": "Thời Đá cũ, người nguyên thủy sống hoàn toàn phụ thuộc vào tự nhiên bằng cách săn bắt thú rừng và hái lượm hoa quả, củ, rễ cây.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Săn bắt và hái lượm",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Trồng lúa nước và chăn nuôi gia súc",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Đúc đồng và buôn bán đường biển",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Làm nghề thủ công dệt vải chuyên nghiệp",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Đời sống người nguyên thủy\" là Đúng hay Sai?",
+      "content": "Sang thời Đá mới (cách đây khoảng 1 vạn năm), con người đã đạt được tiến bộ kĩ thuật nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thời Đá mới, con người biết mài đá làm rìu, cuốc sắc bén hơn, phát minh ra cung tên, làm đồ gốm và dệt vải.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Biết mài đá, chế tạo cung tên, làm đồ gốm và dệt vải",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ biết ghè đẽo đá thô sơ một mặt",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Biết luyện sắt để làm lưỡi cày",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Biết xây dựng kim tự tháp bằng đá",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Việc chuyển từ săn bắt – hái lượm sang trồng trọt – chăn nuôi giúp con người chủ động tạo ra nguồn lương thực và định cư lâu dài.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Đời sống người nguyên thủy\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Trồng trọt và chăn nuôi là bước ngoặt lớn giúp con người thoát khỏi sự phụ thuộc hoàn toàn vào tự nhiên và sống định cư ven các con sông màu mỡ.",
+      "displayOrder": 3,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +79,189 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Tổ chức xã hội đầu tiên của Người tối cổ được gọi là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thời Người tối cổ, họ sống thành từng bầy khoảng vài chục người với tổ chức lỏng lẻo, gọi là bầy người nguyên thủy.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Bầy người nguyên thủy",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Công xã thị tộc",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhà nước thành bang",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Công xã nông thôn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Điểm đặc trưng của công xã thị tộc là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Công xã thị tộc gồm vài chục gia đình có cùng quan hệ huyết thống, mọi người làm chung, hưởng chung sản phẩm và tôn người cao tuổi có uy tín làm tộc trưởng.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Gồm các gia đình có cùng quan hệ huyết thống, làm chung và hưởng chung",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Mỗi gia đình sống tách biệt và sở hữu tài sản riêng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Có vua đứng đầu và quân đội bảo vệ lãnh thổ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phân chia xã hội thành quý tộc và nô lệ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhiều thị tộc có quan hệ gắn bó hợp thành một bộ lạc.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Nhiều thị tộc có quan hệ gắn bó với nhau hợp thành bộ lạc.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Bức tranh vẽ trên vách hang động nổi tiếng thời nguyên thủy ở Pháp được nhắc đến trong bài là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tranh vẽ cảnh săn bắn, muông thú trên vách hang La-xcô (Lascaux) ở Pháp là biểu hiện tiêu biểu của nghệ thuật thời nguyên thủy.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Tranh hang La-xcô",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tranh hang A-gian-ta",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tranh trên giấy pa-pi-rút",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phù điêu cổng thành I-sơ-ta",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ở Việt Nam, hình khắc mặt người và thú trên vách hang động của người nguyên thủy được phát hiện ở đâu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hình khắc mặt người và thú trên vách hang Đồng Nội (Hòa Bình) là di tích nghệ thuật nguyên thủy tiêu biểu ở Việt Nam.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Hang Đồng Nội (Hòa Bình)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Núi Đọ (Thanh Hóa)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "An Khê (Gia Lai)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Xuân Lộc (Đồng Nai)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Người nguyên thủy chưa có bất kì quan niệm tâm linh hay tục chôn cất người chết nào.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Người nguyên thủy đã xuất hiện quan niệm về thế giới tâm linh và có tục chôn cất người chết kèm theo công cụ lao động, đồ trang sức.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Người nguyên thủy thường dùng vật liệu nào sau đây để làm đồ trang sức?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Họ biết làm vòng cổ bằng vỏ ốc, răng thú và đá mài.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Vỏ ốc, răng thú, đá mài",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vàng ròng và kim cương",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thủy tinh và nhựa tổng hợp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thép không gỉ",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

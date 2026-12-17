@@ -3,10 +3,10 @@ import type { ColumnDef } from '@/components/admin-crud';
 import type { AdminQuiz } from '@/features/admin/api';
 
 export const quizTitleColumn: ColumnDef<AdminQuiz> = {
-  key: 'title',
-  header: 'Bài Quiz',
-  maxWidth: 300,
-  render: (item) => {
+ key: 'title',
+ header: 'Bài Quiz',
+ maxWidth: 300,
+ render: (item) => {
     const sortedLessons = [...(item.lessons ?? [])].sort(
       (a, b) => (a.lesson.displayOrder ?? 0) - (b.lesson.displayOrder ?? 0),
     );
@@ -67,14 +67,14 @@ export const quizTitleColumn: ColumnDef<AdminQuiz> = {
         )}
       </div>
     );
-  },
+ },
 };
 
 export const quizLessonColumn: ColumnDef<AdminQuiz> = {
-  key: 'gradeId',
-  header: 'Khối lớp & Bài học',
-  maxWidth: 260,
-  render: (item) => {
+ key: 'gradeId',
+ header: 'Khối lớp & Bài học',
+ maxWidth: 260,
+ render: (item) => {
     const gradeName = item.grade?.name ?? '—';
     const sortedLessons = [...(item.lessons ?? [])].sort(
       (a, b) => (a.lesson.displayOrder ?? 0) - (b.lesson.displayOrder ?? 0),
@@ -96,7 +96,7 @@ export const quizLessonColumn: ColumnDef<AdminQuiz> = {
         }}
       >
         <div style={{ fontWeight: 600, color: 'var(--foreground)' }}>
-          🎓 {gradeName}
+           {gradeName}
         </div>
         <div
           style={{
@@ -109,12 +109,12 @@ export const quizLessonColumn: ColumnDef<AdminQuiz> = {
           }}
         >
           {lessonCount === 0 ? (
-            <span style={{ color: '#dc2626' }}>⚠️ Chưa liên kết bài học</span>
+            <span style={{ color: '#dc2626' }}>Chưa liên kết bài học</span>
           ) : lessonCount === 1 ? (
-            <span>📖 {formatWithOrder(sortedLessons[0].lesson)}</span>
+            <span> {formatWithOrder(sortedLessons[0].lesson)}</span>
           ) : (
             <span>
-              📖{' '}
+              {' '}
               {sortedLessons
                 .map((l) =>
                   l.lesson.displayOrder && l.lesson.displayOrder > 0
@@ -127,14 +127,14 @@ export const quizLessonColumn: ColumnDef<AdminQuiz> = {
         </div>
       </div>
     );
-  },
+ },
 };
 
 export const quizQuestionsColumn: ColumnDef<AdminQuiz> = {
-  key: 'passScore',
-  header: 'Câu hỏi / Điểm đạt',
-  nowrap: true,
-  render: (item) => {
+ key: 'passScore',
+ header: 'Câu hỏi / Điểm đạt',
+ nowrap: true,
+ render: (item) => {
     const qCount = item._count?.questions ?? item.questions?.length ?? 0;
     return (
       <div style={{ fontSize: '0.82rem', color: 'var(--muted)' }}>
@@ -144,14 +144,14 @@ export const quizQuestionsColumn: ColumnDef<AdminQuiz> = {
         <div>Yêu cầu đạt: {item.passScore}%</div>
       </div>
     );
-  },
+ },
 };
 
 export const quizTimeColumn: ColumnDef<AdminQuiz> = {
-  key: 'timeLimit',
-  header: 'Thời gian',
-  nowrap: true,
-  render: (item) => {
+ key: 'timeLimit',
+ header: 'Thời gian',
+ nowrap: true,
+ render: (item) => {
     if (!item.timeLimit) {
       return <span style={{ color: 'var(--muted)', fontSize: '0.82rem' }}>Không giới hạn</span>;
     }
@@ -159,17 +159,17 @@ export const quizTimeColumn: ColumnDef<AdminQuiz> = {
     const secs = item.timeLimit % 60;
     return (
       <span style={{ fontSize: '0.82rem', color: 'var(--foreground)' }}>
-        ⏱ {mins > 0 ? `${mins} phút` : ''} {secs > 0 ? `${secs}s` : ''}
+        {mins > 0 ? `${mins} phút` : ''} {secs > 0 ? `${secs}s` : ''}
       </span>
     );
-  },
+ },
 };
 
 export const quizColumns: ColumnDef<AdminQuiz>[] = [
-  quizTitleColumn,
-  quizLessonColumn,
-  quizQuestionsColumn,
-  quizTimeColumn,
-  statusColumn<AdminQuiz>(),
-  dateColumn<AdminQuiz>(),
+ quizTitleColumn,
+ quizLessonColumn,
+ quizQuestionsColumn,
+ quizTimeColumn,
+ statusColumn<AdminQuiz>(),
+ dateColumn<AdminQuiz>(),
 ];

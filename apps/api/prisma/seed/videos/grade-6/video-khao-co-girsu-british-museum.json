@@ -1,0 +1,26 @@
+{
+  "slug": "video-khao-co-girsu-british-museum",
+  "kind": "DOCUMENTARY",
+  "title": "Khảo cổ Girsu và cách tìm dấu tích đền cổ",
+  "description": "Tìm hiểu ví dụ ở Lưỡng Hà cổ đại. Ghi ra một dấu tích, một câu hỏi của nhóm khảo cổ và loại bằng chứng họ dùng để trả lời.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_6",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "en",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=WctTJVdsISE",
+  "sourceName": "The British Museum",
+  "publisher": "The British Museum",
+  "playbackKey": "WctTJVdsISE",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Đối chiếu điều kiện sử dụng và thử phát bản nhúng của nguồn chính thức trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "a212c-g06-tu-lieu-lich-su"
+  ],
+  "transcript": null
+}

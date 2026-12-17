@@ -1,0 +1,26 @@
+{
+  "slug": "video-than-da-hoi-nuoc-crash-course",
+  "kind": "LECTURE",
+  "title": "Than đá, hơi nước và công nghiệp hóa",
+  "description": "Bài giảng tiếng Anh dùng để ôn tập. Chọn hai yếu tố được nêu, rồi giải thích cách chúng tác động lẫn nhau trong quá trình công nghiệp hóa.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_8",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "en",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=zhL5DCizj5c",
+  "sourceName": "Crash Course",
+  "publisher": "Crash Course",
+  "playbackKey": "zhL5DCizj5c",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Đối chiếu điều kiện sử dụng và thử phát bản nhúng của nguồn chính thức trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "a212c-g08-cach-mang-cong-nghiep"
+  ],
+  "transcript": null
+}

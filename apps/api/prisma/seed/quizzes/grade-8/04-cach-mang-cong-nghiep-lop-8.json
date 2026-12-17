@@ -1,45 +1,161 @@
 {
   "title": "Kiểm tra: Cách mạng công nghiệp",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Cách mạng công nghiệp\" (Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Cách mạng công nghiệp\"?",
+      "content": "Cách mạng công nghiệp vào nửa sau thế kỉ XVIII bắt đầu đầu tiên ở quốc gia nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Cách mạng công nghiệp\".",
+      "explanation": "Từ nửa sau thế kỉ XVIII, nước Anh hội tụ đầy đủ điều kiện về chính trị, vốn, nhân công, kĩ thuật và tài nguyên để tiến hành Cách mạng công nghiệp đầu tiên.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Nước Anh",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Nước Pháp",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Nước Đức",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Nước Mỹ",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Cách mạng công nghiệp\" là Đúng hay Sai?",
+      "content": "Cách mạng công nghiệp ở Anh bắt đầu từ ngành sản xuất nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cách mạng công nghiệp bắt đầu từ ngành công nghiệp nhẹ (dệt) rồi lan sang giao thông vận tải và công nghiệp nặng.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Công nghiệp nhẹ (ngành dệt)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Công nghiệp hóa chất",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Công nghiệp điện năng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Công nghiệp chế tạo ô tô",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1764, Giêm Ha-gri-vơ đã phát minh ra loại máy nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1764, Giêm Ha-gri-vơ phát minh ra máy kéo sợi Gien-ni, giúp tăng năng suất kéo sợi lên gấp nhiều lần.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Máy kéo sợi Gien-ni",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Máy hơi nước",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đầu máy xe lửa",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tàu thủy chạy bằng hơi nước",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phát minh nào năm 1784 của Giêm Oát được coi là phát minh vĩ đại nhất của Cách mạng công nghiệp lần thứ nhất?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1784, Giêm Oát hoàn thành việc chế tạo máy hơi nước, giúp nhà máy không còn phụ thuộc vào dòng sông chảy xiết.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Máy hơi nước",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Máy dệt chạy bằng sức nước",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bóng đèn điện",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Động cơ đốt trong",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ai là người chế tạo thành công đầu máy xe lửa chạy bằng hơi nước năm 1814?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1814, G. Xti-phen-xơn chế tạo thành công đầu máy xe lửa chạy bằng hơi nước.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "G. Xti-phen-xơn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "R. Phun-tơn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "R. Ác-crai-tơ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "E. Các-rai",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1807, R. Phun-tơn (người Mỹ) chế tạo thành công tàu thủy chạy bằng động cơ hơi nước.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Cách mạng công nghiệp\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Năm 1807, R. Phun-tơn (người Mỹ) chế tạo thành công tàu thủy chạy bằng động cơ hơi nước.",
+      "displayOrder": 6,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +166,112 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Nhờ Cách mạng công nghiệp, nước Anh được mệnh danh là gì vào nửa đầu thế kỉ XIX?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sản xuất bằng máy móc giúp năng suất tăng vọt, nhiều khu công nghiệp hình thành, biến nước Anh thành \"công xưởng của thế giới\".",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "\"Công xưởng của thế giới\"",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "\"Chủ nghĩa đế quốc cho vay lãi\"",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "\"Viên ngọc quý\"",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "\"Cường quốc nông nghiệp\"",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Về mặt xã hội, Cách mạng công nghiệp đã hình thành hai giai cấp cơ bản đối lập nhau nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cách mạng công nghiệp hình thành hai giai cấp cơ bản đối lập nhau trong xã hội tư bản là tư sản công nghiệp và vô sản (công nhân làm thuê).",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Tư sản công nghiệp và vô sản",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Địa chủ và nông nô",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tăng lữ và quý tộc",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chủ đồn điền và nô lệ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhờ máy hơi nước của Giêm Oát, các nhà máy vẫn bắt buộc phải xây dựng cạnh những dòng sông chảy xiết.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Nhờ máy hơi nước, nhà máy có thể xây dựng ở bất kì nơi nào mà không cần phụ thuộc vào dòng sông chảy xiết.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Từ nước Anh, Cách mạng công nghiệp nhanh chóng lan sang những nước nào trong nửa đầu thế kỉ XIX?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Từ Anh, Cách mạng công nghiệp nhanh chóng lan sang Pháp, Đức, Mỹ trong nửa đầu thế kỉ XIX.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Pháp, Đức, Mỹ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Trung Quốc, Ấn Độ, Xiêm",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nga, Nhật Bản, I-ta-li-a",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tây Ban Nha, Bồ Đào Nha, Hà Lan",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

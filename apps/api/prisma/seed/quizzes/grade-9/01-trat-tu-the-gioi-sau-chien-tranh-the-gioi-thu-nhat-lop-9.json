@@ -1,45 +1,190 @@
 {
   "title": "Kiểm tra: Trật tự thế giới sau Chiến tranh thế giới thứ nhất",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Trật tự thế giới sau Chiến tranh thế giới thứ nhất\" (Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Trật tự thế giới sau Chiến tranh thế giới thứ nhất\"?",
+      "content": "Trật tự thế giới mới được thiết lập sau Chiến tranh thế giới thứ nhất (1914–1918) có tên gọi là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Trật tự thế giới sau Chiến tranh thế giới thứ nhất\".",
+      "explanation": "Hệ thống các hòa ước và hiệp ước ký kết tại Hội nghị Pa-ri (1919–1920) và Hội nghị Oa-sinh-tơn (1921–1922) đã hình thành nên Trật tự thế giới Véc-xai – Oa-sinh-tơn.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Trật tự thế giới Véc-xai – Oa-sinh-tơn",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Trật tự thế giới hai cực I-an-ta",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Trật tự thế giới đa cực Giơ-ne-vơ",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Trật tự thế giới Liên minh – Hiệp ước",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Trật tự thế giới sau Chiến tranh thế giới thứ nhất\" là Đúng hay Sai?",
+      "content": "Hòa ước Véc-xai (ký ngày 28/6/1919) được các nước thắng trận ký kết với nước bại trận nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tại Hội nghị hòa bình Pa-ri, trọng tâm là Hòa ước Véc-xai ký với Đức ngày 28/6/1919 với nhiều điều khoản nặng nề.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đức",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Áo – Hung",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thổ Nhĩ Kỳ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhật Bản",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Theo Hòa ước Véc-xai (1919), nước Đức phải cắt vùng lãnh thổ An-dát và Lo-ren cho nước nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Theo Hòa ước Véc-xai, Đức mất toàn bộ thuộc địa và phải cắt nhiều vùng lãnh thổ cho các nước láng giềng, trong đó có An-dát và Lo-ren cho Pháp.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Pháp",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Anh",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Mỹ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "I-ta-li-a",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Hội nghị Oa-sinh-tơn (1921–1922) tập trung giải quyết vấn đề phân chia quyền lợi ở khu vực nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hội nghị Oa-sinh-tơn (1921–1922) giải quyết vấn đề phân chia quyền lợi ở khu vực châu Á – Thái Bình Dương và hạn chế chạy đua vũ trang hải quân giữa các cường quốc.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Châu Á – Thái Bình Dương",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Châu Phi và Trung Đông",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đông Âu và Ban-căng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Khu vực Mỹ La-tinh",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tổ chức Hội Quốc liên chính thức ra đời vào thời gian nào và đặt trụ sở tại đâu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Theo sáng kiến tại Hội nghị Pa-ri, Hội Quốc liên chính thức ra đời vào tháng 1/1920, đặt trụ sở tại Giơ-ne-vơ (Thụy Sĩ).",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Tháng 1/1920 tại Giơ-ne-vơ (Thụy Sĩ)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tháng 6/1919 tại Pa-ri (Pháp)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tháng 11/1921 tại Oa-sinh-tơn (Mỹ)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tháng 1/1922 tại Luân Đôn (Anh)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Vì sao Hội Quốc liên hoạt động kém hiệu quả và thiếu sức răn đe đối với các hành động xâm lược?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hội Quốc liên chịu sự chi phối của Anh và Pháp, thiếu sự tham gia của Mỹ và ban đầu gạt Liên Xô ra ngoài, đồng thời không có lực lượng vũ trang riêng.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Chịu sự chi phối của Anh – Pháp, thiếu nhiều cường quốc và không có lực lượng vũ trang riêng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ tập trung giải quyết các vấn đề kinh tế mà không quan tâm đến an ninh",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bị nước Đức bại trận kiểm soát hoàn toàn ngay từ khi thành lập",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Không có trụ sở cố định và không được các nước nhỏ ủng hộ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trật tự thế giới Véc-xai – Oa-sinh-tơn mang tính chất áp đặt, phục vụ lợi ích của các nước thắng trận.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Trật tự thế giới sau Chiến tranh thế giới thứ nhất\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Trật tự này do các nước đế quốc thắng trận thiết lập để phân chia lại thế giới theo hướng có lợi cho họ, gây ra nhiều mâu thuẫn sâu sắc.",
+      "displayOrder": 7,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +194,63 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Mỹ và Liên Xô đều là hai quốc gia giữ vai trò lãnh đạo chủ chốt trong Hội Quốc liên ngay từ năm 1920.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Mỹ không gia nhập Hội Quốc liên, còn Liên Xô ban đầu bị gạt ra ngoài; tổ chức này chủ yếu chịu sự chi phối của Anh và Pháp.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Những điều khoản nặng nề của Hòa ước Véc-xai đã nuôi dưỡng tâm lý phục thù trong giới cầm quyền và nhân dân Đức.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Nhân dân và giới cầm quyền Đức coi Hòa ước Véc-xai là sự sỉ nhục nặng nề, làm sâu sắc thêm mâu thuẫn giữa nước bại trận và thắng trận.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Trật tự Véc-xai – Oa-sinh-tơn đã tạo ra một nền hòa bình bền vững, lâu dài cho thế giới trong suốt thế kỷ XX.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Vì chứa đựng nhiều mâu thuẫn gay gắt, Trật tự Véc-xai – Oa-sinh-tơn chỉ tạo ra nền hòa bình mong manh, tạm thời và tiềm ẩn nguy cơ chiến tranh thế giới mới.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]

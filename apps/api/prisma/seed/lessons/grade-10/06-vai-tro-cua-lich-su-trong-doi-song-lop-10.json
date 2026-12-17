@@ -3,7 +3,7 @@
   "slug": "06-vai-tro-cua-lich-su-trong-doi-song-lop-10",
   "chapter": "Chủ đề 1. Lịch sử và Sử học",
   "summary": "Tìm hiểu vai trò của tri thức lịch sử đối với bản thân, cộng đồng, công tác bảo tồn di sản và phát triển công nghiệp văn hóa – du lịch.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 6,
@@ -16,69 +16,27 @@
   "periods": [],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Vai trò của lịch sử trong đời sống",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Vai trò của lịch sử trong đời sống\" (Chủ đề 1. Lịch sử và Sử học).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Vai trò của lịch sử trong đời sống",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Vai trò của lịch sử trong đời sống\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Vai trò của lịch sử trong đời sống",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Vai trò của lịch sử trong đời sống\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Vai trò của lịch sử trong đời sống",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Vai trò của lịch sử trong đời sống\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Giải thích được vai trò của tri thức lịch sử trong việc kết nối quá khứ – hiện tại – tương lai.\n- Phân tích được mối quan hệ giữa Sử học với công tác bảo tồn di sản văn hóa và phát triển du lịch.\n- Đề xuất được hành động thiết thực góp phần giữ gìn di sản văn hóa địa phương."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, học sinh có thể:\n\n- Giải thích được vai trò của tri thức lịch sử trong việc kết nối quá khứ, hiện tại và tương lai.\n- Phân tích được mối quan hệ giữa Sử học với công tác bảo tồn, phát huy giá trị di sản văn hóa.\n- Trình bày được tác động của Sử học đối với sự phát triển công nghiệp văn hóa và du lịch.\n- Đề xuất được việc làm cụ thể góp phần gìn giữ di sản văn hóa ở địa phương."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Tri thức lịch sử với cuộc sống con người\n- Giúp hình thành bản sắc cá nhân và bản sắc dân tộc (\"Gốc có vững cây mới bền\").\n- Cung cấp bài học kinh nghiệm quý báu về ứng xử, quản trị quốc gia, phát triển kinh tế – xã hội.\n\n### 2. Sử học với di sản văn hóa và du lịch\n- **Bảo tồn di sản**: Sử học xác định giá trị lịch sử – văn hóa của các di tích, di sản (vật thể và phi vật thể) để có cơ sở khoa học trùng tu, bảo vệ đúng nguyên bản.\n- **Phát triển du lịch và công nghiệp văn hóa**: Tri thức lịch sử biến các di tích, lễ hội, bảo tàng thành sản phẩm du lịch hấp dẫn, tạo nguồn lực kinh tế bền vững để tiếp tục đầu tư bảo tồn di sản."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Vai trò của lịch sử trong đời sống",
-      "caption": "Tư liệu minh họa: Vai trò của lịch sử trong đời sống (Chủ đề 1. Lịch sử và Sử học) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Vai trò của lịch sử trong đời sống — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Vai trò của tri thức lịch sử đối với cá nhân và xã hội\n\nTri thức lịch sử là nền tảng kết nối quá khứ với hiện tại và định hướng cho tương lai:\n\n- **Gìn giữ bản sắc và cội nguồn:** Giúp mỗi cá nhân hiểu rõ truyền thống gia đình, quê hương, dân tộc; qua đó hình thành lòng tự hào, ý thức tự cường dân tộc (như câu nói *\"Gốc có vững cây mới bền\"*).\n- **Rút ra bài học kinh nghiệm:** Quá khứ cung cấp những bài học thành công và thất bại về quản trị đất nước, phát triển kinh tế – xã hội, ngoại giao, quốc phòng để thế hệ sau vận dụng sáng tạo vào cuộc sống hiện đại.\n- **Học tập suốt đời:** Việc tìm hiểu lịch sử rèn luyện tư duy phản biện, khả năng phân tích thông tin đa chiều và sự thích ứng trước những biến đổi nhanh chóng của thế giới.\n\n### 2.2. Sử học với công tác bảo tồn và phát huy giá trị di sản văn hóa\n\n**Di sản văn hóa** bao gồm di sản vật thể (di tích kiến trúc, danh thắng, cổ vật như Hoàng thành Thăng Long, Phố cổ Hội An, Cố đô Huế) và di sản phi vật thể (Nhã nhạc cung đình Huế, Dân ca Quan họ Bắc Ninh, Không gian văn hóa Cồng chiêng Tây Nguyên).\n\n- **Sử học cung cấp cơ sở khoa học:** Nghiên cứu lịch sử giúp xác định nguồn gốc, niên đại, giá trị lịch sử – văn hóa – nghệ thuật của di sản, làm căn cứ lập hồ sơ xếp hạng di tích quốc gia hoặc trình UNESCO ghi danh Di sản Thế giới.\n- **Định hướng trùng tu, bảo vệ:** Nhờ tư liệu sử học và khảo cổ học, công tác bảo tồn tránh được tình trạng làm sai lệch hoặc biến dạng giá trị gốc của di sản.\n\n### 2.3. Sử học với sự phát triển du lịch và công nghiệp văn hóa\n\n- **Đối với du lịch:** Tri thức lịch sử là \"linh hồn\" tạo nên sức hấp dẫn của du lịch văn hóa – lịch sử. Các câu chuyện, nhân vật và sự kiện lịch sử làm tăng giá trị trải nghiệm cho du khách tại bảo tàng, di tích và lễ hội.\n- **Đối với công nghiệp văn hóa:** Lịch sử cung cấp kho tàng đề tài phong phú cho điện ảnh, âm nhạc, trò chơi điện tử, thiết kế thời trang và nghệ thuật biểu diễn thực cảnh.\n- **Tác động hai chiều:** Phát triển du lịch và công nghiệp văn hóa tạo nguồn thu và động lực xã hội để đầu tư trở lại cho việc nghiên cứu, tu bổ và bảo vệ di sản bền vững."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Sử học đóng vai trò gì trong công tác bảo tồn và phát huy giá trị di sản văn hóa? (Gợi ý: Nghiên cứu, thẩm định giá trị và cung cấp cơ sở khoa học để trùng tu, quảng bá di sản.)\n2. Du lịch văn hóa – lịch sử mang lại lợi ích gì cho việc bảo tồn di sản?\n3. Hãy nêu một di sản văn hóa ở địa phương em và đề xuất cách quảng bá di sản đó."
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Tri thức lịch sử có vai trò gì đối với cuộc sống của mỗi cá nhân và cộng đồng?\n\nGợi ý: Giúp hiểu rõ cội nguồn, hình thành bản sắc và lòng yêu nước, đồng thời cung cấp bài học kinh nghiệm thực tiễn và rèn luyện tư duy phản biện cho cuộc sống.\n\n**Câu 2.** Sử học đóng góp như thế nào vào công tác bảo tồn di sản văn hóa?\n\nGợi ý: Sử học nghiên cứu, xác định giá trị khoa học và lịch sử của di sản, giúp lập hồ sơ công nhận di sản và cung cấp cơ sở để trùng tu đúng nguyên bản.\n\n**Câu 3.** Phân tích mối quan hệ tác động qua lại giữa Sử học và du lịch văn hóa.\n\nGợi ý: Sử học cung cấp nội dung, câu chuyện hấp dẫn cho sản phẩm du lịch; ngược lại, du lịch giúp quảng bá giá trị lịch sử rộng rãi và tạo nguồn kinh phí để bảo tồn di sản.\n\n**Câu 4.** Hãy nêu một di sản văn hóa ở Việt Nam mà em biết và đề xuất cách quảng bá di sản đó gắn với công nghệ số.\n\nGợi ý: Ví dụ như Phố cổ Hội An hoặc Văn Miếu – Quốc Tử Giám; có thể số hóa mô hình 3D, tạo video ngắn thuyết minh đa ngôn ngữ hoặc tour tham quan thực tế ảo (VR)."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Tri thức lịch sử giúp con người **hiểu cội nguồn**, **rút ra bài học kinh nghiệm** và **định hướng tương lai**.\n- Sử học cung cấp cơ sở khoa học cho công tác **xác định giá trị, bảo tồn và trùng tu di sản văn hóa**.\n- Sử học là nguồn chất liệu quan trọng thúc đẩy **du lịch văn hóa** và **công nghiệp văn hóa** phát triển bền vững."
     }
   ]
 }

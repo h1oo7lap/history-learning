@@ -1,45 +1,248 @@
 {
   "title": "Kiểm tra: Cuộc kháng chiến chống Tống thời Lý",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Cuộc kháng chiến chống Tống thời Lý\" (Chủ đề 1. Đại Việt thời Lý – Trần).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Cuộc kháng chiến chống Tống thời Lý\"?",
+      "content": "Cuộc kháng chiến chống Tống thời Lý diễn ra trong khoảng thời gian nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Cuộc kháng chiến chống Tống thời Lý\".",
+      "explanation": "Cuộc kháng chiến chống Tống thời Lý diễn ra trong giai đoạn 1075–1077.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "1075–1077",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "1009–1010",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "1258–1288",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "1418–1427",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Cuộc kháng chiến chống Tống thời Lý\" là Đúng hay Sai?",
+      "content": "Ai là người được triều đình nhà Lý giao giữ vai trò chỉ huy quan trọng trong cuộc kháng chiến chống Tống?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Triều đình nhà Lý giao cho Thái úy Lý Thường Kiệt giữ vai trò chỉ huy quan trọng trong cuộc kháng chiến chống Tống.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Thái úy Lý Thường Kiệt",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vua Lý Thái Tổ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trần Hưng Đạo",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Lê Lợi",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cuối năm 1075, quân Đại Việt chủ động tiến vào những khu vực nào của đất Tống để phá kế hoạch xâm lược?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cuối năm 1075, quân Đại Việt tiến vào các khu vực Ung Châu, Khâm Châu và Liêm Châu thuộc đất Tống.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Ung Châu, Khâm Châu và Liêm Châu",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đông Bộ Đầu và Hàm Tử",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chi Lăng và Xương Giang",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vân Đồn và Bạch Đằng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Chủ trương chủ động hành động trước để giành thế chủ động của Lý Thường Kiệt được gọi là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chủ trương chủ động tiến công để tự vệ của Lý Thường Kiệt thường được gọi là \"tiên phát chế nhân\".",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Tiên phát chế nhân",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ngụ binh ư nông",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tâm công",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vườn không nhà trống",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1077, quân dân nhà Lý ngăn chặn bước tiến của quân Tống tại phòng tuyến bên bờ nam dòng sông nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1077, quân dân nhà Lý ngăn chặn quân Tống tại phòng tuyến bên bờ nam sông Như Nguyệt (nay thuộc khu vực sông Cầu, Bắc Ninh).",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Sông Như Nguyệt",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sông Bạch Đằng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sông Hồng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sông Gianh",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Bài thơ nào được tương truyền vang lên trong cuộc kháng chiến chống Tống để cổ vũ tinh thần quân sĩ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trong cuộc kháng chiến chống Tống, bài thơ Nam quốc sơn hà được tương truyền đã vang lên để cổ vũ tinh thần quân sĩ.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Nam quốc sơn hà",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hịch tướng sĩ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bình Ngô đại cáo",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chiếu dời đô",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phòng tuyến sông Như Nguyệt gắn với dòng sông nào thuộc khu vực tỉnh Bắc Ninh ngày nay?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phòng tuyến sông Như Nguyệt gắn với sông Cầu, thuộc khu vực tỉnh Bắc Ninh ngày nay.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Sông Cầu",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sông Đuống",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sông Thái Bình",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sông Mã",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Kết thúc cuộc chiến đấu trên phòng tuyến sông Như Nguyệt năm 1077, Lý Thường Kiệt đã làm gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sau khi quân Tống gặp nhiều khó khăn và không đạt được mục tiêu, Lý Thường Kiệt chủ động đề nghị giảng hòa; quân Tống chấp nhận và rút quân về nước.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Chủ động đề nghị giảng hòa để quân Tống rút về nước",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Truy kích quân Tống đến tận kinh đô nhà Tống",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhường đất phía Bắc cho nhà Tống",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Dời đô từ Thăng Long về Hoa Lư",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Bài thơ Nam quốc sơn hà thường được xem là bản tuyên ngôn độc lập đầu tiên của dân tộc.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Cuộc kháng chiến chống Tống thời Lý\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Nam quốc sơn hà khẳng định chủ quyền đất nước và thường được xem là bản tuyên ngôn độc lập đầu tiên của dân tộc.",
+      "displayOrder": 9,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +252,25 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Tác giả chính xác của bài thơ Nam quốc sơn hà hiện nay đã được xác định chắc chắn.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Tác giả chính xác của bài thơ Nam quốc sơn hà hiện chưa được xác định chắc chắn.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]

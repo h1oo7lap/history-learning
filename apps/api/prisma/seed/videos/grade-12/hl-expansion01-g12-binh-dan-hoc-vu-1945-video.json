@@ -1,0 +1,55 @@
+{
+  "slug": "hl-expansion01-g12-binh-dan-hoc-vu-1945-video",
+  "kind": "REVIEW",
+  "title": "Tóm tắt: Bình dân học vụ: tổ chức lớp học sau năm 1945",
+  "description": "Video đồ họa chữ ôn tập: Phân tích cách chính sách xóa mù chữ được tổ chức thành các lớp học địa phương. Có 3 thẻ nội dung, câu hỏi tự kiểm và nguồn đối chiếu.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_12",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "MP4",
+  "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g12-binh-dan-hoc-vu-1945.mp4",
+  "sourceName": "History Learning",
+  "publisher": "History Learning",
+  "playbackKey": "http://localhost:3002/hl-test-media/hl-expansion01-g12-binh-dan-hoc-vu-1945.mp4",
+  "thumbnailUrl": null,
+  "durationSeconds": 54,
+  "rightsNote": "Video tóm tắt do History Learning biên soạn, dạng chữ động, dùng tư liệu diễn giải và không chứa bản quét hoặc đoạn phim bên thứ ba.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "hl-expansion01-g12-binh-dan-hoc-vu-1945"
+  ],
+  "transcript": {
+    "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g12-binh-dan-hoc-vu-1945.mp4",
+    "verifiedAt": "2026-12-04T16:39:36.025",
+    "segments": [
+      {
+        "at": 0,
+        "text": "Phân tích cách chính sách xóa mù chữ được tổ chức thành các lớp học địa phương."
+      },
+      {
+        "at": 8,
+        "text": "Vấn đề trước khi mở lớp. Nạn mù chữ phổ biến đặt ra nhu cầu tổ chức dạy đọc, viết."
+      },
+      {
+        "at": 18,
+        "text": "8/9/1945 – Lập Nha. Sắc lệnh 17/SL xác lập cơ quan phụ trách."
+      },
+      {
+        "at": 28,
+        "text": "Triển khai tại làng. Huy động người biết chữ và dùng địa điểm sẵn có."
+      },
+      {
+        "at": 38,
+        "text": "Nha Bình dân học vụ được thành lập ngày nào? 8/9/1945."
+      },
+      {
+        "at": 47,
+        "text": "Lịch sử Việt Nam, tập 10, Đinh Thị Thu Cúc (chủ biên), 2017, tr. 92."
+      }
+    ]
+  }
+}

@@ -3,7 +3,7 @@
   "slug": "09-van-minh-trung-hoa-lop-10",
   "chapter": "Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại",
   "summary": "Khám phá nền văn minh Trung Hoa cổ – trung đại với chữ viết, tư tưởng triết học (Nho – Đạo – Pháp – Mặc), văn học, sử học và Tứ đại phát minh.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Wall_of_China_at_Jinshanling.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 9,
@@ -19,69 +19,34 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Văn minh Trung Hoa",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Văn minh Trung Hoa\" (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Văn minh Trung Hoa",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Văn minh Trung Hoa\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Văn minh Trung Hoa",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Văn minh Trung Hoa\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Văn minh Trung Hoa",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Văn minh Trung Hoa\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được cơ sở hình thành của văn minh Trung Hoa cổ – trung đại.\n- Trình bày được các thành tựu tiêu biểu về chữ viết, tư tưởng – tôn giáo, văn học, sử học và khoa học – kĩ thuật.\n- Phân tích được ảnh hưởng của văn minh Trung Hoa tới khu vực Đông Á và thế giới."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, học sinh có thể:\n\n- Nêu được cơ sở hình thành của nền văn minh Trung Hoa thời kì cổ – trung đại.\n- Trình bày được các thành tựu tiêu biểu về chữ viết, tư tưởng – tôn giáo, văn học, sử học, kiến trúc và khoa học – kĩ thuật (đặc biệt là Tứ đại phát minh).\n- Phân tích được ý nghĩa và sức lan tỏa của văn minh Trung Hoa đối với khu vực Đông Á và thế giới."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Cơ sở hình thành\n- Hình thành trên lưu vực **Hoàng Hà** và **Trường Giang** với nền nông nghiệp trồng kê, lúa nước và lịch sử các triều đại nối tiếp liên tục.\n\n### 2. Thành tựu văn minh tiêu biểu\n- **Chữ viết**: Từ chữ Giáp cốt thời Thương phát triển thành chữ Hán thống nhất từ thời Tần.\n- **Tư tưởng**: Thời Xuân Thu – Chiến Quốc xuất hiện \"Bách gia chư tử\", tiêu biểu là **Nho gia** (Khổng Tử), **Đạo gia** (Lão Tử), **Pháp gia** (Hàn Phi Tử), **Mặc gia**.\n- **Khoa học – Kĩ thuật**: **Tứ đại phát minh** (giấy, nghề in, la bàn, thuốc súng); địa động nghi của Trương Hành; số $\\pi$ chính xác đến 7 chữ số thập phân của Tổ Xung Chi.\n- **Văn học – Sử học**: *Kinh Thi*, Thơ Đường, tiểu thuyết Minh – Thanh; bộ *Sử kí* của Tư Mã Thiên."
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Cơ sở hình thành\n\n- **Tự nhiên và kinh tế:** Hình thành trên lưu vực hai con sông lớn là **Hoàng Hà** và **Trường Giang** với đồng bằng châu thổ rộng lớn, thuận lợi cho nông nghiệp trồng kê và lúa nước, kết hợp thủ công nghiệp (tơ lụa, gốm sứ) và thương mại (Con đường Tơ lụa).\n- **Chính trị – xã hội:** Trải qua nhiều triều đại nối tiếp liên tục từ thời cổ đại (Hạ, Thương, Chu, Tần, Hán) đến trung đại (Đường, Tống, Nguyên, Minh, Thanh) dưới chế độ quân chủ chuyên chế trung ương tập quyền.\n\n### 2.2. Những thành tựu tiêu biểu\n\n- **Chữ viết:** Bắt đầu từ **chữ Giáp cốt** (khắc trên mai rùa, xương thú thời Thương), phát triển qua chữ Kim văn, Tiểu triện (thống nhất dưới thời Tần Thủy Hoàng) và hoàn chỉnh thành **chữ Hán**.\n- **Tư tưởng và tôn giáo:** Thời Xuân Thu – Chiến Quốc bùng nổ phong trào \"Bách gia chư tử\" với các trường phái lớn:\n  - **Nho gia** (Khổng Tử, Mạnh Tử): Đề cao đạo đức, lễ nghĩa, trật tự xã hội và vai trò giáo hóa của người quân tử.\n  - **Đạo gia** (Lão Tử, Trang Tử): Chủ trương sống thuận theo tự nhiên, vô vi.\n  - **Pháp gia** (Hàn Phi Tử): Nhấn mạnh trị nước bằng pháp luật nghiêm minh.\n  - **Mặc gia** (Mặc Tử): Đề cao tư tưởng \"kiêm ái\" (yêu thương mọi người).\n  - Ngoài ra, **Phật giáo** từ Ấn Độ du nhập vào Trung Hoa (từ thời Hán) và phát triển mạnh thời Đường, dung hợp với Nho – Đạo.\n- **Văn học và Sử học:**\n  - Văn học rực rỡ với *Kinh Thi*, **Thơ Đường** (Lý Bạch, Đỗ Phủ, Bạch Cư Dị) và tiểu thuyết chương hồi thời Minh – Thanh (*Tam quốc diễn nghĩa*, *Thủy hử*, *Tây du kí*, *Hồng lâu mộng*).\n  - Sử học phát triển sớm với bộ *Sử kí* đồ sộ của **Tư Mã Thiên** (thời Hán) và hệ thống \"Nhị thập tứ sử\".\n- **Khoa học – kĩ thuật:** Nổi bật nhất là **Tứ đại phát minh**: **kĩ thuật làm giấy** (Thái Luân cải tiến thời Đông Hán), **nghề in** (in khắc bản thời Đường, in chữ rời của Tất Thăng thời Tống), **la bàn** và **thuốc súng**. Ngoài ra còn có **địa động nghi** (máy đo động đất) của Trương Hành, tính số pi chính xác đến 7 chữ số thập phân của Tổ Xung Chi.\n- **Kiến trúc – điêu khắc:** Vạn Lý Trường Thành, Tử Cấm Thành (Cố Cung Bắc Kinh), Lăng mộ Tần Thủy Hoàng với đội quân đất nung.\n\n### 2.3. Ý nghĩa và ảnh hưởng\n\nVăn minh Trung Hoa có sức sống bền bỉ và ảnh hưởng sâu rộng tới các nước láng giềng Đông Á (Việt Nam, Triều Tiên, Nhật Bản). Đặc biệt, **Tứ đại phát minh** khi truyền sang thế giới Ả Rập và châu Âu đã góp phần thúc đẩy mạnh mẽ thời kì Phục hưng và các cuộc phát kiến địa lí."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Văn minh Trung Hoa",
-      "caption": "Tư liệu minh họa: Văn minh Trung Hoa (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Văn minh Trung Hoa — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Wall_of_China_at_Jinshanling.jpg",
+      "alt": "Vạn Lý Trường Thành tại đoạn Kim Sơn Lĩnh, Trung Quốc",
+      "caption": "Vạn Lý Trường Thành tại đoạn Kim Sơn Lĩnh – công trình kiến trúc vĩ đại của văn minh Trung Hoa. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Nêu tên các trường phái tư tưởng lớn thời Xuân Thu – Chiến Quốc ở Trung Hoa. (Gợi ý: Nho gia, Đạo gia, Pháp gia, Mặc gia.)\n2. Tứ đại phát minh của Trung Hoa đã tác động như thế nào đến lịch sử châu Âu thời Phục hưng và Cận đại? (Gợi ý: Giấy và nghề in truyền bá tri thức; la bàn hỗ trợ phát kiến địa lí; thuốc súng làm thay đổi chiến tranh.)\n3. Văn minh Trung Hoa có ảnh hưởng gì đến Việt Nam thời trung đại?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Nêu tên các trường phái tư tưởng lớn xuất hiện vào thời Xuân Thu – Chiến Quốc ở Trung Hoa và tư tưởng cốt lõi của mỗi phái.\n\nGợi ý: Nho gia (Khổng Tử – đề cao lễ nghĩa, nhân ái, trật tự xã hội), Đạo gia (Lão Tử – sống thuận tự nhiên, vô vi), Pháp gia (Hàn Phi Tử – trị nước bằng pháp luật), Mặc gia (Mặc Tử – đề cao kiêm ái).\n\n**Câu 2.** Kể tên \"Tứ đại phát minh\" của văn minh Trung Hoa và phân tích tác động của chúng đối với thế giới.\n\nGợi ý: Giấy, nghề in, la bàn và thuốc súng. Giấy và nghề in giúp truyền bá tri thức rộng rãi; la bàn hỗ trợ hàng hải và phát kiến địa lí; thuốc súng làm thay đổi kĩ thuật quân sự.\n\n**Câu 3.** Kể tên một số tác phẩm tiêu biểu về văn học và sử học của Trung Hoa thời cổ – trung đại.\n\nGợi ý: Văn học có *Kinh Thi*, Thơ Đường, *Tam quốc diễn nghĩa*, *Tây du kí*; Sử học có bộ *Sử kí* của Tư Mã Thiên.\n\n**Câu 4.** Văn minh Trung Hoa đã ảnh hưởng đến Việt Nam thời phong kiến trên những phương diện nào?\n\nGợi ý: Ảnh hưởng về chữ viết (chữ Hán, từ đó sáng tạo chữ Nôm), tư tưởng Nho giáo – Đạo giáo, mô hình tổ chức nhà nước, luật pháp, giáo dục khoa cử và văn học nghệ thuật."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Văn minh Trung Hoa hình thành trên lưu vực **Hoàng Hà** và **Trường Giang**, phát triển liên tục qua các triều đại.\n- Thành tựu nổi bật: **chữ Hán**, các trường phái **Nho – Đạo – Pháp – Mặc**, **Thơ Đường**, tiểu thuyết Minh – Thanh, *Sử kí* của Tư Mã Thiên và công trình Vạn Lý Trường Thành.\n- **Tứ đại phát minh** (giấy, nghề in, la bàn, thuốc súng) là đóng góp vĩ đại của Trung Hoa đối với tiến trình văn minh nhân loại."
     }
   ]
 }

@@ -1,17 +1,17 @@
 import {
-  slugColumn,
-  statusColumn,
-  dateColumn,
+ slugColumn,
+ statusColumn,
+ dateColumn,
 } from '@/components/admin-crud';
 import type { ColumnDef } from '@/components/admin-crud';
 import type { Lesson } from '@/features/admin/api';
 import { DifficultyBadge } from './DifficultyBadge';
 
 export const lessonTitleColumn: ColumnDef<Lesson> = {
-  key: 'title',
-  header: 'Bài học',
-  maxWidth: 320,
-  render: (item) => (
+ key: 'title',
+ header: 'Bài học',
+ maxWidth: 320,
+ render: (item) => (
     <div style={{ maxWidth: 320, minWidth: 0 }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.625rem' }}>
         {item.thumbnail && (
@@ -83,21 +83,21 @@ export const lessonTitleColumn: ColumnDef<Lesson> = {
         </div>
       </div>
     </div>
-  ),
+ ),
 };
 
 export const difficultyColumn: ColumnDef<Lesson> = {
-  key: 'difficulty',
-  header: 'Độ khó',
-  nowrap: true,
-  render: (item) => <DifficultyBadge difficulty={item.difficulty} />,
+ key: 'difficulty',
+ header: 'Độ khó',
+ nowrap: true,
+ render: (item) => <DifficultyBadge difficulty={item.difficulty} />,
 };
 
 export const gradeTagsColumn: ColumnDef<Lesson> = {
-  key: 'grades',
-  header: 'Lớp',
-  nowrap: true,
-  render: (item) => {
+ key: 'grades',
+ header: 'Lớp',
+ nowrap: true,
+ render: (item) => {
     const gradeName = item.grade?.name || item.grades?.[0]?.grade?.name;
     const gradeCode = item.grade?.code || item.grades?.[0]?.grade?.code;
     return (
@@ -120,24 +120,24 @@ export const gradeTagsColumn: ColumnDef<Lesson> = {
         )}
       </div>
     );
-  },
+ },
 };
 
 export const timeColumn: ColumnDef<Lesson> = {
-  key: 'estimatedTime',
-  header: 'Thời gian',
-  nowrap: true,
-  render: (item) => (
-    <span style={{ color: 'var(--muted)', fontSize: '0.85rem' }}>⏱ {item.estimatedTime} phút</span>
-  ),
+ key: 'estimatedTime',
+ header: 'Thời gian',
+ nowrap: true,
+ render: (item) => (
+    <span style={{ color: 'var(--muted)', fontSize: '0.85rem' }}>{item.estimatedTime} phút</span>
+ ),
 };
 
 export const lessonColumns: ColumnDef<Lesson>[] = [
-  lessonTitleColumn,
-  slugColumn<Lesson>(),
-  difficultyColumn,
-  gradeTagsColumn,
-  timeColumn,
-  statusColumn<Lesson>(),
-  dateColumn<Lesson>(),
+ lessonTitleColumn,
+ slugColumn<Lesson>(),
+ difficultyColumn,
+ gradeTagsColumn,
+ timeColumn,
+ statusColumn<Lesson>(),
+ dateColumn<Lesson>(),
 ];

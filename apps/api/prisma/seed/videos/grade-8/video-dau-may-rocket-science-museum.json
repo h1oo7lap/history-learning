@@ -1,0 +1,26 @@
+{
+  "slug": "video-dau-may-rocket-science-museum",
+  "kind": "HERITAGE",
+  "title": "Đầu máy Rocket và sự thay đổi của đường sắt",
+  "description": "Quan sát cách bảo tàng giới thiệu đầu máy. Lập chuỗi nguyên nhân và hệ quả nối phát minh kỹ thuật với một thay đổi trong vận chuyển người hoặc hàng hóa.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_8",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "en",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=XR4OVtjE3JU",
+  "sourceName": "Science Museum",
+  "publisher": "Science Museum",
+  "playbackKey": "XR4OVtjE3JU",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Đối chiếu điều kiện sử dụng và thử phát bản nhúng của nguồn chính thức trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "a212c-g08-cach-mang-cong-nghiep"
+  ],
+  "transcript": null
+}

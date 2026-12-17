@@ -1,45 +1,161 @@
 {
   "title": "Kiểm tra: Cách mạng tư sản Pháp",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Cách mạng tư sản Pháp\" (Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Cách mạng tư sản Pháp\"?",
+      "content": "Trước cách mạng năm 1789, xã hội Pháp chia thành mấy đẳng cấp?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Cách mạng tư sản Pháp\".",
+      "explanation": "Xã hội Pháp chia thành ba đẳng cấp: Tăng lữ (thứ nhất), Quý tộc (thứ hai) và Đẳng cấp thứ ba.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Ba đẳng cấp",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Hai đẳng cấp",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Bốn đẳng cấp",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Năm đẳng cấp",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Cách mạng tư sản Pháp\" là Đúng hay Sai?",
+      "content": "Trong xã hội Pháp trước cách mạng, Đẳng cấp thứ ba gồm những lực lượng nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đẳng cấp thứ ba gồm tư sản, nông dân và bình dân thành thị, chiếm khoảng 98% dân số và phải đóng mọi thứ thuế nặng nề.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Tư sản, nông dân và bình dân thành thị",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tăng lữ và quý tộc",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vua và hoàng tộc",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Quý tộc mới và địa chủ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trào lưu tư tưởng nào ở Pháp thế kỉ XVIII đã phê phán gay gắt chế độ phong kiến chuyên chế và Giáo hội?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trào lưu Triết học Ánh sáng (Mông-te-xki-ơ, Vôn-te, G. G. Rút-xô) phê phán gay gắt chế độ phong kiến chuyên chế.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Triết học Ánh sáng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Học thuyết Tam dân",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chủ nghĩa trọng thương",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phong trào Duy tân",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự kiện nào mở đầu cho Cách mạng tư sản Pháp (nay là ngày Quốc khánh Pháp)?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 14/7/1789, quần chúng nhân dân Pa-ri tấn công chiếm pháo đài – nhà tù Ba-xti, mở đầu Cách mạng tư sản Pháp.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Quần chúng nhân dân Pa-ri tấn công chiếm pháo đài – nhà tù Ba-xti (14/7/1789)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Quốc hội Lập hiến thông qua Tuyên ngôn Nhân quyền và Dân quyền (8/1789)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vua Lu-i XVI bị xử tử (1793)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Na-pô-lê-ông Bô-na-pác thiết lập chế độ độc tài (1799)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Khẩu hiệu nổi tiếng trong bản Tuyên ngôn Nhân quyền và Dân quyền (8/1789) của Pháp là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 8/1789, Quốc hội Lập hiến thông qua Tuyên ngôn Nhân quyền và Dân quyền với khẩu hiệu \"Tự do – Bình đẳng – Bác ái\".",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Tự do – Bình đẳng – Bác ái",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Dân tộc – Dân quyền – Dân sinh",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sắt và máu",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Độc lập – Tự do – Hạnh phúc",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tháng 9/1792, sau khi vua Lu-i XVI bị bắt giam, nước Pháp thành lập nền Cộng hòa thứ nhất.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Cách mạng tư sản Pháp\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Tháng 9/1792, vua Lu-i XVI bị bắt giam và nước Pháp thành lập nền Cộng hòa thứ nhất.",
+      "displayOrder": 6,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +166,112 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Trong giai đoạn 1793–1794, phái nào do M. Rô-be-spie đứng đầu đã thiết lập nền chuyên chính dân chủ cách mạng?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phái Gia-cô-banh do M. Rô-be-spie đứng đầu lên nắm quyền, thiết lập nền chuyên chính dân chủ cách mạng.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Phái Gia-cô-banh",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phái Lập hiến",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phái Ôn hòa",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phái Bảo hoàng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Biện pháp nào sau đây KHÔNG thuộc chính sách của chính quyền Gia-cô-banh (1793–1794)?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chính quyền Gia-cô-banh chia ruộng đất công cho nông dân, ban hành giá tối đa với lương thực và tổng động viên toàn dân, không khôi phục đặc quyền phong kiến.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Khôi phục đặc quyền miễn thuế cho quý tộc và tăng lữ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chia ruộng đất công cho nông dân",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ban hành giá tối đa với lương thực để bảo vệ người nghèo",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tổng động viên toàn dân đánh tan liên quân phong kiến",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cách mạng tư sản Pháp (1789–1794) được xem là cuộc cách mạng tư sản triệt để nhất.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Cách mạng đã lật đổ tận gốc chế độ phong kiến chuyên chế, giải quyết vấn đề ruộng đất cho nông dân và mở đường cho chủ nghĩa tư bản phát triển.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Cách mạng tư sản Pháp kết thúc vào năm 1799 khi sự kiện nào diễn ra?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cách mạng đi xuống sau tháng 7/1794 và kết thúc vào năm 1799 khi Na-pô-lê-ông Bô-na-pác thiết lập chế độ độc tài.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Na-pô-lê-ông Bô-na-pác thiết lập chế độ độc tài",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vua Lu-i XVI triệu tập Hội nghị Ba đẳng cấp",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phái Gia-cô-banh ban hành giá tối đa",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhân dân Pa-ri tấn công pháo đài Ba-xti",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

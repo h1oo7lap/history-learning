@@ -1,0 +1,55 @@
+{
+  "slug": "hl-expansion01-g05-van-mieu-va-viec-hoc-video",
+  "kind": "REVIEW",
+  "title": "Tóm tắt: Văn Miếu và việc học thời Lý",
+  "description": "Video đồ họa chữ ôn tập: Ba dấu mốc về nơi thờ, kỳ thi và nơi học ở kinh thành. Có 3 thẻ nội dung, câu hỏi tự kiểm và nguồn đối chiếu.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_5",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "MP4",
+  "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g05-van-mieu-va-viec-hoc.mp4",
+  "sourceName": "History Learning",
+  "publisher": "History Learning",
+  "playbackKey": "http://localhost:3002/hl-test-media/hl-expansion01-g05-van-mieu-va-viec-hoc.mp4",
+  "thumbnailUrl": null,
+  "durationSeconds": 54,
+  "rightsNote": "Video tóm tắt do History Learning biên soạn, dạng chữ động, dùng tư liệu diễn giải và không chứa bản quét hoặc đoạn phim bên thứ ba.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "hl-expansion01-g05-van-mieu-va-viec-hoc"
+  ],
+  "transcript": {
+    "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g05-van-mieu-va-viec-hoc.mp4",
+    "verifiedAt": "2026-12-04T16:39:36.025",
+    "segments": [
+      {
+        "at": 0,
+        "text": "Ba dấu mốc về nơi thờ, kỳ thi và nơi học ở kinh thành."
+      },
+      {
+        "at": 8,
+        "text": "1070 – Văn Miếu. Dựng nơi thờ gắn với truyền thống Nho học."
+      },
+      {
+        "at": 18,
+        "text": "1075 – Khoa thi. Tổ chức thi để tuyển chọn người có năng lực."
+      },
+      {
+        "at": 28,
+        "text": "1076 – Quốc Tử Giám. Lập nơi học ở kinh thành."
+      },
+      {
+        "at": 38,
+        "text": "Văn Miếu được dựng năm nào? 1070."
+      },
+      {
+        "at": 47,
+        "text": "Lịch sử Việt Nam, tập 2, Trần Thị Vinh (chủ biên), tr. 300."
+      }
+    ]
+  }
+}

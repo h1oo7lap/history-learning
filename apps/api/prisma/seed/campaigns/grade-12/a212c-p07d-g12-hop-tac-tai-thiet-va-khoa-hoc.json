@@ -1,0 +1,216 @@
+{
+  "slug": "a212c-p07d-g12-hop-tac-tai-thiet-va-khoa-hoc",
+  "grade": "GRADE_12",
+  "status": "ACTIVE",
+  "title": "Hợp tác, tái thiết và khoa học sau 1945",
+  "description": "Tìm hiểu chức năng Liên hợp quốc, các mốc phục hồi của Nhật Bản và tiến bộ khoa học của Liên Xô.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g12-lien-hop-quoc-va-viet-nam",
+      "title": "Liên hợp quốc và Việt Nam gia nhập năm 1977",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Liên hợp quốc và Việt Nam gia nhập năm 1977",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g12-lien-hop-quoc-va-viet-nam"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Liên hợp quốc và Việt Nam gia nhập năm 1977",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Liên hợp quốc và Việt Nam gia nhập năm 1977"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Chọn cơ quan khi nói về hòa bình",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "court",
+                  "label": "Tòa án Công lý Quốc tế"
+                },
+                {
+                  "id": "security",
+                  "label": "Hội đồng Bảo an"
+                },
+                {
+                  "id": "secretariat",
+                  "label": "Ban Thư ký"
+                }
+              ],
+              "question": "Trong các cơ quan của Liên hợp quốc dưới đây, cơ quan nào có trách nhiệm chính trong duy trì hòa bình và an ninh quốc tế?"
+            },
+            "validation": {
+              "explanation": "Hội đồng Bảo an có trách nhiệm chính trong duy trì hòa bình và an ninh quốc tế.",
+              "correctOptionId": "security"
+            },
+            "instructions": "Chọn cơ quan có vai trò trọng yếu trong vấn đề này.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g12-nhat-ban-phuc-hoi-va-tang-truong",
+      "title": "Nhật Bản 1945–1973: cải cách sau chiến tranh và tăng trưởng kinh tế",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g12-lien-hop-quoc-va-viet-nam"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Nhật Bản 1945–1973: cải cách sau chiến tranh và tăng trưởng kinh tế",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g12-nhat-ban-phuc-hoi-va-tang-truong"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Nhật Bản 1945–1973: cải cách sau chiến tranh và tăng trưởng kinh tế",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Nhật Bản 1945–1973: cải cách sau chiến tranh và tăng trưởng kinh tế"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MATCHING",
+          "title": "Phân biệt ký hòa ước và kết thúc chiếm đóng",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "1951",
+                  "label": "1951"
+                },
+                {
+                  "id": "1952",
+                  "label": "1952"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "end",
+                  "label": "Kết thúc thời chiếm đóng"
+                },
+                {
+                  "id": "treaty",
+                  "label": "Ký Hòa ước Xan Phran-xi-xcô"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Ngày ký hòa ước và thời điểm kết thúc chiếm đóng là hai mốc khác nhau.",
+              "correctPairs": [
+                {
+                  "leftId": "1951",
+                  "rightId": "treaty"
+                },
+                {
+                  "leftId": "1952",
+                  "rightId": "end"
+                }
+              ]
+            },
+            "instructions": "Ghép hai mốc gần nhau với sự kiện tương ứng.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g12-lien-xo-khoi-phuc-va-khoa-hoc",
+      "title": "Liên Xô sau chiến tranh: phục hồi kinh tế và thành tựu khoa học",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g12-nhat-ban-phuc-hoi-va-tang-truong"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Liên Xô sau chiến tranh: phục hồi kinh tế và thành tựu khoa học",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g12-lien-xo-khoi-phuc-va-khoa-hoc"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Liên Xô sau chiến tranh: phục hồi kinh tế và thành tựu khoa học",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Liên Xô sau chiến tranh: phục hồi kinh tế và thành tựu khoa học"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Mốc chuyến bay quỹ đạo của Ga-ga-rin",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "timed_interaction",
+            "payload": {
+              "actions": [
+                {
+                  "id": "before",
+                  "label": "1947"
+                },
+                {
+                  "id": "satellite",
+                  "label": "1957"
+                },
+                {
+                  "id": "orbit",
+                  "label": "1961"
+                }
+              ],
+              "durationMs": 45000,
+              "targetCount": 1,
+              "minActionIntervalMs": 250
+            },
+            "validation": {
+              "explanation": "Năm 1957 là mốc vệ tinh nhân tạo đầu tiên. Năm 1961 gắn với chuyến bay của Ga-ga-rin.",
+              "acceptedActionIds": [
+                "orbit"
+              ]
+            },
+            "instructions": "Trong 45 giây, chọn năm Ga-ga-rin bay vòng quanh Trái Đất.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

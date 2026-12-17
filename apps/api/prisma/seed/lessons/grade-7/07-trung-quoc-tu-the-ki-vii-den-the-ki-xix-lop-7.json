@@ -3,7 +3,7 @@
   "slug": "07-trung-quoc-tu-the-ki-vii-den-the-ki-xix-lop-7",
   "chapter": "Chủ đề 2. Trung Quốc thời phong kiến",
   "summary": "Khái quát tiến trình lịch sử Trung Quốc từ thời Đường qua Tống, Nguyên, Minh, Thanh đến giữa thế kỉ XIX.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 7,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Trung Quốc từ thế kỉ VII đến thế kỉ XIX",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Trung Quốc từ thế kỉ VII đến thế kỉ XIX\" (Chủ đề 2. Trung Quốc thời phong kiến).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Trung Quốc từ thế kỉ VII đến thế kỉ XIX",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Trung Quốc từ thế kỉ VII đến thế kỉ XIX\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Trung Quốc từ thế kỉ VII đến thế kỉ XIX",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Trung Quốc từ thế kỉ VII đến thế kỉ XIX\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Trung Quốc từ thế kỉ VII đến thế kỉ XIX",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Trung Quốc từ thế kỉ VII đến thế kỉ XIX\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Lập được trục thời gian các triều đại phong kiến Trung Quốc từ thế kỉ VII đến XIX.\n- Nhận biết được những giai đoạn thịnh trị (Đường, Minh sơ, Khang – Càn) và suy yếu (cuối Thanh).\n- Hiểu mối liên hệ lịch sử khu vực Đông Á."
+      "text": "## 1. Mục tiêu bài học\n\n- Lập được sơ đồ tiến trình lịch sử Trung Quốc qua các triều đại lớn từ thế kỉ VII đến giữa thế kỉ XIX: Đường, Tống, Nguyên, Minh, Thanh.\n- Nhận biết được các giai đoạn thịnh trị và suy vong tiêu biểu trong lịch sử phong kiến Trung Quốc.\n- Phân biệt được các triều đại do người Hán thành lập với các triều đại do tộc người phương Bắc lập nên.\n- Hiểu được nguyên nhân Trung Quốc suy yếu và đứng trước nguy cơ xâm lược của phương Tây vào giữa thế kỉ XIX."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### Tiến trình các triều đại lớn (thế kỉ VII – XIX)\n- **Nhà Đường (618–907)**: Thời kì phát triển rực rỡ của chế độ phong kiến Trung Quốc, lãnh thổ mở rộng, kinh tế – văn hóa phồn vinh (đặc biệt dưới thời Đường Thái Tông).\n- **Nhà Tống (960–1279)**: Chú trọng phát triển kinh tế thương nghiệp và kĩ thuật, nhưng quân sự yếu kém trước các tộc phương Bắc.\n- **Nhà Nguyên (1271–1368)**: Do người Mông Cổ lập nên, thực hiện chính sách phân biệt đối xử dân tộc.\n- **Nhà Minh (1368–1644)**: Khôi phục quyền thống trị của người Hán, xuất hiện mầm mống kinh tế tư bản chủ nghĩa.\n- **Nhà Thanh (1644–1911)**: Triều đại phong kiến cuối cùng do người Mãn Châu thành lập, đến thế kỉ XIX suy yếu và bị các nước phương Tây xâm lược."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Trung Quốc từ thế kỉ VII đến thế kỉ XIX",
-      "caption": "Tư liệu minh họa: Trung Quốc từ thế kỉ VII đến thế kỉ XIX (Chủ đề 2. Trung Quốc thời phong kiến) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Trung Quốc từ thế kỉ VII đến thế kỉ XIX — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Tiến trình các triều đại phong kiến Trung Quốc (thế kỉ VII – XIX)\n\nTừ thế kỉ VII đến thế kỉ XIX, lịch sử Trung Quốc trải qua 5 triều đại thống nhất lớn xen kẽ một số giai đoạn chia cắt ngắn:\n\n- **Nhà Đường (618–907)**:\n  - Do Lý Uyên thành lập sau khi nhà Tùy sụp đổ.\n  - Đây là thời kì phát triển rực rỡ bậc nhất của chế độ phong kiến Trung Quốc, đặc biệt dưới thời **Đường Thái Tông** (\"Trinh Quán chi trị\") và Đường Huyền Tông.\n  - Lãnh thổ mở rộng, kinh tế – văn hóa phồn vinh, giao lưu quốc tế rộng mở.\n- **Nhà Tống (960–1279)**:\n  - Sau thời kì Ngũ đại Thập quốc chia cắt, Triệu Khuông Dận lập ra nhà Tống (gồm Bắc Tống và Nam Tống).\n  - Kinh tế, thương nghiệp và khoa học – kĩ thuật phát triển mạnh, nhưng quân sự yếu kém trước sức ép của các tộc người Liêu, Kim, Mông Cổ.\n- **Nhà Nguyên (1271–1368)**:\n  - Do **người Mông Cổ** (Hốt Tất Liệt) thành lập sau khi chinh phục toàn bộ Trung Quốc.\n  - Thực hiện chính sách phân biệt đối xử dân tộc gay gắt nên tồn tại không lâu, bị các cuộc khởi nghĩa nông dân (khởi nghĩa Khăn Đỏ) đánh đổ.\n- **Nhà Minh (1368–1644)**:\n  - Do **Chu Nguyên Chương** (người Hán) thành lập sau khi lật đổ nhà Nguyên.\n  - Thời Minh sơ ổn định và phát triển; đến cuối thời Minh xuất hiện mầm mống **kinh tế tư bản chủ nghĩa**, nhưng triều đình suy yếu bởi nạn tham nhũng, hoạn quan và khởi nghĩa nông dân (Lý Tự Thành).\n- **Nhà Thanh (1644–1911)**:\n  - Do **người Mãn Châu** (Nữ Chân) tiến vào Trung Nguyên thành lập, là triều đại phong kiến cuối cùng của Trung Quốc.\n  - Đạt thời kì thịnh trị **\"Khang – Càn\"** (thế kỉ XVII – XVIII), nhưng từ đầu thế kỉ XIX rơi vào khủng hoảng, lạc hậu và bị các nước thực dân phương Tây xâm lược (khởi đầu từ Chiến tranh thuốc phiện năm **1840**).\n\n### 2.2. Đặc điểm nổi bật của tiến trình lịch sử\n\n- Lịch sử Trung Quốc thế kỉ VII – XIX là sự tiếp nối của các triều đại phong kiến tập quyền ngày càng cao độ.\n- Xen kẽ giữa các triều đại người Hán (Đường, Tống, Minh) là hai triều đại do các tộc người du mục phương Bắc lập nên (**nhà Nguyên** – Mông Cổ và **nhà Thanh** – Mãn Châu).\n- Đây cũng là giai đoạn chế độ phong kiến Trung Quốc đi từ đỉnh cao phát triển (thời Đường) đến suy thoái vào thế kỉ XIX."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Hãy sắp xếp đúng thứ tự các triều đại Trung Quốc từ thế kỉ VII đến thế kỉ XIX. (Gợi ý: Đường -> Tống -> Nguyên -> Minh -> Thanh.)\n2. Triều đại nào được coi là đỉnh cao phồn thịnh nhất của phong kiến Trung Quốc? (Gợi ý: Nhà Đường.)\n3. Nhà Nguyên và nhà Thanh do tộc người nào thành lập? (Gợi ý: Người Mông Cổ và người Mãn Châu.)"
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Hãy sắp xếp đúng thứ tự thời gian 5 triều đại lớn của Trung Quốc từ thế kỉ VII đến thế kỉ XIX.\n   - Gợi ý: Nhà Đường (618–907) -> Nhà Tống (960–1279) -> Nhà Nguyên (1271–1368) -> Nhà Minh (1368–1644) -> Nhà Thanh (1644–1911).\n2. Triều đại nào được xem là thời kì phát triển thịnh vượng bậc nhất của chế độ phong kiến Trung Quốc?\n   - Gợi ý: Nhà Đường (618–907), nổi bật là thời Đường Thái Tông.\n3. Trong 5 triều đại trên, những triều đại nào không phải do người Hán thành lập?\n   - Gợi ý: Nhà Nguyên (do người Mông Cổ lập nên) và Nhà Thanh (do người Mãn Châu lập nên).\n4. Mầm mống kinh tế tư bản chủ nghĩa ở Trung Quốc bắt đầu xuất hiện vào thời kì nào?\n   - Gợi ý: Khoảng cuối thời nhà Minh (thế kỉ XVI – XVII).\n5. Vì sao từ giữa thế kỉ XIX nhà Thanh lại bị các nước phương Tây xâm lược?\n   - Gợi ý: Vì chế độ phong kiến mục nát, bảo thủ, tụt hậu về kinh tế – quân sự trong khi các nước tư bản phương Tây đang bành trướng mạnh mẽ."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Từ thế kỉ VII đến thế kỉ XIX, Trung Quốc trải qua 5 triều đại lớn: **Đường – Tống – Nguyên – Minh – Thanh**.\n- **Nhà Đường** là đỉnh cao thịnh trị của xã hội phong kiến Trung Quốc.\n- **Nhà Nguyên** (Mông Cổ) và **nhà Thanh** (Mãn Châu) là hai triều đại ngoại tộc cai trị toàn cõi Trung Quốc.\n- Đến giữa thế kỉ XIX, nhà Thanh suy yếu nghiêm trọng trước sự xâm lược của tư bản phương Tây."
     }
   ]
 }

@@ -1,14 +1,15 @@
 'use client';
 
 import "@/components/ui/heritage-learning.css";
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { PreviewLearningArt } from '@/components/lessons/PreviewLearningArt';
 import { lessonArt } from '@/lib/previewLearningArt';
-import { BookOpen, Clock, Lock, CheckCircle2 } from 'lucide-react';
+import { BookOpen, Clock, Lock, CheckCircle2, X, ArrowRight } from 'lucide-react';
 import type { PublicLessonSummary } from '@/features/lessons/api';
 import { Card } from '@/components/ui/Card';
 import { Badge, type BadgeVariant } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { formatDifficulty, formatGrade, optimizeCloudinaryUrl } from '@/lib/format';
 import { cn } from '@/lib/cn';
@@ -17,6 +18,8 @@ import { LessonProgressBadge } from './LessonProgressBadge';
 export interface LessonCardProps {
   lesson: PublicLessonSummary;
   className?: string;
+  isHigherGrade?: boolean;
+  userGradeLabel?: string;
 }
 
 const difficultyBadgeVariant: Record<string, BadgeVariant> = {
@@ -25,8 +28,25 @@ const difficultyBadgeVariant: Record<string, BadgeVariant> = {
   HARD: 'danger',
 };
 
-export function LessonCard({ lesson, className }: LessonCardProps) {
+export function LessonCard({
+  lesson,
+  className,
+  isHigherGrade = false,
+  userGradeLabel,
+}: LessonCardProps) {
   const [imageError, setImageError] = useState(false);
+  const [showLockedModal, setShowLockedModal] = useState(false);
+
+  useEffect(() => {
+    if (!showLockedModal) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setShowLockedModal(false);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [showLockedModal]);
 
   const gradeText = lesson.grade
     ? formatGrade(lesson.grade)
@@ -43,7 +63,7 @@ export function LessonCard({ lesson, className }: LessonCardProps) {
 
   const thumbnailUrl = lesson.thumbnail ? optimizeCloudinaryUrl(lesson.thumbnail, 640) : null;
   const unlockStatus = lesson.unlockStatus;
-  const isLocked = unlockStatus === 'LOCKED';
+  const isLocked = unlockStatus === 'LOCKED' || isHigherGrade;
   const unlockReq = lesson.unlockRequirement;
 
   const cardBody = (
@@ -102,27 +122,30 @@ export function LessonCard({ lesson, className }: LessonCardProps) {
                 Bài {lesson.displayOrder}
               </span>
             )}
-            {unlockStatus === 'LOCKED' && (
+            {isLocked ? (
               <Badge variant="neutral" className="gap-1">
                 <Lock size={12} aria-hidden="true" />
                 <span>Chưa mở</span>
               </Badge>
-            )}
-            {unlockStatus === 'AVAILABLE' && (
-              <Badge variant="warning" dot>
-                <span>Sẵn sàng</span>
-              </Badge>
-            )}
-            {unlockStatus === 'IN_PROGRESS' && (
-              <Badge variant="warning" dot>
-                <span>Đang học</span>
-              </Badge>
-            )}
-            {unlockStatus === 'COMPLETED' && (
-              <Badge variant="success" className="gap-1">
-                <CheckCircle2 size={12} aria-hidden="true" />
-                <span>Đã xong</span>
-              </Badge>
+            ) : (
+              <>
+                {unlockStatus === 'AVAILABLE' && (
+                  <Badge variant="warning" dot>
+                    <span>Sẵn sàng</span>
+                  </Badge>
+                )}
+                {unlockStatus === 'IN_PROGRESS' && (
+                  <Badge variant="warning" dot>
+                    <span>Đang học</span>
+                  </Badge>
+                )}
+                {unlockStatus === 'COMPLETED' && (
+                  <Badge variant="success" className="gap-1">
+                    <CheckCircle2 size={12} aria-hidden="true" />
+                    <span>Đã xong</span>
+                  </Badge>
+                )}
+              </>
             )}
           </div>
           {periodText && (
@@ -159,52 +182,59 @@ export function LessonCard({ lesson, className }: LessonCardProps) {
         )}
 
         {/* Điều kiện mở khóa khi LOCKED */}
-        {isLocked && unlockReq && (
+        {isLocked && (unlockReq || isHigherGrade) && (
           <div className="rounded-md bg-paper border border-line p-2.5 text-xs text-ink-soft mb-4">
             <div className="flex items-start gap-1.5">
               <Lock size={13} className="shrink-0 text-bronze-ink mt-0.5" aria-hidden="true" />
               <div className="leading-snug">
-                {unlockReq.reason === 'PASS_PREV_QUIZ' ? (
-                  <>
-                    <span>Cần đạt quiz của </span>
-                    <Link
-                      href={`/lessons/${unlockReq.prevLesson.slug}`}
-                      className="font-medium text-seal underline hover:text-seal-dark"
-                    >
-                      {unlockReq.prevLesson.displayOrder > 0
-                        ? `Bài ${unlockReq.prevLesson.displayOrder}: ${unlockReq.prevLesson.title}`
-                        : unlockReq.prevLesson.title}
-                    </Link>
-                    {unlockReq.pendingQuizzes && unlockReq.pendingQuizzes.length > 0 && (
-                      <span>
-                        {' '}
-                        (
-                        <Link
-                          href={
-                            unlockReq.pendingQuizzes.length === 1
-                              ? `/quiz/${unlockReq.pendingQuizzes[0].id}`
-                              : '/quiz'
-                          }
-                          className="font-medium text-seal underline hover:text-seal-dark"
-                        >
-                          Làm quiz ngay
-                        </Link>
-                        )
-                      </span>
-                    )}
-                  </>
+                {unlockReq ? (
+                  unlockReq.reason === 'PASS_PREV_QUIZ' ? (
+                    <>
+                      <span>Cần đạt quiz của </span>
+                      <Link
+                        href={`/lessons/${unlockReq.prevLesson.slug}`}
+                        className="font-medium text-seal underline hover:text-seal-dark"
+                      >
+                        {unlockReq.prevLesson.displayOrder > 0
+                          ? `Bài ${unlockReq.prevLesson.displayOrder}: ${unlockReq.prevLesson.title}`
+                          : unlockReq.prevLesson.title}
+                      </Link>
+                      {unlockReq.pendingQuizzes && unlockReq.pendingQuizzes.length > 0 && (
+                        <span>
+                          {' '}
+                          (
+                          <Link
+                            href={
+                              unlockReq.pendingQuizzes.length === 1
+                                ? `/quiz/${unlockReq.pendingQuizzes[0].id}`
+                                : '/quiz'
+                            }
+                            className="font-medium text-seal underline hover:text-seal-dark"
+                          >
+                            Làm quiz ngay
+                          </Link>
+                          )
+                        </span>
+                      )}
+                    </>
+                  ) : (
+                    <>
+                      <span>Cần học xong </span>
+                      <Link
+                        href={`/lessons/${unlockReq.prevLesson.slug}`}
+                        className="font-medium text-seal underline hover:text-seal-dark"
+                      >
+                        {unlockReq.prevLesson.displayOrder > 0
+                          ? `Bài ${unlockReq.prevLesson.displayOrder}: ${unlockReq.prevLesson.title}`
+                          : unlockReq.prevLesson.title}
+                      </Link>
+                    </>
+                  )
                 ) : (
-                  <>
-                    <span>Cần học xong </span>
-                    <Link
-                      href={`/lessons/${unlockReq.prevLesson.slug}`}
-                      className="font-medium text-seal underline hover:text-seal-dark"
-                    >
-                      {unlockReq.prevLesson.displayOrder > 0
-                        ? `Bài ${unlockReq.prevLesson.displayOrder}: ${unlockReq.prevLesson.title}`
-                        : unlockReq.prevLesson.title}
-                    </Link>
-                  </>
+                  <span>
+                    Thuộc <strong>{gradeText || 'khối lớp sau'}</strong> · Hoàn thành{' '}
+                    <strong>{userGradeLabel || 'lớp hiện tại'}</strong> để mở khóa
+                  </span>
                 )}
               </div>
             </div>
@@ -243,7 +273,149 @@ export function LessonCard({ lesson, className }: LessonCardProps) {
   );
 
   if (isLocked) {
-    return <div className="h-full">{cardBody}</div>;
+    const prevLessonTitle = unlockReq?.prevLesson
+      ? unlockReq.prevLesson.displayOrder > 0
+        ? `Bài ${unlockReq.prevLesson.displayOrder}: ${unlockReq.prevLesson.title}`
+        : unlockReq.prevLesson.title
+      : '';
+
+    const quizHref =
+      unlockReq?.pendingQuizzes && unlockReq.pendingQuizzes.length === 1
+        ? `/quiz/${unlockReq.pendingQuizzes[0].id}`
+        : '/quiz';
+
+    return (
+      <>
+        <div
+          role="button"
+          tabIndex={0}
+          onClick={() => setShowLockedModal(true)}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              setShowLockedModal(true);
+            }
+          }}
+          aria-label={`Bài học đang bị khóa: ${lesson.title}. Bấm để xem điều kiện mở khóa.`}
+          className="h-full cursor-pointer rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal"
+        >
+          {cardBody}
+        </div>
+
+        {showLockedModal && (
+          <div
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
+            onClick={() => setShowLockedModal(false)}
+          >
+            <div
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby={`locked-lesson-title-${lesson.id}`}
+              className="w-full max-w-md rounded-xl border border-line bg-card p-5 sm:p-6 shadow-xl space-y-4"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="flex items-start justify-between gap-3">
+                <div className="flex items-center gap-2.5">
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-bronze/15 text-bronze-ink">
+                    <Lock size={18} aria-hidden="true" />
+                  </div>
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-wide text-muted">
+                      Bài học chưa mở khóa
+                    </p>
+                    <h3
+                      id={`locked-lesson-title-${lesson.id}`}
+                      className="font-serif text-base sm:text-lg font-bold text-ink leading-snug"
+                    >
+                      {lesson.title}
+                    </h3>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setShowLockedModal(false)}
+                  aria-label="Đóng thông báo"
+                  className="rounded-md p-1 text-muted hover:bg-line/40 hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seal"
+                >
+                  <X size={18} aria-hidden="true" />
+                </button>
+              </div>
+
+              <div className="rounded-lg border border-line bg-paper p-3.5 text-sm text-ink-soft leading-relaxed">
+                {unlockReq?.reason === 'PASS_PREV_QUIZ' ? (
+                  <p>
+                    Bạn cần đạt bài quiz của{' '}
+                    <strong className="text-ink">{prevLessonTitle}</strong> để mở khóa bài học này.
+                  </p>
+                ) : unlockReq?.prevLesson ? (
+                  <p>
+                    Bạn cần hoàn thành{' '}
+                    <strong className="text-ink">{prevLessonTitle}</strong> trước khi mở khóa bài
+                    học này.
+                  </p>
+                ) : isHigherGrade ? (
+                  <p>
+                    Bài học này thuộc{' '}
+                    <strong className="text-ink">{gradeText || 'khối lớp sau'}</strong>. Bạn cần
+                    hoàn thành chương trình{' '}
+                    <strong className="text-ink">{userGradeLabel || 'lớp hiện tại'}</strong> trước
+                    khi mở khóa.
+                  </p>
+                ) : (
+                  <p>
+                    Bài học này hiện đang bị khóa. Vui lòng hoàn thành các bài học hoặc điều kiện
+                    trước đó để mở khóa.
+                  </p>
+                )}
+              </div>
+
+              <div className="flex flex-wrap items-center justify-end gap-2 pt-1">
+                <Button
+                  type="button"
+                  variant="secondary"
+                  size="sm"
+                  onClick={() => setShowLockedModal(false)}
+                >
+                  Đóng
+                </Button>
+
+                {unlockReq?.reason === 'PASS_PREV_QUIZ' ? (
+                  <>
+                    <Button asChild variant="secondary" size="sm">
+                      <Link href={`/lessons/${unlockReq.prevLesson.slug}`}>
+                        Xem lại bài trước
+                      </Link>
+                    </Button>
+                    <Button asChild size="sm">
+                      <Link href={quizHref} className="gap-1.5">
+                        <span>Làm quiz ngay</span>
+                        <ArrowRight size={14} aria-hidden="true" />
+                      </Link>
+                    </Button>
+                  </>
+                ) : unlockReq?.prevLesson ? (
+                  <Button asChild size="sm">
+                    <Link href={`/lessons/${unlockReq.prevLesson.slug}`} className="gap-1.5">
+                      <span>Đi tới bài trước</span>
+                      <ArrowRight size={14} aria-hidden="true" />
+                    </Link>
+                  </Button>
+                ) : (
+                  <Button asChild size="sm">
+                    <Link href="/lessons" className="gap-1.5">
+                      <span>
+                        {userGradeLabel ? `Quay về ${userGradeLabel}` : 'Về danh sách bài học'}
+                      </span>
+                      <ArrowRight size={14} aria-hidden="true" />
+                    </Link>
+                  </Button>
+                )}
+              </div>
+            </div>
+          </div>
+        )}
+      </>
+    );
   }
 
   return (

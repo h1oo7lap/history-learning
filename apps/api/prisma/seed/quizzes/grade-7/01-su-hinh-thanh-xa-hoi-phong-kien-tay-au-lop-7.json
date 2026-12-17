@@ -1,45 +1,257 @@
 {
   "title": "Kiểm tra: Sự hình thành xã hội phong kiến Tây Âu",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Sự hình thành xã hội phong kiến Tây Âu\" (Chủ đề 1. Tây Âu thời trung đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Sự hình thành xã hội phong kiến Tây Âu\"?",
+      "content": "Đế quốc Tây Rô-ma sụp đổ vào năm nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Sự hình thành xã hội phong kiến Tây Âu\".",
+      "explanation": "Năm 476, thủ lĩnh người Giéc-man lật đổ hoàng đế cuối cùng của Tây Rô-ma, đánh dấu sự sụp đổ của Đế quốc Tây Rô-ma và mở đầu thời kì trung đại ở châu Âu.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Năm 476",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Năm 395",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Năm 768",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Năm 814",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Sự hình thành xã hội phong kiến Tây Âu\" là Đúng hay Sai?",
+      "content": "Tộc người nào từ phương Bắc đã tràn vào xâm chiếm lãnh thổ Đế quốc Tây Rô-ma?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lợi dụng sự suy yếu của Đế quốc Rô-ma, nhiều bộ tộc người Giéc-man từ phương Bắc tràn vào xâm chiếm lãnh thổ Tây Rô-ma.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Người Giéc-man",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Người Mông Cổ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Người Ả Rập",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Người Hung Nô",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong số các vương quốc mới do người Giéc-man lập nên, vương quốc nào lớn mạnh và có ảnh hưởng sâu rộng nhất?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trong số các vương quốc mới như Đông Gốt, Tây Gốt, Văng-đan, Ăng-glô Xắc-xông, Phơ-răng, Vương quốc Phơ-răng là quốc gia lớn mạnh và có ảnh hưởng sâu rộng nhất.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Vương quốc Phơ-răng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vương quốc Đông Gốt",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vương quốc Văng-đan",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vương quốc Tây Gốt",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Vương quốc Phơ-răng phát triển rực rỡ nhất dưới thời vị hoàng đế nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Vương quốc Phơ-răng phát triển rực rỡ dưới thời hoàng đế Sác-lơ-ma-nhơ (Charlemagne, trị vì 768–814).",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Sác-lơ-ma-nhơ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Clô-vít",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ô-ctô I",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Lu-i XIV",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Hai giai cấp cơ bản trong xã hội phong kiến Tây Âu là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Xã hội phong kiến Tây Âu gồm hai giai cấp cơ bản: lãnh chúa phong kiến (thống trị, sở hữu ruộng đất) và nông nô (bị trị, sản xuất chính và nộp tô thuế).",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Lãnh chúa phong kiến và nông nô",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chủ nô và nô lệ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Địa chủ và nông dân lĩnh canh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tư sản và vô sản",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Giai cấp lãnh chúa phong kiến ở Tây Âu được hình thành từ những thành phần nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tầng lớp quý tộc quân sự người Giéc-man được ban cấp ruộng đất, tước vị cùng tầng lớp tăng lữ cấp cao của Giáo hội Thiên Chúa giáo trở thành giai cấp lãnh chúa phong kiến.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Quý tộc quân sự người Giéc-man và tăng lữ cấp cao của Giáo hội",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nô lệ được giải phóng và nông dân tự do mất ruộng đất",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thợ thủ công và thương nhân trong các thành thị",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chủ xưởng và binh lính Rô-ma cũ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Người Giéc-man đã tiếp thu tôn giáo nào của người Rô-ma và biến nó thành chỗ dựa tinh thần của chế độ phong kiến Tây Âu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Giéc-man tiếp thu Thiên Chúa giáo của người Rô-ma, biến tôn giáo này thành chỗ dựa tinh thần quan trọng của chế độ phong kiến Tây Âu.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Thiên Chúa giáo",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phật giáo",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hồi giáo",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ấn Độ giáo",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Đến khoảng thế kỉ IX, chế độ phong kiến ở Tây Âu cơ bản được xác lập.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Sự hình thành xã hội phong kiến Tây Âu\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Quan hệ bóc lột giữa lãnh chúa phong kiến và nông nô hoàn chỉnh vào khoảng thế kỉ IX, đánh dấu chế độ phong kiến Tây Âu cơ bản được xác lập.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Nông nô trong xã hội phong kiến Tây Âu không có gia đình riêng và không có bất kì công cụ sản xuất nào.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Khác với nô lệ thời cổ đại, nông nô có gia đình riêng và có một phần công cụ sản xuất, nhưng không có ruộng đất và bị gắn chặt vào ruộng đất của lãnh chúa.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Năm 395, Đế quốc Rô-ma bị chia thành hai phần là Tây Rô-ma và Đông Rô-ma.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Trước khi Tây Rô-ma sụp đổ năm 476, vào năm 395 Đế quốc Rô-ma đã bị chia thành hai phần: Tây Rô-ma và Đông Rô-ma.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

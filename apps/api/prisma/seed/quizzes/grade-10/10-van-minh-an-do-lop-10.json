@@ -1,45 +1,257 @@
 {
   "title": "Kiểm tra: Văn minh Ấn Độ",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Văn minh Ấn Độ\" (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Văn minh Ấn Độ\"?",
+      "content": "Văn minh Ấn Độ cổ – trung đại hình thành bên lưu vực hai con sông lớn nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Văn minh Ấn Độ\".",
+      "explanation": "Ấn Độ là tiểu lục địa ở Nam Á, có hai con sông lớn là sông Ấn (nơi phát tích văn minh Ha-ráp-pa và Mô-hen-giô Đa-rô) và sông Hằng.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Sông Ấn và sông Hằng",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Sông Hoàng Hà và sông Trường Giang",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Sông Nin và sông Ti-grơ",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Sông Mê Công và sông Hồng",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Văn minh Ấn Độ\" là Đúng hay Sai?",
+      "content": "Chế độ phân biệt đẳng cấp đặc trưng trong xã hội Ấn Độ cổ đại được gọi là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Xã hội Ấn Độ cổ đại hình thành chế độ đẳng cấp Vác-na (Varna).",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Chế độ đẳng cấp Vác-na (Varna)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chế độ chiếm hữu nô lệ kiểu thành bang",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chế độ phong kiến phân quyền Tây Âu",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chế độ quân chủ lập hiến",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Hai tôn giáo lớn nào ra đời tại Ấn Độ cổ đại và có ảnh hưởng sâu rộng trên thế giới?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ấn Độ là quê hương của Đạo Bà La Môn / Hin-đu giáo (Ấn Độ giáo) và Phật giáo.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Hin-đu giáo (Đạo Bà La Môn) và Phật giáo",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nho giáo và Đạo giáo",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thiên Chúa giáo và Tin Lành",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hồi giáo và Thần đạo",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phật giáo ra đời vào khoảng thế kỉ VI TCN do Thái tử Tất-đạt-đa Cồ-đàm (Thích Ca Mâu Ni) sáng lập, đề cao lòng từ bi, bình đẳng, bác ái.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Văn minh Ấn Độ\".",
-      "displayOrder": 2,
+      "explanation": "Nhận định này Đúng. Phật giáo ra đời khoảng thế kỉ VI TCN, phản đối sự phân biệt đẳng cấp, đề cao lòng từ bi, bình đẳng và bác ái.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Hai bộ sử thi bất hủ của văn học Ấn Độ cổ đại là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Văn học Ấn Độ nổi tiếng với kinh Vê-đa và hai bộ sử thi bất hủ Ma-ha-bha-ra-ta và Ra-ma-y-a-na.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Ma-ha-bha-ra-ta và Ra-ma-y-a-na",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tam quốc diễn nghĩa và Tây du kí",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "I-li-át và Ô-đi-xê",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sử kí và Kinh Thi",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phát minh vĩ đại nhất của người Ấn Độ trong lĩnh vực Toán học là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Ấn Độ phát minh ra hệ thống 10 chữ số (từ 0 đến 9), đặc biệt là việc đặt ra số 0 và cách viết theo vị trí thập phân.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Hệ thống 10 chữ số (từ 0 đến 9), đặc biệt là số 0 và cách viết theo vị trí thập phân",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Định lí Pi-ta-go về tam giác vuông",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phép tính vi phân và tích phân",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hệ đếm nhị phân dùng cho máy tính",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nền y học cổ truyền của Ấn Độ với kiến thức về thảo dược và phẫu thuật sớm được gọi là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ấn Độ phát triển nền y học cổ truyền Ayurveda với kiến thức phong phú về thảo dược và phẫu thuật sớm.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Ayurveda",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Châm cứu",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ướp xác",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Giải phẫu học Phục hưng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Công trình kiến trúc nào sau đây thuộc về văn minh Ấn Độ thời kì Mô-gôn?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lăng Ta-giơ Ma-han (Taj Mahal) là công trình kiến trúc nổi tiếng của Ấn Độ thời vương triều Mô-gôn.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Lăng Ta-giơ Ma-han",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Kim tự tháp Ghi-za",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tử Cấm Thành",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vạn Lý Trường Thành",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Văn minh Ấn Độ được truyền bá tới khu vực Đông Nam Á chủ yếu bằng con đường chiến tranh xâm lược.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Sai. Văn minh Ấn Độ được truyền bá rộng rãi bằng con đường hòa bình (thông qua thương nhân và tăng lữ) tới Trung Á, Đông Á và Đông Nam Á.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Nhiều quốc gia cổ ở Đông Nam Á (như Phù Nam, Chăm-pa, Chân Lạp...) đã tiếp thu chữ Phạn, Phật giáo, Hin-đu giáo và nghệ thuật kiến trúc đền tháp từ văn minh Ấn Độ.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Đúng. Các quốc gia cổ Đông Nam Á đã tiếp thu chọn lọc và kết hợp sáng tạo các yếu tố văn minh Ấn Độ với văn hóa bản địa.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

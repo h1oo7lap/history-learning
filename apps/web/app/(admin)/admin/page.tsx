@@ -1,13 +1,14 @@
+import { Calendar, Clock, Target } from 'lucide-react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import AdminStats from './AdminStats';
 
 export const metadata: Metadata = {
-  title: 'Quản trị viên',
+ title: 'Quản trị viên',
 };
 
 export default function AdminIndexPage() {
-  return (
+ return (
     <div className="a15-dashboard">
       <section className="mb-6 rounded-2xl bg-[#173b33] p-6 md:p-8 text-[#fff8e7] border-b-4 border-[#c6a15b]">
       <p className="text-xs uppercase tracking-widest text-[#e6c58b] font-semibold mb-2">Trung tâm quản trị · Sử Việt</p>
@@ -22,17 +23,17 @@ export default function AdminIndexPage() {
       <h2 className="font-serif text-xl font-bold mb-4">Quản lý nội dung</h2>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))', gap: '1rem' }}>
         {[
-          { href: '/admin/users', icon: '👥', label: 'Người dùng' },
-          { href: '/admin/topics', icon: '📂', label: 'Chủ đề' },
-          { href: '/admin/periods', icon: '🕰️', label: 'Giai đoạn' },
-          { href: '/admin/characters', icon: '🧑‍💼', label: 'Nhân vật' },
-          { href: '/admin/events', icon: '📅', label: 'Sự kiện' },
-          { href: '/admin/lessons', icon: '📖', label: 'Bài học' },
-          { href: '/admin/quizzes', icon: '🧩', label: 'Quiz' },
+          { href: '/admin/users', icon: '', label: 'Người dùng' },
+          { href: '/admin/topics', icon: '', label: 'Chủ đề' },
+          { href: '/admin/periods', icon: <Clock size={18} aria-hidden="true" />, label: 'Giai đoạn' },
+          { href: '/admin/characters', icon: '‍', label: 'Nhân vật' },
+          { href: '/admin/events', icon: <Calendar size={18} aria-hidden="true" />, label: 'Sự kiện' },
+          { href: '/admin/lessons', icon: '', label: 'Bài học' },
+          { href: '/admin/quizzes', icon: '', label: 'Quiz' },
           { href: '/admin/videos', icon: '▶', label: 'Video lịch sử' },
           { href: '/admin/atlas', icon: '⌖', label: 'Historical Atlas' },
-          { href: '/admin/campaigns', icon: '🎯', label: 'Hành trình' },
-          { href: '/admin/cards', icon: '✦', label: 'Thẻ lịch sử' },
+          { href: '/admin/campaigns', icon: <Target size={18} aria-hidden="true" />, label: 'Hành trình' },
+          { href: '/admin/cards', icon: '', label: 'Thẻ lịch sử' },
           { href: '/admin/revisions', icon: '▤', label: 'Phiên bản bài học / Quiz' },
         ].map(({ href, icon, label }) => (
           <Link
@@ -48,5 +49,5 @@ export default function AdminIndexPage() {
         ))}
       </div>
     </div>
-  );
+ );
 }

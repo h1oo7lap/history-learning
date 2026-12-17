@@ -1,0 +1,55 @@
+{
+  "slug": "hl-expansion01-g05-de-quai-vac-thoi-tran-video",
+  "kind": "REVIEW",
+  "title": "Tóm tắt: Đê quai vạc và ruộng đồng thời Trần",
+  "description": "Video đồ họa chữ ôn tập: Tìm hiểu đào vét kênh, đắp đê và công việc của người trông coi đê. Có 3 thẻ nội dung, câu hỏi tự kiểm và nguồn đối chiếu.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_5",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "MP4",
+  "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g05-de-quai-vac-thoi-tran.mp4",
+  "sourceName": "History Learning",
+  "publisher": "History Learning",
+  "playbackKey": "http://localhost:3002/hl-test-media/hl-expansion01-g05-de-quai-vac-thoi-tran.mp4",
+  "thumbnailUrl": null,
+  "durationSeconds": 54,
+  "rightsNote": "Video tóm tắt do History Learning biên soạn, dạng chữ động, dùng tư liệu diễn giải và không chứa bản quét hoặc đoạn phim bên thứ ba.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "hl-expansion01-g05-de-quai-vac-thoi-tran"
+  ],
+  "transcript": {
+    "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g05-de-quai-vac-thoi-tran.mp4",
+    "verifiedAt": "2026-12-04T16:39:36.025",
+    "segments": [
+      {
+        "at": 0,
+        "text": "Tìm hiểu đào vét kênh, đắp đê và công việc của người trông coi đê."
+      },
+      {
+        "at": 8,
+        "text": "1231 – Đào vét. Khơi những kênh bị tắc."
+      },
+      {
+        "at": 18,
+        "text": "1248 – Đắp đê. Các lộ làm đê quai vạc."
+      },
+      {
+        "at": 28,
+        "text": "1255 – Bồi đắp. Tiếp tục chăm sóc đê ở Thanh Hóa."
+      },
+      {
+        "at": 38,
+        "text": "Lệnh đắp đê quai vạc ban năm nào? 1248."
+      },
+      {
+        "at": 47,
+        "text": "Lịch sử Việt Nam, tập 2, Trần Thị Vinh (chủ biên), tr. 475."
+      }
+    ]
+  }
+}

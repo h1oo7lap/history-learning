@@ -1,45 +1,219 @@
 {
   "title": "Kiểm tra: Cải cách tôn giáo",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Cải cách tôn giáo\" (Chủ đề 1. Tây Âu thời trung đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Cải cách tôn giáo\"?",
+      "content": "Phong trào Cải cách tôn giáo bùng nổ ở Tây Âu vào thế kỉ nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Cải cách tôn giáo\".",
+      "explanation": "Đầu thế kỉ XVI, phong trào Cải cách tôn giáo bùng nổ ở Tây Âu nhằm chống lại sự suy thoái, tham nhũng và kìm hãm của Giáo hội Thiên Chúa giáo.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Thế kỉ XVI",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Thế kỉ XI",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Thế kỉ XIII",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Thế kỉ XIX",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Cải cách tôn giáo\" là Đúng hay Sai?",
+      "content": "Việc làm nào của Giáo hội Thiên Chúa giáo đầu thế kỉ XVI đã gây phẫn nộ rộng khắp và trực tiếp châm ngòi cho Cải cách tôn giáo?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Giáo hội ngày càng suy thoái, tham nhũng, bán chức tước, thu thuế nặng và đặc biệt là bán \"giấy miễn tội\" để trục lợi.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Bán \"giấy miễn tội\" để trục lợi",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Xây dựng các trường đại học miễn phí",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Khuyến khích tự do nghiên cứu khoa học",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bãi bỏ hoàn toàn các loại thuế tôn giáo",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự kiện nào năm 1517 đánh dấu sự mở đầu của phong trào Cải cách tôn giáo?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1517, Mác-tin Lu-thơ công bố 95 luận đề tại nhà thờ Vít-ten-béc (Đức), lên án kịch liệt việc Giáo hoàng bán giấy miễn tội.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Mác-tin Lu-thơ công bố 95 luận đề tại nhà thờ Vít-ten-béc",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Giăng Can-vanh xuất bản Kinh Thánh tiếng Pháp",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chiến tranh nông dân Đức kết thúc",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Giáo hội Công giáo giải thể",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nội dung chủ trương cải cách của Mác-tin Lu-thơ là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Mác-tin Lu-thơ không công nhận quyền tối cao của Giáo hoàng, đòi bãi bỏ nghi lễ rườm rà, đề cao Kinh Thánh và cho rằng con người được cứu rỗi nhờ đức tin.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Phủ nhận quyền tối cao của Giáo hoàng, đề cao Kinh Thánh và đức tin",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tăng cường quyền lực tuyệt đối của Giáo hoàng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Duy trì mọi nghi lễ rườm rà và việc bán giấy miễn tội",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cấm người dân đọc Kinh Thánh",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Giăng Can-vanh đã khởi xướng và phát triển phong trào Cải cách tôn giáo ở quốc gia nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Giăng Can-vanh (1509–1564) hoạt động ở Thụy Sĩ, tiếp thu và phát triển triệt để hơn học thuyết của Lu-thơ, lập ra Đạo Can-vanh.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Thụy Sĩ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tây Ban Nha",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bồ Đào Nha",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "I-ta-li-a",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Vì sao học thuyết của Giăng Can-vanh được giai cấp tư sản ủng hộ mạnh mẽ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đạo Can-vanh khuyến khích lao động cần cù, tiết kiệm và làm giàu chính đáng, phù hợp với tinh thần và lợi ích của giai cấp tư sản.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Vì khuyến khích lao động cần cù, tiết kiệm và làm giàu chính đáng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vì chủ trương xóa bỏ hoàn toàn thương nghiệp",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vì bảo vệ quyền lợi ruộng đất của lãnh chúa phong kiến",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vì ủng hộ việc thu thuế nặng của Giáo hội",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cuộc đấu tranh tiêu biểu nào của quần chúng nhân dân đã bùng nổ dưới tác động của Cải cách tôn giáo ở Đức (1524–1525)?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cải cách tôn giáo châm ngòi cho nhiều cuộc đấu tranh của quần chúng, tiêu biểu là Chiến tranh nông dân Đức (1524–1525) do Tô-mát Muyn-xơ lãnh đạo.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Chiến tranh nông dân Đức do Tô-mát Muyn-xơ lãnh đạo",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Khởi nghĩa Khăn Đỏ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cách mạng tư sản Anh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chiến tranh Trăm năm",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sau phong trào Cải cách tôn giáo, Thiên Chúa giáo bị phân hóa thành hai dòng chính là Công giáo La Mã và Đạo Tin Lành.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Cải cách tôn giáo\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Thiên Chúa giáo phân hóa thành Công giáo La Mã (Cựu giáo) và Đạo Tin Lành (Tân giáo – gồm phái Lu-thơ, phái Can-vanh, Anh giáo…).",
+      "displayOrder": 8,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +223,44 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Phong trào Cải cách tôn giáo đã góp phần làm suy yếu thế lực phong kiến của Giáo hội Công giáo và mở đường cho chủ nghĩa tư bản phát triển.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Cải cách tôn giáo làm suy yếu quyền lực Giáo hội phong kiến và thúc đẩy sự phát triển của chủ nghĩa tư bản ở Tây Âu.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Mác-tin Lu-thơ là người Thụy Sĩ và đã lập ra Đạo Can-vanh.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Mác-tin Lu-thơ là người Đức (công bố 95 luận đề năm 1517); người lập ra Đạo Can-vanh ở Thụy Sĩ là Giăng Can-vanh.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]

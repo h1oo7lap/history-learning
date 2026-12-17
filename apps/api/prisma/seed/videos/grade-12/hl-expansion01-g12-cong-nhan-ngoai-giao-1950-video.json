@@ -1,0 +1,55 @@
+{
+  "slug": "hl-expansion01-g12-cong-nhan-ngoai-giao-1950-video",
+  "kind": "REVIEW",
+  "title": "Tóm tắt: Việt Nam Dân chủ Cộng hòa và các mốc ngoại giao năm 1950",
+  "description": "Video đồ họa chữ ôn tập: Tách tuyên bố đối ngoại, công nhận và hoạt động tiếp xúc giữa các chính phủ. Có 3 thẻ nội dung, câu hỏi tự kiểm và nguồn đối chiếu.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_12",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "MP4",
+  "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g12-cong-nhan-ngoai-giao-1950.mp4",
+  "sourceName": "History Learning",
+  "publisher": "History Learning",
+  "playbackKey": "http://localhost:3002/hl-test-media/hl-expansion01-g12-cong-nhan-ngoai-giao-1950.mp4",
+  "thumbnailUrl": null,
+  "durationSeconds": 54,
+  "rightsNote": "Video tóm tắt do History Learning biên soạn, dạng chữ động, dùng tư liệu diễn giải và không chứa bản quét hoặc đoạn phim bên thứ ba.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "hl-expansion01-g12-cong-nhan-ngoai-giao-1950"
+  ],
+  "transcript": {
+    "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g12-cong-nhan-ngoai-giao-1950.mp4",
+    "verifiedAt": "2026-12-04T16:39:36.025",
+    "segments": [
+      {
+        "at": 0,
+        "text": "Tách tuyên bố đối ngoại, công nhận và hoạt động tiếp xúc giữa các chính phủ."
+      },
+      {
+        "at": 8,
+        "text": "14/1/1950 – Tuyên bố. Việt Nam công bố nguyên tắc sẵn sàng đặt quan hệ."
+      },
+      {
+        "at": 18,
+        "text": "18/1/1950 – Trung Quốc. Công nhận Việt Nam Dân chủ Cộng hòa."
+      },
+      {
+        "at": 28,
+        "text": "30/1/1950 – Liên Xô. Tuyên bố công nhận Việt Nam Dân chủ Cộng hòa."
+      },
+      {
+        "at": 38,
+        "text": "Sự kiện ngày 1/10/1949 thuộc bối cảnh nào? Thành lập nước Cộng hòa Nhân dân Trung Hoa."
+      },
+      {
+        "at": 47,
+        "text": "Lịch sử Việt Nam, tập 10, Đinh Thị Thu Cúc (chủ biên), 2017, tr. 541–542."
+      }
+    ]
+  }
+}

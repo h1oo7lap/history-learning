@@ -1,45 +1,247 @@
 {
   "title": "Kiểm tra: Chủ nghĩa phát xít",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Chủ nghĩa phát xít\" (Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Chủ nghĩa phát xít\"?",
+      "content": "Bản chất của chủ nghĩa phát xít là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Chủ nghĩa phát xít\".",
+      "explanation": "Chủ nghĩa phát xít là nền chuyên chính khủng bố công khai của những thế lực phản động và hiếu chiến nhất trong xã hội tư bản.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Nền chuyên chính khủng bố công khai của những thế lực phản động và hiếu chiến nhất trong xã hội tư bản",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Chế độ dân chủ đại nghị đề cao quyền tự do ngôn luận và đa đảng",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Hệ thống các nước trung lập không tham gia liên minh quân sự",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Chính sách cải cách kinh tế nhằm mở rộng phúc lợi cho người lao động",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Chủ nghĩa phát xít\" là Đúng hay Sai?",
+      "content": "Quốc gia nào ở châu Âu thiết lập chế độ phát xít đầu tiên vào năm 1922 dưới sự cầm quyền của B. Mút-xô-li-ni?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1922, B. Mút-xô-li-ni lên nắm quyền ở I-ta-li-a, thiết lập chế độ phát xít đầu tiên ở châu Âu.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "I-ta-li-a",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đức",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tây Ban Nha",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Pháp",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tháng 1/1933, ai là người lên làm Thủ tướng Đức và thiết lập nền độc tài phát xít tàn bạo?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lợi dụng hậu quả khủng hoảng 1929–1933 và tâm lý bất mãn với Hòa ước Véc-xai, A. Hít-le (lãnh tụ Đảng Quốc xã) lên làm Thủ tướng Đức vào tháng 1/1933.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "A. Hít-le",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "B. Mút-xô-li-ni",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ph. Ru-dơ-ven",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "U. Sớc-sin",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự kiện nào vào tháng 9/1931 đã lập nên lò lửa chiến tranh đầu tiên ở châu Á?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 9/1931, Nhật Bản đánh chiếm vùng Đông Bắc Trung Quốc (Mãn Châu), lập nên lò lửa chiến tranh đầu tiên ở châu Á.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Nhật Bản đánh chiếm vùng Đông Bắc Trung Quốc (Mãn Châu)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "I-ta-li-a tiến hành xâm lược Ê-ti-ô-pi-a",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đức rút khỏi Hội Quốc liên",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhật Bản tấn công Trân Châu Cảng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ba nước nào đã ký kết các hiệp ước liên minh quân sự, hình thành phe Trục Béc-lin – Rô-ma – Tô-ki-ô?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Từ giữa thập niên 1930, Đức, I-ta-li-a và Nhật Bản xích lại gần nhau, hình thành phe Trục Béc-lin – Rô-ma – Tô-ki-ô.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Đức, I-ta-li-a và Nhật Bản",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đức, Áo – Hung và Thổ Nhĩ Kỳ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Anh, Pháp và Mỹ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Liên Xô, Đức và Nhật Bản",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thái độ của Anh và Pháp đối với sự bành trướng của phe phát xít trong thập niên 1930 là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Anh và Pháp thực hiện chính sách nhượng bộ để đẩy mũi nhọn chiến tranh về phía Liên Xô, tạo điều kiện cho phe phát xít ngày càng lấn tới.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Thực hiện chính sách nhượng bộ để đẩy mũi nhọn chiến tranh về phía Liên Xô",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lập tức liên minh quân sự chặt chẽ với Liên Xô để tiêu diệt phe Trục",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Gửi quân đội Hội Quốc liên giải phóng Mãn Châu năm 1931",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cắt đứt hoàn toàn mọi quan hệ ngoại giao với Mỹ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Chủ nghĩa phát xít thủ tiêu các quyền tự do dân chủ, cấm đoán các đảng phái đối lập và đàn áp phong trào công nhân.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Chủ nghĩa phát xít\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Độc tài toàn trị là một trong những đặc điểm nổi bật của chủ nghĩa phát xít.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Năm 1935, phát xít I-ta-li-a đã tiến hành xâm lược Ê-ti-ô-pi-a ở châu Phi.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Sau khi thiết lập chế độ phát xít năm 1922, I-ta-li-a tiến hành xâm lược Ê-ti-ô-pi-a vào năm 1935.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Sau khi lên nắm quyền, chính quyền Hít-le vẫn tiếp tục ở lại Hội Quốc liên và tuân thủ nghiêm ngặt Hòa ước Véc-xai.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Chính quyền Hít-le nhanh chóng rút khỏi Hội Quốc liên, công khai tái vũ trang và chuẩn bị chiến tranh.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Phát xít Đức kích động chủ nghĩa dân tộc cực đoan và phân biệt chủng tộc, dẫn tới thảm họa diệt chủng.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Thuyết \"thượng đẳng\" và chính sách phân biệt chủng tộc của phát xít Đức đã dẫn tới thảm họa diệt chủng.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

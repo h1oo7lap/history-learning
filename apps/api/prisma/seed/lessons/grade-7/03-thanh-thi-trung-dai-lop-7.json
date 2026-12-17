@@ -3,7 +3,7 @@
   "slug": "03-thanh-thi-trung-dai-lop-7",
   "chapter": "Chủ đề 1. Tây Âu thời trung đại",
   "summary": "Tìm hiểu nguyên nhân ra đời của thành thị trung đại từ thế kỉ XI, hoạt động của thợ thủ công – thương nhân và vai trò đối với sự phát triển châu Âu.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 3,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Thành thị trung đại",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Thành thị trung đại\" (Chủ đề 1. Tây Âu thời trung đại).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Thành thị trung đại",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Thành thị trung đại\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Thành thị trung đại",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Thành thị trung đại\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Thành thị trung đại",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Thành thị trung đại\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Giải thích được nguyên nhân xuất hiện của thành thị trung đại ở Tây Âu từ thế kỉ XI.\n- Nêu được thành phần cư dân và tổ chức phường hội, thương hội trong thành thị.\n- Phân tích được vai trò của thành thị đối với sự suy yếu của chế độ phong kiến phân quyền."
+      "text": "## 1. Mục tiêu bài học\n\n- Giải thích được nguyên nhân ra đời của thành thị trung đại ở Tây Âu từ thế kỉ XI.\n- Trình bày được thành phần cư dân và vai trò của phường hội, thương hội trong thành thị.\n- Phân tích được tác động của thành thị trung đại đối với kinh tế, xã hội, chính trị và văn hóa – giáo dục Tây Âu."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Sự ra đời của thành thị trung đại\n- Từ thế kỉ XI, sản xuất thủ công nghiệp phát triển, hàng hóa dư thừa cần nơi trao đổi. Nhiều thợ thủ công và thương nhân rời bỏ lãnh địa đến các ngã ba đường, bến sông lập xưởng sản xuất và chợ buôn bán -> hình thành **thành thị trung đại**.\n\n### 2. Tổ chức và vai trò của thành thị\n- Cư dân chủ yếu là **thợ thủ công** và **thương nhân** (thị dân), lập ra các **phường hội** và **thương hội** để bảo vệ quyền lợi.\n- Thành thị thúc đẩy kinh tế hàng hóa – tiền tệ phát triển, phá vỡ nền kinh tế tự cấp tự túc của lãnh địa, góp phần xóa bỏ chế độ phong kiến phân quyền và tạo điều kiện cho giáo dục, văn hóa phát triển (ra đời các trường đại học như Bologna, Paris, Oxford)."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Thành thị trung đại",
-      "caption": "Tư liệu minh họa: Thành thị trung đại (Chủ đề 1. Tây Âu thời trung đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Thành thị trung đại — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nguyên nhân ra đời của thành thị trung đại\n\n- Từ khoảng **thế kỉ XI**, ở Tây Âu xuất hiện nhiều tiến bộ trong kĩ thuật sản xuất nông nghiệp và thủ công nghiệp (dùng cày sắt có lưỡi, cối xay gió, máy dệt…).\n- Hàng hóa thủ công làm ra ngày càng nhiều, vượt quá nhu cầu tiêu dùng trong lãnh địa và cần nơi để trao đổi, mua bán.\n- Nhiều thợ thủ công tìm cách thoát khỏi sự kiềm tỏa của lãnh chúa, mang hàng hóa đến các **ngã ba đường, bến sông, cửa biển hoặc gần các thành cổ** để dựng xưởng sản xuất và lập chợ buôn bán.\n- Dần dần, những nơi này thu hút thêm thương nhân, phát triển thành các thị trấn rồi **thành thị trung đại** (tiêu biểu như Vơ-ni-dơ, Giê-nô-a ở I-ta-li-a; Pa-ri ở Pháp; Luân Đôn ở Anh; Lu-bếch ở Đức).\n\n### 2.2. Cư dân và tổ chức trong thành thị\n\n- Cư dân chủ yếu trong thành thị là **thợ thủ công** và **thương nhân**, gọi chung là tầng lớp **thị dân**.\n- Để bảo vệ quyền lợi nghề nghiệp, giữ độc quyền sản xuất – buôn bán và chống lại sự sách nhiễu của lãnh chúa phong kiến, thợ thủ công cùng nghề lập ra **phường hội**, còn thương nhân lập ra **thương hội**.\n- Trong các thành thị lớn thường diễn ra các **hội chợ** sầm uất (nổi tiếng nhất là hội chợ Săm-pa-nhơ ở Pháp), kết nối hàng hóa từ nhiều vùng của châu Âu và phương Đông.\n- Nhiều thành thị đấu tranh bằng tiền chuộc hoặc khởi nghĩa vũ trang để giành **quyền tự trị**, thoát khỏi sự kiểm soát của lãnh chúa.\n\n### 2.3. Vai trò của thành thị trung đại\n\n- **Về kinh tế**: Phá vỡ nền kinh tế tự nhiên, tự cấp tự túc của lãnh địa; thúc đẩy **kinh tế hàng hóa – tiền tệ** phát triển mạnh mẽ.\n- **Về chính trị – xã hội**: Góp phần làm suy yếu chế độ phong kiến phân quyền, thúc đẩy quá trình thống nhất quốc gia và hình thành các nhà nước phong kiến tập quyền (thị dân thường liên minh với nhà vua để chống lại lãnh chúa).\n- **Về văn hóa – giáo dục**: Tạo môi trường tự do, cởi mở cho tri thức phát triển; hàng loạt **trường đại học** đầu tiên ở châu Âu ra đời như **Bô-lô-nha** (I-ta-li-a, 1088), **Pa-ri** (Pháp), **Ốc-xphớt** (Anh)."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Thành thị trung đại Tây Âu ra đời từ khi nào và do ai lập nên? (Gợi ý: Từ thế kỉ XI, do thợ thủ công và thương nhân.)\n2. Phường hội và thương hội được lập ra nhằm mục đích gì? (Gợi ý: Bảo vệ quyền lợi nghề nghiệp, giữ độc quyền sản xuất – buôn bán và chống sự sách nhiễu của lãnh chúa.)\n3. Sự xuất hiện của thành thị có tác động như thế nào đến xã hội phong kiến Tây Âu?"
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Thành thị trung đại ở Tây Âu ra đời từ thời gian nào và xuất phát từ nguyên nhân gì?\n   - Gợi ý: Từ thế kỉ XI, do sản xuất thủ công nghiệp phát triển tạo ra hàng hóa dư thừa, thợ thủ công rời lãnh địa đến ngã ba đường, bến sông để sản xuất và buôn bán.\n2. Cư dân chủ yếu của thành thị trung đại là ai? Họ lập ra những tổ chức nào để bảo vệ quyền lợi?\n   - Gợi ý: Cư dân chủ yếu là thợ thủ công và thương nhân (thị dân); họ lập ra phường hội và thương hội.\n3. Vì sao các thành thị trung đại lại có thể phá vỡ nền kinh tế tự cấp tự túc của lãnh địa?\n   - Gợi ý: Vì thành thị thúc đẩy sản xuất hàng hóa, lưu thông tiền tệ và mở rộng trao đổi buôn bán giữa các vùng.\n4. Sự phát triển của thành thị trung đại có tác động như thế nào đến giáo dục châu Âu?\n   - Gợi ý: Thúc đẩy nhu cầu học tập, dẫn đến sự ra đời của nhiều trường đại học nổi tiếng như Bô-lô-nha, Pa-ri, Ốc-xphớt.\n5. Vì sao tầng lớp thị dân thường ủng hộ nhà vua trong cuộc đấu tranh chống lại các lãnh chúa phong kiến?\n   - Gợi ý: Vì lãnh chúa chia cắt đất đai và đánh thuế cản trở buôn bán, còn nhà nước thống nhất dưới quyền nhà vua giúp giao thương thuận lợi hơn."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Từ **thế kỉ XI**, sự phát triển của thủ công nghiệp và nhu cầu trao đổi hàng hóa đã dẫn đến sự ra đời của **thành thị trung đại**.\n- Cư dân chính là **thị dân** (thợ thủ công và thương nhân), tổ chức thành các **phường hội** và **thương hội**.\n- Thành thị trung đại thúc đẩy **kinh tế hàng hóa – tiền tệ**, góp phần xóa bỏ chế độ phong kiến phân quyền và mở đường cho sự ra đời của các trường đại học châu Âu."
     }
   ]
 }

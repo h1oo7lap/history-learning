@@ -4,33 +4,33 @@ import { useGradeOptions } from '@/features/admin/hooks';
 import type { QuizStatus } from '@/features/admin/api';
 
 export interface ExamBasicTabProps {
-  title: string;
-  setTitle: (val: string) => void;
-  description: string;
-  setDescription: (val: string) => void;
-  status: QuizStatus;
-  setStatus: (val: QuizStatus) => void;
-  gradeId: string;
-  setGradeId: (val: string) => void;
-  errors: Record<string, string>;
-  clearError: (field: string) => void;
+ title: string;
+ setTitle: (val: string) => void;
+ description: string;
+ setDescription: (val: string) => void;
+ status: QuizStatus;
+ setStatus: (val: QuizStatus) => void;
+ gradeId: string;
+ setGradeId: (val: string) => void;
+ errors: Record<string, string>;
+ clearError: (field: string) => void;
 }
 
 export function ExamBasicTab({
-  title,
-  setTitle,
-  description,
-  setDescription,
-  status,
-  setStatus,
-  gradeId,
-  setGradeId,
-  errors,
-  clearError,
+ title,
+ setTitle,
+ description,
+ setDescription,
+ status,
+ setStatus,
+ gradeId,
+ setGradeId,
+ errors,
+ clearError,
 }: ExamBasicTabProps) {
-  const { data: gradeOptions = [] } = useGradeOptions();
+ const { data: gradeOptions = [] } = useGradeOptions();
 
-  return (
+ return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
       <div>
         <label className="label" htmlFor="exam-title" style={{ fontWeight: 600, fontSize: '0.88rem' }}>
@@ -106,14 +106,14 @@ export function ExamBasicTab({
           onChange={(e) => setStatus(e.target.value as QuizStatus)}
           style={{ fontSize: '0.88rem' }}
         >
-          <option value="DRAFT">📝 Bản nháp (DRAFT) — Chưa hiển thị cho học sinh</option>
-          <option value="PUBLISHED">📢 Đã xuất bản (PUBLISHED) — Học sinh có thể làm bài</option>
-          <option value="ARCHIVED">📦 Lưu trữ (ARCHIVED) — Tạm dừng đề thi</option>
+          <option value="DRAFT">Bản nháp (DRAFT) — Chưa hiển thị cho học sinh</option>
+          <option value="PUBLISHED"> Đã xuất bản (PUBLISHED) — Học sinh có thể làm bài</option>
+          <option value="ARCHIVED"> Lưu trữ (ARCHIVED) — Tạm dừng đề thi</option>
         </select>
         <p style={{ fontSize: '0.75rem', color: 'var(--muted)', marginTop: '0.25rem' }}>
           Lưu ý: Để chuyển sang &ldquo;Đã xuất bản&rdquo;, đề thi phải có ít nhất 1 câu hỏi và đáp án hợp lệ.
         </p>
       </div>
     </div>
-  );
+ );
 }

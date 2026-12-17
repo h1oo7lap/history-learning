@@ -3,7 +3,7 @@
   "slug": "10-van-minh-an-do-lop-10",
   "chapter": "Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại",
   "summary": "Tìm hiểu cơ sở hình thành và những đóng góp vĩ đại của văn minh Ấn Độ cổ – trung đại về tôn giáo, chữ viết, văn học, toán học và kiến trúc.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanchi_Stupa_full_view.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 10,
@@ -19,69 +19,34 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Văn minh Ấn Độ",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Văn minh Ấn Độ\" (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Văn minh Ấn Độ",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Văn minh Ấn Độ\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Văn minh Ấn Độ",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Văn minh Ấn Độ\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Văn minh Ấn Độ",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Văn minh Ấn Độ\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được cơ sở địa lí, kinh tế – xã hội hình thành văn minh Ấn Độ.\n- Nêu được các thành tựu lớn về chữ viết, tôn giáo, văn học, toán học và nghệ thuật kiến trúc.\n- Phân tích được tầm ảnh hưởng sâu rộng của văn minh Ấn Độ tới Đông Nam Á."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, học sinh có thể:\n\n- Trình bày được cơ sở hình thành (địa lí, kinh tế, xã hội) của văn minh Ấn Độ thời cổ – trung đại.\n- Nêu được những thành tựu tiêu biểu về tôn giáo, chữ viết, văn học, khoa học tự nhiên và kiến trúc – điêu khắc.\n- Phân tích được tầm ảnh hưởng sâu rộng của văn minh Ấn Độ đối với khu vực Đông Nam Á và thế giới."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Cơ sở hình thành\n- Phát triển bên lưu vực **sông Ấn** (văn minh sông Ấn thế kỉ XXV TCN) và **sông Hằng**, nơi giao thoa nhiều tộc người (Đra-vi-đa, A-ri-a…).\n\n### 2. Thành tựu văn minh tiêu biểu\n- **Tôn giáo**: Khởi nguồn của **Bà La Môn / Hin-đu giáo**, **Phật giáo**, **Giai-na giáo**, và tiếp biến Hồi giáo thời Mô-gôn.\n- **Chữ viết & Văn học**: Chữ **Bra-mi**, chữ **Phạn (Sanskrit)**; hai bộ sử thi bất hủ *Ma-ha-bha-ra-ta* và *Ra-ma-y-a-na*.\n- **Khoa học**: Phát minh hệ thống **10 chữ số (bao gồm số 0)** mà người Ả Rập truyền sang châu Âu; tính được căn bậc hai, căn bậc ba; phát triển y học cổ truyền (Ayurveda).\n- **Kiến trúc**: Bảo tháp San-chi, chùa hang A-gian-ta, cụm đền Kha-giu-ra-hô, lăng Ta-giơ Ma-han.\n- **Ảnh hưởng**: Truyền bá hòa bình sang Đông Nam Á qua thương nhân và tăng lữ, góp phần hình thành văn hóa Chăm-pa, Phù Nam, Khơ-me, Mi-an-ma…"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Cơ sở hình thành\n\n- **Điều kiện tự nhiên:** Ấn Độ là một tiểu lục địa rộng lớn ở Nam Á, có hai con sông lớn là **sông Ấn** (nơi phát tích văn minh Ha-ráp-pa và Mô-hen-giô Đa-rô từ khoảng thế kỉ XXV TCN) và **sông Hằng** với đồng bằng màu mỡ, khí hậu nhiệt đới gió mùa thuận lợi cho nông nghiệp và thương mại biển.\n- **Dân cư và xã hội:** Là nơi giao thoa của nhiều tộc người (tiêu biểu là người **Đra-vi-đa** bản địa và người **A-ri-a** di cư vào), hình thành chế độ đẳng cấp **Vác-na (Varna)** và trải qua nhiều vương triều lớn như Mô-ri-a, Gúp-ta, Hồi giáo Đê-li và Mô-gôn.\n\n### 2.2. Những thành tựu tiêu biểu\n\n- **Tôn giáo:** Ấn Độ là quê hương của nhiều tôn giáo lớn:\n  - **Đạo Bà La Môn / Hin-đu giáo (Ấn Độ giáo):** Thờ đa thần với ba vị thần tối cao (Brama, Visnu, Siva) và giáo lí luân hồi, nghiệp báo.\n  - **Phật giáo:** Ra đời vào khoảng thế kỉ VI TCN do **Thái tử Tất-đạt-đa Cồ-đàm (Thích Ca Mâu Ni)** sáng lập, đề cao lòng từ bi, bình đẳng, bác ái, không phân biệt đẳng cấp.\n  - Ngoài ra còn có **Giai-na giáo**, **Đạo Xích** và sự dung hợp với **Hồi giáo** từ thời kì trung đại.\n- **Chữ viết và Văn học:** Sáng tạo ra chữ **Bra-mi**, chữ **Phạn (Sanskrit)**. Văn học nổi tiếng với kinh *Vê-đa* và hai bộ sử thi bất hủ *Ma-ha-bha-ra-ta* và *Ra-ma-y-a-na*, cùng các tác phẩm kịch thơ của **Ca-li-đa-sa** (như *Sơ-kun-tơ-la*).\n- **Khoa học tự nhiên:**\n  - **Toán học:** Phát minh vĩ đại nhất là **hệ thống 10 chữ số (từ 0 đến 9)**, đặc biệt là việc đặt ra **số 0** và cách viết theo vị trí thập phân (sau này người Ả Rập tiếp thu và truyền sang châu Âu nên thường gọi là chữ số Ả Rập). Họ cũng biết tính căn bậc hai, căn bậc ba và tìm ra giá trị gần đúng của số pi.\n  - **Thiên văn học và Y học:** Biết Trái Đất hình cầu và tự quay quanh trục; phát triển nền y học cổ truyền **Ayurveda** với kiến thức về thảo dược và phẫu thuật sớm.\n- **Kiến trúc và điêu khắc:** Chịu ảnh hưởng sâu sắc của tôn giáo, tiêu biểu là **Bảo tháp San-chi**, **chùa hang A-gian-ta**, cụm đền Hin-đu **Kha-giu-ra-hô**, cột đá A-sô-ca và lăng **Ta-giơ Ma-han** (thời Mô-gôn).\n\n### 2.3. Ảnh hưởng của văn minh Ấn Độ\n\nVăn minh Ấn Độ được truyền bá rộng rãi bằng con đường hòa bình (thông qua thương nhân và tăng lữ) tới Trung Á, Đông Á và đặc biệt là **Đông Nam Á**. Nhiều quốc gia cổ ở Đông Nam Á (Phù Nam, Chăm-pa, Chân Lạp, Pa-gan, Sri Vi-giay-a...) đã tiếp thu chữ Phạn, Phật giáo, Hin-đu giáo, nghệ thuật kiến trúc đền tháp và kết hợp sáng tạo với văn hóa bản địa."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Văn minh Ấn Độ",
-      "caption": "Tư liệu minh họa: Văn minh Ấn Độ (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Văn minh Ấn Độ — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanchi_Stupa_full_view.jpg",
+      "alt": "Bảo tháp San-chi ở Ấn Độ",
+      "caption": "Bảo tháp San-chi – công trình kiến trúc Phật giáo tiêu biểu của văn minh Ấn Độ cổ đại. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Hai tôn giáo lớn nào ra đời ở Ấn Độ cổ đại và lan tỏa khắp châu Á? (Gợi ý: Phật giáo và Hin-đu giáo.)\n2. Đóng góp quan trọng nhất của người Ấn Độ trong lĩnh vực Toán học là gì? (Gợi ý: Hệ thống số thập phân từ 0 đến 9, đặc biệt là khái niệm số 0.)\n3. Văn minh Ấn Độ được truyền bá vào Đông Nam Á chủ yếu bằng con đường nào? (Gợi ý: Con đường hòa bình qua giao thương đường biển và truyền giáo.)"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Hai tôn giáo lớn nào ra đời tại Ấn Độ cổ đại và có ảnh hưởng sâu rộng trên thế giới?\n\nGợi ý: Đạo Bà La Môn (sau phát triển thành Hin-đu giáo) và Phật giáo (ra đời vào thế kỉ VI TCN do Thích Ca Mâu Ni sáng lập).\n\n**Câu 2.** Đóng góp quan trọng nhất của người Ấn Độ trong lĩnh vực Toán học là gì?\n\nGợi ý: Sáng tạo ra hệ thống 10 chữ số thập phân (từ 0 đến 9), đặc biệt là khái niệm số 0, làm nền tảng cho toán học hiện đại.\n\n**Câu 3.** Kể tên hai bộ sử thi nổi tiếng và một số công trình kiến trúc tiêu biểu của văn minh Ấn Độ.\n\nGợi ý: Hai bộ sử thi là *Ma-ha-bha-ra-ta* và *Ra-ma-y-a-na*; các công trình kiến trúc tiêu biểu gồm Bảo tháp San-chi, chùa hang A-gian-ta, cụm đền Kha-giu-ra-hô và lăng Ta-giơ Ma-han.\n\n**Câu 4.** Văn minh Ấn Độ đã truyền bá vào khu vực Đông Nam Á bằng con đường nào và để lại dấu ấn gì tại Việt Nam?\n\nGợi ý: Truyền bá chủ yếu bằng con đường hòa bình qua giao thương đường biển và truyền giáo; tại Việt Nam để lại dấu ấn đậm nét ở văn hóa Chăm-pa (Thánh địa Mỹ Sơn, tháp Chăm) và văn hóa Óc Eo – Phù Nam, cũng như sự phát triển của Phật giáo."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Văn minh Ấn Độ hình thành bên lưu vực **sông Ấn** và **sông Hằng**, nơi giao thoa văn hóa của nhiều tộc người.\n- Thành tựu tiêu biểu: **Hin-đu giáo** và **Phật giáo**, **chữ Phạn**, sử thi *Ma-ha-bha-ra-ta* và *Ra-ma-y-a-na*, **hệ thống 10 chữ số (gồm số 0)** và các công trình kiến trúc tôn giáo đặc sắc.\n- Văn minh Ấn Độ lan tỏa mạnh mẽ theo con đường hòa bình, góp phần định hình bản sắc văn hóa khu vực **Đông Nam Á**."
     }
   ]
 }

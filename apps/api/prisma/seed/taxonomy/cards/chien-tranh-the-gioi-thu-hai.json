@@ -1,0 +1,9 @@
+{
+  "name": "Chiến tranh thế giới thứ hai",
+  "slug": "chien-tranh-the-gioi-thu-hai",
+  "type": "EVENT",
+  "rarity": "EPIC",
+  "shortDescription": "Cuộc chiến tranh lớn nhất lịch sử nhân loại (1939–1945)",
+  "unlockType": "LESSON_COMPLETE",
+  "unlockRefSlug": "05-chien-tranh-the-gioi-thu-hai-lop-9"
+}

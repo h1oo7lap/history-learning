@@ -1,0 +1,9 @@
+{
+  "name": "Tứ đại phát minh Trung Hoa",
+  "slug": "tu-dai-phat-minh-trung-hoa",
+  "type": "ARTIFACT",
+  "rarity": "RARE",
+  "shortDescription": "Giấy, kỹ thuật in, la bàn và thuốc súng của văn minh Trung Hoa",
+  "unlockType": "LESSON_COMPLETE",
+  "unlockRefSlug": "09-van-minh-trung-hoa-lop-10"
+}

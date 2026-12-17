@@ -5,51 +5,51 @@ import { CharacterMultiSelect } from './CharacterMultiSelect';
 import type { CharacterWithRole } from './types';
 
 export interface LessonRelationsTabProps {
-  gradeId: string;
-  setGradeId: Dispatch<SetStateAction<string>>;
-  topicIds: string[];
-  setTopicIds: Dispatch<SetStateAction<string[]>>;
-  periodIds: string[];
-  setPeriodIds: Dispatch<SetStateAction<string[]>>;
-  characters: CharacterWithRole[];
-  setCharacters: Dispatch<SetStateAction<CharacterWithRole[]>>;
-  eventIds: string[];
-  setEventIds: Dispatch<SetStateAction<string[]>>;
-  gradeOptions: GradeOption[];
-  gradesLoading: boolean;
-  topicOptions: TaxonomyOption[];
-  topicsLoading: boolean;
-  periodOptions: TaxonomyOption[];
-  periodsLoading: boolean;
-  characterOptions: TaxonomyOption[];
-  charsLoading: boolean;
-  eventOptions: TaxonomyOption[];
-  eventsLoading: boolean;
+ gradeId: string;
+ setGradeId: Dispatch<SetStateAction<string>>;
+ topicIds: string[];
+ setTopicIds: Dispatch<SetStateAction<string[]>>;
+ periodIds: string[];
+ setPeriodIds: Dispatch<SetStateAction<string[]>>;
+ characters: CharacterWithRole[];
+ setCharacters: Dispatch<SetStateAction<CharacterWithRole[]>>;
+ eventIds: string[];
+ setEventIds: Dispatch<SetStateAction<string[]>>;
+ gradeOptions: GradeOption[];
+ gradesLoading: boolean;
+ topicOptions: TaxonomyOption[];
+ topicsLoading: boolean;
+ periodOptions: TaxonomyOption[];
+ periodsLoading: boolean;
+ characterOptions: TaxonomyOption[];
+ charsLoading: boolean;
+ eventOptions: TaxonomyOption[];
+ eventsLoading: boolean;
 }
 
 export function LessonRelationsTab({
-  gradeId,
-  setGradeId,
-  topicIds,
-  setTopicIds,
-  periodIds,
-  setPeriodIds,
-  characters,
-  setCharacters,
-  eventIds,
-  setEventIds,
-  gradeOptions,
-  gradesLoading,
-  topicOptions,
-  topicsLoading,
-  periodOptions,
-  periodsLoading,
-  characterOptions,
-  charsLoading,
-  eventOptions,
-  eventsLoading,
+ gradeId,
+ setGradeId,
+ topicIds,
+ setTopicIds,
+ periodIds,
+ setPeriodIds,
+ characters,
+ setCharacters,
+ eventIds,
+ setEventIds,
+ gradeOptions,
+ gradesLoading,
+ topicOptions,
+ topicsLoading,
+ periodOptions,
+ periodsLoading,
+ characterOptions,
+ charsLoading,
+ eventOptions,
+ eventsLoading,
 }: LessonRelationsTabProps) {
-  return (
+ return (
     <>
       <div>
         <label className="label" htmlFor="lesson-grade-select">
@@ -105,5 +105,5 @@ export function LessonRelationsTab({
         isLoading={eventsLoading}
       />
     </>
-  );
+ );
 }

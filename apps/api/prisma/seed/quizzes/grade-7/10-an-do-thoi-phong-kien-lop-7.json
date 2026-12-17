@@ -1,45 +1,219 @@
 {
   "title": "Kiểm tra: Ấn Độ thời phong kiến",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Ấn Độ thời phong kiến\" (Chủ đề 3. Ấn Độ và Đông Nam Á thời trung đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Ấn Độ thời phong kiến\"?",
+      "content": "Ba vương triều phong kiến tiêu biểu của Ấn Độ theo đúng thứ tự thời gian là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Ấn Độ thời phong kiến\".",
+      "explanation": "Lịch sử Ấn Độ thời phong kiến trải qua ba vương triều lớn: Vương triều Gúp-ta (319–467), Vương quốc Hồi giáo Đê-li (1206–1526) và Vương triều Mô-gôn (1526–1857).",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Gúp-ta – Hồi giáo Đê-li – Mô-gôn",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Hồi giáo Đê-li – Gúp-ta – Mô-gôn",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Mô-gôn – Gúp-ta – Hồi giáo Đê-li",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Gúp-ta – Mô-gôn – Hồi giáo Đê-li",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Ấn Độ thời phong kiến\" là Đúng hay Sai?",
+      "content": "Vương triều nào được xem là thời kì hoàng kim định hình bản sắc văn hóa truyền thống Ấn Độ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Vương triều Gúp-ta (319–467) thống nhất hầu hết miền Bắc Ấn Độ và được xem là thời kì hoàng kim định hình bản sắc văn hóa truyền thống Ấn Độ.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Vương triều Gúp-ta",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vương quốc Hồi giáo Đê-li",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vương triều Mô-gôn",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vương triều Ăng-co",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Thành tựu luyện kim nổi tiếng thời Gúp-ta không bị gỉ sau hơn 1.500 năm là công trình nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thời Gúp-ta, nghề luyện kim phát triển cao với biểu tượng tiêu biểu là Cột sắt Đê-li không bị gỉ sau hơn 1.500 năm.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Cột sắt Đê-li",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lăng Ta-giơ Ma-han",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Pháo đài Đỏ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tháp Cu-túp Mi-na",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Vương triều Mô-gôn đạt đỉnh cao thịnh trị dưới thời vị hoàng đế nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Vương triều Mô-gôn đạt đỉnh cao thịnh trị dưới thời hoàng đế A-cơ-ba (1556–1605) nhờ chính sách hòa hợp tôn giáo và dân tộc.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Hoàng đế A-cơ-ba",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vua A-dục",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đại thi hào Ca-li-đa-sa",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vua Gúp-ta I",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Chính sách nổi bật của hoàng đế A-cơ-ba đã giúp ổn định xã hội và phát triển đất nước là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "A-cơ-ba thực hiện chính sách hòa hợp tôn giáo và dân tộc, bãi bỏ thuế thân đối với người không theo Hồi giáo, trọng dụng nhân tài bất kể tôn giáo.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Chính sách hòa hợp tôn giáo và dân tộc, trọng dụng nhân tài",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đánh thuế nặng người theo Hin-đu giáo và Phật giáo",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cấm đoán hoàn toàn việc truyền bá Hồi giáo",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đóng cửa đất nước, không giao lưu với bên ngoài",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Vở kịch nổi tiếng \"Sơ-cun-tơ-la\" viết bằng chữ Phạn là tác phẩm của ai?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chữ Phạn (Sanskrit) là ngôn ngữ văn học bác học thời Gúp-ta; nổi tiếng nhất là vở kịch Sơ-cun-tơ-la của đại thi hào Ca-li-đa-sa.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Ca-li-đa-sa",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "A-cơ-ba",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lý Bạch",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "W. Sếch-xpia",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Kiệt tác kiến trúc Lăng Ta-giơ Ma-han bằng đá cẩm thạch trắng được xây dựng dưới thời vương triều nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lăng Ta-giơ Ma-han ở A-gra là kiệt tác kiến trúc thời vương triều Mô-gôn, kết hợp giữa truyền thống Ấn Độ và nghệ thuật Hồi giáo Ba Tư.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Vương triều Mô-gôn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vương triều Gúp-ta",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vương triều Đường",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vương quốc Phơ-răng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Vương quốc Hồi giáo Đê-li do người Hồi giáo gốc Thổ xâm nhập và lập nên, đóng đô ở Đê-li.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Ấn Độ thời phong kiến\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Vương quốc Hồi giáo Đê-li (1206–1526) do người Hồi giáo gốc Thổ xâm nhập và lập nên, đưa Hồi giáo truyền bá vào Ấn Độ.",
+      "displayOrder": 8,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +223,44 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Quần thể chùa hang A-gian-ta với nhiều tượng Phật và bích họa tinh xảo là công trình kiến trúc – điêu khắc tiêu biểu thời Gúp-ta.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Thời Gúp-ta nổi bật với quần thể chùa hang A-gian-ta và các đền thờ Hin-đu giáo.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Văn hóa Ấn Độ thời phong kiến chỉ ảnh hưởng trong phạm vi Ấn Độ, không lan tỏa sang khu vực Đông Nam Á.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Thông qua buôn bán đường biển và truyền giáo hòa bình, văn hóa Ấn Độ (chữ Phạn, Hin-đu giáo, Phật giáo, kiến trúc đền tháp) đã ảnh hưởng sâu rộng đến Đông Nam Á.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]
