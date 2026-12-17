@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import {
   BadRequestException,
   ConflictException,
@@ -60,9 +61,21 @@ export class AdminCampaignService {
   async options() {
     const [grades, lessons, quizzes, cards, videos] = await Promise.all([
       this.db.grade.findMany({ orderBy: { displayOrder: 'asc' } }),
-      this.db.lessonRevision.findMany({
-        where: { status: 'PUBLISHED', lesson: { status: 'PUBLISHED' } },
-        select: { id: true, title: true, version: true, lesson: { select: { gradeId: true } } },
+      this.db.lesson.findMany({
+        where: { status: 'PUBLISHED' },
+        select: {
+          id: true,
+          title: true,
+          gradeId: true,
+          grade: { select: { name: true } },
+          revisions: {
+            where: { status: 'PUBLISHED' },
+            orderBy: { version: 'desc' },
+            take: 1,
+            select: { id: true, version: true },
+          },
+        },
+        orderBy: { title: 'asc' },
       }),
       this.db.quizRevision.findMany({
         where: {
@@ -83,7 +96,19 @@ export class AdminCampaignService {
         orderBy: { title: 'asc' },
       }),
     ]);
-    return { grades, lessons, quizzes, cards, videos };
+    return {
+      grades,
+      lessons: lessons.map((l) => ({
+        id: l.revisions[0]?.id ?? l.id,
+        lessonId: l.id,
+        title: l.title,
+        version: l.revisions[0]?.version ?? 1,
+        lesson: { gradeId: l.gradeId, gradeName: l.grade?.name },
+      })),
+      quizzes,
+      cards,
+      videos,
+    };
   }
 
   async revisionLibrary() {
@@ -334,6 +359,40 @@ export class AdminCampaignService {
         throw new BadRequestException('Chọn video đã xuất bản thuộc cùng khối lớp với Hành trình');
       }
 
+      let lessonRevisionId: string | null = dto.type === 'LESSON' ? (dto.revisionId ?? null) : null;
+      if (dto.type === 'LESSON' && lessonRevisionId) {
+        const existingRev = await tx.lessonRevision.findUnique({
+          where: { id: lessonRevisionId },
+          select: { id: true },
+        });
+        if (!existingRev) {
+          const lesson = await tx.lesson.findFirst({
+            where: { id: lessonRevisionId, status: 'PUBLISHED' },
+            select: { id: true, title: true, summary: true, content: true },
+          });
+          if (!lesson) throw new BadRequestException('Bài học không tồn tại hoặc chưa xuất bản');
+          const latest = await tx.lessonRevision.findFirst({
+            where: { lessonId: lesson.id },
+            orderBy: { version: 'desc' },
+            select: { version: true },
+          });
+          const created = await tx.lessonRevision.create({
+            data: {
+              lessonId: lesson.id,
+              version: (latest?.version ?? 0) + 1,
+              title: lesson.title,
+              summary: lesson.summary,
+              content: lesson.content,
+              contentHash: createHash('sha256').update(lesson.content).digest('hex'),
+              status: 'PUBLISHED',
+              publishedAt: new Date(),
+            },
+            select: { id: true },
+          });
+          lessonRevisionId = created.id;
+        }
+      }
+
       return tx.nodeActivity.create({
         data: {
           nodeId: dto.nodeId,
@@ -342,7 +401,7 @@ export class AdminCampaignService {
           displayOrder: dto.displayOrder,
           isRequired: dto.isRequired,
           type: dto.type,
-          lessonRevisionId: dto.type === 'LESSON' ? dto.revisionId : null,
+          lessonRevisionId,
           quizRevisionId: dto.type === 'QUIZ' ? dto.revisionId : null,
           videoId: dto.videoId ?? null,
           config:
