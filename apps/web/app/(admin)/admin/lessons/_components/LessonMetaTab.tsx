@@ -2,31 +2,31 @@ import type { Dispatch, SetStateAction } from 'react';
 import type { Difficulty, LessonStatus } from '@/features/admin/api';
 
 export interface LessonMetaTabProps {
-  difficulty: Difficulty;
-  setDifficulty: Dispatch<SetStateAction<Difficulty>>;
-  estimatedTime: string;
-  setEstimatedTime: Dispatch<SetStateAction<string>>;
-  displayOrder: string;
-  setDisplayOrder: Dispatch<SetStateAction<string>>;
-  status: LessonStatus;
-  setStatus: Dispatch<SetStateAction<LessonStatus>>;
-  errors: Record<string, string>;
-  clearError: (field: string) => void;
+ difficulty: Difficulty;
+ setDifficulty: Dispatch<SetStateAction<Difficulty>>;
+ estimatedTime: string;
+ setEstimatedTime: Dispatch<SetStateAction<string>>;
+ displayOrder: string;
+ setDisplayOrder: Dispatch<SetStateAction<string>>;
+ status: LessonStatus;
+ setStatus: Dispatch<SetStateAction<LessonStatus>>;
+ errors: Record<string, string>;
+ clearError: (field: string) => void;
 }
 
 export function LessonMetaTab({
-  difficulty,
-  setDifficulty,
-  estimatedTime,
-  setEstimatedTime,
-  displayOrder,
-  setDisplayOrder,
-  status,
-  setStatus,
-  errors,
-  clearError,
+ difficulty,
+ setDifficulty,
+ estimatedTime,
+ setEstimatedTime,
+ displayOrder,
+ setDisplayOrder,
+ status,
+ setStatus,
+ errors,
+ clearError,
 }: LessonMetaTabProps) {
-  return (
+ return (
     <>
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem' }}>
         {/* Difficulty */}
@@ -40,9 +40,9 @@ export function LessonMetaTab({
             value={difficulty}
             onChange={(e) => setDifficulty(e.target.value as Difficulty)}
           >
-            <option value="EASY">🟢 Dễ</option>
-            <option value="MEDIUM">🟡 Trung bình</option>
-            <option value="HARD">🔴 Khó</option>
+            <option value="EASY">Dễ</option>
+            <option value="MEDIUM">Trung bình</option>
+            <option value="HARD">Khó</option>
           </select>
         </div>
 
@@ -97,9 +97,9 @@ export function LessonMetaTab({
             value={status}
             onChange={(e) => setStatus(e.target.value as LessonStatus)}
           >
-            <option value="DRAFT">📝 Nháp</option>
-            <option value="PUBLISHED">📢 Xuất bản</option>
-            <option value="ARCHIVED">📦 Lưu trữ</option>
+            <option value="DRAFT">Nháp</option>
+            <option value="PUBLISHED"> Xuất bản</option>
+            <option value="ARCHIVED"> Lưu trữ</option>
           </select>
         </div>
       </div>
@@ -119,10 +119,10 @@ export function LessonMetaTab({
             gap: '0.5rem',
           }}
         >
-          <span>ℹ️</span>
+          
           <span>Để xuất bản, bài học cần có tiêu đề, nội dung và ít nhất 1 lớp.</span>
         </div>
       )}
     </>
-  );
+ );
 }

@@ -5,18 +5,18 @@ import { toast } from 'sonner';
 import { DataTable, ConfirmDialog, actionButtons } from '@/components/admin-crud';
 import { useAdminResource } from '@/components/admin-crud/useAdminResource';
 import {
-  useAdminLessons,
-  useAdminLesson,
-  useCreateLesson,
-  useUpdateLesson,
-  useDeleteLesson,
-  useGradeOptions,
+ useAdminLessons,
+ useAdminLesson,
+ useCreateLesson,
+ useUpdateLesson,
+ useDeleteLesson,
+ useGradeOptions,
 } from '@/features/admin/hooks';
 import type {
-  Lesson,
-  CreateLessonPayload,
-  UpdateLessonPayload,
-  LessonStatus,
+ Lesson,
+ CreateLessonPayload,
+ UpdateLessonPayload,
+ LessonStatus,
 } from '@/features/admin/api';
 import { lessonColumns, LessonForm } from './_components';
 import {useAdminScope} from '@/components/admin/AdminScopeProvider';
@@ -24,52 +24,52 @@ import {isOfficialGrade,inScope} from '@/lib/admin-data-scope';
 import { AdminGradeSwitcher } from '@/components/admin/AdminGradeSwitcher';
 
 export default function AdminLessonsPage() {
-  const resource = useAdminResource<Lesson>();
-  const {scope}=useAdminScope();
-  const { data: allGrades = [] } = useGradeOptions();
-  const gradeOptions=allGrades.filter(g=>inScope(isOfficialGrade(g.code),scope));
-  const [selectedGradeId, setSelectedGradeId] = useState<string | null>(null);
+ const resource = useAdminResource<Lesson>();
+ const {scope}=useAdminScope();
+ const { data: allGrades = [] } = useGradeOptions();
+ const gradeOptions=allGrades.filter(g=>inScope(isOfficialGrade(g.code),scope));
+ const [selectedGradeId, setSelectedGradeId] = useState<string | null>(null);
 
-  // Mặc định lọc theo lớp đầu tiên trong danh sách (vd: Lớp 4)
-  useEffect(() => {
+ // Mặc định lọc theo lớp đầu tiên trong danh sách (vd: Lớp 4)
+ useEffect(() => {
     if (selectedGradeId === null && gradeOptions.length > 0) {
       setSelectedGradeId((gradeOptions.find(g => g.code === 'GRADE_4')?.id ?? 'ALL'));
     }
-  }, [selectedGradeId, gradeOptions]);
+ }, [selectedGradeId, gradeOptions]);
 
-  const activeGradeId = selectedGradeId ?? (gradeOptions.find(g => g.code === 'GRADE_4')?.id ?? 'ALL');
+ const activeGradeId = selectedGradeId ?? (gradeOptions.find(g => g.code === 'GRADE_4')?.id ?? 'ALL');
 
-  // Extend query to support lesson-specific status filter values and default grade filter
-  const lessonsQuery = {
+ // Extend query to support lesson-specific status filter values and default grade filter
+ const lessonsQuery = {
     page: resource.page,
     pageSize: resource.pageSize,
     search: resource.search || undefined,
     status: (resource.statusFilter || undefined) as LessonStatus | undefined,
     gradeId: activeGradeId && activeGradeId !== 'ALL' ? activeGradeId : undefined,
-  };
+ };
 
-  const { data, isLoading, isError } = useAdminLessons(lessonsQuery);
-  const createMutation = useCreateLesson();
-  const updateMutation = useUpdateLesson();
-  const deleteMutation = useDeleteLesson();
+ const { data, isLoading, isError } = useAdminLessons(lessonsQuery);
+ const createMutation = useCreateLesson();
+ const updateMutation = useUpdateLesson();
+ const deleteMutation = useDeleteLesson();
 
-  // Fetch full lesson detail when editing
-  const [editId, setEditId] = useState<string | null>(null);
-  const { data: editLesson } = useAdminLesson(editId);
+ // Fetch full lesson detail when editing
+ const [editId, setEditId] = useState<string | null>(null);
+ const { data: editLesson } = useAdminLesson(editId);
 
-  const openEditWithDetail = useCallback((item: Lesson) => {
+ const openEditWithDetail = useCallback((item: Lesson) => {
     setEditId(item.id);
-  }, []);
+ }, []);
 
-  // Open modal once lesson detail is loaded
-  useEffect(() => {
+ // Open modal once lesson detail is loaded
+ useEffect(() => {
     if (editLesson && editId) {
       resource.openEdit(editLesson);
       setEditId(null);
     }
-  }, [editLesson, editId, resource]);
+ }, [editLesson, editId, resource]);
 
-  const handleSubmit = async (formData: CreateLessonPayload | UpdateLessonPayload) => {
+ const handleSubmit = async (formData: CreateLessonPayload | UpdateLessonPayload) => {
     try {
       if (resource.editing) {
         await updateMutation.mutateAsync({
@@ -85,9 +85,9 @@ export default function AdminLessonsPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Đã xảy ra lỗi');
     }
-  };
+ };
 
-  const handleDelete = async () => {
+ const handleDelete = async () => {
     if (!resource.deleteTarget) return;
     try {
       await deleteMutation.mutateAsync(resource.deleteTarget.id);
@@ -96,9 +96,9 @@ export default function AdminLessonsPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Thao tác thất bại');
     }
-  };
+ };
 
-  return (
+ return (
     <div>
       <AdminGradeSwitcher
         grades={gradeOptions}
@@ -129,7 +129,7 @@ export default function AdminLessonsPage() {
           { value: 'ARCHIVED', label: 'Lưu trữ' },
         ]}
         entityLabel="Bài học"
-        entityIcon="📖"
+        entityIcon=""
         searchPlaceholder="Tìm kiếm bài học..."
         onCreate={resource.openCreate}
         renderActions={actionButtons<Lesson>(openEditWithDetail, resource.confirmDelete)}
@@ -154,5 +154,5 @@ export default function AdminLessonsPage() {
         onCancel={resource.cancelDelete}
       />
     </div>
-  );
+ );
 }

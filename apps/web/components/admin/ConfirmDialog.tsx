@@ -1,29 +1,31 @@
 'use client';
 
+import { Trash2 } from 'lucide-react';
+
 import { useEffect, useRef } from 'react';
 
 interface ConfirmDialogProps {
-  open: boolean;
-  title: string;
-  message: string;
-  confirmLabel?: string;
-  loading?: boolean;
-  onConfirm: () => void;
-  onCancel: () => void;
+ open: boolean;
+ title: string;
+ message: string;
+ confirmLabel?: string;
+ loading?: boolean;
+ onConfirm: () => void;
+ onCancel: () => void;
 }
 
 export function ConfirmDialog({
-  open,
-  title,
-  message,
-  confirmLabel = 'Xác nhận',
-  loading = false,
-  onConfirm,
-  onCancel,
+ open,
+ title,
+ message,
+ confirmLabel = 'Xác nhận',
+ loading = false,
+ onConfirm,
+ onCancel,
 }: ConfirmDialogProps) {
-  const dialogRef = useRef<HTMLDialogElement>(null);
+ const dialogRef = useRef<HTMLDialogElement>(null);
 
-  useEffect(() => {
+ useEffect(() => {
     const el = dialogRef.current;
     if (!el) return;
     if (open) {
@@ -31,11 +33,11 @@ export function ConfirmDialog({
     } else {
       if (el.open) el.close();
     }
-  }, [open]);
+ }, [open]);
 
-  if (!open) return null;
+ if (!open) return null;
 
-  return (
+ return (
     <dialog
       ref={dialogRef}
       style={{
@@ -74,7 +76,7 @@ export function ConfirmDialog({
             marginBottom: '1rem',
           }}
         >
-          <span style={{ fontSize: '1.5rem' }}>🗑️</span>
+          <Trash2 size={22} className="text-red-600" aria-hidden="true" />
         </div>
 
         <h2 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '0.5rem' }}>{title}</h2>
@@ -97,5 +99,5 @@ export function ConfirmDialog({
         </div>
       </div>
     </dialog>
-  );
+ );
 }

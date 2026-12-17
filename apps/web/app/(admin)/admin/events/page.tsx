@@ -1,15 +1,17 @@
 'use client';
 
+import { Calendar } from 'lucide-react';
+
 import { toast } from 'sonner';
 import {
-  DataTable,
-  EntityForm,
-  ConfirmDialog,
-  nameColumn,
-  slugColumn,
-  statusColumn,
-  dateColumn,
-  actionButtons,
+ DataTable,
+ EntityForm,
+ ConfirmDialog,
+ nameColumn,
+ slugColumn,
+ statusColumn,
+ dateColumn,
+ actionButtons,
 } from '@/components/admin-crud';
 import type { FieldDef, ColumnDef } from '@/components/admin-crud';
 import { useAdminResource } from '@/components/admin-crud/useAdminResource';
@@ -19,53 +21,53 @@ import type { HistoricalEvent } from '@/features/admin/api';
 // ─── Field definitions ─────────────────────────────────────────
 
 const FIELDS: FieldDef[] = [
-  {
+ {
     name: 'name',
     label: 'Tên sự kiện',
     type: 'text',
     required: true,
     placeholder: 'Ví dụ: Chiến thắng Bạch Đằng 938',
-  },
-  {
+ },
+ {
     name: 'slug',
     label: 'Slug',
     type: 'text',
     placeholder: 'chien-thang-bach-dang-938',
     hint: '(để trống = tự động)',
-  },
-  {
+ },
+ {
     name: 'image',
     label: 'Ảnh sự kiện',
     type: 'image',
     folder: 'events',
     hint: 'Tải ảnh lên từ máy hoặc nhập link URL',
-  },
-  {
+ },
+ {
     name: 'startDate',
     label: 'Ngày bắt đầu',
     type: 'date',
     group: 'dates',
-  },
-  {
+ },
+ {
     name: 'endDate',
     label: 'Ngày kết thúc',
     type: 'date',
     group: 'dates',
-  },
-  {
+ },
+ {
     name: 'location',
     label: 'Địa điểm',
     type: 'text',
     placeholder: 'Ví dụ: Sông Bạch Đằng, Quảng Ninh',
-  },
-  {
+ },
+ {
     name: 'description',
     label: 'Mô tả',
     type: 'textarea',
     placeholder: 'Mô tả ngắn về sự kiện lịch sử...',
     rows: 3,
-  },
-  {
+ },
+ {
     name: 'status',
     label: 'Trạng thái',
     type: 'select',
@@ -73,16 +75,16 @@ const FIELDS: FieldDef[] = [
       { value: 'ACTIVE', label: 'Hoạt động' },
       { value: 'INACTIVE', label: 'Ẩn' },
     ],
-  },
+ },
 ];
 
 // ─── Column definitions ────────────────────────────────────────
 
 const eventNameColumn: ColumnDef<HistoricalEvent> = {
-  key: 'name',
-  header: 'Sự kiện',
-  maxWidth: 280,
-  render: (item) => (
+ key: 'name',
+ header: 'Sự kiện',
+ maxWidth: 280,
+ render: (item) => (
     <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', maxWidth: 280, minWidth: 0 }}>
       <div style={{
         width: 36, height: 36, borderRadius: '6px',
@@ -95,7 +97,7 @@ const eventNameColumn: ColumnDef<HistoricalEvent> = {
         overflow: 'hidden',
         border: '1px solid var(--line, #e5e7eb)',
       }}>
-        {!item.image && '📜'}
+        {!item.image && ''}
       </div>
       <div style={{ minWidth: 0, flex: 1 }}>
         <div
@@ -116,14 +118,14 @@ const eventNameColumn: ColumnDef<HistoricalEvent> = {
         )}
       </div>
     </div>
-  ),
+ ),
 };
 
 const locationColumn: ColumnDef<HistoricalEvent> = {
-  key: 'location',
-  header: 'Địa điểm',
-  maxWidth: 200,
-  render: (item) => (
+ key: 'location',
+ header: 'Địa điểm',
+ maxWidth: 200,
+ render: (item) => (
     <span
       title={item.location || undefined}
       style={{
@@ -139,14 +141,14 @@ const locationColumn: ColumnDef<HistoricalEvent> = {
     >
       {item.location || '—'}
     </span>
-  ),
+ ),
 };
 
 const eventDateColumn: ColumnDef<HistoricalEvent> = {
-  key: 'eventDate',
-  header: 'Thời gian',
-  nowrap: true,
-  render: (item) => {
+ key: 'eventDate',
+ header: 'Thời gian',
+ nowrap: true,
+ render: (item) => {
     if (!item.startDate && !item.endDate) {
       return <span style={{ color: 'var(--muted)' }}>—</span>;
     }
@@ -160,28 +162,28 @@ const eventDateColumn: ColumnDef<HistoricalEvent> = {
         {item.endDate ? ` → ${formatDate(item.endDate)}` : ''}
       </span>
     );
-  },
+ },
 };
 
 const columns = [
-  eventNameColumn,
-  slugColumn<HistoricalEvent>(),
-  eventDateColumn,
-  locationColumn,
-  statusColumn<HistoricalEvent>(),
-  dateColumn<HistoricalEvent>(),
+ eventNameColumn,
+ slugColumn<HistoricalEvent>(),
+ eventDateColumn,
+ locationColumn,
+ statusColumn<HistoricalEvent>(),
+ dateColumn<HistoricalEvent>(),
 ];
 
 // ─── Page ──────────────────────────────────────────────────────
 
 export default function AdminEventsPage() {
-  const resource = useAdminResource<HistoricalEvent>();
-  const { data, isLoading, isError } = useAdminEvents(resource.query);
-  const createMutation = useCreateEvent();
-  const updateMutation = useUpdateEvent();
-  const deleteMutation = useDeleteEvent();
+ const resource = useAdminResource<HistoricalEvent>();
+ const { data, isLoading, isError } = useAdminEvents(resource.query);
+ const createMutation = useCreateEvent();
+ const updateMutation = useUpdateEvent();
+ const deleteMutation = useDeleteEvent();
 
-  const handleSubmit = async (formData: Record<string, unknown>) => {
+ const handleSubmit = async (formData: Record<string, unknown>) => {
     const dto = {
       name: formData.name as string,
       ...(formData.slug ? { slug: formData.slug as string } : {}),
@@ -205,9 +207,9 @@ export default function AdminEventsPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Đã xảy ra lỗi');
     }
-  };
+ };
 
-  const handleDelete = async () => {
+ const handleDelete = async () => {
     if (!resource.deleteTarget) return;
     try {
       await deleteMutation.mutateAsync(resource.deleteTarget.id);
@@ -216,9 +218,9 @@ export default function AdminEventsPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Xóa thất bại');
     }
-  };
+ };
 
-  return (
+ return (
     <div>
       <DataTable<HistoricalEvent>
         columns={columns}
@@ -234,7 +236,7 @@ export default function AdminEventsPage() {
         onSearchChange={resource.setSearch}
         onStatusFilterChange={resource.setStatusFilter}
         entityLabel="Sự kiện"
-        entityIcon="📅"
+        entityIcon={<Calendar size={18} aria-hidden="true" />}
         searchPlaceholder="Tìm kiếm sự kiện..."
         onCreate={resource.openCreate}
         renderActions={actionButtons<HistoricalEvent>(resource.openEdit, resource.confirmDelete)}
@@ -262,5 +264,5 @@ export default function AdminEventsPage() {
         onCancel={resource.cancelDelete}
       />
     </div>
-  );
+ );
 }

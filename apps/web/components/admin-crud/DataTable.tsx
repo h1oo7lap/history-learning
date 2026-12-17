@@ -1,120 +1,122 @@
 'use client';
 
+import { Pencil, Trash2 } from 'lucide-react';
+
 import { useState, useEffect, useCallback, useRef, type ReactNode } from 'react';
 import { StatusBadge } from '../admin/StatusBadge';
 
 // ─── Types ──────────────────────────────────────────────────────
 
 export interface ColumnDef<T> {
-  key: string;
-  header: string;
-  /** Custom cell renderer. Falls back to item[key] */
-  render?: (item: T, index: number) => ReactNode;
-  /** Header alignment */
-  align?: 'left' | 'center' | 'right';
-  /** Minimum width */
-  minWidth?: number;
-  /** Maximum width */
-  maxWidth?: number;
-  /** Don't wrap */
-  nowrap?: boolean;
-  /** Truncate text with ellipsis (...) and show tooltip */
-  ellipsis?: boolean;
+ key: string;
+ header: string;
+ /** Custom cell renderer. Falls back to item[key] */
+ render?: (item: T, index: number) => ReactNode;
+ /** Header alignment */
+ align?: 'left' | 'center' | 'right';
+ /** Minimum width */
+ minWidth?: number;
+ /** Maximum width */
+ maxWidth?: number;
+ /** Don't wrap */
+ nowrap?: boolean;
+ /** Truncate text with ellipsis (...) and show tooltip */
+ ellipsis?: boolean;
 }
 
 export interface PaginatedData<T> {
-  items: T[];
-  page: number;
-  pageSize: number;
-  total: number;
-  totalPages: number;
+ items: T[];
+ page: number;
+ pageSize: number;
+ total: number;
+ totalPages: number;
 }
 
 export interface DataTableProps<T extends { id: string }> {
-  /** Column definitions */
-  columns: ColumnDef<T>[];
-  /** Paginated result from server */
-  data: PaginatedData<T> | undefined;
-  /** Loading state */
-  isLoading: boolean;
-  /** Error state */
-  isError: boolean;
-  /** Current page (1-indexed) */
-  page: number;
-  /** Page size */
-  pageSize: number;
-  /** Search query */
-  search: string;
-  /** Status filter */
-  statusFilter: string;
-  /** Page change handler */
-  onPageChange: (page: number) => void;
-  /** Page size change handler */
-  onPageSizeChange: (size: number) => void;
-  /** Search change handler (debounced internally) */
-  onSearchChange: (search: string) => void;
-  /** Status filter change handler */
-  onStatusFilterChange: (status: string) => void;
-  /** Optional: status filter options. Default: ACTIVE/INACTIVE */
-  statusOptions?: { value: string; label: string }[];
-  /** Entity label for empty states */
-  entityLabel: string;
-  /** Emoji icon for the entity */
-  entityIcon: string;
-  /** Search placeholder */
-  searchPlaceholder?: string;
-  /** "Create" button label */
-  createLabel?: string;
-  /** On create click */
-  onCreate?: () => void;
-  /** Optional row actions renderer */
-  renderActions?: (item: T) => ReactNode;
-  /** Custom extra filter elements */
-  extraFilters?: ReactNode;
-  /** Whether extra filters are currently active */
-  hasExtraFilters?: boolean;
-  /** Callback to reset extra filters */
-  onClearExtraFilters?: () => void;
-  /** Unique id prefix for testing */
-  idPrefix?: string;
+ /** Column definitions */
+ columns: ColumnDef<T>[];
+ /** Paginated result from server */
+ data: PaginatedData<T> | undefined;
+ /** Loading state */
+ isLoading: boolean;
+ /** Error state */
+ isError: boolean;
+ /** Current page (1-indexed) */
+ page: number;
+ /** Page size */
+ pageSize: number;
+ /** Search query */
+ search: string;
+ /** Status filter */
+ statusFilter: string;
+ /** Page change handler */
+ onPageChange: (page: number) => void;
+ /** Page size change handler */
+ onPageSizeChange: (size: number) => void;
+ /** Search change handler (debounced internally) */
+ onSearchChange: (search: string) => void;
+ /** Status filter change handler */
+ onStatusFilterChange: (status: string) => void;
+ /** Optional: status filter options. Default: ACTIVE/INACTIVE */
+ statusOptions?: { value: string; label: string }[];
+ /** Entity label for empty states */
+ entityLabel: string;
+ /** Emoji icon for the entity */
+ entityIcon: React.ReactNode;
+ /** Search placeholder */
+ searchPlaceholder?: string;
+ /** "Create" button label */
+ createLabel?: string;
+ /** On create click */
+ onCreate?: () => void;
+ /** Optional row actions renderer */
+ renderActions?: (item: T) => ReactNode;
+ /** Custom extra filter elements */
+ extraFilters?: ReactNode;
+ /** Whether extra filters are currently active */
+ hasExtraFilters?: boolean;
+ /** Callback to reset extra filters */
+ onClearExtraFilters?: () => void;
+ /** Unique id prefix for testing */
+ idPrefix?: string;
 }
 
 // ─── Component ──────────────────────────────────────────────────
 
 export function DataTable<T extends { id: string }>({
-  columns,
-  data,
-  isLoading,
-  isError,
-  page,
-  pageSize,
-  search,
-  statusFilter,
-  onPageChange,
-  onPageSizeChange,
-  onSearchChange,
-  onStatusFilterChange,
-  statusOptions,
-  entityLabel,
-  entityIcon,
-  searchPlaceholder,
-  createLabel,
-  extraFilters,
-  hasExtraFilters,
-  onClearExtraFilters,
-  onCreate,
-  renderActions,
-  idPrefix,
+ columns,
+ data,
+ isLoading,
+ isError,
+ page,
+ pageSize,
+ search,
+ statusFilter,
+ onPageChange,
+ onPageSizeChange,
+ onSearchChange,
+ onStatusFilterChange,
+ statusOptions,
+ entityLabel,
+ entityIcon,
+ searchPlaceholder,
+ createLabel,
+ extraFilters,
+ hasExtraFilters,
+ onClearExtraFilters,
+ onCreate,
+ renderActions,
+ idPrefix,
 }: DataTableProps<T>) {
-  const [searchInput, setSearchInput] = useState(search);
-  const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+ const [searchInput, setSearchInput] = useState(search);
+ const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  // Keep searchInput in sync when parent clears search
-  useEffect(() => {
+ // Keep searchInput in sync when parent clears search
+ useEffect(() => {
     setSearchInput(search);
-  }, [search]);
+ }, [search]);
 
-  const handleSearchInput = useCallback(
+ const handleSearchInput = useCallback(
     (val: string) => {
       setSearchInput(val);
       if (debounceRef.current) clearTimeout(debounceRef.current);
@@ -124,37 +126,37 @@ export function DataTable<T extends { id: string }>({
       }, 300);
     },
     [onSearchChange, onPageChange],
-  );
+ );
 
-  const handleSearchKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+ const handleSearchKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === 'Enter') {
       if (debounceRef.current) clearTimeout(debounceRef.current);
       onSearchChange(searchInput);
       onPageChange(1);
     }
-  };
+ };
 
-  const handleStatusChange = (val: string) => {
+ const handleStatusChange = (val: string) => {
     onStatusFilterChange(val);
     onPageChange(1);
-  };
+ };
 
-  const clearFilters = () => {
+ const clearFilters = () => {
     setSearchInput('');
     onSearchChange('');
     onStatusFilterChange('');
     onClearExtraFilters?.();
     onPageChange(1);
-  };
+ };
 
-  const hasFilters = Boolean(search || statusFilter || hasExtraFilters);
-  const totalPages = data?.totalPages ?? 1;
-  const defaultStatusOptions = statusOptions ?? [
+ const hasFilters = Boolean(search || statusFilter || hasExtraFilters);
+ const totalPages = data?.totalPages ?? 1;
+ const defaultStatusOptions = statusOptions ?? [
     { value: 'ACTIVE', label: 'Hoạt động' },
     { value: 'INACTIVE', label: 'Ẩn' },
-  ];
+ ];
 
-  const thStyle: React.CSSProperties = {
+ const thStyle: React.CSSProperties = {
     padding: '0.75rem 1rem',
     textAlign: 'left',
     fontWeight: 600,
@@ -163,13 +165,13 @@ export function DataTable<T extends { id: string }>({
     fontSize: '0.8rem',
     textTransform: 'uppercase',
     letterSpacing: '0.04em',
-  };
+ };
 
-  const tdStyle: React.CSSProperties = {
+ const tdStyle: React.CSSProperties = {
     padding: '0.875rem 1rem',
-  };
+ };
 
-  return (
+ return (
     <div>
       {/* Header */}
       <div
@@ -223,7 +225,7 @@ export function DataTable<T extends { id: string }>({
               pointerEvents: 'none',
             }}
           >
-            🔍
+            
           </span>
           <input
             className="input"
@@ -252,7 +254,7 @@ export function DataTable<T extends { id: string }>({
         </select>
         {hasFilters && (
           <button className="btn btn-ghost btn-sm" onClick={clearFilters}>
-            ✕ Xóa bộ lọc
+             Xóa bộ lọc
           </button>
         )}
       </div>
@@ -277,7 +279,7 @@ export function DataTable<T extends { id: string }>({
           </div>
         ) : isError ? (
           <div style={{ padding: '3rem', textAlign: 'center', color: 'var(--error)' }}>
-            <div style={{ fontSize: '2.5rem', marginBottom: '0.75rem' }}>⚠️</div>
+            <div style={{ fontSize: '2.5rem', marginBottom: '0.75rem' }}></div>
             <p style={{ fontWeight: 600 }}>Không thể tải dữ liệu</p>
             <p style={{ color: 'var(--muted)', fontSize: '0.875rem' }}>
               Vui lòng kiểm tra kết nối và thử lại.
@@ -502,18 +504,18 @@ export function DataTable<T extends { id: string }>({
         }
       `}</style>
     </div>
-  );
+ );
 }
 
 // ─── Pre-built column helpers ───────────────────────────────────
 
 /** Standard "Name + description" column */
 export function nameColumn<T extends { name: string; description?: string | null }>(
-  header = 'Tên',
-  options?: { maxWidth?: number },
+ header = 'Tên',
+ options?: { maxWidth?: number },
 ): ColumnDef<T> {
-  const maxWidth = options?.maxWidth ?? 280;
-  return {
+ const maxWidth = options?.maxWidth ?? 280;
+ return {
     key: 'name',
     header,
     maxWidth,
@@ -548,12 +550,12 @@ export function nameColumn<T extends { name: string; description?: string | null
         )}
       </div>
     ),
-  };
+ };
 }
 
 /** Standard "slug" column */
 export function slugColumn<T extends { slug: string }>(maxWidth = 180): ColumnDef<T> {
-  return {
+ return {
     key: 'slug',
     header: 'Slug',
     maxWidth,
@@ -577,24 +579,24 @@ export function slugColumn<T extends { slug: string }>(maxWidth = 180): ColumnDe
         {item.slug}
       </code>
     ),
-  };
+ };
 }
 
 /** Standard "status" column */
 export function statusColumn<T extends { status: string }>(): ColumnDef<T> {
-  return {
+ return {
     key: 'status',
     header: 'Trạng thái',
     render: (item) => <StatusBadge status={item.status} />,
-  };
+ };
 }
 
 /** Standard "createdAt" column */
 export function dateColumn<T>(
-  key: string = 'createdAt',
-  header: string = 'Ngày tạo',
+ key: string = 'createdAt',
+ header: string = 'Ngày tạo',
 ): ColumnDef<T> {
-  return {
+ return {
     key,
     header,
     nowrap: true,
@@ -603,16 +605,16 @@ export function dateColumn<T>(
         {new Date(String((item as Record<string, unknown>)[key])).toLocaleDateString('vi-VN')}
       </span>
     ),
-  };
+ };
 }
 
 /** Standard action buttons (edit, delete) */
 export function actionButtons<T extends { id: string }>(
-  onEdit: (item: T) => void,
-  onDelete: (item: T) => void,
-  idPrefix?: string,
+ onEdit: (item: T) => void,
+ onDelete: (item: T) => void,
+ idPrefix?: string,
 ) {
-  return function ActionButtonsCell(item: T) {
+ return function ActionButtonsCell(item: T) {
     return (
       <>
         <button
@@ -622,7 +624,7 @@ export function actionButtons<T extends { id: string }>(
           style={{ padding: '0.3rem 0.6rem', fontSize: '1rem' }}
           id={idPrefix ? `btn-edit-${item.id}` : undefined}
         >
-          ✏️
+          <Pencil size={15} aria-hidden="true" />
         </button>
         <button
           className="btn btn-ghost btn-sm"
@@ -631,9 +633,9 @@ export function actionButtons<T extends { id: string }>(
           style={{ padding: '0.3rem 0.6rem', fontSize: '1rem', color: 'var(--error)' }}
           id={idPrefix ? `btn-delete-${item.id}` : undefined}
         >
-          🗑️
+          <Trash2 size={15} aria-hidden="true" />
         </button>
       </>
     );
-  };
+ };
 }

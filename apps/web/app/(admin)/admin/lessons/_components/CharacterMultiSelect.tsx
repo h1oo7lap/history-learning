@@ -3,39 +3,39 @@ import type { TaxonomyOption } from '@/features/admin/api';
 import type { CharacterWithRole } from './types';
 
 export interface CharacterMultiSelectProps {
-  options: TaxonomyOption[];
-  selected: CharacterWithRole[];
-  onChange: (selected: CharacterWithRole[]) => void;
-  isLoading?: boolean;
+ options: TaxonomyOption[];
+ selected: CharacterWithRole[];
+ onChange: (selected: CharacterWithRole[]) => void;
+ isLoading?: boolean;
 }
 
 export function CharacterMultiSelect({
-  options,
-  selected,
-  onChange,
-  isLoading,
+ options,
+ selected,
+ onChange,
+ isLoading,
 }: CharacterMultiSelectProps) {
-  const [searchTerm, setSearchTerm] = useState('');
+ const [searchTerm, setSearchTerm] = useState('');
 
-  const filtered = options.filter((opt) =>
+ const filtered = options.filter((opt) =>
     opt.name.toLowerCase().includes(searchTerm.toLowerCase()),
-  );
+ );
 
-  const selectedIds = selected.map((s) => s.characterId);
+ const selectedIds = selected.map((s) => s.characterId);
 
-  const toggleCharacter = (id: string) => {
+ const toggleCharacter = (id: string) => {
     if (selectedIds.includes(id)) {
       onChange(selected.filter((s) => s.characterId !== id));
     } else {
       onChange([...selected, { characterId: id, role: '' }]);
     }
-  };
+ };
 
-  const updateRole = (characterId: string, role: string) => {
+ const updateRole = (characterId: string, role: string) => {
     onChange(selected.map((s) => (s.characterId === characterId ? { ...s, role } : s)));
-  };
+ };
 
-  return (
+ return (
     <div>
       <label className="label" style={{ marginBottom: '0.35rem' }}>
         Nhân vật liên quan
@@ -135,5 +135,5 @@ export function CharacterMultiSelect({
         </>
       )}
     </div>
-  );
+ );
 }

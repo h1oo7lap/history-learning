@@ -4,11 +4,11 @@ import { useState, useEffect, useRef } from 'react';
 import { toast } from 'sonner';
 import { useAdminExam } from '@/features/admin/hooks';
 import type {
-  AdminExam,
-  CreateExamPayload,
-  UpdateExamPayload,
-  QuizStatus,
-  QuestionPayload,
+ AdminExam,
+ CreateExamPayload,
+ UpdateExamPayload,
+ QuizStatus,
+ QuestionPayload,
 } from '@/features/admin/api';
 import type { QuizTabKey, QuizTabItem } from '@/app/(admin)/admin/quizzes/_components/types';
 import { QuizSettingsTab } from '@/app/(admin)/admin/quizzes/_components/QuizSettingsTab';
@@ -16,53 +16,53 @@ import { QuizQuestionsTab } from '@/app/(admin)/admin/quizzes/_components/QuizQu
 import { ExamBasicTab } from './ExamBasicTab';
 
 export interface ExamFormProps {
-  open: boolean;
-  exam: AdminExam | null;
-  initialTab?: QuizTabKey;
-  defaultGradeId?: string;
-  isPending: boolean;
-  onSubmit: (data: {
+ open: boolean;
+ exam: AdminExam | null;
+ initialTab?: QuizTabKey;
+ defaultGradeId?: string;
+ isPending: boolean;
+ onSubmit: (data: {
     examDto: CreateExamPayload | UpdateExamPayload;
     questions: QuestionPayload[];
-  }) => Promise<void>;
-  onClose: () => void;
+ }) => Promise<void>;
+ onClose: () => void;
 }
 
 export function ExamForm({
-  open,
-  exam,
-  initialTab = 'basic',
-  defaultGradeId,
-  isPending,
-  onSubmit,
-  onClose,
+ open,
+ exam,
+ initialTab = 'basic',
+ defaultGradeId,
+ isPending,
+ onSubmit,
+ onClose,
 }: ExamFormProps) {
-  const dialogRef = useRef<HTMLDialogElement>(null);
-  const [activeTab, setActiveTab] = useState<QuizTabKey>(initialTab);
+ const dialogRef = useRef<HTMLDialogElement>(null);
+ const [activeTab, setActiveTab] = useState<QuizTabKey>(initialTab);
 
-  const { data: examDetail, isLoading: examDetailLoading } = useAdminExam(
+ const { data: examDetail, isLoading: examDetailLoading } = useAdminExam(
     open && exam ? exam.id : null,
-  );
+ );
 
-  const [title, setTitle] = useState('');
-  const [description, setDescription] = useState('');
-  const [timeLimit, setTimeLimit] = useState('2700');
-  const [passScore, setPassScore] = useState('60');
-  const [status, setStatus] = useState<QuizStatus>('DRAFT');
-  const [gradeId, setGradeId] = useState('');
-  const [questions, setQuestions] = useState<QuestionPayload[]>([]);
-  const [errors, setErrors] = useState<Record<string, string>>({});
+ const [title, setTitle] = useState('');
+ const [description, setDescription] = useState('');
+ const [timeLimit, setTimeLimit] = useState('2700');
+ const [passScore, setPassScore] = useState('60');
+ const [status, setStatus] = useState<QuizStatus>('DRAFT');
+ const [gradeId, setGradeId] = useState('');
+ const [questions, setQuestions] = useState<QuestionPayload[]>([]);
+ const [errors, setErrors] = useState<Record<string, string>>({});
 
-  const clearError = (field: string) => {
+ const clearError = (field: string) => {
     setErrors((prev) => {
       if (!prev[field]) return prev;
       const n = { ...prev };
       delete n[field];
       return n;
     });
-  };
+ };
 
-  useEffect(() => {
+ useEffect(() => {
     const el = dialogRef.current;
     if (!el) return;
 
@@ -91,9 +91,9 @@ export function ExamForm({
     } else {
       if (el.open) el.close();
     }
-  }, [open, exam, initialTab, defaultGradeId]);
+ }, [open, exam, initialTab, defaultGradeId]);
 
-  useEffect(() => {
+ useEffect(() => {
     if (examDetail?.questions) {
       setQuestions(
         examDetail.questions.map((q) => ({
@@ -110,9 +110,9 @@ export function ExamForm({
         })),
       );
     }
-  }, [examDetail]);
+ }, [examDetail]);
 
-  const validate = (): boolean => {
+ const validate = (): boolean => {
     const errs: Record<string, string> = {};
 
     if (!title.trim()) {
@@ -175,9 +175,9 @@ export function ExamForm({
     }
 
     return true;
-  };
+ };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+ const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!validate()) return;
 
@@ -191,22 +191,22 @@ export function ExamForm({
     };
 
     await onSubmit({ examDto, questions });
-  };
+ };
 
-  if (!open) return null;
+ if (!open) return null;
 
-  const tabs: QuizTabItem[] = [
-    { key: 'basic', label: 'Thông tin cơ bản', icon: '📋' },
-    { key: 'settings', label: 'Cài đặt & Điểm số', icon: '⚙️' },
+ const tabs: QuizTabItem[] = [
+    { key: 'basic', label: 'Thông tin cơ bản', icon: '' },
+    { key: 'settings', label: 'Cài đặt & Điểm số', icon: '' },
     {
       key: 'questions',
       label: 'Bộ câu hỏi',
-      icon: '❓',
+      icon: '',
       badge: questions.length,
     },
-  ];
+ ];
 
-  return (
+ return (
     <dialog
       ref={dialogRef}
       style={{
@@ -247,7 +247,7 @@ export function ExamForm({
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
-            <span style={{ fontSize: '1.4rem' }}>📝</span>
+            
             <div>
               <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: 0 }}>
                 {exam ? 'Chỉnh sửa đề luyện thi' : 'Tạo đề luyện thi mới'}
@@ -277,7 +277,7 @@ export function ExamForm({
               borderRadius: 6,
             }}
           >
-            ✕
+            
           </button>
         </div>
 
@@ -403,5 +403,5 @@ export function ExamForm({
         </form>
       </div>
     </dialog>
-  );
+ );
 }

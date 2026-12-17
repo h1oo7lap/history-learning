@@ -1,5 +1,6 @@
 'use client';
 
+import { AlertTriangle, Pencil, Settings } from 'lucide-react';
 import { useAdminScope } from '@/components/admin/AdminScopeProvider';
 import { useState, useRef, useEffect } from 'react';
 import { useAdminUsers, useUpdateAdminUser, useGradeOptions } from '@/features/admin/hooks';
@@ -11,29 +12,29 @@ import { optimizeCloudinaryUrl } from '@/lib/format';
 // ─── Inline Modal component ────────────────────────────────────
 
 interface UserFormData {
-  role: UserRole;
-  status: UserStatus;
-  gradeId: string;
+ role: UserRole;
+ status: UserStatus;
+ gradeId: string;
 }
 
 interface UserModalProps {
-  open: boolean;
-  user: AdminUser | null;
-  onClose: () => void;
+ open: boolean;
+ user: AdminUser | null;
+ onClose: () => void;
 }
 
 function UserModal({ open, user, onClose }: UserModalProps) {
-  const dialogRef = useRef<HTMLDialogElement>(null);
-  const updateMutation = useUpdateAdminUser();
-  const { data: gradeOptions = [] } = useGradeOptions();
+ const dialogRef = useRef<HTMLDialogElement>(null);
+ const updateMutation = useUpdateAdminUser();
+ const { data: gradeOptions = [] } = useGradeOptions();
 
-  const [form, setForm] = useState<UserFormData>({
+ const [form, setForm] = useState<UserFormData>({
     role: 'USER',
     status: 'ACTIVE',
     gradeId: '',
-  });
+ });
 
-  useEffect(() => {
+ useEffect(() => {
     const el = dialogRef.current;
     if (!el) return;
     if (open && user) {
@@ -46,9 +47,9 @@ function UserModal({ open, user, onClose }: UserModalProps) {
     } else {
       if (el.open) el.close();
     }
-  }, [open, user]);
+ }, [open, user]);
 
-  const handleSubmit = async (e: React.FormEvent) => {
+ const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!user) return;
 
@@ -67,11 +68,11 @@ function UserModal({ open, user, onClose }: UserModalProps) {
       const msg = err instanceof Error ? err.message : 'Đã xảy ra lỗi';
       toast.error(msg);
     }
-  };
+ };
 
-  if (!open) return null;
+ if (!open) return null;
 
-  return (
+ return (
     <dialog
       ref={dialogRef}
       style={{
@@ -91,9 +92,12 @@ function UserModal({ open, user, onClose }: UserModalProps) {
       <div style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 'var(--radius-lg)', padding: '2rem', boxShadow: 'var(--shadow-xl)' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.5rem' }}>
           <h2 style={{ fontSize: '1.2rem', fontWeight: 700, margin: 0 }}>
-            ✏️ Sửa người dùng
+            <span className="inline-flex items-center gap-2">
+            <Pencil size={18} aria-hidden="true" />
+            <span>Sửa người dùng</span>
+          </span>
           </h2>
-          <button onClick={onClose} style={{ background: 'none', border: 'none', cursor: 'pointer', fontSize: '1.25rem', color: 'var(--muted)', lineHeight: 1 }}>✕</button>
+          <button onClick={onClose} style={{ background: 'none', border: 'none', cursor: 'pointer', fontSize: '1.25rem', color: 'var(--muted)', lineHeight: 1 }}></button>
         </div>
 
         <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
@@ -192,103 +196,103 @@ function UserModal({ open, user, onClose }: UserModalProps) {
         </form>
       </div>
     </dialog>
-  );
+ );
 }
 
 // ─── Main Page ─────────────────────────────────────────────────
 
 export default function AdminUsersPage() {
-  const { data: users, isLoading, isError } = useAdminUsers(useAdminScope().scope);
+ const { data: users, isLoading, isError } = useAdminUsers(useAdminScope().scope);
 
-  const [modalOpen, setModalOpen] = useState(false);
-  const [editingUser, setEditingUser] = useState<AdminUser | null>(null);
+ const [modalOpen, setModalOpen] = useState(false);
+ const [editingUser, setEditingUser] = useState<AdminUser | null>(null);
 
-  // Filters
-  const [search, setSearch] = useState('');
-  const [searchInput, setSearchInput] = useState('');
-  const [statusFilter, setStatusFilter] = useState<UserStatus | ''>('');
-  const [roleFilter, setRoleFilter] = useState<UserRole | ''>('');
-  const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+ // Filters
+ const [search, setSearch] = useState('');
+ const [searchInput, setSearchInput] = useState('');
+ const [statusFilter, setStatusFilter] = useState<UserStatus | ''>('');
+ const [roleFilter, setRoleFilter] = useState<UserRole | ''>('');
+ const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  useEffect(() => {
+ useEffect(() => {
     return () => {
       if (debounceRef.current) clearTimeout(debounceRef.current);
     };
-  }, []);
+ }, []);
 
-  // Pagination states
-  const [page, setPage] = useState(1);
-  const [pageSize, setPageSize] = useState(5);
+ // Pagination states
+ const [page, setPage] = useState(1);
+ const [pageSize, setPageSize] = useState(5);
 
-  const handleSearchChange = (val: string) => {
+ const handleSearchChange = (val: string) => {
     setSearchInput(val);
     if (debounceRef.current) clearTimeout(debounceRef.current);
     debounceRef.current = setTimeout(() => {
       setSearch(val);
       setPage(1);
     }, 300);
-  };
+ };
 
-  const handleSearchKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+ const handleSearchKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === 'Enter') {
       if (debounceRef.current) clearTimeout(debounceRef.current);
       setSearch(searchInput);
       setPage(1);
     }
-  };
+ };
 
-  const handleStatusChange = (val: string) => {
+ const handleStatusChange = (val: string) => {
     setStatusFilter(val as UserStatus | '');
     setPage(1);
-  };
+ };
 
-  const handleRoleChange = (val: string) => {
+ const handleRoleChange = (val: string) => {
     setRoleFilter(val as UserRole | '');
     setPage(1);
-  };
+ };
 
-  const handleClearFilters = () => {
+ const handleClearFilters = () => {
     if (debounceRef.current) clearTimeout(debounceRef.current);
     setSearch('');
     setSearchInput('');
     setStatusFilter('');
     setRoleFilter('');
     setPage(1);
-  };
+ };
 
-  // Client-side filtering
-  let filteredUsers = users || [];
-  if (search) {
+ // Client-side filtering
+ let filteredUsers = users || [];
+ if (search) {
     const lowerSearch = search.toLowerCase();
     filteredUsers = filteredUsers.filter(u =>
       u.fullName.toLowerCase().includes(lowerSearch) ||
       u.email.toLowerCase().includes(lowerSearch)
     );
-  }
-  if (statusFilter) {
+ }
+ if (statusFilter) {
     filteredUsers = filteredUsers.filter(u => u.status === statusFilter);
-  }
-  if (roleFilter) {
+ }
+ if (roleFilter) {
     filteredUsers = filteredUsers.filter(u => u.role === roleFilter);
-  }
+ }
 
-  // Derived pagination data
-  const total = filteredUsers.length;
-  const totalPages = Math.ceil(total / pageSize) || 1;
-  const startIndex = (page - 1) * pageSize;
-  const currentUsers = filteredUsers.slice(startIndex, startIndex + pageSize);
+ // Derived pagination data
+ const total = filteredUsers.length;
+ const totalPages = Math.ceil(total / pageSize) || 1;
+ const startIndex = (page - 1) * pageSize;
+ const currentUsers = filteredUsers.slice(startIndex, startIndex + pageSize);
 
-  const openEdit = (user: AdminUser) => {
+ const openEdit = (user: AdminUser) => {
     setEditingUser(user);
     setModalOpen(true);
-  };
+ };
 
-  return (
+ return (
     <div>
       {/* Header */}
       <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', marginBottom: '1.5rem', gap: '1rem', flexWrap: 'wrap' }}>
         <div>
-          <h1 style={{ fontSize: '1.5rem', fontWeight: 800, marginBottom: '0.25rem', margin: 0 }}>👥 Người dùng</h1>
+          <h1 style={{ fontSize: '1.5rem', fontWeight: 800, marginBottom: '0.25rem', margin: 0 }}> Người dùng</h1>
           <p style={{ color: 'var(--muted)', fontSize: '0.875rem', margin: '0.25rem 0 0' }}>
             Quản lý tất cả tài khoản người dùng và quyền hạn
           </p>
@@ -299,7 +303,7 @@ export default function AdminUsersPage() {
       <div style={{ display: 'flex', gap: '0.75rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
         <input
           className="input"
-          placeholder="🔍 Tìm kiếm tên, email..."
+          placeholder="Tìm kiếm tên, email..."
           value={searchInput}
           onChange={(e) => handleSearchChange(e.target.value)}
           onKeyDown={handleSearchKeyDown}
@@ -331,7 +335,7 @@ export default function AdminUsersPage() {
             className="btn btn-ghost btn-sm"
             onClick={handleClearFilters}
           >
-            ✕ Xóa bộ lọc
+             Xóa bộ lọc
           </button>
         )}
       </div>
@@ -345,12 +349,14 @@ export default function AdminUsersPage() {
           </div>
         ) : isError ? (
           <div style={{ padding: '3rem', textAlign: 'center', color: 'var(--error)' }}>
-            <div style={{ fontSize: '2rem', marginBottom: '0.75rem' }}>⚠️</div>
+            <div className="mb-3 flex justify-center text-amber-600">
+          <AlertTriangle size={28} aria-hidden="true" />
+        </div>
             <p>Không thể tải dữ liệu. Vui lòng thử lại.</p>
           </div>
         ) : !currentUsers.length ? (
           <div style={{ padding: '3rem', textAlign: 'center' }}>
-            <div style={{ fontSize: '3rem', marginBottom: '1rem' }}>👥</div>
+            <div style={{ fontSize: '3rem', marginBottom: '1rem' }}></div>
             <h3 style={{ fontWeight: 700, marginBottom: '0.5rem' }}>Chưa có người dùng nào</h3>
             <p style={{ color: 'var(--muted)', marginBottom: '1.25rem' }}>
               {search || statusFilter || roleFilter ? 'Không tìm thấy kết quả. Thử từ khóa khác?' : 'Danh sách hiện đang trống.'}
@@ -473,7 +479,7 @@ export default function AdminUsersPage() {
                         title="Phân quyền"
                         style={{ padding: '0.3rem 0.6rem', fontSize: '1rem' }}
                       >
-                        ⚙️
+                        <Settings size={15} aria-hidden="true" />
                       </button>
                     </td>
                   </tr>
@@ -575,5 +581,5 @@ export default function AdminUsersPage() {
         dialog::backdrop { background: rgb(0 0 0 / 0.4); backdrop-filter: blur(2px); }
       `}</style>
     </div>
-  );
+ );
 }

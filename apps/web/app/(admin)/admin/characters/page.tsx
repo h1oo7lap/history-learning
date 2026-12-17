@@ -2,13 +2,13 @@
 
 import { toast } from 'sonner';
 import {
-  DataTable,
-  EntityForm,
-  ConfirmDialog,
-  slugColumn,
-  statusColumn,
-  dateColumn,
-  actionButtons,
+ DataTable,
+ EntityForm,
+ ConfirmDialog,
+ slugColumn,
+ statusColumn,
+ dateColumn,
+ actionButtons,
 } from '@/components/admin-crud';
 import type { FieldDef, ColumnDef } from '@/components/admin-crud';
 import { useAdminResource } from '@/components/admin-crud/useAdminResource';
@@ -18,63 +18,63 @@ import type { Character } from '@/features/admin/api';
 // ─── Helpers ────────────────────────────────────────────────────
 
 function formatYear(year: number | null): string {
-  if (year == null) return '—';
-  if (year < 0) return `${Math.abs(year)} TCN`;
-  return String(year);
+ if (year == null) return '—';
+ if (year < 0) return `${Math.abs(year)} TCN`;
+ return String(year);
 }
 
 // ─── Field definitions ─────────────────────────────────────────
 
 const FIELDS: FieldDef[] = [
-  {
+ {
     name: 'name',
     label: 'Tên nhân vật',
     type: 'text',
     required: true,
     placeholder: 'Ví dụ: Trần Hưng Đạo',
-  },
-  {
+ },
+ {
     name: 'slug',
     label: 'Slug',
     type: 'text',
     placeholder: 'tran-hung-dao',
     hint: '(để trống = tự động)',
-  },
-  {
+ },
+ {
     name: 'avatar',
     label: 'Ảnh đại diện',
     type: 'image',
     folder: 'characters',
     hint: 'Tải ảnh lên từ máy hoặc nhập link URL',
-  },
-  {
+ },
+ {
     name: 'birthYear',
     label: 'Năm sinh',
     type: 'number',
     placeholder: 'Ví dụ: 1228',
     group: 'years',
-  },
-  {
+ },
+ {
     name: 'deathYear',
     label: 'Năm mất',
     type: 'number',
     placeholder: 'Ví dụ: 1300',
     group: 'years',
-  },
-  {
+ },
+ {
     name: 'shortDescription',
     label: 'Mô tả ngắn',
     type: 'text',
     placeholder: 'Anh hùng dân tộc, danh tướng nhà Trần',
-  },
-  {
+ },
+ {
     name: 'biography',
     label: 'Tiểu sử',
     type: 'textarea',
     placeholder: 'Tiểu sử chi tiết về nhân vật lịch sử...',
     rows: 4,
-  },
-  {
+ },
+ {
     name: 'status',
     label: 'Trạng thái',
     type: 'select',
@@ -82,16 +82,16 @@ const FIELDS: FieldDef[] = [
       { value: 'ACTIVE', label: 'Hoạt động' },
       { value: 'INACTIVE', label: 'Ẩn' },
     ],
-  },
+ },
 ];
 
 // ─── Column definitions ────────────────────────────────────────
 
 const characterNameColumn: ColumnDef<Character> = {
-  key: 'name',
-  header: 'Nhân vật',
-  maxWidth: 280,
-  render: (item) => (
+ key: 'name',
+ header: 'Nhân vật',
+ maxWidth: 280,
+ render: (item) => (
     <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', maxWidth: 280, minWidth: 0 }}>
       <div style={{
         width: 36, height: 36, borderRadius: '50%',
@@ -134,14 +134,14 @@ const characterNameColumn: ColumnDef<Character> = {
         )}
       </div>
     </div>
-  ),
+ ),
 };
 
 const lifespanColumn: ColumnDef<Character> = {
-  key: 'lifespan',
-  header: 'Năm sinh – mất',
-  nowrap: true,
-  render: (item) => {
+ key: 'lifespan',
+ header: 'Năm sinh – mất',
+ nowrap: true,
+ render: (item) => {
     if (item.birthYear == null && item.deathYear == null) {
       return <span style={{ color: 'var(--muted)' }}>—</span>;
     }
@@ -150,27 +150,27 @@ const lifespanColumn: ColumnDef<Character> = {
         {formatYear(item.birthYear)} – {formatYear(item.deathYear)}
       </span>
     );
-  },
+ },
 };
 
 const columns = [
-  characterNameColumn,
-  slugColumn<Character>(),
-  lifespanColumn,
-  statusColumn<Character>(),
-  dateColumn<Character>(),
+ characterNameColumn,
+ slugColumn<Character>(),
+ lifespanColumn,
+ statusColumn<Character>(),
+ dateColumn<Character>(),
 ];
 
 // ─── Page ──────────────────────────────────────────────────────
 
 export default function AdminCharactersPage() {
-  const resource = useAdminResource<Character>();
-  const { data, isLoading, isError } = useAdminCharacters(resource.query);
-  const createMutation = useCreateCharacter();
-  const updateMutation = useUpdateCharacter();
-  const deleteMutation = useDeleteCharacter();
+ const resource = useAdminResource<Character>();
+ const { data, isLoading, isError } = useAdminCharacters(resource.query);
+ const createMutation = useCreateCharacter();
+ const updateMutation = useUpdateCharacter();
+ const deleteMutation = useDeleteCharacter();
 
-  const handleSubmit = async (formData: Record<string, unknown>) => {
+ const handleSubmit = async (formData: Record<string, unknown>) => {
     const dto = {
       name: formData.name as string,
       ...(formData.slug ? { slug: formData.slug as string } : {}),
@@ -194,9 +194,9 @@ export default function AdminCharactersPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Đã xảy ra lỗi');
     }
-  };
+ };
 
-  const handleDelete = async () => {
+ const handleDelete = async () => {
     if (!resource.deleteTarget) return;
     try {
       await deleteMutation.mutateAsync(resource.deleteTarget.id);
@@ -205,9 +205,9 @@ export default function AdminCharactersPage() {
     } catch (err: unknown) {
       toast.error(err instanceof Error ? err.message : 'Thao tác thất bại');
     }
-  };
+ };
 
-  return (
+ return (
     <div>
       <DataTable<Character>
         columns={columns}
@@ -223,7 +223,7 @@ export default function AdminCharactersPage() {
         onSearchChange={resource.setSearch}
         onStatusFilterChange={resource.setStatusFilter}
         entityLabel="Nhân vật"
-        entityIcon="🧑‍💼"
+        entityIcon="‍"
         searchPlaceholder="Tìm kiếm nhân vật..."
         onCreate={resource.openCreate}
         renderActions={actionButtons<Character>(resource.openEdit, resource.confirmDelete)}
@@ -252,5 +252,5 @@ export default function AdminCharactersPage() {
         onCancel={resource.cancelDelete}
       />
     </div>
-  );
+ );
 }

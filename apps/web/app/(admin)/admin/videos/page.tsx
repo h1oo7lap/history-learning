@@ -9,42 +9,42 @@ import { kindLabels, type VideoDetail, type VideoList, type VideoOptions } from 
 const control = 'a15-control w-full rounded-lg border border-line bg-card p-2';
 const button = 'a15-button rounded-lg border border-line bg-card px-3 py-2 disabled:opacity-50';
 const initial: VideoInput = {
-  slug: '', title: '', description: '', provider: 'YOUTUBE', playbackKey: '', sourceUrl: '', sourceName: '',
-  publisher: null, rightsNote: null, durationSeconds: null, thumbnailUrl: null, language: 'vi', kind: 'DOCUMENTARY',
-  gradeId: '', topicId: null, periodId: null, embedReviewed: false, featured: false, status: 'DRAFT',
-  lessonIds: [], characterIds: [], eventIds: [],
+ slug: '', title: '', description: '', provider: 'YOUTUBE', playbackKey: '', sourceUrl: '', sourceName: '',
+ publisher: null, rightsNote: null, durationSeconds: null, thumbnailUrl: null, language: 'vi', kind: 'DOCUMENTARY',
+ gradeId: '', topicId: null, periodId: null, embedReviewed: false, featured: false, status: 'DRAFT',
+ lessonIds: [], characterIds: [], eventIds: [],
 };
 
 function Field({ title, children }: { title: string; children: ReactNode }) {
-  return <label className="block space-y-1"><span className="block text-sm font-medium">{title}</span>{children}</label>;
+ return <label className="block space-y-1"><span className="block text-sm font-medium">{title}</span>{children}</label>;
 }
 
 function Editor({ video, options, done }: { video?: VideoDetail; options: VideoOptions; done: () => Promise<void> }) {
-  const [form, setForm] = useState<VideoInput>(() => {
+ const [form, setForm] = useState<VideoInput>(() => {
     if (!video) return initial;
     const values = Object.fromEntries(Object.keys(initial).map(key => [key, video[key as keyof VideoDetail]]));
     return videoInput.parse({
       ...values, lessonIds: video.lessons.map(link => link.lesson.id), characterIds: video.characters.map(link => link.character.id),
       eventIds: video.events.map(link => link.event.id),
     });
-  });
-  const [message, setMessage] = useState('');
-  const [preview, setPreview] = useState(false);
-  const [transcriptUrl, setTranscriptUrl] = useState(video?.transcript?.sourceUrl ?? '');
-  const [verified, setVerified] = useState(Boolean(video?.transcript?.verifiedAt));
-  const [segments, setSegments] = useState(video?.transcript ? JSON.stringify(video.transcript.segments, null, 2) : '');
-  function field<K extends keyof VideoInput>(name: K, value: VideoInput[K]) {
+ });
+ const [message, setMessage] = useState('');
+ const [preview, setPreview] = useState(false);
+ const [transcriptUrl, setTranscriptUrl] = useState(video?.transcript?.sourceUrl ?? '');
+ const [verified, setVerified] = useState(Boolean(video?.transcript?.verifiedAt));
+ const [segments, setSegments] = useState(video?.transcript ? JSON.stringify(video.transcript.segments, null, 2) : '');
+ function field<K extends keyof VideoInput>(name: K, value: VideoInput[K]) {
     setForm(current => ({ ...current, [name]: value }));
-  }
-  const save = useMutation({
+ }
+ const save = useMutation({
     mutationFn: async () => {
       const validated = videoInput.safeParse(form);
       if (!validated.success) throw new Error(validated.error.issues.map(issue => `${issue.path.join('.')}: ${issue.message}`).join(' · '));
       return video ? api.patch(`admin/videos/${video.slug}`, validated.data) : api.post('admin/videos', validated.data);
     },
     onSuccess: async () => { await done(); setMessage('Đã lưu video.'); },
-  });
-  const saveTranscript = useMutation({
+ });
+ const saveTranscript = useMutation({
     mutationFn: async () => {
       if (!video) return;
       let content: unknown;
@@ -54,14 +54,14 @@ function Editor({ video, options, done }: { video?: VideoDetail; options: VideoO
       await api.put(`admin/videos/${video.slug}/transcript`, { sourceUrl: transcriptUrl, verified, segments: parsed.data });
     },
     onSuccess: async () => { await done(); setMessage('Đã lưu transcript.'); },
-  });
-  function submit(event: FormEvent) { event.preventDefault(); setMessage(''); save.mutate(); }
-  const multi = (name: 'lessonIds' | 'characterIds' | 'eventIds', entries: { id: string; name: string }[]) => (
+ });
+ function submit(event: FormEvent) { event.preventDefault(); setMessage(''); save.mutate(); }
+ const multi = (name: 'lessonIds' | 'characterIds' | 'eventIds', entries: { id: string; name: string }[]) => (
     <select multiple className={control} value={form[name]} onChange={event => field(name, Array.from(event.target.selectedOptions, option => option.value))}>
       {entries.map(entry => <option key={entry.id} value={entry.id}>{entry.name}</option>)}
     </select>
-  );
-  return (
+ );
+ return (
     <section className="a15-editor space-y-4 rounded-xl border border-line p-4">
       <h2 className="text-lg font-semibold">{video ? 'Chỉnh sửa video' : 'Thêm video mới'}</h2>
       <form onSubmit={submit} className="grid gap-3 sm:grid-cols-2">
@@ -109,25 +109,25 @@ function Editor({ video, options, done }: { video?: VideoDetail; options: VideoO
       </form>}
       {message && <p role="status">{message}</p>}
     </section>
-  );
+ );
 }
 
 export default function AdminVideosPage() {
-  const client = useQueryClient();
-  const [slug, setSlug] = useState<string | null>(null);
-  const [q, setQ] = useState('');
-  const [gradeId, setGrade] = useState('');
-  const [status, setStatus] = useState('');
-  const [page, setPage] = useState(1);
-  const options = useQuery({ queryKey: ['admin-video-options'], queryFn: () => api.get<VideoOptions>('admin/videos/options') });
-  const list = useQuery({ queryKey: ['admin-videos', q, status, gradeId, page], queryFn: ({ signal }) => api.get<VideoList>('admin/videos', { q, status: status || undefined, gradeId: gradeId || undefined, page }, signal) });
-  const item = useQuery({ queryKey: ['admin-video', slug], queryFn: () => api.get<VideoDetail>(`admin/videos/${encodeURIComponent(slug!)}`), enabled: !!slug });
-  async function refresh() {
+ const client = useQueryClient();
+ const [slug, setSlug] = useState<string | null>(null);
+ const [q, setQ] = useState('');
+ const [gradeId, setGrade] = useState('');
+ const [status, setStatus] = useState('');
+ const [page, setPage] = useState(1);
+ const options = useQuery({ queryKey: ['admin-video-options'], queryFn: () => api.get<VideoOptions>('admin/videos/options') });
+ const list = useQuery({ queryKey: ['admin-videos', q, status, gradeId, page], queryFn: ({ signal }) => api.get<VideoList>('admin/videos', { q, status: status || undefined, gradeId: gradeId || undefined, page }, signal) });
+ const item = useQuery({ queryKey: ['admin-video', slug], queryFn: () => api.get<VideoDetail>(`admin/videos/${encodeURIComponent(slug!)}`), enabled: !!slug });
+ async function refresh() {
     await client.invalidateQueries({ queryKey: ['admin-videos'] });
     await client.invalidateQueries({ queryKey: ['admin-video'] });
     await client.invalidateQueries({ queryKey: ['videos'] });
-  }
-  return (
+ }
+ return (
     <div className="a15-videos space-y-4">
       <header className="a15-video-head"><p>KHO NỘI DUNG / VIDEO</p><h1 className="text-2xl font-bold">Quản lý video lịch sử</h1><span>Quản lý tư liệu, quyền nhúng, xuất bản và transcript.</span></header>
       <div className="a15-filter grid gap-2 sm:grid-cols-3">
@@ -146,5 +146,5 @@ export default function AdminVideosPage() {
       {slug && item.isError && <p role="alert">{item.error.message}</p>}
       {options.data && (!slug || item.data) && <Editor key={slug ?? 'new'} video={slug ? item.data : undefined} options={options.data} done={refresh} />}
     </div>
-  );
+ );
 }

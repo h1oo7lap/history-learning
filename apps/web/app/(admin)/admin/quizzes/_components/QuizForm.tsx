@@ -1,14 +1,15 @@
 'use client';
 
+import { Loader2, Plus, Save } from 'lucide-react';
 import { useState, useEffect, useRef } from 'react';
 import { toast } from 'sonner';
 import { useAdminQuiz } from '@/features/admin/hooks';
 import type {
-  AdminQuiz,
-  CreateQuizPayload,
-  UpdateQuizPayload,
-  QuizStatus,
-  QuestionPayload,
+ AdminQuiz,
+ CreateQuizPayload,
+ UpdateQuizPayload,
+ QuizStatus,
+ QuestionPayload,
 } from '@/features/admin/api';
 import type { QuizTabKey, QuizTabItem } from './types';
 import { QuizBasicTab } from './QuizBasicTab';
@@ -16,55 +17,55 @@ import { QuizSettingsTab } from './QuizSettingsTab';
 import { QuizQuestionsTab } from './QuizQuestionsTab';
 
 export interface QuizFormProps {
-  open: boolean;
-  quiz: AdminQuiz | null;
-  initialTab?: QuizTabKey;
-  defaultGradeId?: string;
-  isPending: boolean;
-  onSubmit: (data: {
+ open: boolean;
+ quiz: AdminQuiz | null;
+ initialTab?: QuizTabKey;
+ defaultGradeId?: string;
+ isPending: boolean;
+ onSubmit: (data: {
     quizDto: CreateQuizPayload | UpdateQuizPayload;
     questions: QuestionPayload[];
-  }) => Promise<void>;
-  onClose: () => void;
+ }) => Promise<void>;
+ onClose: () => void;
 }
 
 export function QuizForm({
-  open,
-  quiz,
-  initialTab = 'basic',
-  defaultGradeId,
-  isPending,
-  onSubmit,
-  onClose,
+ open,
+ quiz,
+ initialTab = 'basic',
+ defaultGradeId,
+ isPending,
+ onSubmit,
+ onClose,
 }: QuizFormProps) {
-  const dialogRef = useRef<HTMLDialogElement>(null);
-  const [activeTab, setActiveTab] = useState<QuizTabKey>(initialTab);
+ const dialogRef = useRef<HTMLDialogElement>(null);
+ const [activeTab, setActiveTab] = useState<QuizTabKey>(initialTab);
 
-  // Load detailed quiz data (including questions & answers) when editing
-  const { data: quizDetail, isLoading: quizDetailLoading } = useAdminQuiz(open && quiz ? quiz.id : null);
+ // Load detailed quiz data (including questions & answers) when editing
+ const { data: quizDetail, isLoading: quizDetailLoading } = useAdminQuiz(open && quiz ? quiz.id : null);
 
-  // Form State
-  const [title, setTitle] = useState('');
-  const [description, setDescription] = useState('');
-  const [timeLimit, setTimeLimit] = useState('');
-  const [passScore, setPassScore] = useState('60');
-  const [status, setStatus] = useState<QuizStatus>('DRAFT');
-  const [gradeId, setGradeId] = useState('');
-  const [lessonIds, setLessonIds] = useState<string[]>([]);
-  const [questions, setQuestions] = useState<QuestionPayload[]>([]);
-  const [errors, setErrors] = useState<Record<string, string>>({});
+ // Form State
+ const [title, setTitle] = useState('');
+ const [description, setDescription] = useState('');
+ const [timeLimit, setTimeLimit] = useState('');
+ const [passScore, setPassScore] = useState('60');
+ const [status, setStatus] = useState<QuizStatus>('DRAFT');
+ const [gradeId, setGradeId] = useState('');
+ const [lessonIds, setLessonIds] = useState<string[]>([]);
+ const [questions, setQuestions] = useState<QuestionPayload[]>([]);
+ const [errors, setErrors] = useState<Record<string, string>>({});
 
-  const clearError = (field: string) => {
+ const clearError = (field: string) => {
     setErrors((prev) => {
       if (!prev[field]) return prev;
       const n = { ...prev };
       delete n[field];
       return n;
     });
-  };
+ };
 
-  // Reset or initialize state when opening modal
-  useEffect(() => {
+ // Reset or initialize state when opening modal
+ useEffect(() => {
     const el = dialogRef.current;
     if (!el) return;
 
@@ -96,10 +97,10 @@ export function QuizForm({
     } else {
       if (el.open) el.close();
     }
-  }, [open, quiz, initialTab, defaultGradeId]);
+ }, [open, quiz, initialTab, defaultGradeId]);
 
-  // Sync questions when quizDetail arrives
-  useEffect(() => {
+ // Sync questions when quizDetail arrives
+ useEffect(() => {
     if (quizDetail?.questions) {
       setQuestions(
         quizDetail.questions.map((q) => ({
@@ -116,9 +117,9 @@ export function QuizForm({
         })),
       );
     }
-  }, [quizDetail]);
+ }, [quizDetail]);
 
-  const validate = (): boolean => {
+ const validate = (): boolean => {
     const errs: Record<string, string> = {};
 
     if (!title.trim()) {
@@ -186,9 +187,9 @@ export function QuizForm({
     }
 
     return true;
-  };
+ };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+ const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!validate()) return;
 
@@ -203,22 +204,22 @@ export function QuizForm({
     };
 
     await onSubmit({ quizDto, questions });
-  };
+ };
 
-  if (!open) return null;
+ if (!open) return null;
 
-  const tabs: QuizTabItem[] = [
-    { key: 'basic', label: 'Thông tin cơ bản', icon: '📋' },
-    { key: 'settings', label: 'Cài đặt & Điểm số', icon: '⚙️' },
+ const tabs: QuizTabItem[] = [
+    { key: 'basic', label: 'Thông tin cơ bản', icon: '' },
+    { key: 'settings', label: 'Cài đặt & Điểm số', icon: '' },
     {
       key: 'questions',
       label: `Bộ câu hỏi`,
-      icon: '❓',
+      icon: '',
       badge: questions.length,
     },
-  ];
+ ];
 
-  return (
+ return (
     <dialog
       ref={dialogRef}
       style={{
@@ -260,7 +261,7 @@ export function QuizForm({
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
-            <span style={{ fontSize: '1.4rem' }}>🧩</span>
+            <span style={{ fontSize: '1.4rem' }}></span>
             <div>
               <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: 0 }}>
                 {quiz ? 'Chỉnh sửa bài Quiz' : 'Tạo bài Quiz mới'}
@@ -290,7 +291,7 @@ export function QuizForm({
               borderRadius: 6,
             }}
           >
-            ✕
+            
           </button>
         </div>
 
@@ -448,7 +449,22 @@ export function QuizForm({
                 disabled={isPending}
                 style={{ minWidth: 140, fontWeight: 600 }}
               >
-                {isPending ? '⏳ Đang lưu...' : quiz ? '💾 Lưu thay đổi' : '➕ Tạo bài Quiz'}
+                {isPending ? (
+              <span className="inline-flex items-center gap-1.5">
+                <Loader2 size={15} className="animate-spin" aria-hidden="true" />
+                <span>Đang lưu...</span>
+              </span>
+            ) : quiz ? (
+              <span className="inline-flex items-center gap-1.5">
+                <Save size={15} aria-hidden="true" />
+                <span>Lưu thay đổi</span>
+              </span>
+            ) : (
+              <span className="inline-flex items-center gap-1.5">
+                <Plus size={15} aria-hidden="true" />
+                <span>Tạo bài Quiz</span>
+              </span>
+            )}
               </button>
             </div>
           </div>
@@ -456,5 +472,5 @@ export function QuizForm({
       </div>
       <style>{`dialog::backdrop { background: rgb(0 0 0/0.45); backdrop-filter: blur(2px); }`}</style>
     </dialog>
-  );
+ );
 }

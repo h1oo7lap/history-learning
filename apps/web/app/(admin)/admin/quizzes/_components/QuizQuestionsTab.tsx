@@ -1,29 +1,31 @@
 'use client';
 
+import { Plus, Trash2 } from 'lucide-react';
+
 import type { QuestionPayload, AnswerPayload, QuestionType } from '@/features/admin/api';
 
 export interface QuizQuestionsTabProps {
-  questions: QuestionPayload[];
-  setQuestions: (q: QuestionPayload[]) => void;
+ questions: QuestionPayload[];
+ setQuestions: (q: QuestionPayload[]) => void;
 }
 
 function defaultAnswers(type: QuestionType): AnswerPayload[] {
-  if (type === 'TRUE_FALSE') {
+ if (type === 'TRUE_FALSE') {
     return [
       { content: 'Đúng', isCorrect: true, displayOrder: 0 },
       { content: 'Sai', isCorrect: false, displayOrder: 1 },
     ];
-  }
-  return [
+ }
+ return [
     { content: '', isCorrect: true, displayOrder: 0 },
     { content: '', isCorrect: false, displayOrder: 1 },
     { content: '', isCorrect: false, displayOrder: 2 },
     { content: '', isCorrect: false, displayOrder: 3 },
-  ];
+ ];
 }
 
 export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabProps) {
-  const addQuestion = () => {
+ const addQuestion = () => {
     setQuestions([
       ...questions,
       {
@@ -35,9 +37,9 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
         answers: defaultAnswers('SINGLE_CHOICE'),
       },
     ]);
-  };
+ };
 
-  const duplicateQuestion = (index: number) => {
+ const duplicateQuestion = (index: number) => {
     const target = questions[index];
     if (!target) return;
     const cloned: QuestionPayload = {
@@ -49,9 +51,9 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
     const next = [...questions];
     next.splice(index + 1, 0, cloned);
     setQuestions(next);
-  };
+ };
 
-  const updateQuestion = (index: number, patch: Partial<QuestionPayload>) => {
+ const updateQuestion = (index: number, patch: Partial<QuestionPayload>) => {
     const next = [...questions];
     const current = next[index];
     if (!current) return;
@@ -82,13 +84,13 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
 
     next[index] = updated;
     setQuestions(next);
-  };
+ };
 
-  const deleteQuestion = (index: number) => {
+ const deleteQuestion = (index: number) => {
     setQuestions(questions.filter((_, idx) => idx !== index));
-  };
+ };
 
-  const moveQuestion = (index: number, direction: -1 | 1) => {
+ const moveQuestion = (index: number, direction: -1 | 1) => {
     const next = [...questions];
     const targetIdx = index + direction;
     if (targetIdx < 0 || targetIdx >= next.length) return;
@@ -96,10 +98,10 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
     next[index] = next[targetIdx]!;
     next[targetIdx] = temp;
     setQuestions(next);
-  };
+ };
 
-  // Answer operations
-  const addAnswer = (qIndex: number) => {
+ // Answer operations
+ const addAnswer = (qIndex: number) => {
     const q = questions[qIndex];
     if (!q || q.answers.length >= 6) return;
     const nextAnswers: AnswerPayload[] = [
@@ -107,9 +109,9 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
       { content: '', isCorrect: false, displayOrder: q.answers.length },
     ];
     updateQuestion(qIndex, { answers: nextAnswers });
-  };
+ };
 
-  const updateAnswer = (qIndex: number, aIndex: number, patch: Partial<AnswerPayload>) => {
+ const updateAnswer = (qIndex: number, aIndex: number, patch: Partial<AnswerPayload>) => {
     const q = questions[qIndex];
     if (!q) return;
 
@@ -124,16 +126,16 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
     }
 
     updateQuestion(qIndex, { answers: nextAnswers });
-  };
+ };
 
-  const removeAnswer = (qIndex: number, aIndex: number) => {
+ const removeAnswer = (qIndex: number, aIndex: number) => {
     const q = questions[qIndex];
     if (!q || q.answers.length <= 2) return;
     const nextAnswers = q.answers.filter((_, idx) => idx !== aIndex);
     updateQuestion(qIndex, { answers: nextAnswers });
-  };
+ };
 
-  return (
+ return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
       {/* Thanh công cụ quản lý câu hỏi */}
       <div
@@ -163,7 +165,7 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
           className="btn btn-primary btn-sm"
           style={{ fontSize: '0.84rem', gap: '0.35rem' }}
         >
-          ➕ Thêm câu hỏi mới
+          <span className="inline-flex items-center gap-1.5"><Plus size={15} aria-hidden="true" /><span>Thêm câu hỏi mới</span></span>
         </button>
       </div>
 
@@ -179,7 +181,7 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
             background: 'var(--surface-2)',
           }}
         >
-          <div style={{ fontSize: '2rem', marginBottom: '0.5rem' }}>❓</div>
+          <div style={{ fontSize: '2rem', marginBottom: '0.5rem' }}></div>
           <div style={{ fontWeight: 600, fontSize: '0.95rem', color: 'var(--foreground)' }}>
             Chưa có câu hỏi nào trong bài quiz này
           </div>
@@ -187,7 +189,7 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
             Bấm nút bên dưới để bắt đầu tạo câu hỏi trắc nghiệm củng cố kiến thức.
           </p>
           <button type="button" onClick={addQuestion} className="btn btn-primary btn-sm">
-            ➕ Thêm câu hỏi đầu tiên
+            <span className="inline-flex items-center gap-1.5"><Plus size={15} aria-hidden="true" /><span>Thêm câu hỏi đầu tiên</span></span>
           </button>
         </div>
       )}
@@ -275,9 +277,9 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
                 onChange={(e) => updateQuestion(qIndex, { type: e.target.value as QuestionType })}
                 style={{ fontSize: '0.8rem', padding: '0.25rem 0.5rem', height: 30, maxWidth: 220 }}
               >
-                <option value="SINGLE_CHOICE">🔘 1 lựa chọn đúng (Single)</option>
-                <option value="MULTIPLE_CHOICE">☑️ Nhiều lựa chọn đúng (Multi)</option>
-                <option value="TRUE_FALSE">⚖️ Đúng / Sai (True/False)</option>
+                <option value="SINGLE_CHOICE">1 lựa chọn đúng (Single)</option>
+                <option value="MULTIPLE_CHOICE">Nhiều lựa chọn đúng (Multi)</option>
+                <option value="TRUE_FALSE">Đúng / Sai (True/False)</option>
               </select>
 
               {/* Điểm số */}
@@ -308,7 +310,7 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
                   fontSize: '0.78rem',
                 }}
               >
-                📋 Sao chép
+                Sao chép
               </button>
 
               <button
@@ -325,7 +327,7 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
                   fontSize: '0.78rem',
                 }}
               >
-                🗑️ Xóa
+                <span className="inline-flex items-center gap-1"><Trash2 size={14} aria-hidden="true" /><span>Xóa</span></span>
               </button>
             </div>
 
@@ -360,7 +362,7 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
                     Đáp án lựa chọn ({q.answers.length} đáp án)
                   </label>
                   <span style={{ fontSize: '0.72rem', color: isMulti ? 'var(--brand-600)' : 'var(--muted)' }}>
-                    {isMulti ? '☑️ Đánh dấu một hoặc nhiều đáp án đúng' : '🔘 Đánh dấu đúng 1 đáp án chính xác'}
+                    {isMulti ? 'Đánh dấu một hoặc nhiều đáp án đúng' : 'Đánh dấu đúng 1 đáp án chính xác'}
                   </span>
                 </div>
 
@@ -420,7 +422,7 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
                             fontSize: '0.78rem',
                           }}
                         >
-                          ✕
+                          
                         </button>
                       )}
                     </div>
@@ -470,7 +472,7 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
                     gap: '0.35rem',
                   }}
                 >
-                  <span>⚠️</span>
+                  
                   <span>
                     {hasEmptyContent
                       ? 'Nội dung câu hỏi không được để trống.'
@@ -499,9 +501,9 @@ export function QuizQuestionsTab({ questions, setQuestions }: QuizQuestionsTabPr
             color: 'var(--brand-600)',
           }}
         >
-          ➕ Thêm câu hỏi tiếp theo ({questions.length + 1}/50)
+          Thêm câu hỏi tiếp theo ({questions.length + 1}/50)
         </button>
       )}
     </div>
-  );
+ );
 }

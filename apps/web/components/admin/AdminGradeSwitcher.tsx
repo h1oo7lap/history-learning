@@ -3,17 +3,17 @@
 import React from 'react';
 
 export interface AdminGradeItem {
-  id: string;
-  name: string;
-  code?: string;
+ id: string;
+ name: string;
+ code?: string;
 }
 
 export interface AdminGradeSwitcherProps {
-  grades: AdminGradeItem[];
-  selectedGradeId: string;
-  onSelectGrade: (gradeId: string) => void;
-  entityName?: string;
-  isLoading?: boolean;
+ grades: AdminGradeItem[];
+ selectedGradeId: string;
+ onSelectGrade: (gradeId: string) => void;
+ entityName?: string;
+ isLoading?: boolean;
 }
 
 export function AdminGradeSwitcher({grades,selectedGradeId,onSelectGrade,entityName='nội dung',isLoading=false}: AdminGradeSwitcherProps) {

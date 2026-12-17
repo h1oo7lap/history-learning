@@ -11,24 +11,24 @@ import { cn } from '@/lib/cn';
 
 const NAV_ICONS = { '/admin': LayoutDashboard, '/admin/users': Users, '/admin/topics': FolderOpen, '/admin/periods': Clock, '/admin/characters': UserRound, '/admin/events': CalendarDays, '/admin/atlas': Map, '/admin/lessons': BookOpen, '/admin/quizzes': ListChecks, '/admin/exams': ClipboardList, '/admin/videos': Film, '/admin/revisions': Layers, '/admin/campaigns': Route, '/admin/cards': Award };
 const ADMIN_GROUPS = [
-  { label: 'Hệ thống', links: [{ href: '/admin', label: 'Tổng quan' }, { href: '/admin/users', label: 'Người dùng' }] },
-  { label: 'Kho tư liệu', links: [{ href: '/admin/topics', label: 'Chủ đề' }, { href: '/admin/periods', label: 'Giai đoạn' }, { href: '/admin/characters', label: 'Nhân vật' }, { href: '/admin/events', label: 'Sự kiện' }, { href: '/admin/atlas', label: 'Historical Atlas' }] },
-  { label: 'Học tập', links: [{ href: '/admin/lessons', label: 'Bài học' }, { href: '/admin/quizzes', label: 'Quiz' }, { href: '/admin/exams', label: 'Đề luyện thi' }, { href: '/admin/videos', label: 'Video lịch sử' }, { href: '/admin/revisions', label: 'Phiên bản bài học / Quiz' }, { href: '/admin/campaigns', label: 'Hành trình' }] },
-  { label: 'Gamification', links: [{ href: '/admin/cards', label: 'Thẻ lịch sử' }] },
+ { label: 'Hệ thống', links: [{ href: '/admin', label: 'Tổng quan' }, { href: '/admin/users', label: 'Người dùng' }] },
+ { label: 'Kho tư liệu', links: [{ href: '/admin/topics', label: 'Chủ đề' }, { href: '/admin/periods', label: 'Giai đoạn' }, { href: '/admin/characters', label: 'Nhân vật' }, { href: '/admin/events', label: 'Sự kiện' }, { href: '/admin/atlas', label: 'Historical Atlas' }] },
+ { label: 'Học tập', links: [{ href: '/admin/lessons', label: 'Bài học' }, { href: '/admin/quizzes', label: 'Quiz' }, { href: '/admin/exams', label: 'Đề luyện thi' }, { href: '/admin/videos', label: 'Video lịch sử' }, { href: '/admin/revisions', label: 'Phiên bản bài học / Quiz' }, { href: '/admin/campaigns', label: 'Hành trình' }] },
+ { label: 'Gamification', links: [{ href: '/admin/cards', label: 'Thẻ lịch sử' }] },
 ];
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
-  const router = useRouter();
-  const pathname = usePathname();
-  const { data: user, isLoading, isError } = useMe();
+ const router = useRouter();
+ const pathname = usePathname();
+ const { data: user, isLoading, isError } = useMe();
 
-  useEffect(() => {
+ useEffect(() => {
     if (!isLoading && (isError || !user)) {
       router.replace('/login');
     }
-  }, [isLoading, isError, user, router]);
+ }, [isLoading, isError, user, router]);
 
-  if (isLoading) {
+ if (isLoading) {
     return (
       <div className="flex flex-col items-center justify-center min-h-screen gap-3 bg-paper text-ink">
         <div className="w-12 h-12 rounded-md bg-seal text-paper flex items-center justify-center shadow-card">
@@ -37,12 +37,12 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         <span className="text-sm font-sans text-muted">Đang xác thực quyền quản trị...</span>
       </div>
     );
-  }
+ }
 
-  if (!user) return null;
+ if (!user) return null;
 
-  // Forbidden for non-admin
-  if (user.role !== 'ADMIN') {
+ // Forbidden for non-admin
+ if (user.role !== 'ADMIN') {
     return (
       <div className="flex flex-col items-center justify-center min-h-screen gap-4 text-center p-8 bg-paper text-ink">
         <div className="w-16 h-16 rounded-full bg-danger/10 text-danger flex items-center justify-center">
@@ -59,9 +59,9 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         </Button>
       </div>
     );
-  }
+ }
 
-  return (
+ return (
     <AdminScopeProvider><div className="a15-shell flex flex-col lg:flex-row min-h-screen bg-paper text-ink font-sans">
       {/* Admin sidebar */}
       <aside className="a15-sidebar w-full lg:w-64 shrink-0 bg-[#173b33] text-[#fff8e7] border-b lg:border-r border-[#c6a15b] py-2 lg:py-3 lg:sticky lg:top-0 lg:h-screen overflow-y-auto">
@@ -117,5 +117,5 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         <div className="a15-top"><span>SỬ VIỆT / CMS</span><strong>{ADMIN_GROUPS.flatMap(group => group.links).find(link => link.href === pathname)?.label ?? "Quản trị hệ thống"}</strong><span className="a15-role">Quản trị viên</span></div><ScopedContent>{children}</ScopedContent>
       </main>
     </div></AdminScopeProvider>
-  );
+ );
 }

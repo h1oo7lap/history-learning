@@ -6,67 +6,67 @@ import { api } from '@/lib/api-client';
 // ─── Types ──────────────────────────────────────────────────────
 
 interface CloudinarySignResponse {
-  signature: string;
-  timestamp: number;
-  cloudName: string;
-  apiKey: string;
-  folder: string;
+ signature: string;
+ timestamp: number;
+ cloudName: string;
+ apiKey: string;
+ folder: string;
 }
 
 interface CloudinaryUploadResult {
-  secure_url: string;
-  public_id: string;
-  width: number;
-  height: number;
-  format: string;
-  bytes: number;
+ secure_url: string;
+ public_id: string;
+ width: number;
+ height: number;
+ format: string;
+ bytes: number;
 }
 
 interface ImageUploaderProps {
-  /** Current image URL (for preview) */
-  value: string;
-  /** Called with the new URL when upload completes or URL is set */
-  onChange: (url: string) => void;
-  /** Folder path in Cloudinary (e.g. "characters", "topics", "lessons/thumbnails") */
-  folder?: string;
-  /** Max file size in MB (default: 5) */
-  maxSizeMb?: number;
-  /** Accepted file types */
-  accept?: string;
-  /** Label text */
-  label?: string;
-  /** Hint text */
-  hint?: string;
-  /** Disable the uploader */
-  disabled?: boolean;
+ /** Current image URL (for preview) */
+ value: string;
+ /** Called with the new URL when upload completes or URL is set */
+ onChange: (url: string) => void;
+ /** Folder path in Cloudinary (e.g. "characters", "topics", "lessons/thumbnails") */
+ folder?: string;
+ /** Max file size in MB (default: 5) */
+ maxSizeMb?: number;
+ /** Accepted file types */
+ accept?: string;
+ /** Label text */
+ label?: string;
+ /** Hint text */
+ hint?: string;
+ /** Disable the uploader */
+ disabled?: boolean;
 }
 
 // ─── Component ──────────────────────────────────────────────────
 
 export function ImageUploader({
-  value,
-  onChange,
-  folder = 'uploads',
-  maxSizeMb = 5,
-  accept = 'image/jpeg,image/png,image/webp',
-  label,
-  hint,
-  disabled = false,
+ value,
+ onChange,
+ folder = 'uploads',
+ maxSizeMb = 5,
+ accept = 'image/jpeg,image/png,image/webp',
+ label,
+ hint,
+ disabled = false,
 }: ImageUploaderProps) {
-  const [mode, setMode] = useState<'upload' | 'url'>('upload');
-  const [urlInput, setUrlInput] = useState(value || '');
-  const [isChanging, setIsChanging] = useState(false);
-  const [uploading, setUploading] = useState(false);
-  const [progress, setProgress] = useState(0);
-  const [error, setError] = useState<string | null>(null);
-  const [dragOver, setDragOver] = useState(false);
-  const inputRef = useRef<HTMLInputElement>(null);
+ const [mode, setMode] = useState<'upload' | 'url'>('upload');
+ const [urlInput, setUrlInput] = useState(value || '');
+ const [isChanging, setIsChanging] = useState(false);
+ const [uploading, setUploading] = useState(false);
+ const [progress, setProgress] = useState(0);
+ const [error, setError] = useState<string | null>(null);
+ const [dragOver, setDragOver] = useState(false);
+ const inputRef = useRef<HTMLInputElement>(null);
 
-  useEffect(() => {
+ useEffect(() => {
     setUrlInput(value || '');
-  }, [value]);
+ }, [value]);
 
-  const uploadFile = useCallback(
+ const uploadFile = useCallback(
     async (file: File) => {
       // Validate file type
       const allowedTypes = accept.split(',').map((t) => t.trim());
@@ -131,9 +131,9 @@ export function ImageUploader({
       }
     },
     [accept, maxSizeMb, folder, onChange],
-  );
+ );
 
-  const handleApplyUrl = () => {
+ const handleApplyUrl = () => {
     const val = urlInput.trim();
     if (!val) {
       setError('Vui lòng nhập đường dẫn URL ảnh');
@@ -146,38 +146,38 @@ export function ImageUploader({
     setError(null);
     onChange(val);
     setIsChanging(false);
-  };
+ };
 
-  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+ const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (file) uploadFile(file);
     // Reset input so same file can be selected again
     e.target.value = '';
-  };
+ };
 
-  const handleDrop = (e: React.DragEvent) => {
+ const handleDrop = (e: React.DragEvent) => {
     e.preventDefault();
     setDragOver(false);
     if (disabled || uploading) return;
     const file = e.dataTransfer.files[0];
     if (file) uploadFile(file);
-  };
+ };
 
-  const handleDragOver = (e: React.DragEvent) => {
+ const handleDragOver = (e: React.DragEvent) => {
     e.preventDefault();
     if (!disabled && !uploading) setDragOver(true);
-  };
+ };
 
-  const handleRemove = () => {
+ const handleRemove = () => {
     onChange('');
     setUrlInput('');
     setError(null);
     setIsChanging(false);
-  };
+ };
 
-  const showUploader = !value || isChanging;
+ const showUploader = !value || isChanging;
 
-  return (
+ return (
     <div>
       {label && (
         <label className="label">
@@ -239,7 +239,7 @@ export function ImageUploader({
                   cursor: 'pointer',
                 }}
               >
-                ✕ Xóa
+                 Xóa
               </button>
             </div>
           </div>
@@ -256,7 +256,7 @@ export function ImageUploader({
               }}
               title={value}
             >
-              🔗 {value}
+               {value}
             </span>
             <button
               type="button"
@@ -265,7 +265,7 @@ export function ImageUploader({
               disabled={disabled}
               style={{ fontSize: '0.78rem' }}
             >
-              📷 Đổi ảnh
+               Đổi ảnh
             </button>
           </div>
         </div>
@@ -303,7 +303,7 @@ export function ImageUploader({
                   cursor: 'pointer',
                 }}
               >
-                📤 Tải ảnh lên
+                 Tải ảnh lên
               </button>
               <button
                 type="button"
@@ -323,7 +323,7 @@ export function ImageUploader({
                   cursor: 'pointer',
                 }}
               >
-                🔗 Nhập link URL
+                 Nhập link URL
               </button>
             </div>
 
@@ -361,7 +361,7 @@ export function ImageUploader({
                 opacity: disabled ? 0.5 : 1,
               }}
             >
-              <div style={{ fontSize: '1.75rem', marginBottom: '0.35rem', opacity: 0.6 }}>📷</div>
+              <div style={{ fontSize: '1.75rem', marginBottom: '0.35rem', opacity: 0.6 }}></div>
               <p style={{ color: 'var(--muted)', fontSize: '0.85rem', margin: 0 }}>
                 Kéo thả hình ảnh vào đây hoặc{' '}
                 <span style={{ color: 'var(--brand-500)', fontWeight: 600 }}>nhấn để chọn từ máy</span>
@@ -462,5 +462,5 @@ export function ImageUploader({
         disabled={disabled || uploading}
       />
     </div>
-  );
+ );
 }

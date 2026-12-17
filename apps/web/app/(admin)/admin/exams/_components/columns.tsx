@@ -3,10 +3,10 @@ import type { ColumnDef } from '@/components/admin-crud';
 import type { AdminExam } from '@/features/admin/api';
 
 export const examTitleColumn: ColumnDef<AdminExam> = {
-  key: 'title',
-  header: 'Đề luyện thi',
-  maxWidth: 320,
-  render: (item) => (
+ key: 'title',
+ header: 'Đề luyện thi',
+ maxWidth: 320,
+ render: (item) => (
     <div style={{ maxWidth: 320, minWidth: 0 }}>
       <div
         title={item.title}
@@ -45,28 +45,28 @@ export const examTitleColumn: ColumnDef<AdminExam> = {
         </div>
       )}
     </div>
-  ),
+ ),
 };
 
 export const examGradeColumn: ColumnDef<AdminExam> = {
-  key: 'gradeId',
-  header: 'Khối lớp',
-  nowrap: true,
-  render: (item) => {
+ key: 'gradeId',
+ header: 'Khối lớp',
+ nowrap: true,
+ render: (item) => {
     const gradeName = item.grade?.name ?? '—';
     return (
       <div style={{ fontSize: '0.85rem', fontWeight: 600, color: 'var(--foreground)' }}>
-        🎓 {gradeName}
+         {gradeName}
       </div>
     );
-  },
+ },
 };
 
 export const examQuestionsColumn: ColumnDef<AdminExam> = {
-  key: 'passScore',
-  header: 'Câu hỏi / Điểm đạt',
-  nowrap: true,
-  render: (item) => {
+ key: 'passScore',
+ header: 'Câu hỏi / Điểm đạt',
+ nowrap: true,
+ render: (item) => {
     const qCount = item._count?.questions ?? item.questions?.length ?? 0;
     return (
       <div style={{ fontSize: '0.82rem', color: 'var(--muted)' }}>
@@ -76,14 +76,14 @@ export const examQuestionsColumn: ColumnDef<AdminExam> = {
         <div>Yêu cầu đạt: {item.passScore}%</div>
       </div>
     );
-  },
+ },
 };
 
 export const examTimeColumn: ColumnDef<AdminExam> = {
-  key: 'timeLimit',
-  header: 'Thời gian',
-  nowrap: true,
-  render: (item) => {
+ key: 'timeLimit',
+ header: 'Thời gian',
+ nowrap: true,
+ render: (item) => {
     if (!item.timeLimit) {
       return <span style={{ color: 'var(--muted)', fontSize: '0.82rem' }}>Không giới hạn</span>;
     }
@@ -91,17 +91,17 @@ export const examTimeColumn: ColumnDef<AdminExam> = {
     const secs = item.timeLimit % 60;
     return (
       <span style={{ fontSize: '0.82rem', color: 'var(--foreground)' }}>
-        ⏱ {mins > 0 ? `${mins} phút` : ''} {secs > 0 ? `${secs}s` : ''}
+        {mins > 0 ? `${mins} phút` : ''} {secs > 0 ? `${secs}s` : ''}
       </span>
     );
-  },
+ },
 };
 
 export const examColumns: ColumnDef<AdminExam>[] = [
-  examTitleColumn,
-  examGradeColumn,
-  examQuestionsColumn,
-  examTimeColumn,
-  statusColumn<AdminExam>(),
-  dateColumn<AdminExam>(),
+ examTitleColumn,
+ examGradeColumn,
+ examQuestionsColumn,
+ examTimeColumn,
+ statusColumn<AdminExam>(),
+ dateColumn<AdminExam>(),
 ];

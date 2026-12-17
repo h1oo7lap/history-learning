@@ -1,5 +1,7 @@
 'use client';
 
+import { Pencil, Plus } from 'lucide-react';
+
 import { useState, useEffect, useRef, type ReactNode } from 'react';
 import { ImageUploader } from './ImageUploader';
 
@@ -8,74 +10,74 @@ import { ImageUploader } from './ImageUploader';
 export type FieldType = 'text' | 'textarea' | 'number' | 'select' | 'date' | 'url' | 'image';
 
 export interface FieldDef {
-  /** Field key in form data */
-  name: string;
-  /** Display label */
-  label: string;
-  /** Field type */
-  type: FieldType;
-  /** Cloudinary folder for image uploads (e.g. 'characters', 'topics') */
-  folder?: string;
-  /** Placeholder text */
-  placeholder?: string;
-  /** Is this field required? */
-  required?: boolean;
-  /** Hint text below the field label */
-  hint?: string;
-  /** Options for select type */
-  options?: { value: string; label: string }[];
-  /** Textarea rows */
-  rows?: number;
-  /** Group with another field in the same row */
-  group?: string;
-  /** Custom validation function */
-  validate?: (value: unknown) => string | undefined;
-  /** Width within a group (fraction, default 1) */
-  flex?: number;
+ /** Field key in form data */
+ name: string;
+ /** Display label */
+ label: string;
+ /** Field type */
+ type: FieldType;
+ /** Cloudinary folder for image uploads (e.g. 'characters', 'topics') */
+ folder?: string;
+ /** Placeholder text */
+ placeholder?: string;
+ /** Is this field required? */
+ required?: boolean;
+ /** Hint text below the field label */
+ hint?: string;
+ /** Options for select type */
+ options?: { value: string; label: string }[];
+ /** Textarea rows */
+ rows?: number;
+ /** Group with another field in the same row */
+ group?: string;
+ /** Custom validation function */
+ validate?: (value: unknown) => string | undefined;
+ /** Width within a group (fraction, default 1) */
+ flex?: number;
 }
 
 export interface EntityFormProps<T> {
-  /** Whether the dialog is open */
-  open: boolean;
-  /** Entity being edited (null = create mode) */
-  entity: T | null;
-  /** Form field definitions */
-  fields: FieldDef[];
-  /** Dialog title in create mode */
-  createTitle: string;
-  /** Dialog title in edit mode */
-  editTitle: string;
-  /** Whether save is in progress */
-  isPending: boolean;
-  /** Form submit handler, receives the form data object */
-  onSubmit: (data: Record<string, unknown>) => void | Promise<void>;
-  /** Close handler */
-  onClose: () => void;
-  /** Optional custom footer content */
-  footer?: ReactNode;
-  /** Max dialog width */
-  maxWidth?: number;
+ /** Whether the dialog is open */
+ open: boolean;
+ /** Entity being edited (null = create mode) */
+ entity: T | null;
+ /** Form field definitions */
+ fields: FieldDef[];
+ /** Dialog title in create mode */
+ createTitle: string;
+ /** Dialog title in edit mode */
+ editTitle: string;
+ /** Whether save is in progress */
+ isPending: boolean;
+ /** Form submit handler, receives the form data object */
+ onSubmit: (data: Record<string, unknown>) => void | Promise<void>;
+ /** Close handler */
+ onClose: () => void;
+ /** Optional custom footer content */
+ footer?: ReactNode;
+ /** Max dialog width */
+ maxWidth?: number;
 }
 
 // ─── Component ──────────────────────────────────────────────────
 
 export function EntityForm<T extends object>({
-  open,
-  entity,
-  fields,
-  createTitle,
-  editTitle,
-  isPending,
-  onSubmit,
-  onClose,
-  maxWidth = 560,
+ open,
+ entity,
+ fields,
+ createTitle,
+ editTitle,
+ isPending,
+ onSubmit,
+ onClose,
+ maxWidth = 560,
 }: EntityFormProps<T>) {
-  const dialogRef = useRef<HTMLDialogElement>(null);
-  const [form, setForm] = useState<Record<string, unknown>>({});
-  const [errors, setErrors] = useState<Record<string, string>>({});
+ const dialogRef = useRef<HTMLDialogElement>(null);
+ const [form, setForm] = useState<Record<string, unknown>>({});
+ const [errors, setErrors] = useState<Record<string, string>>({});
 
-  // Initialize form when dialog opens
-  useEffect(() => {
+ // Initialize form when dialog opens
+ useEffect(() => {
     const el = dialogRef.current;
     if (!el) return;
 
@@ -108,9 +110,9 @@ export function EntityForm<T extends object>({
     } else {
       if (el.open) el.close();
     }
-  }, [open, entity, fields]);
+ }, [open, entity, fields]);
 
-  const validate = (): boolean => {
+ const validate = (): boolean => {
     const errs: Record<string, string> = {};
     for (const field of fields) {
       const val = form[field.name];
@@ -134,9 +136,9 @@ export function EntityForm<T extends object>({
     }
     setErrors(errs);
     return Object.keys(errs).length === 0;
-  };
+ };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+ const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!validate()) return;
 
@@ -162,9 +164,9 @@ export function EntityForm<T extends object>({
     }
 
     await onSubmit(dto);
-  };
+ };
 
-  const updateField = (name: string, value: unknown) => {
+ const updateField = (name: string, value: unknown) => {
     setForm((f) => ({ ...f, [name]: value }));
     // Clear error on change
     if (errors[name]) {
@@ -174,12 +176,12 @@ export function EntityForm<T extends object>({
         return next;
       });
     }
-  };
+ };
 
-  // Group fields by their group key
-  const groupedFields: { group: string | null; fields: FieldDef[] }[] = [];
-  const seen = new Set<string>();
-  for (const field of fields) {
+ // Group fields by their group key
+ const groupedFields: { group: string | null; fields: FieldDef[] }[] = [];
+ const seen = new Set<string>();
+ for (const field of fields) {
     if (seen.has(field.name)) continue;
     seen.add(field.name);
     if (field.group) {
@@ -200,9 +202,9 @@ export function EntityForm<T extends object>({
     } else {
       groupedFields.push({ group: null, fields: [field] });
     }
-  }
+ }
 
-  const renderField = (field: FieldDef) => {
+ const renderField = (field: FieldDef) => {
     const hasError = !!errors[field.name];
     const commonInputStyle: React.CSSProperties = {};
 
@@ -273,11 +275,11 @@ export function EntityForm<T extends object>({
         {hasError && <p className="field-error">{errors[field.name]}</p>}
       </div>
     );
-  };
+ };
 
-  if (!open) return null;
+ if (!open) return null;
 
-  return (
+ return (
     <dialog
       ref={dialogRef}
       style={{
@@ -317,7 +319,17 @@ export function EntityForm<T extends object>({
           }}
         >
           <h2 style={{ fontSize: '1.2rem', fontWeight: 700, margin: 0 }}>
-            {entity ? `✏️ ${editTitle}` : `➕ ${createTitle}`}
+            {entity ? (
+              <span className="inline-flex items-center gap-2">
+                <Pencil size={18} aria-hidden="true" />
+                <span>{editTitle}</span>
+              </span>
+            ) : (
+              <span className="inline-flex items-center gap-2">
+                <Plus size={18} aria-hidden="true" />
+                <span>{createTitle}</span>
+              </span>
+            )}
           </h2>
           <button
             onClick={onClose}
@@ -339,7 +351,7 @@ export function EntityForm<T extends object>({
             onMouseEnter={(e) => (e.currentTarget.style.background = 'var(--surface-2)')}
             onMouseLeave={(e) => (e.currentTarget.style.background = '')}
           >
-            ✕
+            
           </button>
         </div>
 
@@ -401,5 +413,5 @@ export function EntityForm<T extends object>({
         }
       `}</style>
     </dialog>
-  );
+ );
 }
