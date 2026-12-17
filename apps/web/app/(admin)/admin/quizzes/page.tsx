@@ -22,7 +22,6 @@ import type {
 import { quizColumns, QuizForm, type QuizTabKey } from './_components';
 import {useAdminScope} from '@/components/admin/AdminScopeProvider';
 import {isOfficialGrade,inScope} from '@/lib/admin-data-scope';
-import { AdminGradeSwitcher } from '@/components/admin/AdminGradeSwitcher';
 
 export default function AdminQuizzesPage() {
  const resource = useAdminResource<AdminQuiz>();
@@ -128,16 +127,6 @@ export default function AdminQuizzesPage() {
 
  return (
     <div>
-      <AdminGradeSwitcher
-        grades={gradeOptions}
-        selectedGradeId={activeGradeId}
-        onSelectGrade={(gradeId) => {
-          setSelectedGradeId(gradeId);
-          resource.setPage(1);
-        }}
-        entityName="bài quiz"
-      />
-
       <DataTable<AdminQuiz>
         columns={quizColumns}
         data={data}
@@ -159,6 +148,24 @@ export default function AdminQuizzesPage() {
         entityLabel="Quiz"
         entityIcon=""
         searchPlaceholder="Tìm kiếm bài quiz..."
+        extraFilters={
+          <select
+            aria-label="Lọc theo khối lớp"
+            className="a15-control rounded-lg border border-line bg-card p-2 sm:w-48"
+            value={activeGradeId}
+            onChange={(e) => {
+              setSelectedGradeId(e.target.value);
+              resource.setPage(1);
+            }}
+          >
+            <option value="ALL">Tất cả lớp</option>
+            {gradeOptions.map((g) => (
+              <option key={g.id} value={g.id}>
+                {g.name}
+              </option>
+            ))}
+          </select>
+        }
         createLabel="Tạo bài Quiz"
         onCreate={handleOpenCreate}
         renderActions={(item) => (

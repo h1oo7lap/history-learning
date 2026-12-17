@@ -21,7 +21,6 @@ import type {
 import { lessonColumns, LessonForm } from './_components';
 import {useAdminScope} from '@/components/admin/AdminScopeProvider';
 import {isOfficialGrade,inScope} from '@/lib/admin-data-scope';
-import { AdminGradeSwitcher } from '@/components/admin/AdminGradeSwitcher';
 
 export default function AdminLessonsPage() {
  const resource = useAdminResource<Lesson>();
@@ -100,16 +99,6 @@ export default function AdminLessonsPage() {
 
  return (
     <div>
-      <AdminGradeSwitcher
-        grades={gradeOptions}
-        selectedGradeId={activeGradeId}
-        onSelectGrade={(gradeId) => {
-          setSelectedGradeId(gradeId);
-          resource.setPage(1);
-        }}
-        entityName="bài học"
-      />
-
       <DataTable<Lesson>
         columns={lessonColumns}
         data={data}
@@ -131,6 +120,24 @@ export default function AdminLessonsPage() {
         entityLabel="Bài học"
         entityIcon=""
         searchPlaceholder="Tìm kiếm bài học..."
+        extraFilters={
+          <select
+            aria-label="Lọc theo khối lớp"
+            className="a15-control rounded-lg border border-line bg-card p-2 sm:w-48"
+            value={activeGradeId}
+            onChange={(e) => {
+              setSelectedGradeId(e.target.value);
+              resource.setPage(1);
+            }}
+          >
+            <option value="ALL">Tất cả lớp</option>
+            {gradeOptions.map((g) => (
+              <option key={g.id} value={g.id}>
+                {g.name}
+              </option>
+            ))}
+          </select>
+        }
         onCreate={resource.openCreate}
         renderActions={actionButtons<Lesson>(openEditWithDetail, resource.confirmDelete)}
         idPrefix="lesson"

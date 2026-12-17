@@ -61,6 +61,10 @@ export interface DataTableProps<T extends { id: string }> {
  statusOptions?: { value: string; label: string }[];
  /** Entity label for empty states */
  entityLabel: string;
+ /** Optional eyebrow text for the banner */
+ eyebrow?: string;
+ /** Optional description text for the banner */
+ description?: string;
  /** Emoji icon for the entity */
  entityIcon: React.ReactNode;
  /** Search placeholder */
@@ -98,6 +102,8 @@ export function DataTable<T extends { id: string }>({
  onStatusFilterChange,
  statusOptions,
  entityLabel,
+ eyebrow,
+ description,
  entityIcon,
  searchPlaceholder,
  createLabel,
@@ -172,77 +178,31 @@ export function DataTable<T extends { id: string }>({
  };
 
  return (
-    <div>
+    <div className="space-y-4">
       {/* Header */}
-      <div
-        style={{
-          display: 'flex',
-          alignItems: 'flex-start',
-          justifyContent: 'space-between',
-          marginBottom: '1.5rem',
-          gap: '1rem',
-          flexWrap: 'wrap',
-        }}
-      >
-        <div>
-          <h1 style={{ fontSize: '1.5rem', fontWeight: 800, margin: 0 }}>
-            {entityIcon} {entityLabel}
-          </h1>
-          <p style={{ color: 'var(--muted)', fontSize: '0.875rem', margin: '0.25rem 0 0' }}>
-            Quản lý {entityLabel.toLowerCase()}
-          </p>
-        </div>
-        {onCreate && (
-          <button
-            className="btn btn-primary btn-sm"
-            onClick={onCreate}
-            id={idPrefix ? `btn-create-${idPrefix}` : undefined}
-          >
-            + {createLabel ?? `Thêm ${entityLabel.toLowerCase()}`}
-          </button>
-        )}
-      </div>
+      <header className="a15-video-head">
+        <p>{eyebrow ?? `KHO NỘI DUNG / ${entityLabel.toUpperCase()}`}</p>
+        <h1 className="text-2xl font-bold">Quản lý {entityLabel.toLowerCase()}</h1>
+        <span>{description ?? `Quản lý danh sách, trạng thái và nội dung ${entityLabel.toLowerCase()}.`}</span>
+      </header>
 
       {/* Filters */}
-      <div
-        style={{
-          display: 'flex',
-          gap: '0.75rem',
-          marginBottom: '1rem',
-          flexWrap: 'wrap',
-          alignItems: 'center',
-        }}
-      >
-        <div style={{ position: 'relative', flex: '1 1 240px', maxWidth: 320 }}>
-          <span
-            style={{
-              position: 'absolute',
-              left: '0.75rem',
-              top: '50%',
-              transform: 'translateY(-50%)',
-              color: 'var(--muted)',
-              fontSize: '0.9rem',
-              pointerEvents: 'none',
-            }}
-          >
-            
-          </span>
+      <div className="a15-filter flex flex-wrap items-center gap-2">
+        <div className="min-w-[220px] flex-1">
           <input
-            className="input"
+            className="a15-control w-full rounded-lg border border-line bg-card p-2"
             placeholder={searchPlaceholder ?? `Tìm kiếm ${entityLabel.toLowerCase()}...`}
             value={searchInput}
             onChange={(e) => handleSearchInput(e.target.value)}
             onKeyDown={handleSearchKeyDown}
-            style={{ paddingLeft: '2.25rem' }}
             id={idPrefix ? `input-search-${idPrefix}` : undefined}
           />
         </div>
         {extraFilters}
         <select
-          className="input"
+          className="a15-control rounded-lg border border-line bg-card p-2 sm:w-48"
           value={statusFilter}
           onChange={(e) => handleStatusChange(e.target.value)}
-          style={{ maxWidth: 180, flex: '0 0 auto' }}
           id={idPrefix ? `select-status-${idPrefix}` : undefined}
         >
           <option value="">Tất cả trạng thái</option>
@@ -253,11 +213,24 @@ export function DataTable<T extends { id: string }>({
           ))}
         </select>
         {hasFilters && (
-          <button className="btn btn-ghost btn-sm" onClick={clearFilters}>
-             Xóa bộ lọc
+          <button type="button" className="btn btn-ghost btn-sm" onClick={clearFilters}>
+            Xóa bộ lọc
           </button>
         )}
       </div>
+
+      {onCreate && (
+        <div>
+          <button
+            type="button"
+            className="a15-button rounded-lg border border-[#173b33] bg-[#173b33] px-3 py-2 text-sm font-medium text-[#fff8e7] hover:bg-[#102e29] disabled:opacity-50"
+            onClick={onCreate}
+            id={idPrefix ? `btn-create-${idPrefix}` : undefined}
+          >
+            {createLabel ?? `Thêm ${entityLabel.toLowerCase()}`}
+          </button>
+        </div>
+      )}
 
       {/* Table card */}
       <div className="card" style={{ overflow: 'hidden' }}>

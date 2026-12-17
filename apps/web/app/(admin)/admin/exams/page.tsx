@@ -23,7 +23,6 @@ import type {
 } from '@/features/admin/api';
 import type { QuizTabKey } from '@/app/(admin)/admin/quizzes/_components/types';
 import { examColumns, ExamForm } from './_components';
-import { AdminGradeSwitcher } from '@/components/admin/AdminGradeSwitcher';
 
 export default function AdminExamsPage() {
  const resource = useAdminResource<AdminExam>();
@@ -120,16 +119,6 @@ export default function AdminExamsPage() {
 
  return (
     <div>
-      <AdminGradeSwitcher
-        grades={gradeOptions}
-        selectedGradeId={activeGradeId}
-        onSelectGrade={(gradeId) => {
-          setSelectedGradeId(gradeId);
-          resource.setPage(1);
-        }}
-        entityName="đề luyện thi"
-      />
-
       <DataTable<AdminExam>
         columns={examColumns}
         data={data}
@@ -151,6 +140,24 @@ export default function AdminExamsPage() {
         entityLabel="Đề luyện thi"
         entityIcon={<FileText size={18} aria-hidden="true" />}
         searchPlaceholder="Tìm kiếm đề luyện thi..."
+        extraFilters={
+          <select
+            aria-label="Lọc theo khối lớp"
+            className="a15-control rounded-lg border border-line bg-card p-2 sm:w-48"
+            value={activeGradeId}
+            onChange={(e) => {
+              setSelectedGradeId(e.target.value);
+              resource.setPage(1);
+            }}
+          >
+            <option value="ALL">Tất cả lớp</option>
+            {gradeOptions.map((g) => (
+              <option key={g.id} value={g.id}>
+                {g.name}
+              </option>
+            ))}
+          </select>
+        }
         createLabel="Tạo đề luyện thi"
         onCreate={handleOpenCreate}
         renderActions={(item) => (

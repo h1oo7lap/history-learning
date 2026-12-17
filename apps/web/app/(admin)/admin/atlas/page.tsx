@@ -73,18 +73,19 @@ export default function AtlasAdminPage() {
 
  return (
     <div className="space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div>
-          <h1 className="font-serif text-2xl font-bold text-ink">Quản lý Historical Atlas</h1>
-          <p className="text-sm text-muted">
-            Liên kết trực tiếp với Nhân vật, Sự kiện, Thời kỳ trong CMS. Ảnh chân dung nhân vật
-            quản lý tại{' '}
-            <Link href="/admin/characters" className="text-seal underline">
-              Nhân vật
-            </Link>
-            .
-          </p>
-        </div>
+      <header className="a15-video-head">
+        <p>KHO NỘI DUNG / ATLAS</p>
+        <h1 className="text-2xl font-bold">Quản lý Historical Atlas</h1>
+        <span>
+          Liên kết trực tiếp với Nhân vật, Sự kiện, Thời kỳ trong CMS. Ảnh chân dung nhân vật quản
+          lý tại{' '}
+          <Link href="/admin/characters" className="underline text-[#e6c58b]">
+            Nhân vật
+          </Link>
+          .
+        </span>
+      </header>
+      <div>
         <Button variant="secondary" size="sm" onClick={() => void refetch()}>
           <RefreshCw size={14} className="mr-1.5" />
           Tải lại

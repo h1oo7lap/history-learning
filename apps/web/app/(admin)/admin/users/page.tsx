@@ -288,29 +288,25 @@ export default function AdminUsersPage() {
  };
 
  return (
-    <div>
+    <div className="space-y-4">
       {/* Header */}
-      <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', marginBottom: '1.5rem', gap: '1rem', flexWrap: 'wrap' }}>
-        <div>
-          <h1 style={{ fontSize: '1.5rem', fontWeight: 800, marginBottom: '0.25rem', margin: 0 }}> Người dùng</h1>
-          <p style={{ color: 'var(--muted)', fontSize: '0.875rem', margin: '0.25rem 0 0' }}>
-            Quản lý tất cả tài khoản người dùng và quyền hạn
-          </p>
-        </div>
-      </div>
+      <header className="a15-video-head">
+        <p>HỆ THỐNG / NGƯỜI DÙNG</p>
+        <h1 className="text-2xl font-bold">Quản lý người dùng</h1>
+        <span>Quản lý tất cả tài khoản người dùng và quyền hạn.</span>
+      </header>
 
       {/* Filters */}
-      <div style={{ display: 'flex', gap: '0.75rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
+      <div className="a15-filter flex flex-wrap gap-2">
         <input
-          className="input"
+          className="a15-control rounded-lg border border-line bg-card p-2 flex-1 min-w-[200px] max-w-[280px]"
           placeholder="Tìm kiếm tên, email..."
           value={searchInput}
           onChange={(e) => handleSearchChange(e.target.value)}
           onKeyDown={handleSearchKeyDown}
-          style={{ maxWidth: 280, flex: '1 1 200px' }}
         />
         <select
-          className="input"
+          className="a15-control rounded-lg border border-line bg-card p-2"
           value={roleFilter}
           onChange={(e) => handleRoleChange(e.target.value)}
           style={{ maxWidth: 160, flex: '0 0 auto' }}
