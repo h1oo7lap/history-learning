@@ -2,8 +2,8 @@
   "title": "Sự suy yếu của nhà Lê",
   "slug": "10-su-suy-yeu-cua-nha-le-lop-5",
   "chapter": "Chủ đề 3. Đại Việt từ thế kỉ XVI đến thế kỉ XVIII",
-  "summary": "Tìm hiểu nguyên nhân dẫn đến sự suy yếu của nhà Hậu Lê từ đầu thế kỉ XVI và sự phân chia đất nước Nam – Bắc triều, Đàng Trong – Đàng Ngoài.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "summary": "Tìm hiểu sự suy yếu của triều Lê sơ, sự thành lập nhà Mạc và quá trình đất nước bị chia cắt thành Nam – Bắc triều, rồi Đàng Trong – Đàng Ngoài.",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Map_of_Southern_and_Northern_Dynasties_of_Vietnam.png",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 10,
@@ -18,69 +18,40 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Sự suy yếu của nhà Lê",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Sự suy yếu của nhà Lê\" (Chủ đề 3. Đại Việt từ thế kỉ XVI đến thế kỉ XVIII).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Sự suy yếu của nhà Lê",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Sự suy yếu của nhà Lê\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Sự suy yếu của nhà Lê",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Sự suy yếu của nhà Lê\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Sự suy yếu của nhà Lê",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Sự suy yếu của nhà Lê\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được những biểu hiện suy yếu của triều đình nhà Hậu Lê từ đầu thế kỉ XVI.\n- Biết được hệ quả của cuộc tranh giành quyền lực giữa các tập đoàn phong kiến.\n- Hiểu nỗi khổ của nhân dân khi đất nước bị chia cắt bởi nội chiến."
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được một số biểu hiện cho thấy triều Lê sơ suy yếu từ đầu thế kỉ XVI.\n- Biết được sự hình thành cục diện Nam – Bắc triều và Đàng Trong – Đàng Ngoài.\n- Hiểu được hậu quả của chiến tranh phong kiến đối với đất nước và đời sống nhân dân."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### Sự suy thoái của triều đình nhà Lê\n- Từ đầu thế kỉ XVI, sau khi Lê Thánh Tông qua đời, các vua nối ngôi (như Lê Uy Mục, Lê Tương Dực) ăn chơi sa đọa, không chăm lo việc nước.\n- Quan lại trong triều chia bè kết phái, tranh giành quyền lực, tham nhũng, khiến đời sống nhân dân vô cùng cực khổ; nhiều cuộc khởi nghĩa nông dân nổ ra.\n\n### Đất nước bước vào thời kì chia cắt\n- Năm 1527, Mạc Đăng Dung cướp ngôi lập ra **nhà Mạc** (Bắc triều); các cựu thần nhà Lê lập lại vua Lê ở Thanh Hóa (**Nam triều**), dẫn tới chiến tranh Nam – Bắc triều kéo dài hàng chục năm.\n- Sau đó lại diễn ra cuộc xung đột **Trịnh – Nguyễn**, chia cắt đất nước thành **Đàng Ngoài** và **Đàng Trong** suốt gần 200 năm."
+      "text": "## 2. Kiến thức trọng tâm\n\n### Sự suy yếu của triều Lê sơ\n\nSau thời vua Lê Thánh Tông, triều đình nhà Lê dần suy yếu. Đặc biệt, từ đầu thế kỉ XVI, dưới thời một số vị vua như Lê Uy Mục và Lê Tương Dực, việc triều chính trở nên rối ren. Vua và một bộ phận quan lại không chăm lo việc nước, tranh giành quyền lực, khiến đời sống nhân dân thêm khó khăn. Nhiều cuộc nổi dậy chống lại triều đình đã diễn ra.\n\n### Sự hình thành Nam – Bắc triều\n\nNăm 1527, Mạc Đăng Dung lập ra nhà Mạc, thay thế nhà Lê sơ. Một số quan lại và tướng lĩnh cũ của nhà Lê không phục nhà Mạc, tìm cách khôi phục dòng vua Lê.\n\nNăm 1533, Nguyễn Kim lập Lê Trang Tông lên ngôi, mở đầu thời Lê Trung hưng. Từ đó, nhà Mạc ở phía Bắc và triều Lê Trung hưng ở phía Nam cùng tồn tại, tạo nên cục diện Nam – Bắc triều. Cuộc xung đột giữa hai thế lực kéo dài đến năm 1592, khi quân Lê – Trịnh chiếm lại Thăng Long.\n\n### Đàng Trong và Đàng Ngoài\n\nSau khi cục diện Nam – Bắc triều kết thúc, quyền lực trong triều Lê Trung hưng dần nằm trong tay họ Trịnh ở phía Bắc. Trong khi đó, họ Nguyễn xây dựng thế lực riêng ở phía Nam.\n\nNăm 1627, xung đột Trịnh – Nguyễn bùng nổ. Sau nhiều lần giao tranh, đến năm 1672, hai bên ngừng chiến và lấy sông Gianh làm ranh giới. Phía Bắc sông Gianh là Đàng Ngoài, do vua Lê và chúa Trịnh cai quản; phía Nam sông Gianh là Đàng Trong, do chúa Nguyễn cai quản.\n\n### Hậu quả đối với đất nước và nhân dân\n\nNhững cuộc tranh giành quyền lực và chiến tranh giữa các tập đoàn phong kiến khiến đất nước bị chia cắt, sản xuất bị ảnh hưởng, đời sống nhân dân gặp nhiều khó khăn. Người dân phải chịu cảnh mất mùa, đói nghèo và những gánh nặng do chiến tranh gây ra."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Sự suy yếu của nhà Lê",
-      "caption": "Tư liệu minh họa: Sự suy yếu của nhà Lê (Chủ đề 3. Đại Việt từ thế kỉ XVI đến thế kỉ XVIII) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Map_of_Southern_and_Northern_Dynasties_of_Vietnam.png",
+      "alt": "Bản đồ minh họa cục diện Nam – Bắc triều ở Đại Việt khoảng năm 1570",
+      "caption": "Bản đồ minh họa phạm vi kiểm soát của các thế lực trong thời kì Nam – Bắc triều. Tác giả: TRMC, giấy phép CC BY-SA 4.0."
     },
     {
       "id": "blk-aud-1",
       "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Sự suy yếu của nhà Lê — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "url": "https://res.cloudinary.com/dshyrky7d/video/upload/v1797495887/ugteqrxzu0lyqumzylaj.mp3",
+      "title": "Audio bài học: Sự suy yếu của nhà Lê"
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Những nguyên nhân nào khiến nhà Hậu Lê suy yếu từ đầu thế kỉ XVI? (Gợi ý: Vua ăn chơi sa đọa, quan lại chia bè kết phái, tham nhũng, bỏ bê dân sinh.)\n2. Sự tranh giành quyền lực giữa các thế lực phong kiến dẫn đến hậu quả gì cho đất nước? (Gợi ý: Chiến tranh liên miên, đất nước bị chia cắt Nam – Bắc triều rồi Đàng Trong – Đàng Ngoài.)\n3. Người dân chịu ảnh hưởng như thế nào trong thời kì chiến tranh chia cắt?"
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Những biểu hiện nào cho thấy triều Lê sơ suy yếu từ đầu thế kỉ XVI?\n2. Năm 1527, sự kiện nào đã diễn ra? Năm 1533 có sự kiện quan trọng gì?\n3. Vì sao xuất hiện cục diện Nam – Bắc triều?\n4. Sông Gianh có vai trò gì trong việc phân chia Đàng Trong và Đàng Ngoài?\n5. Chiến tranh và tình trạng chia cắt đất nước đã ảnh hưởng như thế nào đến đời sống nhân dân?"
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Từ đầu thế kỉ XVI, triều Lê sơ suy yếu do triều chính rối ren và tranh giành quyền lực.\n- Năm 1527, nhà Mạc được thành lập; năm 1533, triều Lê Trung hưng ra đời, dẫn đến cục diện Nam – Bắc triều.\n- Xung đột Trịnh – Nguyễn diễn ra từ năm 1627 đến năm 1672. Sông Gianh trở thành ranh giới giữa Đàng Ngoài và Đàng Trong.\n- Chiến tranh phong kiến và tình trạng chia cắt gây nhiều khó khăn cho đất nước và nhân dân."
     }
   ]
 }

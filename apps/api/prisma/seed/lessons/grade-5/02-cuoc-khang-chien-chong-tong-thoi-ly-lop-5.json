@@ -2,8 +2,8 @@
   "title": "Cuộc kháng chiến chống Tống thời Lý",
   "slug": "02-cuoc-khang-chien-chong-tong-thoi-ly-lop-5",
   "chapter": "Chủ đề 1. Đại Việt thời Lý – Trần",
-  "summary": "Tìm hiểu cuộc kháng chiến chống quân Tống xâm lược (1075–1077) dưới sự lãnh đạo tài tình của Thái úy Lý Thường Kiệt.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "summary": "Tìm hiểu cuộc kháng chiến chống quân Tống xâm lược (1075–1077), vai trò lãnh đạo của Thái úy Lý Thường Kiệt, chiến thắng trên phòng tuyến sông Như Nguyệt và tinh thần bảo vệ độc lập của quân dân Đại Việt.",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/ca/T%C6%B0%E1%BB%A3ng_L%C3%BD_Th%C6%B0%E1%BB%9Dng_Ki%E1%BB%87t_t%E1%BA%A1i_B%E1%BA%A3o_t%C3%A0ng_l%E1%BB%8Bch_s%E1%BB%AD_qu%C3%A2n_s%E1%BB%B1_Vi%E1%BB%87t_Nam%2C_H%C3%A0_N%E1%BB%99i_n%C4%83m_2017_%281%29.jpg",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 2,
@@ -20,73 +20,63 @@
   "characters": [
     {
       "slug": "ly-thuong-kiet",
-      "role": "Thái úy chỉ huy kháng chiến"
+      "role": "Thái úy nhà Lý, người giữ vai trò chỉ huy quan trọng trong cuộc kháng chiến chống Tống (1075–1077)"
     }
   ],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Cuộc kháng chiến chống Tống thời Lý",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Cuộc kháng chiến chống Tống thời Lý\" (Chủ đề 1. Đại Việt thời Lý – Trần).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Cuộc kháng chiến chống Tống thời Lý",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Cuộc kháng chiến chống Tống thời Lý\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Cuộc kháng chiến chống Tống thời Lý",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Cuộc kháng chiến chống Tống thời Lý\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Cuộc kháng chiến chống Tống thời Lý",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Cuộc kháng chiến chống Tống thời Lý\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được nguyên nhân, diễn biến chính của cuộc kháng chiến chống Tống (1075–1077).\n- Hiểu được chiến lược \"Tiên phát chế nhân\" và phòng tuyến sông Như Nguyệt của Lý Thường Kiệt.\n- Nêu được ý nghĩa bài thơ thần *Nam quốc sơn hà*."
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được nguyên nhân và các giai đoạn chính của cuộc kháng chiến chống Tống (1075–1077).\n- Biết được vai trò của Thái úy Lý Thường Kiệt trong cuộc kháng chiến.\n- Trình bày được ý nghĩa của chiến thắng trên phòng tuyến sông Như Nguyệt.\n- Hiểu được tinh thần yêu nước và ý chí bảo vệ độc lập của quân dân Đại Việt."
+    },
+    {
+      "id": "blk-audio-01",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/dshyrky7d/video/upload/v1797495305/history-learning/lessons/audio/es4mf5q16vejdehrqsbn.mp3",
+      "title": "Audio bài học: Cuộc kháng chiến chống Tống thời Lý"
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### Chủ động tiến công để tự vệ (1075)\n- Trước âm mưu xâm lược Đại Việt của nhà Tống, Thái úy **Lý Thường Kiệt** chủ trương \"Ngồi yên đợi giặc không bằng đem quân đánh trước để chặn thế mạnh của giặc\".\n- Cuối năm 1075, quân Đại Việt đánh tan các căn cứ tập kết của quân Tống ở Ung Châu, Khâm Châu, Liêm Châu rồi chủ động rút về nước phòng thủ.\n\n### Chiến thắng trên phòng tuyến sông Như Nguyệt (1077)\n- Đầu năm 1077, 30 vạn quân Tống kéo sang bị chặn đứng trước phòng tuyến vững chắc bên bờ nam **sông Như Nguyệt** (sông Cầu).\n- Đêm tối, bài thơ *Nam quốc sơn hà* vang lên khích lệ tinh thần quân sĩ. Lý Thường Kiệt tổ chức phản công bất ngờ, đánh tan quân Tống, buộc chúng phải giảng hòa và rút quân về nước."
+      "text": "## 2. Kiến thức trọng tâm\n\n### Hoàn cảnh cuộc kháng chiến\n\n- Giữa thế kỉ XI, nhà Tống có âm mưu xâm lược Đại Việt.\n- Trước nguy cơ đó, triều đình nhà Lý tích cực chuẩn bị bảo vệ đất nước và giao cho Thái úy **Lý Thường Kiệt** giữ vai trò chỉ huy quan trọng.\n- Cuộc kháng chiến chống Tống thời Lý diễn ra trong giai đoạn **1075–1077**.\n\n### Giai đoạn thứ nhất: Chủ động tiến công để tự vệ (1075–1076)\n\n- Lý Thường Kiệt chủ trương chủ động hành động để làm thất bại kế hoạch chuẩn bị xâm lược của nhà Tống.\n- Cuối năm 1075, quân Đại Việt tiến vào các khu vực Ung Châu, Khâm Châu và Liêm Châu thuộc đất Tống.\n- Sau khi đạt được mục tiêu làm suy yếu sự chuẩn bị của đối phương, quân Đại Việt rút về nước để chuẩn bị bảo vệ đất nước.\n\nChủ trương này thường được gọi là **“tiên phát chế nhân”**, nghĩa là chủ động hành động trước để giành thế chủ động, nhằm bảo vệ đất nước trước nguy cơ xâm lược.\n\n### Giai đoạn thứ hai: Kháng chiến chống quân Tống xâm lược (1077)\n\n- Năm 1077, quân Tống tiến vào Đại Việt.\n- Quân dân nhà Lý tổ chức kháng chiến và ngăn chặn bước tiến của quân Tống tại phòng tuyến bên bờ nam **sông Như Nguyệt**, nay thuộc khu vực sông Cầu, tỉnh Bắc Ninh.\n- Cuộc chiến đấu diễn ra quyết liệt. Quân dân Đại Việt kiên cường bảo vệ phòng tuyến, khiến quân Tống gặp nhiều khó khăn và không đạt được mục tiêu xâm lược.\n- Sau đó, Lý Thường Kiệt chủ động đề nghị giảng hòa. Quân Tống chấp nhận và rút quân về nước.\n\n### Bài thơ Nam quốc sơn hà\n\n- Trong cuộc kháng chiến, bài thơ **Nam quốc sơn hà** được tương truyền là đã vang lên để cổ vũ tinh thần quân sĩ.\n- Bài thơ khẳng định chủ quyền của đất nước và ý chí kiên quyết bảo vệ non sông.\n- Tác phẩm thường được xem là bản tuyên ngôn độc lập đầu tiên của dân tộc. Tuy nhiên, tác giả chính xác của bài thơ hiện chưa được xác định chắc chắn.\n\n### Ý nghĩa lịch sử\n\n- Cuộc kháng chiến kết thúc thắng lợi, bảo vệ nền độc lập của Đại Việt.\n- Thể hiện tinh thần đoàn kết, lòng yêu nước và ý chí kiên cường của quân dân nhà Lý.\n- Khẳng định vai trò lãnh đạo và tài năng của Lý Thường Kiệt trong công cuộc bảo vệ đất nước."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Cuộc kháng chiến chống Tống thời Lý",
-      "caption": "Tư liệu minh họa: Cuộc kháng chiến chống Tống thời Lý (Chủ đề 1. Đại Việt thời Lý – Trần) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/T%C6%B0%E1%BB%A3ng_L%C3%BD_Th%C6%B0%E1%BB%9Dng_Ki%E1%BB%87t_t%E1%BA%A1i_B%E1%BA%A3o_t%C3%A0ng_l%E1%BB%8Bch_s%E1%BB%AD_qu%C3%A2n_s%E1%BB%B1_Vi%E1%BB%87t_Nam%2C_H%C3%A0_N%E1%BB%99i_n%C4%83m_2017_%281%29.jpg",
+      "alt": "Tượng bán thân Lý Thường Kiệt tại Bảo tàng Lịch sử Quân sự Việt Nam",
+      "caption": "Tượng Lý Thường Kiệt – vị Thái úy có vai trò quan trọng trong cuộc kháng chiến chống Tống thời Lý."
     },
     {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Cuộc kháng chiến chống Tống thời Lý — [Thay bằng file audio Cloudinary thực tế]"
+      "id": "blk-img-2",
+      "type": "image",
+      "url": "https://vnanet.vn/Data/Articles/2023/03/13/6625606/vna_potal_uy_nghiem_den_tho_thai_uy_ly_thuong_kiet_bac_ninh_stand.jpg",
+      "alt": "Không gian thờ tự tại đền thờ Thái úy Lý Thường Kiệt ở Bắc Ninh",
+      "caption": "Đền thờ Thái úy Lý Thường Kiệt tại Bắc Ninh, di tích tưởng niệm vị danh tướng gắn với chiến thắng trên sông Như Nguyệt."
     },
     {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "id": "blk-img-3",
+      "type": "image",
+      "url": "https://i.ex-cdn.com/danviet.vn/files/news/2025/08/27/lang-quan-ho-ben-song-cau-sau-sap-nhap-tinh-bac-ninh-voi-bac-giang-1-0813.jpg",
+      "alt": "Cảnh sông Cầu với làng xóm ven bờ",
+      "caption": "Cảnh sông Cầu ngày nay. Sông Cầu gắn với phòng tuyến sông Như Nguyệt trong cuộc kháng chiến năm 1077."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Thế nào là chủ trương \"Tiên phát chế nhân\" của Lý Thường Kiệt? (Gợi ý: Chủ động đánh trước vào nơi tập kết lương thảo, quân đội của giặc để tự vệ.)\n2. Trận quyết chiến chống quân Tống năm 1077 diễn ra ở đâu? (Gợi ý: Trên phòng tuyến sông Như Nguyệt.)\n3. Vì sao bài thơ *Nam quốc sơn hà* được coi là bản Tuyên ngôn Độc lập đầu tiên của nước ta?"
+      "text": "## 3. Các mốc thời gian cần nhớ\n\n- **1075:** Quân Đại Việt chủ động tiến công vào các khu vực tập kết của quân Tống để phá bỏ kế hoạch chuẩn bị xâm lược.\n- **1076:** Quân Đại Việt hoàn tất việc rút về và tiếp tục chuẩn bị kháng chiến.\n- **1077:** Quân dân Đại Việt chiến đấu chống quân Tống trên phòng tuyến sông Như Nguyệt; cuộc kháng chiến kết thúc thắng lợi.\n\n**Địa danh quan trọng:** Phòng tuyến sông Như Nguyệt gắn với sông Cầu, thuộc khu vực tỉnh Bắc Ninh ngày nay."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Câu hỏi ôn tập\n\n1. Cuộc kháng chiến chống Tống thời Lý diễn ra trong khoảng thời gian nào?\n2. Ai là người giữ vai trò chỉ huy quan trọng trong cuộc kháng chiến?\n3. Chủ trương “tiên phát chế nhân” của Lý Thường Kiệt được hiểu như thế nào?\n4. Phòng tuyến sông Như Nguyệt gắn với dòng sông nào?\n5. Bài thơ Nam quốc sơn hà thể hiện nội dung và tinh thần gì?\n6. Cuộc kháng chiến chống Tống thắng lợi có ý nghĩa như thế nào đối với Đại Việt?"
+    },
+    {
+      "id": "blk-5",
+      "type": "text",
+      "text": "## 5. Ghi nhớ\n\n- Cuộc kháng chiến chống Tống thời Lý diễn ra trong giai đoạn **1075–1077**.\n- Lý Thường Kiệt giữ vai trò chỉ huy quan trọng, đề ra chủ trương chủ động tiến công để tự vệ.\n- Năm 1077, quân dân Đại Việt bảo vệ thành công đất nước trong cuộc chiến đấu trên phòng tuyến sông Như Nguyệt.\n- Bài thơ Nam quốc sơn hà thể hiện ý thức độc lập, chủ quyền và tinh thần yêu nước.\n\n**Ý nghĩa:** Chiến thắng chống Tống thời Lý đã bảo vệ nền độc lập của Đại Việt, thể hiện sức mạnh đoàn kết và ý chí kiên cường của dân tộc."
     }
   ]
 }

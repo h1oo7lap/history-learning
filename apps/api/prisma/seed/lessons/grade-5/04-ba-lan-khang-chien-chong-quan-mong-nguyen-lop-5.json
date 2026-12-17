@@ -2,8 +2,8 @@
   "title": "Ba lần kháng chiến chống quân Mông – Nguyên",
   "slug": "04-ba-lan-khang-chien-chong-quan-mong-nguyen-lop-5",
   "chapter": "Chủ đề 1. Đại Việt thời Lý – Trần",
-  "summary": "Tóm tắt diễn biến và những chiến công oanh liệt trong 3 lần kháng chiến chống quân xâm lược Mông – Nguyên (1258, 1285, 1287–1288).",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "summary": "Tìm hiểu ba lần kháng chiến chống quân Mông – Nguyên (1258, 1285, 1287–1288), vai trò của các vị vua Trần, Trần Hưng Đạo và tinh thần đoàn kết của quân dân Đại Việt.",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/95/Statue_of_Tran_Hung_Dao_at_Me_Linh_Square.jpg",
   "difficulty": "EASY",
   "estimatedTime": 10,
   "displayOrder": 4,
@@ -20,75 +20,58 @@
   "characters": [
     {
       "slug": "tran-hung-dao",
-      "role": "Quốc công Tiết chế"
+      "role": "Quốc công Tiết chế, vị chỉ huy quân sự có vai trò đặc biệt quan trọng trong hai lần kháng chiến chống quân Nguyên năm 1285 và 1287–1288"
     }
   ],
   "events": [
     "hoi-nghi-dien-hong"
   ],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Ba lần kháng chiến chống quân Mông – Nguyên",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Ba lần kháng chiến chống quân Mông – Nguyên\" (Chủ đề 1. Đại Việt thời Lý – Trần).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Ba lần kháng chiến chống quân Mông – Nguyên",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Ba lần kháng chiến chống quân Mông – Nguyên\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Ba lần kháng chiến chống quân Mông – Nguyên",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Ba lần kháng chiến chống quân Mông – Nguyên\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Ba lần kháng chiến chống quân Mông – Nguyên",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Ba lần kháng chiến chống quân Mông – Nguyên\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Kể được thời gian và các chiến thắng tiêu biểu của 3 lần kháng chiến chống Mông – Nguyên.\n- Hiểu được kế sách \"vườn không nhà trống\" và tinh thần quyết chiến của quân dân nhà Trần.\n- Nêu được ý nghĩa lịch sử của chiến thắng chống quân Mông – Nguyên."
+      "text": "## 1. Mục tiêu bài học\n\n- Nêu được thời gian diễn ra ba lần kháng chiến chống quân Mông – Nguyên.\n- Kể tên được một số chiến thắng tiêu biểu trong các cuộc kháng chiến.\n- Biết được vai trò của Trần Hưng Đạo và Hội nghị Diên Hồng.\n- Hiểu được nguyên nhân thắng lợi và ý nghĩa lịch sử của ba lần kháng chiến."
+    },
+    {
+      "id": "blk-audio-01",
+      "type": "audio",
+      "url": "https://res.cloudinary.com/dshyrky7d/video/upload/v1797495882/wvfz3bwhn5harg8nbqmb.mp3",
+      "title": "Audio bài học: Ba lần kháng chiến chống quân Mông – Nguyên"
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### Lần thứ nhất (1258)\n- Quân Mông Cổ tràn vào Đại Việt. Triều đình nhà Trần thực hiện kế sách **\"vườn không nhà trống\"** rút khỏi Thăng Long, sau đó phản công đánh thắng ở **Đông Bộ Đầu**, đẩy lùi quân giặc.\n\n### Lần thứ hai (1285)\n- 50 vạn quân Nguyên do Thoát Hoan chỉ huy xâm lược nước ta. Trước thế giặc mạnh, Hội nghị **Diên Hồng** thể hiện quyết tâm \"Sát Thát\" của toàn dân.\n- Quân ta phản công thắng lớn ở **Hàm Tử, Chương Dương, Tây Kết**, giải phóng Thăng Long.\n\n### Lần thứ ba (1287–1288)\n- Quân Nguyên kéo sang lần nữa. Trần Hưng Đạo đánh chìm đoàn thuyền lương của Trương Văn Hổ ở **Vân Đồn**, rồi nhử thủy quân giặc vào bãi cọc trên **sông Bạch Đằng** (năm 1288), tiêu diệt hoàn toàn cánh quân của Ô Mã Nhi."
+      "text": "## 2. Kiến thức trọng tâm\n\nTrong thế kỉ XIII, quân Mông Cổ và sau đó là quân Nguyên nhiều lần đem quân xâm lược Đại Việt. Dưới sự lãnh đạo của triều Trần, quân dân ta đã ba lần kháng chiến và giành thắng lợi.\n\n### Lần thứ nhất (1258)\n\n- Năm **1258**, quân Mông Cổ tiến vào Đại Việt.\n- Trước sức ép của quân xâm lược, triều đình nhà Trần chủ động rút khỏi Thăng Long để bảo toàn lực lượng.\n- Quân dân nhà Trần sau đó phản công và giành thắng lợi tại **Đông Bộ Đầu**, buộc quân Mông Cổ phải rút khỏi Đại Việt.\n- Cuộc kháng chiến lần thứ nhất kết thúc thắng lợi, bảo vệ nền độc lập của đất nước.\n\n### Lần thứ hai (1285)\n\n- Năm **1285**, quân Nguyên mở cuộc xâm lược Đại Việt lần thứ hai.\n- Trước nguy cơ đất nước bị xâm lược, triều Trần tổ chức Hội nghị **Diên Hồng** vào đầu năm 1285. Các bô lão được hỏi ý kiến về việc đánh hay hòa và thể hiện quyết tâm chống giặc.\n- Trần Hưng Đạo giữ vai trò chỉ huy quan trọng trong cuộc kháng chiến.\n- Quân dân Đại Việt giành nhiều chiến thắng tiêu biểu tại **Hàm Tử, Chương Dương và Tây Kết**, từng bước giành lại thế chủ động và giải phóng Thăng Long.\n- Quân Nguyên thất bại và phải rút về nước.\n\n### Lần thứ ba (1287–1288)\n\n- Cuối năm **1287**, quân Nguyên tiếp tục xâm lược Đại Việt lần thứ ba.\n- Quân dân nhà Trần tiếp tục đoàn kết, kiên cường kháng chiến dưới sự lãnh đạo của triều đình và Trần Hưng Đạo.\n- Chiến thắng tại khu vực **Vân Đồn** góp phần làm thất bại kế hoạch tiếp tế của quân Nguyên.\n- Năm **1288**, quân dân Đại Việt giành chiến thắng quyết định trên **sông Bạch Đằng**. Ô Mã Nhi bị bắt, cuộc xâm lược của quân Nguyên thất bại.\n- Đây là chiến thắng lớn, kết thúc ba lần kháng chiến chống quân Mông – Nguyên của nhà Trần.\n\n### Nguyên nhân thắng lợi\n\n- Quân dân Đại Việt có lòng yêu nước, ý chí quyết tâm bảo vệ độc lập.\n- Nhân dân và triều đình đoàn kết, cùng chung sức chống giặc.\n- Nhà Trần có sự lãnh đạo và chỉ huy tài tình của các vị vua cùng nhiều danh tướng, tiêu biểu là Trần Hưng Đạo.\n- Triều đình có sự chuẩn bị và chủ trương kháng chiến phù hợp với tình hình đất nước.\n\n### Ý nghĩa lịch sử\n\n- Đánh bại các cuộc xâm lược của quân Mông – Nguyên, bảo vệ nền độc lập và chủ quyền của Đại Việt.\n- Khẳng định sức mạnh đoàn kết và tinh thần yêu nước của dân tộc.\n- Để lại nhiều bài học quý báu về đoàn kết, ý chí tự chủ và trách nhiệm bảo vệ đất nước."
     },
     {
       "id": "blk-img-1",
       "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Ba lần kháng chiến chống quân Mông – Nguyên",
-      "caption": "Tư liệu minh họa: Ba lần kháng chiến chống quân Mông – Nguyên (Chủ đề 1. Đại Việt thời Lý – Trần) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Statue_of_Tran_Hung_Dao_at_Me_Linh_Square.jpg",
+      "alt": "Tượng đài Trần Hưng Đạo tại quảng trường Mê Linh, Thành phố Hồ Chí Minh",
+      "caption": "Tượng đài Trần Hưng Đạo – vị danh tướng có vai trò chỉ huy quan trọng trong hai cuộc kháng chiến chống quân Nguyên năm 1285 và 1287–1288."
     },
     {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Ba lần kháng chiến chống quân Mông – Nguyên — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "id": "blk-img-2",
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/C%E1%BB%8Dc_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng.jpg",
+      "alt": "Hình ảnh minh họa bãi cọc và trận thủy chiến trên sông Bạch Đằng",
+      "caption": "Hình ảnh minh họa chiến thắng Bạch Đằng năm 1288 – chiến thắng quyết định trong cuộc kháng chiến chống quân Nguyên lần thứ ba."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Quân dân nhà Trần đã chiến thắng quân Mông – Nguyên vào những năm nào? (Gợi ý: 1258, 1285 và 1287–1288.)\n2. Kể tên những trận đánh nổi tiếng trong 3 lần kháng chiến chống Mông – Nguyên. (Gợi ý: Đông Bộ Đầu, Hàm Tử, Chương Dương, Vân Đồn, Bạch Đằng.)\n3. Kế sách \"vườn không nhà trống\" đã gây khó khăn gì cho quân giặc? (Gợi ý: Khiến giặc thiếu lương thực, mệt mỏi rồi bị ta phản công tiêu diệt.)"
+      "text": "## 3. Các mốc thời gian cần nhớ\n\n- **1258:** Kháng chiến chống quân Mông Cổ lần thứ nhất, chiến thắng Đông Bộ Đầu.\n- **1282:** Hội nghị Bình Than được tổ chức để bàn kế hoạch chống quân Nguyên.\n- **1285:** Kháng chiến lần thứ hai; Hội nghị Diên Hồng và các chiến thắng Hàm Tử, Chương Dương, Tây Kết.\n- **1287–1288:** Kháng chiến lần thứ ba chống quân Nguyên.\n- **1288:** Chiến thắng Bạch Đằng, kết thúc ba lần kháng chiến.\n\n**Ghi nhớ:** Ba lần kháng chiến diễn ra vào các năm 1258, 1285 và 1287–1288."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Câu hỏi ôn tập\n\n1. Ba lần kháng chiến chống quân Mông – Nguyên diễn ra vào những năm nào?\n2. Chiến thắng Đông Bộ Đầu gắn với cuộc kháng chiến lần thứ mấy?\n3. Hội nghị Diên Hồng được tổ chức nhằm thể hiện điều gì?\n4. Kể tên một số chiến thắng tiêu biểu trong cuộc kháng chiến năm 1285.\n5. Chiến thắng Bạch Đằng năm 1288 có ý nghĩa như thế nào?\n6. Theo em, những yếu tố nào đã giúp quân dân Đại Việt chiến thắng quân Mông – Nguyên?"
+    },
+    {
+      "id": "blk-5",
+      "type": "text",
+      "text": "## 5. Ghi nhớ\n\n- Nhà Trần đã ba lần đánh bại quân Mông – Nguyên vào các năm **1258, 1285 và 1287–1288**.\n- Những chiến thắng tiêu biểu gồm Đông Bộ Đầu, Hàm Tử, Chương Dương, Tây Kết và Bạch Đằng.\n- Trần Hưng Đạo là vị danh tướng có vai trò đặc biệt quan trọng trong hai cuộc kháng chiến sau.\n- Hội nghị Diên Hồng thể hiện tinh thần đồng lòng chống giặc của các bô lão và nhân dân.\n\n**Ý nghĩa:** Ba lần kháng chiến thắng lợi đã bảo vệ nền độc lập của Đại Việt, thể hiện lòng yêu nước, tinh thần đoàn kết và ý chí kiên cường của dân tộc."
     }
   ]
 }
