@@ -155,11 +155,13 @@ export function DataTable<T extends { id: string }>({
     onPageChange(1);
  };
 
- const lastDataRef = useRef<PaginatedData<T> | undefined>(data);
- if (data) {
-    lastDataRef.current = data;
- }
- const activeData = data ?? (isLoading ? lastDataRef.current : undefined);
+ const [lastData, setLastData] = useState<PaginatedData<T> | undefined>(data);
+ useEffect(() => {
+    if (data) {
+       setLastData(data);
+    }
+ }, [data]);
+ const activeData = data ?? (isLoading ? lastData : undefined);
  const showInitialLoading = isLoading && !activeData;
  const hasFilters = Boolean(search || statusFilter || hasExtraFilters);
  const totalPages = activeData?.totalPages ?? 1;
