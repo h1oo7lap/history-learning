@@ -124,17 +124,19 @@ export class VideoService {
     const orderBy: Prisma.HistoricalVideoOrderByWithRelationInput[] =
       query.sort === 'title'
         ? [{ title: 'asc' }, { id: 'asc' }]
-        : [
-            {
-              publishedAt: {
-                sort: query.sort === 'oldest' ? 'asc' : 'desc',
-                nulls: 'last',
+        : admin
+          ? [{ createdAt: query.sort === 'oldest' ? 'asc' : 'desc' }, { id: 'asc' }]
+          : [
+              {
+                publishedAt: {
+                  sort: query.sort === 'oldest' ? 'asc' : 'desc',
+                  nulls: 'last',
+                },
               },
-            },
-            { createdAt: 'desc' },
-            { id: 'asc' },
-          ];
-    const pageSize = 12;
+              { createdAt: 'desc' },
+              { id: 'asc' },
+            ];
+    const pageSize = admin ? 7 : 12;
     const skip = (query.page - 1) * pageSize;
     if (!admin && where.progress?.some && query.sort === 'newest') {
       const [total, rows] = await this.db.$transaction([

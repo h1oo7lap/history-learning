@@ -155,8 +155,14 @@ export function DataTable<T extends { id: string }>({
     onPageChange(1);
  };
 
+ const lastDataRef = useRef<PaginatedData<T> | undefined>(data);
+ if (data) {
+    lastDataRef.current = data;
+ }
+ const activeData = data ?? (isLoading ? lastDataRef.current : undefined);
+ const showInitialLoading = isLoading && !activeData;
  const hasFilters = Boolean(search || statusFilter || hasExtraFilters);
- const totalPages = data?.totalPages ?? 1;
+ const totalPages = activeData?.totalPages ?? 1;
  const defaultStatusOptions = statusOptions ?? [
     { value: 'ACTIVE', label: 'Hoạt động' },
     { value: 'INACTIVE', label: 'Ẩn' },
@@ -233,8 +239,8 @@ export function DataTable<T extends { id: string }>({
       )}
 
       {/* Table card */}
-      <div className="card" style={{ overflow: 'hidden' }}>
-        {isLoading ? (
+      <div className="card" style={{ overflow: 'hidden', opacity: isLoading && activeData ? 0.6 : 1, pointerEvents: isLoading && activeData ? 'none' : undefined, transition: 'opacity 150ms ease' }}>
+        {showInitialLoading ? (
           <div style={{ padding: '3rem', textAlign: 'center', color: 'var(--muted)' }}>
             <div
               className="data-table-spinner"
@@ -258,7 +264,7 @@ export function DataTable<T extends { id: string }>({
               Vui lòng kiểm tra kết nối và thử lại.
             </p>
           </div>
-        ) : !data?.items.length ? (
+        ) : !activeData?.items.length ? (
           <div style={{ padding: '3rem', textAlign: 'center' }}>
             <div style={{ fontSize: '3rem', marginBottom: '1rem', opacity: 0.5 }}>{entityIcon}</div>
             <h3 style={{ fontWeight: 700, marginBottom: '0.5rem' }}>
@@ -302,12 +308,12 @@ export function DataTable<T extends { id: string }>({
                 </tr>
               </thead>
               <tbody>
-                {data.items.map((item, rowIdx) => (
+                {activeData.items.map((item, rowIdx) => (
                   <tr
                     key={item.id}
                     style={{
                       borderBottom:
-                        rowIdx < data.items.length - 1 ? '1px solid var(--border)' : 'none',
+                        rowIdx < activeData.items.length - 1 ? '1px solid var(--border)' : 'none',
                       transition: 'background 0.12s ease',
                     }}
                     onMouseEnter={(e) => (e.currentTarget.style.background = 'var(--surface-2)')}
@@ -369,7 +375,7 @@ export function DataTable<T extends { id: string }>({
       </div>
 
       {/* Pagination */}
-      {data && (totalPages > 1 || data.total > 0) && (
+      {activeData && (totalPages > 1 || activeData.total > 0) && (
         <div
           style={{
             display: 'flex',
@@ -382,7 +388,7 @@ export function DataTable<T extends { id: string }>({
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', flexWrap: 'wrap' }}>
             <p style={{ color: 'var(--muted)', fontSize: '0.875rem', margin: 0 }}>
-              Tổng cộng <strong>{data.total}</strong> {entityLabel.toLowerCase()}
+              Tổng cộng <strong>{activeData.total}</strong> {entityLabel.toLowerCase()}
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
               <span style={{ fontSize: '0.875rem', color: 'var(--muted)', whiteSpace: 'nowrap' }}>
