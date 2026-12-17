@@ -3,7 +3,7 @@
   "slug": "03-su-sup-do-cua-trat-tu-hai-cuc-lop-12",
   "chapter": "Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh",
   "summary": "Phân tích nguyên nhân dẫn đến sự sụp đổ của Trật tự hai cực I-an-ta (1989–1991) và tác động sâu sắc tới cấu trúc quyền lực toàn cầu.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 3,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Sự sụp đổ của trật tự hai cực",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Sự sụp đổ của trật tự hai cực\" (Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Sự sụp đổ của trật tự hai cực",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Sự sụp đổ của trật tự hai cực\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Sự sụp đổ của trật tự hai cực",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Sự sụp đổ của trật tự hai cực\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Sự sụp đổ của trật tự hai cực",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Sự sụp đổ của trật tự hai cực\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Phân tích được các nguyên nhân dẫn tới sự sụp đổ của Trật tự hai cực I-an-ta.\n- Nêu được tác động của sự sụp đổ này đối với cục diện thế giới sau năm 1991.\n- Liên hệ được sự thay đổi vị thế của các cường quốc lớn."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Phân tích được những nguyên nhân cơ bản dẫn đến sự sụp đổ của Trật tự thế giới hai cực I-an-ta (1989–1991).\n- Trình bày được các sự kiện đánh dấu quá trình tan rã của hệ thống hai cực.\n- Đánh giá được tác động của sự sụp đổ Trật tự hai cực đối với cấu trúc quyền lực và quan hệ quốc tế từ cuối thế kỉ XX."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Nguyên nhân sụp đổ\n- Cuộc chạy đua vũ trang kéo dài làm suy kiệt nền kinh tế cả hai siêu cường (đặc biệt là Liên Xô).\n- Sự vươn lên mạnh mẽ của Tây Âu, Nhật Bản, Trung Quốc và các nước công nghiệp mới làm suy giảm vị thế độc tôn của Mỹ và Liên Xô.\n- Cuộc khủng hoảng và sự sụp đổ của chế độ XHCN ở **Đông Âu (1989)** và **Liên Xô (1991)** đã làm một cực của trật tự biến mất.\n\n### 2. Tác động đối với thế giới\n- Chấm dứt thời kì đối đầu ý thức hệ kéo dài hơn 40 năm, mở ra xu thế **hòa bình, hợp tác, đối thoại và phát triển**.\n- Hình thành trật tự thế giới mới theo xu hướng **đa cực, nhiều trung tâm**; vai trò của các tổ chức liên kết khu vực và quốc tế gia tăng."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Sự sụp đổ của trật tự hai cực",
-      "caption": "Tư liệu minh họa: Sự sụp đổ của trật tự hai cực (Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Sự sụp đổ của trật tự hai cực — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nguyên nhân dẫn đến sự sụp đổ của Trật tự hai cực I-an-ta\n\nSự sụp đổ của Trật tự hai cực I-an-ta là kết quả tổng hợp của nhiều yếu tố khách quan và chủ quan tích tụ trong suốt hơn bốn thập kỉ:\n\n- **Gánh nặng chạy đua vũ trang kéo dài:** Cuộc chạy đua vũ trang giữa Liên Xô và Mỹ tiêu tốn nguồn lực tài chính, vật chất khổng lồ, làm suy giảm nghiêm trọng sức mạnh kinh tế của cả hai siêu cường, đặc biệt là Liên Xô.\n- **Sự vươn lên của các trung tâm kinh tế – chính trị mới:** Tây Âu (với sự hình thành Cộng đồng châu Âu – EC) và Nhật Bản vươn lên mạnh mẽ thành những trung tâm kinh tế – tài chính lớn, cạnh tranh trực tiếp với Mỹ. Phong trào giải phóng dân tộc thắng lợi làm thay đổi bản đồ chính trị thế giới, nhiều nước thoát khỏi sự chi phối đơn thuần của hai cực.\n- **Cuộc khủng hoảng toàn diện và sự sụp đổ của Liên Xô cùng các nước Đông Âu:** Mô hình kinh tế kế hoạch hóa tập trung kéo dài bộc lộ sự trì trệ, thiếu năng động. Từ năm **1985**, công cuộc cải tổ (*Perestroika*) do M. Goóc-ba-chốp khởi xướng phạm nhiều sai lầm nghiêm trọng về đường lối chính trị và kinh tế, làm mất vai trò lãnh đạo của Đảng Cộng sản, kích thích xu hướng li khai và dẫn đến khủng hoảng trầm trọng.\n- **Xu thế hòa hoãn và đối thoại:** Sự chuyển hướng từ đối đầu sang đối thoại giữa Mỹ và Liên Xô từ nửa sau thập niên 1980 khiến cơ chế tồn tại dựa trên sự đối lập hai phe mất dần cơ sở.\n\n### 2.2. Diễn biến quá trình sụp đổ (1989–1991)\n\n- **Năm 1989:** Chế độ xã hội chủ nghĩa ở hàng loạt nước Đông Âu (Ba Lan, Hung-ga-ri, Tiệp Khắc, Ru-ma-ni, Cộng hòa Dân chủ Đức...) sụp đổ. Ngày **9/11/1989**, Bức tường Béc-lin sụp đổ.\n- **Tháng 12/1989:** Tại cuộc gặp Man-ta, Liên Xô và Mỹ tuyên bố chấm dứt Chiến tranh lạnh.\n- **Tháng 10/1990:** Nước Đức chính thức thống nhất.\n- **Năm 1991:** Hội đồng Tương trợ Kinh tế (SEV, 6/1991) và Tổ chức Hiệp ước Vác-sa-va (7/1991) lần lượt giải thể.\n- **Tháng 12/1991:** Ngày 25/12/1991, Tổng thống Liên Xô M. Goóc-ba-chốp tuyên bố từ chức; ngày **26/12/1991**, Liên Xô chính thức tan rã thành 15 nước cộng hòa độc lập. Với sự biến mất của một cực là Liên Xô, **Trật tự thế giới hai cực I-an-ta hoàn toàn sụp đổ**.\n\n### 2.3. Tác động đối với quan hệ quốc tế\n\n- **Chấm dứt thời kì đối đầu Đông – Tây** kéo dài hơn 40 năm, mở ra triển vọng giải quyết hòa bình nhiều cuộc xung đột khu vực (như vấn đề Cam-pu-chia, Áp-ga-ni-xtan, Na-mi-bi-a).\n- **Làm thay đổi căn bản cấu trúc quyền lực toàn cầu:** Một cực sụp đổ khiến Mỹ tạm thời giữ ưu thế siêu cường duy nhất, nhưng thế giới nhanh chóng vận động theo xu hướng **đa cực**, với sự trỗi dậy của Trung Quốc, Liên minh châu Âu (EU), Nhật Bản, Liên bang Nga và Ấn Độ.\n- **Thúc đẩy xu thế đối thoại, hợp tác và toàn cầu hóa:** Các quốc gia chuyển trọng tâm sang phát triển kinh tế, khoa học – công nghệ và hội nhập quốc tế."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Sự kiện nào đánh dấu Trật tự hai cực I-an-ta chính thức sụp đổ hoàn toàn? (Gợi ý: Sự tan rã của Liên Xô tháng 12/1991.)\n2. Ngoài sự tan rã của Liên Xô, những yếu tố nào từ kinh tế thế giới đã làm xói mòn Trật tự hai cực? (Gợi ý: Sự vươn lên cạnh tranh của Tây Âu, Nhật Bản và tác động của cách mạng khoa học – kĩ thuật.)\n3. Trật tự thế giới sau năm 1991 chuyển dịch theo xu hướng chủ đạo nào?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Vì sao cuộc chạy đua vũ trang kéo dài lại góp phần làm suy yếu Trật tự hai cực I-an-ta?\n\nGợi ý: Chạy đua vũ trang tiêu tốn nguồn lực kinh tế khổng lồ của cả Mỹ và Liên Xô, trong khi Tây Âu và Nhật Bản tận dụng cơ hội đầu tư cho kinh tế để vươn lên cạnh tranh.\n\n**Câu 2.** Công cuộc cải tổ ở Liên Xô từ năm 1985 có tác động như thế nào đến sự tồn tại của Liên Xô và Đông Âu?\n\nGợi ý: Cải tổ mắc nhiều sai lầm về đường lối chính trị – kinh tế, làm khủng hoảng trầm trọng hơn, dẫn tới sự sụp đổ của chế độ XHCN ở Đông Âu (1989) và sự tan rã của Liên Xô (12/1991).\n\n**Câu 3.** Kể tên các sự kiện chính đánh dấu sự sụp đổ hoàn toàn của Trật tự hai cực I-an-ta trong giai đoạn 1989–1991.\n\nGợi ý: Chế độ XHCN ở Đông Âu sụp đổ và Bức tường Béc-lin sụp đổ (1989); chấm dứt Chiến tranh lạnh (12/1989); Đức thống nhất (1990); SEV và Vác-sa-va giải thể (1991); Liên Xô tan rã (12/1991).\n\n**Câu 4.** Sự sụp đổ của Trật tự hai cực I-an-ta đã tác động như thế nào đến tương quan quyền lực toàn cầu?\n\nGợi ý: Kết thúc đối đầu Đông – Tây, Mỹ tạm thời giữ ưu thế siêu cường duy nhất nhưng không thể áp đặt trật tự đơn cực; thế giới bước vào thời kì chuyển sang trật tự đa cực."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Nguyên nhân cốt lõi dẫn đến sự sụp đổ của Trật tự hai cực I-an-ta là gánh nặng chạy đua vũ trang, sự vươn lên của các trung tâm mới và cuộc khủng hoảng toàn diện của Liên Xô – Đông Âu.\n- Sự kiện **Liên Xô tan rã (12/1991)** đánh dấu Trật tự hai cực I-an-ta chính thức chấm dứt.\n- Thế giới bước vào thời kì mới với xu thế hòa bình, hợp tác, phát triển kinh tế và vận động hướng tới **trật tự đa cực**."
     }
   ]
 }

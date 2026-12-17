@@ -3,7 +3,7 @@
   "slug": "06-cac-van-de-toan-cau-trong-the-ki-xxi-lop-12",
   "chapter": "Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh",
   "summary": "Tìm hiểu những thách thức an ninh phi truyền thống và vấn đề toàn cầu cấp bách trong thế kỉ XXI như biến đổi khí hậu, dịch bệnh, an ninh mạng và xung đột.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 6,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Các vấn đề toàn cầu trong thế kỉ XXI",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Các vấn đề toàn cầu trong thế kỉ XXI\" (Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Các vấn đề toàn cầu trong thế kỉ XXI",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Các vấn đề toàn cầu trong thế kỉ XXI\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Các vấn đề toàn cầu trong thế kỉ XXI",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Các vấn đề toàn cầu trong thế kỉ XXI\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Các vấn đề toàn cầu trong thế kỉ XXI",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Các vấn đề toàn cầu trong thế kỉ XXI\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Kể được các vấn đề toàn cầu cấp bách đang đặt ra cho nhân loại trong thế kỉ XXI.\n- Phân biệt được an ninh truyền thống và an ninh phi truyền thống.\n- Nhận thức được trách nhiệm chung tay của mỗi quốc gia và công dân toàn cầu."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Nhận diện được các vấn đề toàn cầu và thách thức an ninh phi truyền thống nổi bật trong thế kỉ XXI.\n- Phân tích được nguyên nhân, tác động của biến đổi khí hậu, dịch bệnh, an ninh mạng, xung đột khu vực và khoảng cách phát triển.\n- Nêu được vai trò của hợp tác quốc tế và trách nhiệm của mỗi quốc gia, công dân trong việc ứng phó với các vấn đề toàn cầu."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Những vấn đề toàn cầu nổi bật\n- **Biến đổi khí hậu và môi trường**: Trái Đất nóng lên, nước biển dâng, cạn kiệt tài nguyên thiên nhiên và ô nhiễm môi trường.\n- **Dịch bệnh xuyên biên giới**: Các đại dịch toàn cầu (tiêu biểu như COVID-19) tác động nghiêm trọng tới sức khỏe và kinh tế thế giới.\n- **An ninh phi truyền thống**: Khủng bố quốc tế, tội phạm mạng, an ninh lương thực, an ninh nguồn nước và bất bình đẳng xã hội.\n\n### 2. Yêu cầu hợp tác quốc tế\n- Không một quốc gia đơn lẻ nào có thể tự giải quyết các vấn đề toàn cầu -> đòi hỏi sự phối hợp đa phương thông qua **Liên hợp quốc** (17 Mục tiêu Phát triển Bền vững – SDGs) và các thỏa thuận quốc tế như **Thỏa thuận Pa-ri** về biến đổi khí hậu."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Các vấn đề toàn cầu trong thế kỉ XXI",
-      "caption": "Tư liệu minh họa: Các vấn đề toàn cầu trong thế kỉ XXI (Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Các vấn đề toàn cầu trong thế kỉ XXI — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Khái niệm và đặc điểm của các vấn đề toàn cầu\n\nBước sang thế kỉ **XXI**, trong bối cảnh toàn cầu hóa và cuộc Cách mạng công nghiệp lần thứ tư, nhân loại phải đối mặt với nhiều vấn đề có quy mô vượt ra ngoài biên giới quốc gia. Đây là những thách thức đòi hỏi sự phối hợp chung của cộng đồng quốc tế, bởi không một quốc gia đơn lẻ nào có thể tự giải quyết hoàn toàn.\n\nBên cạnh các vấn đề **an ninh truyền thống** (xung đột vũ trang, tranh chấp lãnh thổ, chạy đua vũ trang), các vấn đề **an ninh phi truyền thống** ngày càng gia tăng về mức độ phức tạp và tính cấp bách.\n\n### 2.2. Những vấn đề toàn cầu nổi bật trong thế kỉ XXI\n\n- **Biến đổi khí hậu và suy thoái môi trường:**\n  - Nhiệt độ trung bình toàn cầu tăng lên, băng tan, nước biển dâng và các hiện tượng thời tiết cực đoan (bão lớn, hạn hán, lũ lụt) diễn ra ngày càng nghiêm trọng.\n  - Cộng đồng quốc tế đã thúc đẩy nhiều cơ chế hợp tác như **Thỏa thuận Pa-ri về biến đổi khí hậu (2015)** nhằm cắt giảm khí thải nhà kính và hướng tới phát triển bền vững.\n\n- **Dịch bệnh truyền nhiễm và an ninh y tế:**\n  - Sự giao lưu, di chuyển quốc tế nhanh chóng khiến dịch bệnh dễ bùng phát trên quy mô toàn cầu, tiêu biểu là **đại dịch COVID-19 (từ cuối năm 2019)**.\n  - Đại dịch gây tổn thất nặng nề về tính mạng con người, làm gián đoạn chuỗi cung ứng và đặt ra yêu cầu tăng cường hợp tác y tế, chia sẻ vắc-xin và nâng cao năng lực y tế dự phòng.\n\n- **An ninh mạng và tác động của công nghệ số:**\n  - Tội phạm mạng, tấn công hệ thống thông tin, đánh cắp dữ liệu và lan truyền thông tin sai lệch trở thành mối đe dọa trực tiếp đối với an ninh quốc gia, kinh tế và đời sống xã hội.\n\n- **Xung đột khu vực, chủ nghĩa khủng bố và di cư:**\n  - Nhiều điểm nóng xung đột vẫn tiếp diễn ở Trung Đông, châu Phi, Đông Âu... kéo theo khủng hoảng nhân đạo, làn sóng người tị nạn và mất ổn định an ninh lương thực, năng lượng.\n\n- **Khoảng cách giàu – nghèo và già hóa dân số:**\n  - Sự chênh lệch phát triển giữa các nhóm nước và giữa các tầng lớp xã hội vẫn lớn; đồng thời nhiều nước phát triển đối mặt với tình trạng già hóa dân số.\n\n### 2.3. Hợp tác quốc tế và trách nhiệm của Việt Nam\n\n- **Liên hợp quốc** giữ vai trò trung tâm trong việc điều phối nỗ lực toàn cầu, tiêu biểu là **Chương trình nghị sự 2030 vì sự phát triển bền vững (17 mục tiêu SDGs)** thông qua năm **2015**.\n- **Việt Nam** là một trong những quốc gia chịu tác động nặng nề của biến đổi khí hậu và nước biển dâng (đặc biệt tại Đồng bằng sông Cửu Long). Việt Nam đã tích cực tham gia các cam kết quốc tế, trong đó có cam kết đạt mức **phát thải ròng bằng 0 (Net Zero) vào năm 2050** tại Hội nghị COP26 (2021)."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Thế nào là \"an ninh phi truyền thống\"? Hãy nêu 3 ví dụ. (Gợi ý: Các mối đe dọa không phải chiến tranh quân sự truyền thống như biến đổi khí hậu, dịch bệnh, tấn công mạng.)\n2. Vì sao các vấn đề toàn cầu bắt buộc phải giải quyết bằng hợp tác đa phương?\n3. Học sinh có thể làm những việc cụ thể nào để góp phần ứng phó với biến đổi khí hậu?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Vì sao các vấn đề toàn cầu trong thế kỉ XXI đòi hỏi sự hợp tác quốc tế?\n\nGợi ý: Vì chúng có tính chất xuyên biên giới (biến đổi khí hậu, dịch bệnh, an ninh mạng...), tác động đến mọi quốc gia và không một nước nào có thể tự giải quyết đơn lẻ.\n\n**Câu 2.** Kể tên một số vấn đề an ninh phi truyền thống nổi bật hiện nay.\n\nGợi ý: Biến đổi khí hậu, dịch bệnh truyền nhiễm (như COVID-19), an ninh mạng, an ninh lương thực, an ninh nguồn nước, khủng bố quốc tế.\n\n**Câu 3.** Liên hợp quốc đã đề ra khuôn khổ hợp tác lớn nào vào năm 2015 để giải quyết các vấn đề toàn cầu?\n\nGợi ý: Chương trình nghị sự 2030 vì sự phát triển bền vững với 17 mục tiêu phát triển bền vững (SDGs) và Thỏa thuận Pa-ri về biến đổi khí hậu (2015).\n\n**Câu 4.** Việt Nam đã có những đóng góp, cam kết tiêu biểu nào trong ứng phó với biến đổi khí hậu?\n\nGợi ý: Tham gia Thỏa thuận Pa-ri (2015) và cam kết đạt mức phát thải ròng bằng 0 (Net Zero) vào năm 2050 tại Hội nghị COP26 (2021)."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Thế kỉ **XXI** chứng kiến sự gia tăng mạnh mẽ của các vấn đề toàn cầu và thách thức **an ninh phi truyền thống**.\n- Biến đổi khí hậu, dịch bệnh, an ninh mạng, xung đột khu vực và bất bình đẳng phát triển là những thách thức cấp bách hàng đầu.\n- Giải quyết các vấn đề toàn cầu đòi hỏi **hợp tác đa phương**, đề cao vai trò của Liên hợp quốc và trách nhiệm chung của mỗi quốc gia, trong đó có Việt Nam."
     }
   ]
 }

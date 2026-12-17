@@ -3,7 +3,7 @@
   "slug": "02-lanh-dia-phong-kien-lop-7",
   "chapter": "Chủ đề 1. Tây Âu thời trung đại",
   "summary": "Khám phá tổ chức, đời sống kinh tế tự cấp tự túc và mối quan hệ giữa lãnh chúa với nông nô trong lãnh địa phong kiến Tây Âu.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 2,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Lãnh địa phong kiến",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Lãnh địa phong kiến\" (Chủ đề 1. Tây Âu thời trung đại).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Lãnh địa phong kiến",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Lãnh địa phong kiến\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Lãnh địa phong kiến",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Lãnh địa phong kiến\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Lãnh địa phong kiến",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Lãnh địa phong kiến\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Mô tả được cấu trúc cơ bản của một lãnh địa phong kiến.\n- Trình bày được đặc điểm kinh tế khép kín, tự cấp tự túc của lãnh địa.\n- Phân tích được đời sống đối lập giữa lãnh chúa và nông nô."
+      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được khái niệm và cấu trúc cơ bản của một lãnh địa phong kiến ở Tây Âu.\n- Giải thích được đặc điểm kinh tế tự cấp, tự túc khép kín trong lãnh địa.\n- So sánh được đời sống vật chất, tinh thần đối lập giữa lãnh chúa và nông nô.\n- Hiểu được vì sao lãnh địa phong kiến phản ánh tình trạng phong kiến phân quyền ở Tây Âu."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Tổ chức của lãnh địa phong kiến\n- Từ thế kỉ IX, đất đai Tây Âu bị chia cắt thành hàng nghìn **lãnh địa phong kiến** – đơn vị kinh tế, chính trị độc lập của mỗi lãnh chúa.\n- Trong lãnh địa có **lâu đài** kiên cố của lãnh chúa, nhà thờ, xưởng thủ công, đất canh tác, đồng cỏ và túp lều của nông nô.\n\n### 2. Đặc điểm kinh tế và đời sống xã hội\n- **Kinh tế tự cấp, tự túc**: Mọi nhu cầu từ lương thực, thực phẩm đến quần áo, công cụ đều do nông nô sản xuất ngay trong lãnh địa, hầu như không trao đổi với bên ngoài.\n- **Đời sống đối lập**: Lãnh chúa sống xa hoa, luyện tập quân sự, tổ chức săn bắn, hội hè; nông nô lao động cực nhọc, phải nộp nhiều thứ thuế nặng nề (thuế thân, thuế cưới xin, thuế thừa kế…)."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Lãnh địa phong kiến",
-      "caption": "Tư liệu minh họa: Lãnh địa phong kiến (Chủ đề 1. Tây Âu thời trung đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Lãnh địa phong kiến — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Tổ chức của lãnh địa phong kiến\n\n- Từ thế kỉ IX, sau khi đế quốc của Sác-lơ-ma-nhơ tan rã, đất đai Tây Âu bị chia cắt thành hàng nghìn **lãnh địa phong kiến**.\n- **Lãnh địa phong kiến** là vùng đất đai rộng lớn thuộc quyền sở hữu và cai quản của một lãnh chúa, tồn tại như một đơn vị kinh tế, chính trị độc lập (như một \"vương quốc thu nhỏ\").\n- Cấu trúc của một lãnh địa gồm hai phần chính:\n  - **Đất của lãnh chúa**: Gồm lâu đài kiên cố có tường cao, hào sâu bao quanh, nhà thờ, kho tàng, xưởng thủ công và khu đất tốt nhất.\n  - **Đất khẩu phần của nông nô**: Nằm xung quanh lâu đài, gồm những mảnh ruộng nhỏ giao cho nông nô cày cấy, cùng đồng cỏ, rừng cây và túp lều sơ sài của nông nô.\n- Lãnh chúa có quân đội riêng, tòa án riêng, luật pháp riêng và thậm chí đúc tiền riêng; nhà vua hầu như không thể can thiệp sâu vào công việc nội bộ của lãnh địa.\n\n### 2.2. Đặc điểm kinh tế tự cấp, tự túc\n\n- Kinh tế trong lãnh địa mang tính **tự nhiên, tự cấp, tự túc** và khép kín.\n- Nông nô tự sản xuất hầu hết mọi thứ cần thiết: trồng lúa mì, lúa mạch, rau củ, chăn nuôi gia súc, dệt vải, rèn công cụ, làm đồ gốm và xây dựng.\n- Hoạt động trao đổi, mua bán với bên ngoài rất ít ỏi; người trong lãnh địa chỉ mua từ bên ngoài một số mặt hàng không tự làm được như **muối, sắt** hoặc các sản phẩm xa xỉ phục vụ lãnh chúa.\n\n### 2.3. Đời sống đối lập giữa lãnh chúa và nông nô\n\n- **Đời sống lãnh chúa**: Sống nhàn rỗi, xa hoa trong lâu đài. Thời gian chủ yếu của lãnh chúa là luyện tập cung kiếm, cưỡi ngựa, đấu thương, săn bắn trong rừng và tổ chức yến tiệc, hội hè.\n- **Đời sống nông nô**: Lao động cực nhọc quanh năm nhưng cuộc sống nghèo khổ, thiếu thốn. Họ phải nộp cho lãnh chúa nhiều thứ thuế vô lí và nặng nề như: thuế thân, thuế sử dụng cối xay bột, thuế lò nướng bánh, thuế cưới xin, thuế thừa kế…\n- Do bị áp bức nặng nề, nông nô thường xuyên bỏ trốn khỏi lãnh địa hoặc nổi dậy đấu tranh chống lại lãnh chúa."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Lãnh địa phong kiến là gì? (Gợi ý: Vùng đất đai rộng lớn thuộc sở hữu của lãnh chúa, như một vương quốc thu nhỏ.)\n2. Vì sao nói kinh tế lãnh địa mang tính tự cấp, tự túc? (Gợi ý: Tự sản xuất mọi thứ cần dùng trong lãnh địa, rất ít buôn bán ra ngoài.)\n3. Hãy so sánh cuộc sống của lãnh chúa và nông nô trong lãnh địa."
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Lãnh địa phong kiến là gì và xuất hiện phổ biến ở Tây Âu từ thời gian nào?\n   - Gợi ý: Là vùng đất đai rộng lớn thuộc sở hữu và cai quản độc lập của một lãnh chúa; xuất hiện phổ biến từ thế kỉ IX.\n2. Một lãnh địa phong kiến thường gồm những khu vực chính nào?\n   - Gợi ý: Đất của lãnh chúa (lâu đài kiên cố, nhà thờ, xưởng thủ công…) và đất khẩu phần giao cho nông nô cày cấy cùng nhà ở của họ.\n3. Vì sao nói nền kinh tế trong lãnh địa phong kiến mang tính tự cấp, tự túc?\n   - Gợi ý: Vì mọi nhu cầu từ lương thực, thực phẩm đến quần áo, nông cụ đều do nông nô tự sản xuất trong lãnh địa, hầu như không buôn bán với bên ngoài (chỉ mua muối, sắt…).\n4. Hãy nêu sự đối lập giữa đời sống của lãnh chúa và nông nô trong lãnh địa.\n   - Gợi ý: Lãnh chúa sống xa hoa, chỉ luyện tập quân sự, săn bắn và tiệc tùng; nông nô lao động vất vả nhưng phải nộp nhiều thứ thuế nặng nề và sống cực khổ.\n5. Quyền lực riêng của lãnh chúa trong lãnh địa thể hiện tình trạng chính trị nào ở Tây Âu?\n   - Gợi ý: Thể hiện tình trạng chế độ phong kiến phân quyền, quyền lực bị chia cắt về tay các lãnh chúa địa phương."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Từ thế kỉ IX, Tây Âu tồn tại hàng nghìn **lãnh địa phong kiến** – đơn vị kinh tế, chính trị độc lập của các lãnh chúa.\n- Kinh tế lãnh địa mang tính **tự cấp, tự túc**, khép kín, ít trao đổi với bên ngoài.\n- Trong lãnh địa có sự đối lập sâu sắc giữa cuộc sống xa hoa của **lãnh chúa** và cuộc sống nghèo khổ, bị bóc lột nặng nề của **nông nô**.\n- Sự tồn tại của lãnh địa là cơ sở của chế độ **phong kiến phân quyền** ở Tây Âu."
     }
   ]
 }

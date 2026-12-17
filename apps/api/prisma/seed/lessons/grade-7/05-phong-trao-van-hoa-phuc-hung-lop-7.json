@@ -3,7 +3,7 @@
   "slug": "05-phong-trao-van-hoa-phuc-hung-lop-7",
   "chapter": "Chủ đề 1. Tây Âu thời trung đại",
   "summary": "Tìm hiểu phong trào Văn hóa Phục hưng (thế kỉ XIV – XVII) đề cao giá trị con người, khoa học tự nhiên và chống lại sự kìm hãm của Giáo hội phong kiến.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 5,
@@ -19,69 +19,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Phong trào Văn hóa Phục hưng",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Phong trào Văn hóa Phục hưng\" (Chủ đề 1. Tây Âu thời trung đại).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Phong trào Văn hóa Phục hưng",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Phong trào Văn hóa Phục hưng\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Phong trào Văn hóa Phục hưng",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Phong trào Văn hóa Phục hưng\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Phong trào Văn hóa Phục hưng",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Phong trào Văn hóa Phục hưng\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được hoàn cảnh ra đời và nội dung tư tưởng của phong trào Văn hóa Phục hưng.\n- Kể được tên các danh nhân tiêu biểu: Lê-ô-na đơ Vanh-xi, Mi-ken-lăng-giơ, Sếch-xpia, Cô-péc-ních…\n- Hiểu được ý nghĩa lịch sử của phong trào đối với văn hóa nhân loại."
+      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được hoàn cảnh lịch sử dẫn tới sự bùng nổ của phong trào Văn hóa Phục hưng ở Tây Âu (thế kỉ XIV – XVII).\n- Nêu được nội dung tư tưởng cốt lõi (chủ nghĩa nhân văn) của phong trào.\n- Kể được tên các danh nhân và thành tựu tiêu biểu trên các lĩnh vực văn học, nghệ thuật, khoa học tự nhiên.\n- Hiểu được ý nghĩa lịch sử của phong trào Văn hóa Phục hưng đối với văn minh nhân loại."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Bối cảnh và nội dung tư tưởng\n- Ra đời từ thế kỉ XIV tại các thành thị giàu có ở **I-ta-li-a** (Phlo-ren-xơ, Vơ-ni-dơ) rồi lan rộng khắp Tây Âu, gắn với sự lớn mạnh của giai cấp tư sản.\n- Khôi phục tinh hoa văn hóa Hy Lạp – Rô-ma cổ đại, đồng thời đề cao **giá trị con người**, quyền tự do cá nhân (**chủ nghĩa nhân văn**), phê phán sự lỗi thời của Giáo hội Thiên Chúa và chế độ phong kiến.\n\n### 2. Thành tựu và danh nhân tiêu biểu\n- **Văn học**: Đan-tê, W. Sếch-xpia (*Rô-mê-ô và Giu-li-ét*, *Hăm-lét*), M. Xéc-van-téc (*Đôn Ki-hô-tê*).\n- **Hội họa – Điêu khắc**: Lê-ô-na đơ Vanh-xi (*Nàng Mô-na Li-sa*, *Bữa ăn tối cuối cùng*), Mi-ken-lăng-giơ (*Tượng Đa-vít*).\n- **Khoa học tự nhiên**: N. Cô-péc-ních, G. Bru-nô, G. Ga-li-lê đặt nền móng cho thiên văn học và khoa học thực nghiệm hiện đại."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Phong trào Văn hóa Phục hưng",
-      "caption": "Tư liệu minh họa: Phong trào Văn hóa Phục hưng (Chủ đề 1. Tây Âu thời trung đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Phong trào Văn hóa Phục hưng — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Bối cảnh ra đời và tư tưởng cốt lõi\n\n- Đến thế kỉ XIV, ở các thành thị giàu có của **I-ta-li-a** (như Phlo-ren-xơ, Vơ-ni-dơ, Mi-lan), quan hệ sản xuất tư bản chủ nghĩa bắt đầu nảy sinh. Giai cấp **tư sản** mới ra đời có tiềm lực kinh tế nhưng lại bị Giáo hội Thiên Chúa và chế độ phong kiến kìm hãm về tư tưởng.\n- Vì vậy, giai cấp tư sản phát động phong trào **Văn hóa Phục hưng** (thế kỉ XIV – XVII) nhằm khôi phục những giá trị tinh hoa của nền văn hóa **Hy Lạp – Rô-ma cổ đại**, đồng thời xây dựng một nền văn hóa mới của mình.\n- Tư tưởng cốt lõi của phong trào là **chủ nghĩa nhân văn**:\n  - Đề cao **giá trị, trí tuệ và quyền tự do cá nhân** của con người.\n  - Lên án sự hà khắc, giả dối của Giáo hội Thiên Chúa và giai cấp phong kiến lỗi thời.\n  - Đề cao **lí trí và khoa học thực nghiệm**, khuyến khích khám phá tự nhiên.\n\n### 2.2. Những thành tựu và danh nhân tiêu biểu\n\n- **Văn học**:\n  - **Đan-tê** (I-ta-li-a) với tác phẩm *Thần khúc*.\n  - **W. Sếch-xpia** (Anh) – nhà soạn kịch vĩ đại với *Rô-mê-ô và Giu-li-ét*, *Hăm-lét*, *Ô-ten-lô*.\n  - **M. Xéc-van-téc** (Tây Ban Nha) với tiểu thuyết *Đôn Ki-hô-tê* châm biếm xã hội quý tộc phong kiến lỗi thời.\n- **Hội họa và điêu khắc**:\n  - **Lê-ô-na đơ Vanh-xi** (I-ta-li-a) – họa sĩ, nhà bác học thiên tài với hai kiệt tác *Nàng Mô-na Li-sa* và *Bữa ăn tối cuối cùng*.\n  - **Mi-ken-lăng-giơ** (I-ta-li-a) nổi tiếng với *Tượng Đa-vít*, *Tượng Mô-i-dơ* và các bức bích họa trên trần nhà thờ Xích-xtin.\n  - **Ra-pha-en** với các bức tranh về Đức Mẹ và *Trường học A-ten*.\n- **Khoa học tự nhiên**:\n  - **N. Cô-péc-ních** (Ba Lan) đề xuất thuyết **Nhật tâm** (Mặt Trời là trung tâm, Trái Đất quay quanh Mặt Trời), bác bỏ thuyết Địa tâm của Giáo hội.\n  - **G. Bru-nô** và **G. Ga-li-lê** (I-ta-li-a) bảo vệ và phát triển thuyết Nhật tâm; Ga-li-lê chế tạo kính thiên văn, đặt nền móng cho vật lí học và thiên văn học hiện đại.\n\n### 2.3. Ý nghĩa lịch sử\n\n- Phong trào Văn hóa Phục hưng là cuộc đấu tranh công khai đầu tiên trên lĩnh vực văn hóa, tư tưởng của giai cấp tư sản chống lại chế độ phong kiến.\n- Góp phần giải phóng tư tưởng con người khỏi sự ràng buộc của thần học trung cổ, mở đường cho sự phát triển vượt bậc của khoa học, nghệ thuật và văn hóa châu Âu thời cận đại."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Phong trào Văn hóa Phục hưng bắt nguồn từ quốc gia nào? (Gợi ý: I-ta-li-a.)\n2. Tư tưởng cốt lõi của phong trào Văn hóa Phục hưng là gì? (Gợi ý: Chủ nghĩa nhân văn – đề cao con người, lí trí và khoa học, phê phán giáo điều phong kiến.)\n3. Kể tên 3 danh nhân tiêu biểu của phong trào Văn hóa Phục hưng và tác phẩm/đóng góp của họ."
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Phong trào Văn hóa Phục hưng khởi phát từ quốc gia nào và gắn liền với sự lớn mạnh của giai cấp nào?\n   - Gợi ý: Khởi phát từ I-ta-li-a vào thế kỉ XIV, gắn liền với sự ra đời và lớn mạnh của giai cấp tư sản.\n2. Vì sao gọi là phong trào \"Văn hóa Phục hưng\"?\n   - Gợi ý: Vì phong trào hướng tới khôi phục (phục hưng) tinh hoa văn hóa Hy Lạp – Rô-ma cổ đại, đồng thời xây dựng nền văn hóa mới đề cao con người và khoa học.\n3. Nội dung cơ bản của chủ nghĩa nhân văn trong phong trào Văn hóa Phục hưng là gì?\n   - Gợi ý: Đề cao giá trị con người, quyền tự do cá nhân, lí trí và khoa học; phê phán giáo điều, sự kìm hãm của Giáo hội và chế độ phong kiến.\n4. Kể tên ít nhất 3 danh nhân tiêu biểu của phong trào Văn hóa Phục hưng và thành tựu của họ.\n   - Gợi ý: Lê-ô-na đơ Vanh-xi (*Nàng Mô-na Li-sa*), W. Sếch-xpia (*Rô-mê-ô và Giu-li-ét*), N. Cô-péc-ních (thuyết Nhật tâm).\n5. Phong trào Văn hóa Phục hưng có ý nghĩa như thế nào đối với lịch sử châu Âu?\n   - Gợi ý: Giải phóng tư tưởng con người khỏi thần quyền phong kiến, thúc đẩy khoa học – nghệ thuật phát triển và mở đường cho văn minh châu Âu cận đại."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Phong trào **Văn hóa Phục hưng** (thế kỉ XIV – XVII) bắt nguồn từ **I-ta-li-a** rồi lan rộng khắp Tây Âu.\n- Tư tưởng trung tâm là **chủ nghĩa nhân văn**: đề cao con người, tự do, lí trí và khoa học.\n- Xuất hiện nhiều danh nhân kiệt xuất: **Lê-ô-na đơ Vanh-xi, Mi-ken-lăng-giơ, W. Sếch-xpia, M. Xéc-van-téc, N. Cô-péc-ních, G. Ga-li-lê**.\n- Đây là bước ngoặt lớn về tư tưởng, mở đường cho sự phát triển của khoa học và văn hóa châu Âu."
     }
   ]
 }

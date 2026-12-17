@@ -3,7 +3,7 @@
   "slug": "01-lich-su-va-cuoc-song-lop-6",
   "chapter": "Chủ đề 1. Lịch sử và con người",
   "summary": "Giải thích khái niệm lịch sử, môn Lịch sử và vai trò thiết thực của việc học lịch sử đối với cuộc sống hiện tại và tương lai.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 1,
@@ -16,69 +16,27 @@
   "periods": [],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Lịch sử và cuộc sống",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Lịch sử và cuộc sống\" (Chủ đề 1. Lịch sử và con người).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Lịch sử và cuộc sống",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Lịch sử và cuộc sống\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Lịch sử và cuộc sống",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Lịch sử và cuộc sống\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Lịch sử và cuộc sống",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Lịch sử và cuộc sống\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Phân biệt được lịch sử (những gì đã diễn ra) và môn Lịch sử (khoa học tìm hiểu quá khứ).\n- Giải thích được vì sao cần học tập lịch sử suốt đời.\n- Vận dụng kiến thức lịch sử để giải thích một số hiện tượng văn hóa quanh mình."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Nêu được khái niệm lịch sử và phân biệt được lịch sử (hiện thực khách quan) với môn Lịch sử (khoa học tìm hiểu quá khứ).\n- Giải thích được vì sao cần phải học tập và khám phá lịch sử.\n- Hiểu được ý nghĩa của việc học lịch sử suốt đời đối với mỗi cá nhân và xã hội.\n- Vận dụng kiến thức lịch sử để giải thích một số sự kiện, hiện tượng văn hóa quanh mình."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Lịch sử là gì?\n- **Lịch sử** là tất cả những gì đã xảy ra trong quá khứ, tồn tại khách quan, không phụ thuộc vào ý muốn của con người.\n- **Lịch sử (khoa học lịch sử)** là ngành khoa học nghiên cứu và phục dựng lại quá khứ của xã hội loài người dựa trên các nguồn sử liệu đáng tin cậy.\n\n### 2. Vì sao phải học lịch sử?\n- Giúp con người hiểu rõ cội nguồn của gia đình, quê hương, dân tộc và nhân loại.\n- Giúp tổng kết kinh nghiệm từ thành công và thất bại của quá khứ để vận dụng giải quyết các vấn đề của hiện tại và dự đoán tương lai.\n- Bồi dưỡng tình yêu quê hương, đất nước và ý thức giữ gìn di sản văn hóa."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Lịch sử và cuộc sống",
-      "caption": "Tư liệu minh họa: Lịch sử và cuộc sống (Chủ đề 1. Lịch sử và con người) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Lịch sử và cuộc sống — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Lịch sử là gì?\n\nTrong đời sống hằng ngày, mọi sự vật, hiện tượng từ thiên nhiên đến con người đều trải qua quá trình hình thành, tồn tại và biến đổi theo thời gian. Toàn bộ những gì đã diễn ra trong quá khứ được gọi là **lịch sử**.\n\n- **Lịch sử (hiện thực lịch sử):** Là tất cả những gì đã xảy ra trong quá khứ, tồn tại khách quan, độc lập và không phụ thuộc vào ý muốn chủ quan của con người. Ví dụ: Chiến thắng Bạch Đằng năm 938, Cách mạng tháng Tám năm 1945 hay việc ngôi trường em đang học được thành lập từ nhiều năm trước đều là những sự kiện đã diễn ra trong quá khứ.\n- **Môn Lịch sử (khoa học lịch sử):** Là ngành khoa học tìm hiểu, nghiên cứu và dựng lại toàn bộ những hoạt động của con người và xã hội loài người trong quá khứ dựa trên các nguồn sử liệu đáng tin cậy.\n\nNhư vậy, lịch sử chỉ có một và không thể thay đổi, nhưng nhận thức về lịch sử thông qua môn Lịch sử ngày càng đầy đủ và chính xác hơn nhờ những phát hiện mới của khoa học.\n\n### 2.2. Vì sao phải học lịch sử?\n\nHọc lịch sử không chỉ là ghi nhớ tên nhân vật hay mốc thời gian, mà mang lại nhiều giá trị thiết thực cho cuộc sống:\n\n- **Hiểu biết về cội nguồn:** Giúp mỗi người biết được tổ tiên, ông bà, cha mẹ và các thế hệ đi trước đã sinh sống, lao động, đấu tranh như thế nào để tạo dựng nên gia đình, quê hương và đất nước ngày nay.\n- **Bồi dưỡng lòng biết ơn và tự hào dân tộc:** Qua các trang sử hào hùng của dân tộc (như truyền thống dựng nước thời Hùng Vương, các cuộc kháng chiến chống ngoại xâm), chúng ta thêm trân trọng những giá trị văn hóa, thành quả lao động và sự hi sinh của cha ông.\n- **Đúc kết bài học kinh nghiệm cho hiện tại và tương lai:** Lịch sử giúp chúng ta nhìn nhận nguyên nhân dẫn đến thành công hay thất bại của người xưa, từ đó rút ra bài học để ứng xử đúng đắn trong hiện tại và dự đoán, định hướng cho tương lai.\n\n### 2.3. Khám phá lịch sử – Học lịch sử suốt đời\n\nKiến thức lịch sử vô cùng rộng lớn và không ngừng được bổ sung qua các phát hiện khảo cổ học, tài liệu lưu trữ mới. Bên cạnh việc học ở trường, con người có thể khám phá lịch sử suốt đời thông qua:\n\n- Đọc sách, báo, xem phim tài liệu lịch sử.\n- Tham quan các bảo tàng, di tích lịch sử – văn hóa (như Văn Miếu – Quốc Tử Giám, Hoàng thành Thăng Long, Khu di tích Đền Hùng).\n- Trò chuyện với ông bà, người lớn tuổi hoặc những nhân chứng lịch sử ở địa phương.\n\nViệc học lịch sử suốt đời giúp chúng ta mở rộng tri thức, hoàn thiện nhân cách và thích ứng tốt hơn với sự biến đổi của xã hội hiện đại."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Hãy phân biệt \"lịch sử\" (hiện thực) và \"môn Lịch sử\". (Gợi ý: Lịch sử là cái đã diễn ra thực tế; môn Lịch sử là khoa học tìm hiểu, tái hiện lại cái đã diễn ra đó.)\n2. Học lịch sử mang lại lợi ích gì cho cuộc sống hiện tại của em?\n3. Vì sao nói \"Học lịch sử là học suốt đời\"?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Hãy phân biệt \"lịch sử\" (hiện thực lịch sử) và \"môn Lịch sử\" (khoa học lịch sử).\n\nGợi ý: Lịch sử là toàn bộ những gì đã diễn ra thực tế trong quá khứ, mang tính khách quan; môn Lịch sử là khoa học tìm hiểu, nghiên cứu và phục dựng lại quá khứ của con người và xã hội loài người.\n\n**Câu 2.** Vì sao chúng ta cần phải học lịch sử?\n\nGợi ý: Học lịch sử giúp hiểu rõ cội nguồn của bản thân, gia đình và dân tộc; bồi dưỡng lòng biết ơn thế hệ đi trước; rút ra bài học kinh nghiệm từ quá khứ cho hiện tại và tương lai.\n\n**Câu 3.** Nêu một ví dụ về việc vận dụng bài học lịch sử vào cuộc sống hiện nay.\n\nGợi ý: Truyền thống đoàn kết toàn dân tộc trong lịch sử chống ngoại xâm được vận dụng vào công cuộc xây dựng, bảo vệ Tổ quốc hay phòng chống thiên tai, dịch bệnh ngày nay.\n\n**Câu 4.** Em có thể tìm hiểu và khám phá lịch sử bên ngoài lớp học bằng những cách nào?\n\nGợi ý: Tham quan bảo tàng, di tích lịch sử ở địa phương; đọc sách, xem phim tài liệu lịch sử; nghe ông bà, nhân chứng kể lại các sự kiện đã qua.\n\n**Câu 5.** Theo em, vì sao nói \"Học lịch sử là học suốt đời\"?\n\nGợi ý: Vì quá khứ nhân loại rất rộng lớn và luôn có những tư liệu, phát hiện mới giúp chúng ta hiểu sâu sắc hơn về lịch sử, đồng thời việc chiêm nghiệm lịch sử giúp mỗi người trưởng thành hơn theo thời gian."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- **Lịch sử** là những gì đã diễn ra trong quá khứ; **môn Lịch sử** là khoa học tìm hiểu và dựng lại quá khứ của xã hội loài người.\n- Học lịch sử giúp ta hiểu về **cội nguồn**, trân trọng công lao của các thế hệ đi trước và đúc kết bài học kinh nghiệm cho hiện tại, tương lai.\n- Học lịch sử là quá trình **khám phá suốt đời** thông qua sách vở, bảo tàng, di tích và thực tiễn đời sống."
     }
   ]
 }

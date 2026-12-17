@@ -3,7 +3,7 @@
   "slug": "05-doi-song-nguoi-nguyen-thuy-lop-6",
   "chapter": "Chủ đề 2. Nguồn gốc loài người",
   "summary": "Khám phá cách kiếm sống, công cụ lao động, tổ chức xã hội (bầy người nguyên thủy, công xã thị tộc) và đời sống tinh thần của người nguyên thủy.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 5,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Đời sống người nguyên thủy",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Đời sống người nguyên thủy\" (Chủ đề 2. Nguồn gốc loài người).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Đời sống người nguyên thủy",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Đời sống người nguyên thủy\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Đời sống người nguyên thủy",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Đời sống người nguyên thủy\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Đời sống người nguyên thủy",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Đời sống người nguyên thủy\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được sự chuyển biến trong cách thức lao động từ săn bắt – hái lượm sang trồng trọt – chăn nuôi.\n- Phân biệt được tổ chức bầy người nguyên thủy và công xã thị tộc.\n- Nêu được những nét chính về đời sống tinh thần của người nguyên thủy."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được những nét chính về đời sống vật chất của người nguyên thủy (công cụ lao động, cách thức kiếm sống).\n- Giải thích được ý nghĩa của bước ngoặt chuyển từ săn bắt – hái lượm sang trồng trọt – chăn nuôi.\n- Phân biệt được tổ chức bầy người nguyên thủy và công xã thị tộc.\n- Nêu được những biểu hiện đầu tiên trong đời sống tinh thần của người nguyên thủy."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Đời sống vật chất và bước ngoặt trồng trọt, chăn nuôi\n- Ban đầu (thời đá cũ), người nguyên thủy sống bằng **săn bắt và hái lượm**, dùng công cụ đá ghè đẽo thô sơ, phụ thuộc hoàn toàn vào thiên nhiên.\n- Sang thời đá mới (khoảng 1 vạn năm trước), họ biết mài đá làm rìu, làm đồ gốm, dệt vải và bước đầu biết **trồng trọt, chăn nuôi** – chuyển từ khai thác tự nhiên sang tự sản xuất lương thực.\n\n### 2. Tổ chức xã hội và đời sống tinh thần\n- Người tối cổ sống theo **bầy người nguyên thủy** (vài chục người); Người tinh khôn sống thành **thị tộc** (gồm các gia đình có quan hệ huyết thống, làm chung và hưởng chung).\n- Về tinh thần: họ biết làm đồ trang sức, vẽ tranh trên vách hang động (hang Lascaux ở Pháp, hang Đồng Nội ở Hòa Bình), và có tục chôn người chết kèm công cụ."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Đời sống người nguyên thủy",
-      "caption": "Tư liệu minh họa: Đời sống người nguyên thủy (Chủ đề 2. Nguồn gốc loài người) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Đời sống người nguyên thủy — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Đời sống vật chất và bước ngoặt trồng trọt, chăn nuôi\n\nĐời sống vật chất của người nguyên thủy có sự thay đổi lớn từ thời **Đá cũ** sang thời **Đá mới**:\n\n- **Thời Đá cũ:** Người tối cổ và Người tinh khôn giai đoạn đầu sống hoàn toàn phụ thuộc vào tự nhiên bằng cách **săn bắt** thú rừng và **hái lượm** hoa quả, củ, rễ cây. Công cụ lao động là những hòn đá được ghè đẽo thô sơ. Họ sống lang thang trong các hang động, mái đá hoặc túp lều đơn giản.\n- **Thời Đá mới (cách đây khoảng 1 vạn năm):** Con người đạt nhiều tiến bộ kĩ thuật quan trọng:\n  - Biết **mài đá** (làm rìu, cuốc, búa sắc bén hơn), phát minh ra **cung tên** giúp săn bắn hiệu quả và an toàn hơn.\n  - Biết làm **đồ gốm** để đựng và đun nấu thức ăn, biết **dệt vải** từ sợi thực vật.\n  - Quan trọng nhất là con người bắt đầu biết **trồng trọt** (lúa, ngô, khoai, đậu...) và **chăn nuôi** (chó, lợn, bò, cừu...). Từ chỗ chỉ biết khai thác những gì có sẵn trong tự nhiên, con người đã **chủ động tạo ra nguồn lương thực, thực phẩm**, từ đó định cư lâu dài ở những vùng ven sông màu mỡ.\n\n### 2.2. Tổ chức xã hội của người nguyên thủy\n\n- **Bầy người nguyên thủy:** Thời Người tối cổ, họ sống thành từng bầy khoảng vài chục người, gồm các gia đình nhỏ cùng nhau săn bắt, hái lượm và chống lại thú dữ; tổ chức còn lỏng lẻo.\n- **Công xã thị tộc:** Khi Người tinh khôn xuất hiện, họ sống thành các **thị tộc** – gồm khoảng vài chục gia đình có cùng quan hệ huyết thống. Mọi người trong thị tộc cùng làm chung, hưởng chung sản phẩm và tôn người cao tuổi có uy tín lên làm tộc trưởng. Nhiều thị tộc có quan hệ gắn bó hợp thành **bộ lạc**.\n\n### 2.3. Đời sống tinh thần\n\nCùng với lao động sản xuất, đời sống tinh thần của người nguyên thủy cũng dần phong phú:\n\n- **Nghệ thuật:** Họ biết làm đồ trang sức (vòng cổ bằng vỏ ốc, răng thú, đá mài), khắc tượng và vẽ tranh trên vách hang động mô tả cảnh săn bắn, muông thú (tiêu biểu là tranh hang **La-xcô** ở Pháp, hay hình khắc mặt người và thú trên vách hang **Đồng Nội** ở Hòa Bình, Việt Nam).\n- **Tín ngưỡng:** Xuất hiện quan niệm về thế giới tâm linh và tục **chôn cất người chết** kèm theo công cụ lao động, đồ trang sức (như các mộ táng thời văn hóa Hòa Bình, Bắc Sơn)."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Sự xuất hiện của trồng trọt và chăn nuôi có ý nghĩa gì đối với người nguyên thủy? (Gợi ý: Giúp con người chủ động nguồn thức ăn, bớt phụ thuộc tự nhiên và định cư lâu dài.)\n2. Thị tộc khác với bầy người nguyên thủy như thế nào? (Gợi ý: Tổ chức chặt chẽ hơn, gắn kết bằng quan hệ huyết thống, đứng đầu là tộc trưởng.)\n3. Kể tên một dấu tích văn hóa thời đá mới nổi tiếng ở Việt Nam. (Gợi ý: Văn hóa Hòa Bình, Bắc Sơn.)"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Đời sống vật chất của người nguyên thủy thời Đá mới có những tiến bộ nào so với thời Đá cũ?\n\nGợi ý: Biết mài đá làm công cụ, chế tạo cung tên, làm đồ gốm, dệt vải và đặc biệt là biết trồng trọt, chăn nuôi để chủ động nguồn thức ăn.\n\n**Câu 2.** Vì sao việc xuất hiện trồng trọt và chăn nuôi được coi là bước ngoặt lớn của loài người?\n\nGợi ý: Giúp con người thoát khỏi sự phụ thuộc hoàn toàn vào tự nhiên, chủ động sản xuất ra lương thực, thực phẩm và chuyển sang sống định cư lâu dài.\n\n**Câu 3.** So sánh điểm khác nhau giữa bầy người nguyên thủy và công xã thị tộc.\n\nGợi ý: Bầy người nguyên thủy tổ chức lỏng lẻo gồm vài chục người; công xã thị tộc có tổ chức chặt chẽ hơn, gắn kết bởi quan hệ huyết thống, làm chung hưởng chung và có tộc trưởng đứng đầu.\n\n**Câu 4.** Kể tên một số biểu hiện đời sống tinh thần của người nguyên thủy trên thế giới và ở Việt Nam.\n\nGợi ý: Làm đồ trang sức từ vỏ ốc, răng thú; vẽ tranh trên vách hang động (hang La-xcô ở Pháp, hang Đồng Nội ở Hòa Bình); có tục chôn người chết kèm công cụ."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Thời Đá cũ, con người sống bằng **săn bắt – hái lượm** với công cụ ghè đẽo; sang thời Đá mới, con người biết **mài đá**, làm gốm và chuyển sang **trồng trọt – chăn nuôi**.\n- Xã hội phát triển từ **bầy người nguyên thủy** lên **công xã thị tộc** (gắn kết huyết thống, làm chung, hưởng chung).\n- Người nguyên thủy đã có đời sống tinh thần phong phú qua nghệ thuật hang động, đồ trang sức và tục chôn cất người chết."
     }
   ]
 }

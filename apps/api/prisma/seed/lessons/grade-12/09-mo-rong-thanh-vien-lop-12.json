@@ -3,7 +3,7 @@
   "slug": "09-mo-rong-thanh-vien-lop-12",
   "chapter": "Chủ đề 2. ASEAN – Những chặng đường lịch sử",
   "summary": "Tìm hiểu quá trình ASEAN mở rộng từ 5 thành viên lên 10 nước Đông Nam Á (\"ASEAN-10\"), đặc biệt là dấu mốc Việt Nam gia nhập năm 1995.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 9,
@@ -18,69 +18,27 @@
   "events": [
     "viet-nam-gia-nhap-asean-1995"
   ],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Mở rộng thành viên",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Mở rộng thành viên\" (Chủ đề 2. ASEAN – Những chặng đường lịch sử).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Mở rộng thành viên",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Mở rộng thành viên\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Mở rộng thành viên",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Mở rộng thành viên\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Mở rộng thành viên",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Mở rộng thành viên\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được các mốc thời gian kết nạp thành viên mới của ASEAN từ 1984 đến 1999.\n- Phân tích được ý nghĩa của sự kiện Việt Nam gia nhập ASEAN (28/7/1995).\n- Hiểu được ý nghĩa lịch sử của việc hoàn thành \"ASEAN-10\" đối với hòa bình khu vực."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được quá trình mở rộng thành viên của ASEAN từ 5 nước ban đầu lên 10 nước Đông Nam Á (ASEAN-10).\n- Phân tích được bối cảnh, ý nghĩa của sự kiện Việt Nam gia nhập ASEAN ngày 28/7/1995.\n- Đánh giá được ý nghĩa của việc hình thành ASEAN-10 đối với hòa bình, ổn định và phát triển của khu vực."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Quá trình mở rộng từ ASEAN-5 lên ASEAN-10\n- **1984**: **Bru-nây** gia nhập (thành viên thứ 6).\n- **28/7/1995**: **Việt Nam** chính thức trở thành thành viên thứ 7 của ASEAN.\n- **1997**: **Lào** và **Mi-an-ma** gia nhập.\n- **1999**: **Cam-pu-chia** gia nhập -> hoàn thành mục tiêu **\"ASEAN-10\"** thống nhất toàn khu vực Đông Nam Á trong một tổ chức chung. (Hiện nay Ti-mo Lét-xtê đang trong lộ trình trở thành thành viên thứ 11).\n\n### 2. Ý nghĩa của việc Việt Nam gia nhập ASEAN (1995)\n- Phá vỡ thế bao vây, cô lập trước đây, thúc đẩy xu thế hòa bình – hợp tác trong khu vực.\n- Mở ra cơ hội to lớn cho Việt Nam hội nhập kinh tế, thu hút đầu tư, nâng cao vị thế quốc tế và tích cực đóng góp xây dựng Cộng đồng ASEAN."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Mở rộng thành viên",
-      "caption": "Tư liệu minh họa: Mở rộng thành viên (Chủ đề 2. ASEAN – Những chặng đường lịch sử) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Mở rộng thành viên — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Quá trình mở rộng từ ASEAN-5 lên ASEAN-10\n\nKhi mới thành lập năm 1967, ASEAN gồm 5 nước: In-đô-nê-xi-a, Ma-lai-xi-a, Phi-lip-pin, Xin-ga-po và Thái Lan. Quá trình mở rộng thành viên diễn ra qua các dấu mốc:\n\n- **Ngày 7/1/1984:** **Bru-nây** gia nhập, trở thành thành viên thứ 6 của ASEAN.\n- **Ngày 28/7/1995:** **Việt Nam** chính thức gia nhập, trở thành thành viên thứ 7.\n- **Ngày 23/7/1997:** **Lào** và **Mi-an-ma** gia nhập, nâng tổng số thành viên lên 9 nước.\n- **Ngày 30/4/1999:** **Cam-pu-chia** gia nhập, hoàn thành mục tiêu **ASEAN-10** (gồm tất cả 10 nước Đông Nam Á thời điểm đó).\n\n### 2.2. Dấu mốc Việt Nam gia nhập ASEAN (28/7/1995)\n\n- **Bối cảnh:** Chiến tranh lạnh đã kết thúc, Việt Nam thực hiện đường lối **Đổi mới** (từ 1986) và chính sách đối ngoại đa phương hóa, đa dạng hóa; vấn đề Cam-pu-chia được giải quyết, tạo điều kiện thuận lợi cho đối thoại khu vực.\n- **Ý nghĩa đối với Việt Nam:**\n  - Mở ra môi trường khu vực hòa bình, ổn định để tập trung phát triển kinh tế – xã hội.\n  - Thúc đẩy hội nhập kinh tế quốc tế, thu hút đầu tư, mở rộng thị trường và nâng cao vị thế của Việt Nam.\n- **Ý nghĩa đối với ASEAN:**\n  - Đánh dấu bước chuyển từ đối đầu sang hợp tác giữa các nước Đông Nam Á, mở đường cho Lào, Mi-an-ma và Cam-pu-chia gia nhập sau đó.\n\n### 2.3. Ý nghĩa của sự hình thành ASEAN-10\n\n- Chấm dứt tình trạng chia rẽ kéo dài trong khu vực Đông Nam Á suốt thời kì Chiến tranh lạnh.\n- Biến Đông Nam Á thành một khu vực **hòa bình, ổn định và hợp tác**, tạo tiền đề để nâng tầm liên kết lên **Cộng đồng ASEAN**.\n- Tăng cường sức mạnh tổng hợp và vị thế của ASEAN trên trường quốc tế."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Việt Nam chính thức gia nhập ASEAN vào ngày tháng năm nào và là thành viên thứ mấy? (Gợi ý: Ngày 28/7/1995, thành viên thứ 7.)\n2. Sự kiện nào đánh dấu ASEAN hoàn thành mục tiêu kết nạp đủ 10 nước Đông Nam Á? (Gợi ý: Cam-pu-chia gia nhập năm 1999.)\n3. Việc gia nhập ASEAN mang lại ý nghĩa gì cho công cuộc Đổi mới của Việt Nam?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Liệt kê các mốc thời gian mở rộng thành viên của ASEAN từ năm 1984 đến năm 1999.\n\nGợi ý: Bru-nây (7/1/1984), Việt Nam (28/7/1995), Lào và Mi-an-ma (23/7/1997), Cam-pu-chia (30/4/1999).\n\n**Câu 2.** Vì sao Việt Nam gia nhập ASEAN vào năm 1995?\n\nGợi ý: Do Chiến tranh lạnh kết thúc, vấn đề Cam-pu-chia được giải quyết, Việt Nam thực hiện công cuộc Đổi mới và đường lối đối ngoại mở rộng hợp tác quốc tế.\n\n**Câu 3.** Sự kiện Việt Nam gia nhập ASEAN có ý nghĩa như thế nào đối với Việt Nam và khu vực?\n\nGợi ý: Giúp Việt Nam có môi trường hòa bình để phát triển, đẩy mạnh hội nhập và nâng cao vị thế; đồng thời thúc đẩy xu thế hợp tác trong toàn Đông Nam Á, mở đường cho ASEAN-10.\n\n**Câu 4.** Việc hoàn thành ASEAN-10 năm 1999 có ý nghĩa lịch sử gì?\n\nGợi ý: Chấm dứt sự chia rẽ khu vực, củng cố hòa bình, ổn định và tạo nền tảng xây dựng Cộng đồng ASEAN."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Từ 5 nước sáng lập (1967), ASEAN mở rộng lên **10 thành viên (ASEAN-10)** vào năm **1999**.\n- **Ngày 28/7/1995**, Việt Nam trở thành thành viên thứ 7 của ASEAN – dấu mốc quan trọng trong tiến trình hội nhập khu vực.\n- **ASEAN-10** đã chuyển hóa Đông Nam Á từ chia rẽ sang **hòa bình, ổn định và hợp tác phát triển**."
     }
   ]
 }

@@ -3,7 +3,7 @@
   "slug": "04-cac-nguon-su-lieu-lop-10",
   "chapter": "Chủ đề 1. Lịch sử và Sử học",
   "summary": "Phân loại chi tiết các nguồn sử liệu (chữ viết, hiện vật, truyền miệng, hình ảnh/âm thanh) và quy trình thu thập, xử lí sử liệu.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 4,
@@ -16,69 +16,27 @@
   "periods": [],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Các nguồn sử liệu",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Các nguồn sử liệu\" (Chủ đề 1. Lịch sử và Sử học).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Các nguồn sử liệu",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Các nguồn sử liệu\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Các nguồn sử liệu",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Các nguồn sử liệu\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Các nguồn sử liệu",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Các nguồn sử liệu\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Phân loại được các nguồn sử liệu trong nghiên cứu lịch sử.\n- Phân biệt được sử liệu sơ cấp (trực tiếp) và sử liệu thứ cấp (gián tiếp).\n- Nêu được các bước cơ bản trong xử lí thông tin sử liệu."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, học sinh có thể:\n\n- Nêu được khái niệm sử liệu và phân loại được các nguồn sử liệu chủ yếu trong nghiên cứu lịch sử.\n- Phân biệt được sử liệu sơ cấp (trực tiếp) và sử liệu thứ cấp (gián tiếp).\n- Trình bày được các bước cơ bản trong thu thập, giám định và xử lí thông tin sử liệu."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Phân loại các nguồn sử liệu\n- **Sử liệu chữ viết**: Biên niên sử, sắc phong, bia kí, văn kiện, hồi kí, báo chí…\n- **Sử liệu hiện vật**: Di tích kiến trúc, công cụ lao động, đồ dùng, tiền tệ, vũ khí cổ…\n- **Sử liệu truyền miệng**: Thần thoại, truyền thuyết, ca dao, giai thoại dân gian…\n- **Sử liệu nghe – nhìn (hình ảnh, âm thanh)**: Phim tài liệu, ảnh chụp, băng ghi âm, dữ liệu số.\n\n### 2. Sử liệu sơ cấp và thứ cấp\n- **Sử liệu sơ cấp (gốc)**: Tạo ra ngay trong thời điểm sự kiện diễn ra (độ tin cậy cao nhất).\n- **Sử liệu thứ cấp**: Do các thế hệ sau tổng hợp, biên soạn lại dựa trên sử liệu sơ cấp.\n- Khi sử dụng, nhà sử học phải tiến hành **giám định, đối chiếu, phê phán sử liệu** để loại bỏ thông tin sai lệch."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Các nguồn sử liệu",
-      "caption": "Tư liệu minh họa: Các nguồn sử liệu (Chủ đề 1. Lịch sử và Sử học) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Các nguồn sử liệu — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Khái niệm và phân loại các nguồn sử liệu\n\n**Sử liệu** là toàn bộ những dấu tích của quá khứ được lưu giữ lại dưới nhiều hình thức khác nhau, là cơ sở để nhà sử học tái hiện hiện thực lịch sử. Các nguồn sử liệu chủ yếu gồm:\n\n- **Sử liệu chữ viết (thành văn):** Biên niên sử, sắc phong, bia đá, văn kiện nhà nước, nhật kí, hồi kí, thư từ, báo chí... (Ví dụ: *Bình Ngô đại cáo*, văn bia Văn Miếu – Quốc Tử Giám).\n- **Sử liệu hiện vật:** Các di tích kiến trúc, công cụ lao động, đồ gốm, tiền tệ, vũ khí, trang phục... (Ví dụ: trống đồng Ngọc Lũ, cọc gỗ bãi cọc Bạch Đằng).\n- **Sử liệu truyền miệng:** Thần thoại, truyền thuyết, truyện cổ tích, ca dao, tục ngữ, giai thoại dân gian được truyền từ đời này sang đời khác.\n- **Sử liệu nghe – nhìn (hình ảnh, âm thanh):** Ảnh chụp, phim tài liệu, băng ghi âm, bản đồ cổ và dữ liệu số hóa hiện đại.\n\n### 2.2. Sử liệu sơ cấp và sử liệu thứ cấp\n\nCăn cứ vào mối quan hệ trực tiếp hay gián tiếp với sự kiện, sử liệu được chia làm hai loại:\n\n- **Sử liệu sơ cấp (sử liệu gốc):** Là tư liệu được tạo ra ngay trong thời điểm sự kiện diễn ra bởi người trực tiếp tham gia hoặc chứng kiến (ví dụ: bản gốc *Tuyên ngôn Độc lập* năm 1945, hiện vật khảo cổ, ảnh chụp tại hiện trường). Đây là nguồn có giá trị xác thực cao nhất.\n- **Sử liệu thứ cấp:** Là tư liệu được biên soạn, tổng hợp hoặc phân tích lại về sau dựa trên các nguồn sử liệu sơ cấp (ví dụ: sách giáo khoa Lịch sử, công trình nghiên cứu, bài báo tổng hợp).\n\n### 2.3. Quy trình thu thập và xử lí sử liệu\n\nKhông phải mọi sử liệu đều hoàn toàn chính xác, vì vậy nhà sử học cần thực hiện quy trình khoa học:\n\n- **Bước 1 – Sưu tầm và phân loại:** Tìm kiếm tối đa các nguồn tư liệu liên quan và phân nhóm theo loại hình, niên đại.\n- **Bước 2 – Giám định và phê phán sử liệu:** Kiểm tra tính xác thực (thật hay giả, có bị sửa chữa hay không) và đánh giá độ tin cậy của thông tin, tránh thiên kiến của người ghi chép.\n- **Bước 3 – Đối chiếu và tổng hợp:** So sánh thông tin từ nhiều nguồn độc lập (chữ viết, hiện vật, nhân chứng...) để rút ra kết luận khách quan nhất."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Phân biệt sử liệu sơ cấp và sử liệu thứ cấp. (Gợi ý: Sơ cấp ra đời trực tiếp cùng sự kiện; thứ cấp được biên soạn lại sau này.)\n2. Sách giáo khoa Lịch sử lớp 10 thuộc loại sử liệu nào? (Gợi ý: Sử liệu thứ cấp.)\n3. Tại sao phải đối chiếu và giám định sử liệu trước khi viết sử?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Kể tên bốn nhóm nguồn sử liệu chính và cho ví dụ minh họa cho mỗi nhóm.\n\nGợi ý: Sử liệu chữ viết (văn bia, biên niên sử), sử liệu hiện vật (trống đồng, đồ gốm cổ), sử liệu truyền miệng (truyền thuyết Thánh Gióng, ca dao), sử liệu nghe – nhìn (ảnh chụp, phim tài liệu).\n\n**Câu 2.** Phân biệt sử liệu sơ cấp và sử liệu thứ cấp.\n\nGợi ý: Sử liệu sơ cấp ra đời trực tiếp cùng thời điểm sự kiện diễn ra (như nhật kí chiến trường, văn kiện gốc); sử liệu thứ cấp được các thế hệ sau biên soạn lại dựa trên sử liệu sơ cấp.\n\n**Câu 3.** Sách giáo khoa Lịch sử lớp 10 thuộc loại sử liệu nào? Vì sao?\n\nGợi ý: Thuộc sử liệu thứ cấp, vì sách được các nhà nghiên cứu và tác giả tổng hợp, biên soạn lại từ nhiều công trình sử học và sử liệu gốc.\n\n**Câu 4.** Tại sao nhà sử học phải tiến hành giám định và đối chiếu sử liệu trước khi viết sử?\n\nGợi ý: Vì sử liệu có thể bị tam sao thất bản, hư hỏng, làm giả hoặc mang góc nhìn chủ quan của người tạo ra nó; đối chiếu nhiều nguồn giúp loại bỏ sai lệch và tiến gần hơn tới sự thật."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Các nguồn sử liệu chủ yếu gồm: **chữ viết**, **hiện vật**, **truyền miệng** và **nghe – nhìn**.\n- Theo mức độ tiếp cận sự kiện, sử liệu gồm **sử liệu sơ cấp** (gốc, trực tiếp) và **sử liệu thứ cấp** (gián tiếp, tổng hợp lại).\n- Khi nghiên cứu lịch sử, cần **sưu tầm, giám định, phê phán và đối chiếu** nhiều nguồn sử liệu để đảm bảo độ tin cậy."
     }
   ]
 }

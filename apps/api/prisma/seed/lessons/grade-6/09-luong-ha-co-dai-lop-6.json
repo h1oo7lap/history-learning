@@ -3,7 +3,7 @@
   "slug": "09-luong-ha-co-dai-lop-6",
   "chapter": "Chủ đề 3. Xã hội cổ đại phương Đông",
   "summary": "Khám phá vùng đất Lưỡng Hà giữa hai dòng sông Ơ-phơ-rát và Ti-gơ-rơ, Bộ luật Ha-mu-ra-bi và các thành tựu văn hóa cổ đại.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 9,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Lưỡng Hà cổ đại",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Lưỡng Hà cổ đại\" (Chủ đề 3. Xã hội cổ đại phương Đông).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Lưỡng Hà cổ đại",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Lưỡng Hà cổ đại\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Lưỡng Hà cổ đại",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Lưỡng Hà cổ đại\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Lưỡng Hà cổ đại",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Lưỡng Hà cổ đại\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Xác định được vị trí địa lí của Lưỡng Hà cổ đại bên lưu vực sông Ti-gơ-rơ và Ơ-phơ-rát.\n- Nêu được nội dung, ý nghĩa của Bộ luật Ha-mu-ra-bi.\n- Kể được các thành tựu văn hóa tiêu biểu của Lưỡng Hà."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Xác định được vị trí địa lí và nêu tác động của điều kiện tự nhiên đối với sự hình thành văn minh Lưỡng Hà cổ đại.\n- Trình bày được quá trình thành lập các nhà nước thành bang và vương quốc Ba-bi-lon.\n- Nêu được giá trị của Bộ luật Ha-mu-ra-bi và các thành tựu văn hóa tiêu biểu của người Lưỡng Hà cổ đại."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Điều kiện tự nhiên và quá trình thành lập nhà nước\n- **Lưỡng Hà** (vùng đất giữa hai sông **Ti-gơ-rơ** và **Ơ-phơ-rát** thuộc Tây Á ngày nay) là vùng đồng bằng phì nhiêu nhưng địa hình mở, dễ xảy ra giao lưu và chiến tranh.\n- Khoảng thiên niên kỉ IV TCN, người Xu-me lập ra các thành bang đầu tiên; sau đó vương quốc **Ba-bi-lon** nổi lên rực rỡ dưới thời vua **Ha-mu-ra-bi** (thế kỉ XVIII TCN).\n\n### 2. Thành tựu văn hóa tiêu biểu\n- **Luật pháp**: **Bộ luật Ha-mu-ra-bi** là một trong những bộ luật thành văn cổ nhất thế giới, quy định chặt chẽ về hình phạt, hôn nhân, tài sản.\n- **Chữ viết**: Sáng tạo **chữ hình nêm** (chữ tiết hình) khắc trên các tấm đất sét nung.\n- **Toán học & Kiến trúc**: Phát minh hệ đếm cơ số 60 (chia 1 giờ = 60 phút, 1 vòng tròn = 360 độ); xây dựng **Vườn treo Ba-bi-lon** – một trong bảy kì quan thế giới cổ đại."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Lưỡng Hà cổ đại",
-      "caption": "Tư liệu minh họa: Lưỡng Hà cổ đại (Chủ đề 3. Xã hội cổ đại phương Đông) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Lưỡng Hà cổ đại — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Điều kiện tự nhiên của vùng Lưỡng Hà\n\n**Lưỡng Hà** (tiếng Hy Lạp là *Mesopotamia*, nghĩa là \"vùng đất giữa hai con sông\") nằm ở khu vực **Tây Á** (chủ yếu thuộc lãnh thổ I-rắc ngày nay), được bồi đắp bởi hai con sông lớn là **Ti-gơ-rơ** và **Ơ-phơ-rát**.\n\n- Hằng năm, nước lũ từ hai con sông mang lại lượng phù sa màu mỡ, thuận lợi cho nông nghiệp trồng lúa mì, chà là và chăn nuôi.\n- Khác với Ai Cập có sa mạc và biển bao bọc, Lưỡng Hà là vùng đồng bằng **địa hình mở**, bằng phẳng, không có biên giới tự nhiên hiểm trở. Điều này giúp Lưỡng Hà sớm trở thành trung tâm **buôn bán, giao lưu** sầm uất, nhưng cũng dễ bị các tộc người bên ngoài xâm nhập, dẫn đến sự thay thế liên tiếp của nhiều quốc gia cổ đại.\n\n### 2.2. Quá trình thành lập nhà nước và Bộ luật Ha-mu-ra-bi\n\n- Khoảng **thiên niên kỉ IV TCN**, người **Xu-me** (Sumer) đã xây dựng những nhà nước **thành bang** đầu tiên ở hạ lưu Lưỡng Hà (như Ua, U-rúc, La-gát).\n- Sau nhiều cuộc tranh giành, đầu **thế kỉ XVIII TCN**, vương quốc **Ba-bi-lon** vươn lên thống nhất phần lớn vùng Lưỡng Hà dưới sự trị vì của vị vua kiệt xuất **Ha-mu-ra-bi**.\n- Vua Ha-mu-ra-bi cho khắc trên bia đá **Bộ luật Ha-mu-ra-bi** – một trong những bộ luật thành văn hoàn chỉnh và cổ xưa nhất thế giới, gồm 282 điều quy định về hình phạt, quyền sở hữu tài sản, thương mại, hôn nhân gia đình nhằm giữ gìn trật tự xã hội.\n\n### 2.3. Những thành tựu văn hóa tiêu biểu\n\n- **Chữ viết:** Người Xu-me sáng tạo ra **chữ hình nêm** (chữ tiết hình) dùng que vót nhọn viết lên các tấm đất sét ướt rồi đem nung khô. Kho tàng văn học nổi tiếng nhất là sử thi *Gin-ga-mét*.\n- **Toán học:** Phát minh ra **hệ đếm cơ số 60**, là cơ sở cho cách chia 1 giờ = 60 phút, 1 phút = 60 giây và vòng tròn = 360 độ mà thế giới vẫn sử dụng đến ngày nay.\n- **Kiến trúc và điêu khắc:** Do vùng Lưỡng Hà khan hiếm đá tự nhiên, người dân chủ yếu xây dựng bằng **gạch đất sét nung**. Công trình nổi tiếng nhất là **Vườn treo Ba-bi-lon** (được coi là một trong bảy kì quan thế giới cổ đại) và cổng thành I-sơ-ta."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Tên gọi \"Lưỡng Hà\" bắt nguồn từ đâu? (Gợi ý: Vùng đất nằm giữa hai con sông lớn Ti-gơ-rơ và Ơ-phơ-rát.)\n2. Bộ luật Ha-mu-ra-bi có giá trị như thế nào trong lịch sử nhân loại? (Gợi ý: Bộ luật thành văn cổ xưa, phản ánh đời sống xã hội Ba-bi-lon cổ đại.)\n3. Thành tựu toán học nào của người Lưỡng Hà vẫn đang được sử dụng hằng ngày hiện nay? (Gợi ý: Hệ đếm 60 để tính giờ, phút, giây và đo góc 360 độ.)"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Tên gọi \"Lưỡng Hà\" có ý nghĩa gì và nằm trên lưu vực của hai con sông nào?\n\nGợi ý: \"Lưỡng Hà\" nghĩa là vùng đất nằm giữa hai con sông, gắn với lưu vực sông Ti-gơ-rơ và sông Ơ-phơ-rát ở Tây Á.\n\n**Câu 2.** Địa hình mở của Lưỡng Hà đã ảnh hưởng như thế nào đến lịch sử khu vực này?\n\nGợi ý: Thuận lợi cho giao lưu, buôn bán phát triển sớm nhưng cũng dễ bị các bộ tộc bên ngoài tấn công, khiến nhiều vương quốc liên tiếp thay thế nhau.\n\n**Câu 3.** Nêu giá trị lịch sử của Bộ luật Ha-mu-ra-bi.\n\nGợi ý: Là một trong những bộ luật thành văn cổ nhất thế giới (thế kỉ XVIII TCN), phản ánh rõ nét cơ cấu xã hội, kinh tế và pháp quyền thời Ba-bi-lon cổ đại.\n\n**Câu 4.** Thành tựu toán học nào của người Lưỡng Hà cổ đại vẫn được ứng dụng hằng ngày trên toàn thế giới?\n\nGợi ý: Hệ đếm cơ số 60, dùng để tính thời gian (1 giờ = 60 phút, 1 phút = 60 giây) và đo góc (vòng tròn 360 độ).\n\n**Câu 5.** Vì sao các công trình kiến trúc Lưỡng Hà cổ đại chủ yếu được xây bằng gạch chứ không phải bằng đá như Ai Cập?\n\nGợi ý: Vì vùng đồng bằng Lưỡng Hà rất khan hiếm đá tự nhiên nhưng lại có nhiều đất sét từ phù sa sông."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Văn minh Lưỡng Hà hình thành bên lưu vực sông **Ti-gơ-rơ** và **Ơ-phơ-rát** (Tây Á).\n- Vương quốc **Ba-bi-lon** đạt đỉnh cao dưới thời vua **Ha-mu-ra-bi** với bộ luật thành văn cổ xưa nổi tiếng.\n- Thành tựu tiêu biểu: **chữ hình nêm** trên đất sét, **hệ đếm 60**, sử thi *Gin-ga-mét* và **Vườn treo Ba-bi-lon**."
     }
   ]
 }

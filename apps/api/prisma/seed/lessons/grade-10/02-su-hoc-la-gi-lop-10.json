@@ -3,7 +3,7 @@
   "slug": "02-su-hoc-la-gi-lop-10",
   "chapter": "Chủ đề 1. Lịch sử và Sử học",
   "summary": "Tìm hiểu đối tượng nghiên cứu của Sử học và mối liên hệ đa ngành giữa Sử học với khảo cổ học, nhân học, địa lí học và các ngành khoa học khác.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 2,
@@ -16,69 +16,27 @@
   "periods": [],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Sử học là gì?",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Sử học là gì?\" (Chủ đề 1. Lịch sử và Sử học).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Sử học là gì?",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Sử học là gì?\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Sử học là gì?",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Sử học là gì?\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Sử học là gì?",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Sử học là gì?\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được khái niệm Sử học và đối tượng nghiên cứu của Sử học.\n- Hiểu được tính liên ngành trong nghiên cứu Sử học.\n- Nhận thức được vị trí của Sử học trong hệ thống khoa học xã hội và nhân văn."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, học sinh có thể:\n\n- Trình bày được khái niệm Sử học và đối tượng nghiên cứu của Sử học.\n- Phân tích được tính chất liên ngành trong nghiên cứu Sử học.\n- Nêu được ví dụ cụ thể về sự kết hợp giữa Sử học với các ngành khoa học xã hội và khoa học tự nhiên."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Khái niệm và đối tượng nghiên cứu của Sử học\n- **Sử học** là ngành khoa học nghiên cứu về quá khứ của loài người.\n- **Đối tượng nghiên cứu** của Sử học là toàn bộ quá trình hình thành và phát triển của xã hội loài người trên mọi lĩnh vực (chính trị, kinh tế, xã hội, văn hóa, quân sự, tư tưởng…) trong không gian và thời gian cụ thể.\n\n### 2. Tính liên ngành của Sử học\n- Để phục dựng quá khứ chính xác và toàn diện, Sử học thường xuyên kết hợp với các ngành khoa học khác như **Khảo cổ học** (khai quật di chỉ, giám định niên đại C14), **Dân tộc học / Nhân học**, **Địa lí học**, **Ngôn ngữ học** và công nghệ thông tin."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Sử học là gì?",
-      "caption": "Tư liệu minh họa: Sử học là gì? (Chủ đề 1. Lịch sử và Sử học) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Sử học là gì? — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Khái niệm và đối tượng nghiên cứu của Sử học\n\n**Sử học** là ngành khoa học chuyên nghiên cứu về quá khứ của con người và xã hội loài người.\n\n**Đối tượng nghiên cứu của Sử học** rất rộng lớn, bao gồm toàn bộ quá trình hình thành, phát triển và biến đổi của xã hội loài người trên mọi phương diện trong không gian và thời gian cụ thể:\n\n- **Chính trị – quân sự:** Sự hình thành nhà nước, thể chế, luật pháp, các cuộc chiến tranh, khởi nghĩa và ngoại giao.\n- **Kinh tế – xã hội:** Phương thức sản xuất, thương mại, đô thị, cơ cấu giai cấp và đời sống dân cư.\n- **Văn hóa – tư tưởng:** Tín ngưỡng, tôn giáo, nghệ thuật, giáo dục, khoa học và phong tục tập quán.\n\nPhạm vi nghiên cứu của Sử học có thể là lịch sử một cá nhân, một dòng họ, một địa phương, một quốc gia (như lịch sử Việt Nam) hoặc toàn thể nhân loại (lịch sử thế giới).\n\n### 2.2. Tính liên ngành của Sử học\n\nĐể phục dựng quá khứ một cách chân thực và toàn diện, Sử học không thể đứng tách rời mà cần kết hợp chặt chẽ với nhiều ngành khoa học khác:\n\n- **Khảo cổ học:** Khai quật các di chỉ, hiện vật dưới lòng đất (như trống đồng Đông Sơn, Hoàng thành Thăng Long) giúp bổ sung thông tin cho những thời kì chưa có chữ viết hoặc sử liệu thành văn còn thiếu.\n- **Dân tộc học / Nhân học:** Nghiên cứu phong tục, ngôn ngữ, tín ngưỡng và đời sống của các cộng đồng người để lí giải các hiện tượng lịch sử – xã hội trong quá khứ.\n- **Địa lí học:** Giúp xác định vị trí địa danh cổ, điều kiện tự nhiên, khí hậu, dòng sông, địa hình chiến trường (ví dụ: nghiên cứu địa hình sông Bạch Đằng và quy luật thủy triều để hiểu chiến thắng năm 938 và 1288).\n- **Khoa học tự nhiên và công nghệ:** Ứng dụng phương pháp đồng vị phóng xạ các-bon (C14) để xác định niên đại di vật, phân tích ADN cổ, công nghệ viễn thám, bản đồ số (GIS) và số hóa tư liệu.\n\n### 2.3. Vị trí của Sử học trong hệ thống khoa học\n\nSử học giữ vai trò nền tảng trong nhóm các **khoa học xã hội và nhân văn**. Mọi ngành khoa học khác (như văn học, triết học, kinh tế học, luật học, vật lí học...) đều có lịch sử hình thành riêng và cần đến tư duy lịch sử để hiểu rõ quá trình phát triển của chính mình."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Đối tượng nghiên cứu của Sử học là gì? (Gợi ý: Quá khứ của xã hội loài người trên mọi lĩnh vực đời sống.)\n2. Vì sao Sử học cần sự hỗ trợ của Khảo cổ học và Địa lí học?\n3. Nêu một ví dụ về việc ứng dụng khoa học tự nhiên (như đồng vị phóng xạ C14) vào nghiên cứu lịch sử."
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Sử học là gì và đối tượng nghiên cứu của Sử học bao gồm những gì?\n\nGợi ý: Sử học là khoa học nghiên cứu về quá khứ của loài người. Đối tượng nghiên cứu là toàn bộ quá trình hình thành và phát triển của xã hội loài người trên các lĩnh vực chính trị, kinh tế, xã hội, văn hóa, quân sự, tư tưởng trong không gian và thời gian cụ thể.\n\n**Câu 2.** Vì sao nói Sử học là ngành khoa học có tính liên ngành?\n\nGợi ý: Vì quá khứ của con người rất đa dạng và nhiều thời kì thiếu sử liệu chữ viết, nên Sử học cần sự hỗ trợ của khảo cổ học, địa lí học, nhân học, ngôn ngữ học và khoa học tự nhiên để phục dựng sự thật lịch sử chính xác hơn.\n\n**Câu 3.** Nêu một ví dụ về việc ứng dụng khoa học tự nhiên vào nghiên cứu lịch sử.\n\nGợi ý: Sử dụng phương pháp đo đồng vị phóng xạ các-bon (C14) để xác định niên đại của xương người cổ, mảnh gốm hay di vật gỗ trong các di chỉ khảo cổ.\n\n**Câu 4.** Hiểu biết về địa lí học giúp ích gì cho việc tìm hiểu một trận đánh trong lịch sử?\n\nGợi ý: Địa lí học giúp làm rõ địa hình, sông ngòi, khí hậu, thủy triều và đường hành quân, qua đó lí giải cách bố trí trận địa và nguyên nhân thắng lợi (như trận Bạch Đằng hoặc trận Điện Biên Phủ)."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- **Sử học** là khoa học nghiên cứu về quá khứ của loài người.\n- **Đối tượng nghiên cứu** của Sử học là toàn bộ đời sống và quá trình phát triển của xã hội loài người trong không gian, thời gian xác định.\n- Sử học có **tính liên ngành**, kết hợp chặt chẽ với khảo cổ học, nhân học, địa lí học, ngôn ngữ học và khoa học tự nhiên – công nghệ.\n- Sử học giữ vị trí nền tảng trong hệ thống các ngành khoa học xã hội và nhân văn."
     }
   ]
 }

@@ -3,7 +3,7 @@
   "slug": "05-su-phat-trien-cua-chu-nghia-tu-ban-lop-11",
   "chapter": "Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản",
   "summary": "Tìm hiểu sự xác lập của chủ nghĩa tư bản trên phạm vi toàn cầu nửa sau thế kỉ XIX và quá trình mở rộng thuộc địa.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 5,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Sự phát triển của chủ nghĩa tư bản",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Sự phát triển của chủ nghĩa tư bản\" (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Sự phát triển của chủ nghĩa tư bản",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Sự phát triển của chủ nghĩa tư bản\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Sự phát triển của chủ nghĩa tư bản",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Sự phát triển của chủ nghĩa tư bản\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Sự phát triển của chủ nghĩa tư bản",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Sự phát triển của chủ nghĩa tư bản\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được sự mở rộng và thắng lợi của chủ nghĩa tư bản ở châu Âu và Bắc Mỹ nửa sau thế kỉ XIX.\n- Nêu được những nét chính về sự phát triển kinh tế tư bản chủ nghĩa gắn với Cách mạng công nghiệp lần thứ hai.\n- Hiểu được mối liên hệ giữa phát triển tư bản và xâm lược thuộc địa."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được sự xác lập của chủ nghĩa tư bản ở châu Âu, Bắc Mỹ và châu Á trong nửa sau thế kỉ XIX.\n- Phân biệt được các hình thức đấu tranh và cải cách đa dạng để xác lập chủ nghĩa tư bản (thống nhất quốc gia, nội chiến, cải cách).\n- Phân tích được quá trình mở rộng thuộc địa của các nước tư bản Âu – Mỹ và tác động của nó đối với thế giới."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Thắng lợi của chủ nghĩa tư bản trên diện rộng\n- Nửa sau thế kỉ XIX, thông qua chiến tranh thống nhất (I-ta-li-a, Đức), nội chiến (Mỹ) và cải cách từ trên xuống (Nga 1861, Nhật Bản 1868), chủ nghĩa tư bản được xác lập vững chắc ở châu Âu, Bắc Mỹ và một phần châu Á.\n\n### 2. Động lực tăng trưởng và mở rộng thuộc địa\n- Cách mạng công nghiệp lần thứ hai (điện lực, hóa chất, luyện kim, động cơ đốt trong) tạo ra năng suất vượt bậc.\n- Để đáp ứng nhu cầu nguyên liệu, nhân công giá rẻ và thị trường tiêu thụ, các nước tư bản đẩy mạnh **xâm lược và phân chia thuộc địa** trên toàn cầu."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Sự phát triển của chủ nghĩa tư bản",
-      "caption": "Tư liệu minh họa: Sự phát triển của chủ nghĩa tư bản (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Sự phát triển của chủ nghĩa tư bản — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Sự xác lập của chủ nghĩa tư bản trên phạm vi thế giới\n\nTừ những năm 50 đến những năm 70 của thế kỉ XIX, nhiều cuộc cách mạng tư sản và cải cách tiếp tục diễn ra dưới các hình thức phong phú, giúp chủ nghĩa tư bản được xác lập rộng khắp:\n\n- **Đấu tranh thống nhất đất nước:**\n  - **I-ta-li-a (1859–1870):** Dưới sự lãnh đạo của Ca-vua và người anh hùng dân tộc G. Ga-ri-ban-đi, các tiểu quốc phân tán được hợp nhất thành Vương quốc I-ta-li-a.\n  - **Đức (1864–1871):** Thủ tướng Phổ **Ót-tô phôn Bít-xmác** thực hiện chính sách \"Sắt và Máu\", tiến hành chiến tranh với Đan Mạch, Áo và Pháp để thành lập Đế quốc Đức (1/1871).\n- **Nội chiến:** **Nội chiến Mỹ (1861–1865)** giữa các bang công nghiệp miền Bắc (đứng đầu là Tổng thống **A-bra-ham Lin-côn**) và các bang chủ nô miền Nam kết thúc với thắng lợi của miền Bắc, xóa bỏ chế độ nô lệ và thúc đẩy kinh tế tư bản Mỹ phát triển vượt bậc.\n- **Cải cách từ trên xuống:**\n  - **Nga (1861):** Nga hoàng A-lếch-xan-đơ II ban hành sắc lệnh giải phóng nông nô, mở đường cho chủ nghĩa tư bản phát triển ở Nga.\n  - **Nhật Bản (1868):** Cuộc **Duy tân Minh Trị** biến Nhật Bản từ một nước phong kiến lạc hậu thành quốc gia tư bản công nghiệp hiện đại đầu tiên ở châu Á.\n\n### 2.2. Quá trình mở rộng và xâm lược thuộc địa\n\n- Cùng với cuộc Cách mạng công nghiệp, các nước tư bản Âu – Mỹ cần nguồn nguyên liệu, nhân công rẻ mạt và thị trường tiêu thụ hàng hóa.\n- Từ nửa sau thế kỉ XIX, các cường quốc thực dân như Anh, Pháp, Đức, Mỹ, Nga đẩy mạnh xâm chiếm thuộc địa ở **châu Á** (Ấn Độ, Đông Nam Á, xâu xé Trung Quốc), **châu Phi** (đến đầu thế kỉ XX hầu hết châu Phi bị chia cắt) và biến khu vực **Mỹ La-tinh** thành \"sân sau\" kinh tế.\n- Hệ thống thuộc địa trở thành cơ sở quan trọng bảo đảm nguồn lực cho sự tăng trưởng của chủ nghĩa tư bản, đồng thời gây ra nỗi thống khổ và châm ngòi cho phong trào giải phóng dân tộc ở các nước thuộc địa, phụ thuộc."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Những hình thức nào đã đưa chủ nghĩa tư bản thắng lợi ở Đức, Mỹ và Nhật Bản nửa sau thế kỉ XIX? (Gợi ý: Chiến tranh thống nhất ở Đức; Nội chiến ở Mỹ; Cải cách Duy tân ở Nhật.)\n2. Vì sao sự phát triển của chủ nghĩa tư bản luôn gắn liền với nhu cầu mở rộng thuộc địa?\n3. Kể tên các ngành công nghiệp mũi nhọn xuất hiện trong nửa sau thế kỉ XIX."
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Kể tên các hình thức tiêu biểu xác lập chủ nghĩa tư bản trên thế giới vào nửa sau thế kỉ XIX.\n\nGợi ý: Đấu tranh thống nhất đất nước (I-ta-li-a, Đức), nội chiến (Mỹ 1861–1865) và cải cách từ trên xuống (Nga 1861, Nhật Bản 1868).\n\n**Câu 2.** Nội chiến Mỹ (1861–1865) có ý nghĩa như thế nào đối với sự phát triển của chủ nghĩa tư bản ở Hoa Kỳ?\n\nGợi ý: Xóa bỏ chế độ nô lệ ở miền Nam, bảo vệ sự thống nhất quốc gia và giải phóng sức lao động, tạo điều kiện cho kinh tế tư bản Mỹ vươn lên mạnh mẽ.\n\n**Câu 3.** Cuộc cải cách nào năm 1868 đã đưa Nhật Bản phát triển theo con đường tư bản chủ nghĩa?\n\nGợi ý: Cuộc Duy tân Minh Trị.\n\n**Câu 4.** Vì sao các nước tư bản Âu – Mỹ đẩy mạnh xâm lược thuộc địa trong nửa sau thế kỉ XIX?\n\nGợi ý: Do nhu cầu bức thiết về nguồn nguyên liệu, thị trường tiêu thụ hàng hóa, nhân công rẻ mạt và địa bàn đầu tư tư bản."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Nửa sau thế kỉ XIX, thông qua thống nhất đất nước (Đức, I-ta-li-a), nội chiến (Mỹ) và cải cách (Nga, Nhật Bản), chủ nghĩa tư bản đã xác lập trên phạm vi toàn cầu.\n- Sự phát triển của chủ nghĩa tư bản gắn liền với quá trình xâm lược, bóc lột và phân chia thuộc địa tại châu Á, châu Phi và Mỹ La-tinh."
     }
   ]
 }

@@ -3,7 +3,7 @@
   "slug": "01-cach-mang-tu-san-anh-lop-8",
   "chapter": "Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại",
   "summary": "Tìm hiểu nguyên nhân, diễn biến chính, kết quả và tính chất \"không triệt để\" của Cách mạng tư sản Anh thế kỉ XVII.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 1,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Cách mạng tư sản Anh",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Cách mạng tư sản Anh\" (Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Cách mạng tư sản Anh",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Cách mạng tư sản Anh\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Cách mạng tư sản Anh",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Cách mạng tư sản Anh\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Cách mạng tư sản Anh",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Cách mạng tư sản Anh\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được nguyên nhân kinh tế – xã hội dẫn tới Cách mạng tư sản Anh.\n- Nêu được diễn biến chính (1642–1688) và vai trò của Ô-li-vơ Crôm-oen.\n- Giải thích được vì sao Cách mạng tư sản Anh là cuộc cách mạng tư sản không triệt để."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được nguyên nhân kinh tế – xã hội dẫn tới Cách mạng tư sản Anh thế kỉ XVII.\n- Nêu được diễn biến chính của cuộc cách mạng (1642–1688) và vai trò của Ô-li-vơ Crôm-oen.\n- Giải thích được kết quả, ý nghĩa và vì sao Cách mạng tư sản Anh được coi là cuộc cách mạng tư sản không triệt để."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Nguyên nhân bùng nổ\n- Đầu thế kỉ XVII, kinh tế tư bản chủ nghĩa ở Anh phát triển mạnh, hình thành tầng lớp **tư sản** và **quý tộc mới** giàu có nhưng lại bị chế độ phong kiến chuyên chế (vua Sác-lơ I) kìm hãm bằng thuế khóa và đặc quyền.\n\n### 2. Diễn biến chính và kết quả\n- **1642**: Nội chiến bùng nổ giữa quân đội Quốc hội (do **Ô-li-vơ Crôm-oen** chỉ huy) và quân của vua Sác-lơ I.\n- **1649**: Vua Sác-lơ I bị xử tử, nước Anh tuyên bố thành lập nền **Cộng hòa**.\n- **1688**: Cuộc \"Cách mạng Vinh quang\" thiết lập chế độ **quân chủ lập hiến** (vua trị vì nhưng quyền lực thuộc về Quốc hội).\n\n### 3. Ý nghĩa và tính chất\n- Mở đường cho chủ nghĩa tư bản ở Anh phát triển mạnh mẽ, nhưng là cuộc **cách mạng tư sản không triệt để** vì vẫn duy trì ngôi vua và chưa giải quyết vấn đề ruộng đất cho nông dân."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Cách mạng tư sản Anh",
-      "caption": "Tư liệu minh họa: Cách mạng tư sản Anh (Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Cách mạng tư sản Anh — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nguyên nhân bùng nổ cách mạng\n\nĐầu thế kỉ XVII, nước Anh có nền kinh tế phát triển mạnh mẽ nhất châu Âu. Nhiều công trường thủ công luyện kim, làm đồ sứ, đóng tàu và đặc biệt là nghề dệt len dạ ra đời, trong đó tiêu biểu là vùng Luân Đôn.\n\nTrong nông nghiệp, nhiều địa chủ phong kiến đã chuyển sang kinh doanh theo lối tư bản chủ nghĩa: họ rào đất cướp ruộng của nông dân để biến thành đồng cỏ nuôi cừu lấy lông bán cho các công trường dệt, hoặc thuê nhân công trồng trọt. Tầng lớp này được gọi là **quý tộc mới**.\n\nSự phát triển của kinh tế tư bản chủ nghĩa làm hình thành các giai cấp, tầng lớp mới là **tư sản** và **quý tộc mới**. Tuy nhiên, chế độ phong kiến chuyên chế do vua **Sác-lơ I** đứng đầu lại kìm hãm họ bằng nhiều thứ thuế vô lý, độc quyền thương mại và sự đàn áp tôn giáo. Mâu thuẫn giữa **tư sản, quý tộc mới và nhân dân lao động** với **chế độ phong kiến chuyên chế** ngày càng gay gắt.\n\n### 2.2. Diễn biến chính và kết quả (1642–1688)\n\n- **Năm 1640:** Vua Sác-lơ I triệu tập Quốc hội nhằm tăng thuế để đàn áp cuộc nổi dậy ở Xcốt-len. Quốc hội (phần lớn là quý tộc mới và tư sản) phản đối mạnh mẽ và đòi kiểm soát quyền lực của nhà vua.\n- **Tháng 8/1642:** Vua Sác-lơ I tuyên chiến với Quốc hội, **nội chiến bùng nổ**. Quân đội Quốc hội do **Ô-li-vơ Crôm-oen** chỉ huy, được nông dân và thợ thủ công ủng hộ, đã giành nhiều thắng lợi quyết định tại Mác-xtơn Mua (1644) và Nê-dơ-bi (1645).\n- **Tháng 1/1649:** Vua Sác-lơ I bị đưa ra xét xử và bị xử tử. Nước Anh tuyên bố xóa bỏ chế độ quân chủ chuyên chế, thành lập nền **Cộng hòa** do Crôm-oen đứng đầu.\n- **Năm 1653:** Trước sự nổi dậy đòi quyền lợi của nông dân và binh lính, Crôm-oen giải tán Quốc hội, thiết lập chế độ độc tài quân sự.\n- **Tháng 12/1688:** Sau khi Crôm-oen qua đời, vương triều Xtiu-ớt được phục hồi nhưng lại có xu hướng khôi phục chuyên chế. Quốc hội tiến hành cuộc chính biến không đổ máu gọi là **\"Cách mạng Vinh quang\"**, đưa Vin-hem Ô-ran-giơ lên ngôi và thông qua *Đạo luật Quyền lực* (1689), thiết lập chế độ **quân chủ lập hiến** (vua trị vì nhưng không nắm thực quyền; quyền lập pháp thuộc về Quốc hội).\n\n### 2.3. Ý nghĩa và tính chất\n\n- **Ý nghĩa:** Cách mạng tư sản Anh đã lật đổ chế độ phong kiến chuyên chế, mở đường cho chủ nghĩa tư bản ở Anh phát triển mạnh mẽ và mở ra thời kì thắng lợi của chủ nghĩa tư bản trên thế giới.\n- **Tính chất:** Đây là cuộc **cách mạng tư sản không triệt để** vì vẫn duy trì ngôi vua (thông qua thỏa hiệp giữa tư sản, quý tộc mới với thế lực phong kiến cũ) và chưa giải quyết được vấn đề ruộng đất cho đông đảo nông dân."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Tầng lớp \"quý tộc mới\" ở Anh là ai? (Gợi ý: Quý tộc phong kiến chuyển sang kinh doanh theo lối tư bản chủ nghĩa.)\n2. Thể chế chính trị được thiết lập ở Anh sau năm 1688 là gì? (Gợi ý: Quân chủ lập hiến.)\n3. Vì sao nói Cách mạng tư sản Anh là cuộc cách mạng tư sản không triệt để?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Tầng lớp \"quý tộc mới\" ở nước Anh hình thành như thế nào?\n\nGợi ý: Họ là những địa chủ phong kiến chuyển sang kinh doanh theo lối tư bản chủ nghĩa, như rào đất biến thành đồng cỏ nuôi cừu cung cấp lông cho công trường dệt len dạ hoặc thuê nhân công sản xuất.\n\n**Câu 2.** Vì sao mâu thuẫn giữa tư sản, quý tộc mới với vua Sác-lơ I trở nên gay gắt trước năm 1642?\n\nGợi ý: Chế độ phong kiến chuyên chế của vua Sác-lơ I duy trì đặc quyền, đặt ra nhiều thứ thuế nặng nề và độc quyền thương mại, cản trở sự phát triển kinh tế tư bản chủ nghĩa.\n\n**Câu 3.** Những sự kiện nào đánh dấu đỉnh cao của Cách mạng tư sản Anh?\n\nGợi ý: Quân đội Quốc hội do Ô-li-vơ Crôm-oen chỉ huy đánh bại quân nhà vua; tháng 1/1649, vua Sác-lơ I bị xử tử và nước Anh thiết lập nền Cộng hòa.\n\n**Câu 4.** Thể chế chính trị được thiết lập ở Anh sau \"Cách mạng Vinh quang\" năm 1688 là gì?\n\nGợi ý: Chế độ quân chủ lập hiến, trong đó nhà vua chỉ giữ vai trò tượng trưng còn quyền lực thực tế thuộc về Quốc hội.\n\n**Câu 5.** Vì sao nói Cách mạng tư sản Anh là cuộc cách mạng tư sản không triệt để?\n\nGợi ý: Vì sau cách mạng, nước Anh vẫn duy trì ngôi vua (chỉ hạn chế quyền lực) và quyền lợi ruộng đất của nông dân không được giải quyết."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Đầu thế kỉ XVII, kinh tế tư bản chủ nghĩa phát triển ở Anh tạo ra tầng lớp **tư sản** và **quý tộc mới** đối lập với chế độ phong kiến chuyên chế.\n- Giai đoạn **1642–1649**: Nội chiến bùng nổ; quân Quốc hội do **Ô-li-vơ Crôm-oen** chỉ huy chiến thắng, vua Sác-lơ I bị xử tử, nước Anh thành lập nền **Cộng hòa**.\n- Năm **1688**: Cuộc **\"Cách mạng Vinh quang\"** thiết lập chế độ **quân chủ lập hiến**.\n- Cách mạng mở đường cho chủ nghĩa tư bản phát triển nhưng mang tính chất **không triệt để**."
     }
   ]
 }

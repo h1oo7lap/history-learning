@@ -3,7 +3,7 @@
   "slug": "01-lich-su-va-hien-thuc-lich-su-lop-10",
   "chapter": "Chủ đề 1. Lịch sử và Sử học",
   "summary": "Phân biệt khái niệm hiện thực lịch sử (khách quan) và lịch sử được con người nhận thức (chủ quan), từ đó hiểu bản chất của tri thức lịch sử.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 1,
@@ -16,69 +16,27 @@
   "periods": [],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Lịch sử và hiện thực lịch sử",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Lịch sử và hiện thực lịch sử\" (Chủ đề 1. Lịch sử và Sử học).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Lịch sử và hiện thực lịch sử",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Lịch sử và hiện thực lịch sử\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Lịch sử và hiện thực lịch sử",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Lịch sử và hiện thực lịch sử\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Lịch sử và hiện thực lịch sử",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Lịch sử và hiện thực lịch sử\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được khái niệm hiện thực lịch sử và lịch sử được con người nhận thức.\n- So sánh được điểm giống và khác nhau giữa hai khái niệm này.\n- Nêu được những yếu tố chi phối nhận thức lịch sử."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, học sinh có thể:\n\n- Trình bày được khái niệm hiện thực lịch sử và lịch sử được con người nhận thức.\n- Phân biệt được điểm giống và khác nhau giữa hiện thực lịch sử với lịch sử được con người nhận thức.\n- Giải thích được vì sao cùng một sự kiện lịch sử nhưng có thể tồn tại nhiều cách nhận thức, lí giải khác nhau.\n- Nêu được cách thức giúp nhận thức lịch sử ngày càng tiệm cận với hiện thực lịch sử."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Hiện thực lịch sử\n- **Hiện thực lịch sử** là toàn bộ những gì đã diễn ra trong quá khứ, tồn tại một cách **khách quan**, độc lập với ý muốn của con người, chỉ xảy ra một lần và không thể lặp lại hay thay đổi.\n\n### 2. Lịch sử được con người nhận thức\n- **Lịch sử được con người nhận thức** là những hiểu biết, trình bày và tái hiện của con người về hiện thực lịch sử qua lời kể, tác phẩm sử học, di tích…\n- Nhận thức lịch sử mang tính **chủ quan** và đa dạng vì phụ thuộc vào nguồn sử liệu tiếp cận được, trình độ, phương pháp, lập trường và góc nhìn của người nghiên cứu."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Lịch sử và hiện thực lịch sử",
-      "caption": "Tư liệu minh họa: Lịch sử và hiện thực lịch sử (Chủ đề 1. Lịch sử và Sử học) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Lịch sử và hiện thực lịch sử — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Hiện thực lịch sử là gì?\n\n**Hiện thực lịch sử** là toàn bộ những gì đã diễn ra trong quá khứ, tồn tại một cách **khách quan**, độc lập với ý muốn chủ quan của con người.\n\nĐặc điểm cốt lõi của hiện thực lịch sử:\n\n- **Tính khách quan:** Sự việc đã xảy ra như thế nào thì tồn tại đúng như vậy, không phụ thuộc vào việc con người có biết hay có muốn thừa nhận hay không.\n- **Tính duy nhất và không lặp lại:** Một sự kiện lịch sử chỉ xảy ra một lần trong không gian và thời gian cụ thể; con người không thể quay ngược thời gian để thay đổi hoặc làm lại quá khứ.\n\n**Ví dụ:** Chiến thắng Bạch Đằng năm 938 do Ngô Quyền lãnh đạo đánh tan quân Nam Hán, hay sự kiện Chủ tịch Hồ Chí Minh đọc bản *Tuyên ngôn Độc lập* tại Quảng trường Ba Đình ngày 2/9/1945 đều là những hiện thực lịch sử đã diễn ra, không thể thay đổi.\n\n### 2.2. Lịch sử được con người nhận thức là gì?\n\n**Lịch sử được con người nhận thức** là toàn bộ những tri thức, hiểu biết, hình dung của con người về hiện thực lịch sử, được trình bày hoặc tái hiện qua lời kể, sách sử, bảo tàng, phim ảnh hay các công trình nghiên cứu.\n\nĐặc điểm của lịch sử được con người nhận thức:\n\n- **Tính chủ quan:** Phụ thuộc vào người nghiên cứu, người kể chuyện (trình độ, phương pháp, lập trường, mục đích, điều kiện tiếp cận tư liệu).\n- **Tính đa dạng và có thể thay đổi:** Cùng một sự kiện nhưng có thể có nhiều cách lí giải khác nhau giữa các thời đại hoặc giữa các nhà sử học. Khi phát hiện thêm sử liệu mới (như khai quật khảo cổ học, giải mã văn bản cổ), nhận thức của con người về sự kiện đó cũng được bổ sung hoặc điều chỉnh.\n\n**Ví dụ:** Các bộ sử cũ thời phong kiến thường chép về triều đại trước theo quan điểm chính thống của triều đại mới; ngày nay, nhờ kết hợp thêm sử liệu khảo cổ và tư liệu nước ngoài, các nhà sử học có cái nhìn toàn diện và khách quan hơn.\n\n### 2.3. Mối quan hệ giữa hiện thực lịch sử và nhận thức lịch sử\n\n- **Hiện thực lịch sử là cái có trước**, là đối tượng để con người tìm hiểu; **nhận thức lịch sử là cái có sau**, phản ánh lại hiện thực đó.\n- Nhận thức lịch sử **không bao giờ trùng khít hoàn toàn** với hiện thực lịch sử vì quá khứ đã trôi qua, tư liệu lưu giữ luôn có giới hạn và mang dấu ấn chủ quan của người ghi chép.\n- Tuy nhiên, bằng phương pháp nghiên cứu khoa học, đối chiếu đa nguồn sử liệu (chữ viết, hiện vật, truyền miệng...) và giữ thái độ trung thực, khách quan, con người có thể giúp lịch sử được nhận thức ngày càng **tiến gần tới hiện thực lịch sử**."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Phân biệt \"hiện thực lịch sử\" và \"lịch sử được con người nhận thức\". (Gợi ý: Một bên là cái đã xảy ra khách quan, duy nhất; một bên là sự tái hiện lại mang tính chủ quan.)\n2. Vì sao cùng một sự kiện lịch sử nhưng có thể có nhiều cách lí giải khác nhau?\n3. Lịch sử được nhận thức có thể tiến gần tới hiện thực lịch sử bằng cách nào?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Phân biệt khái niệm \"hiện thực lịch sử\" và \"lịch sử được con người nhận thức\".\n\nGợi ý: Hiện thực lịch sử là những gì đã diễn ra trong quá khứ, mang tính khách quan, duy nhất và không thể thay đổi. Lịch sử được con người nhận thức là sự hiểu biết, tái hiện của con người về quá khứ đó, mang tính chủ quan và có thể thay đổi khi có thêm tư liệu hoặc góc nhìn mới.\n\n**Câu 2.** Vì sao cùng một sự kiện lịch sử nhưng lại có thể có nhiều cách trình bày và đánh giá khác nhau?\n\nGợi ý: Do sự khác nhau về nguồn sử liệu tiếp cận được, trình độ chuyên môn, phương pháp nghiên cứu, lập trường tư tưởng và bối cảnh thời đại của người viết sử.\n\n**Câu 3.** Hãy lấy một ví dụ về hiện thực lịch sử và một ví dụ về lịch sử được con người nhận thức.\n\nGợi ý: Cuộc khởi nghĩa Hai Bà Trưng năm 40 là hiện thực lịch sử; các bộ chính sử như *Đại Việt sử kí toàn thư* hay sách giáo khoa Lịch sử viết về cuộc khởi nghĩa đó là lịch sử được con người nhận thức.\n\n**Câu 4.** Làm thế nào để nhận thức lịch sử ngày càng tiệm cận với hiện thực lịch sử?\n\nGợi ý: Cần thu thập và đối chiếu nhiều nguồn sử liệu khác nhau (đặc biệt là sử liệu gốc), áp dụng phương pháp nghiên cứu khoa học và giữ thái độ khách quan, trung thực khi đánh giá sự kiện."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- **Hiện thực lịch sử** là những gì đã diễn ra trong quá khứ, tồn tại khách quan, duy nhất và không thể lặp lại.\n- **Lịch sử được con người nhận thức** là những hiểu biết, tái hiện của con người về quá khứ, mang tính chủ quan và đa dạng.\n- Hiện thực lịch sử là nguồn gốc của nhận thức lịch sử; nhận thức lịch sử phản ánh hiện thực lịch sử.\n- Nhờ sử liệu mới và phương pháp khoa học, nhận thức của con người về lịch sử ngày càng đầy đủ và chính xác hơn."
     }
   ]
 }

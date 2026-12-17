@@ -3,7 +3,7 @@
   "slug": "01-trat-tu-the-gioi-hai-cuc-sau-nam-1945-lop-12",
   "chapter": "Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh",
   "summary": "Phân tích sự hình thành Trật tự thế giới hai cực I-an-ta sau Chiến tranh thế giới thứ hai, cơ chế vận hành và tác động tới quan hệ quốc tế.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 1,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Trật tự thế giới hai cực sau năm 1945",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Trật tự thế giới hai cực sau năm 1945\" (Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Trật tự thế giới hai cực sau năm 1945",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Trật tự thế giới hai cực sau năm 1945\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Trật tự thế giới hai cực sau năm 1945",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Trật tự thế giới hai cực sau năm 1945\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Trật tự thế giới hai cực sau năm 1945",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Trật tự thế giới hai cực sau năm 1945\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được bối cảnh, nội dung các quyết định quan trọng của Hội nghị I-an-ta (2/1945).\n- Phân tích được quá trình xác lập và tồn tại của Trật tự hai cực I-an-ta (1945–1991).\n- Nhận xét được tác động của trật tự hai cực đối với thế giới và Việt Nam."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được bối cảnh lịch sử và các quyết định quan trọng của Hội nghị I-an-ta (2/1945).\n- Phân tích được quá trình hình thành, tồn tại qua hai giai đoạn của Trật tự thế giới hai cực I-an-ta (1945–1991).\n- Nhận xét được tác động của Trật tự hai cực I-an-ta đối với quan hệ quốc tế và lịch sử Việt Nam sau năm 1945."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Hội nghị I-an-ta và sự xác lập Trật tự hai cực\n- Tháng **2/1945**, tại I-an-ta (Liên Xô), ba cường quốc **Liên Xô, Mỹ, Anh** thông qua các thỏa thuận về tiêu diệt tận gốc chủ nghĩa phát xít, thành lập **Liên hợp quốc** và phân chia khu vực ảnh hưởng tại châu Âu và châu Á.\n- Trật tự mới hình thành với sự đối đầu giữa hai cực: **Mỹ** (đứng đầu phe tư bản chủ nghĩa) và **Liên Xô** (đứng đầu phe xã hội chủ nghĩa).\n\n### 2. Hai giai đoạn tồn tại (1945–1991)\n- **1945 – đầu thập niên 1970**: Xác lập và đối đầu căng thẳng đỉnh cao qua các liên minh NATO – Vác-sa-va, chạy đua vũ trang và chiến tranh cục bộ.\n- **Đầu thập niên 1970 – 1991**: Xu thế hòa hoãn Đông – Tây xuất hiện (đỉnh cao là cuộc gặp Man-ta 1989 tuyên bố chấm dứt Chiến tranh lạnh) và kết thúc khi Liên Xô tan rã năm 1991."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Trật tự thế giới hai cực sau năm 1945",
-      "caption": "Tư liệu minh họa: Trật tự thế giới hai cực sau năm 1945 (Chủ đề 1. Thế giới trong và sau Chiến tranh lạnh) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Trật tự thế giới hai cực sau năm 1945 — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Hội nghị I-an-ta (2/1945) và sự hình thành Trật tự hai cực\n\nĐầu năm **1945**, Chiến tranh thế giới thứ hai bước vào giai đoạn kết thúc. Nhiều vấn đề cấp bách đặt ra cho các cường quốc Đồng minh, như nhanh chóng đánh bại hoàn toàn chủ nghĩa phát xít, tổ chức lại thế giới sau chiến tranh và phân chia thành quả thắng lợi.\n\nTừ ngày **4 đến 11/2/1945**, tại thành phố I-an-ta (Liên Xô), nguyên thủ ba cường quốc gồm **I. Xta-lin** (Liên Xô), **Ph. Ru-dơ-ven** (Mỹ) và **U. Sơc-sin** (Anh) đã họp và thông qua ba quyết định lớn:\n\n- **Tiêu diệt tận gốc** chủ nghĩa phát xít Đức và chủ nghĩa quân phiệt Nhật Bản. Liên Xô cam kết tham chiến chống Nhật ở châu Á sau khi chiến tranh ở châu Âu kết thúc từ 2 đến 3 tháng.\n- **Thành lập tổ chức Liên hợp quốc** nhằm duy trì hòa bình và an ninh thế giới sau chiến tranh (chính thức thành lập ngày 24/10/1945).\n- **Thỏa thuận về việc đóng quân** tại các nước phát xít bại trận và **phân chia phạm vi ảnh hưởng** ở châu Âu và châu Á:\n  - **Tại châu Âu:** Liên Xô kiểm soát Đông Đức, Đông Béc-lin và các nước Đông Âu; Mỹ, Anh, Pháp kiểm soát Tây Đức, Tây Béc-lin và các nước Tây Âu.\n  - **Tại châu Á:** Liên Xô được khôi phục quyền lợi ở vùng Viễn Đông (phía Nam đảo Xa-kha-lin, quần đảo Cu-rin) và kiểm soát Bắc Triều Tiên; Mỹ kiểm soát Nhật Bản và Nam Triều Tiên; Trung Quốc cần trở thành quốc gia thống nhất, dân chủ; vùng Đông Nam Á, Nam Á, Tây Á thuộc phạm vi ảnh hưởng truyền thống của các nước phương Tây.\n\nNhững thỏa thuận tại Hội nghị I-an-ta cùng các thỏa thuận tiếp theo tại **Hội nghị Pốt-xđam** (7–8/1945) đã trở thành khuôn khổ của một trật tự thế giới mới – **Trật tự thế giới hai cực I-an-ta**, đứng đầu mỗi cực là **Mỹ** (phe tư bản chủ nghĩa) và **Liên Xô** (phe xã hội chủ nghĩa).\n\n### 2.2. Hai giai đoạn tồn tại của Trật tự hai cực I-an-ta (1945–1991)\n\n- **Giai đoạn 1 (1945 – đầu thập niên 1970): Xác lập và phát triển đỉnh cao**\n  - Hai cực Xô – Mỹ đối đầu gay gắt về chính trị, kinh tế, quân sự và tư tưởng.\n  - Hình thành hai khối quân sự đối lập: **NATO** (4/1949, do Mỹ đứng đầu) và **Tổ chức Hiệp ước Vác-sa-va** (5/1955, do Liên Xô đứng đầu).\n  - Diễn ra cuộc chạy đua vũ trang khốc liệt và nhiều cuộc chiến tranh cục bộ mang tính đối đầu gián tiếp giữa hai phe, tiêu biểu như chiến tranh Triều Tiên (1950–1953) và chiến tranh xâm lược Việt Nam của Mỹ (1954–1975).\n\n- **Giai đoạn 2 (đầu thập niên 1970 – 1991): Suy yếu và đi đến sụp đổ**\n  - Từ đầu thập niên 1970, xu thế hòa hoãn Đông – Tây xuất hiện với các cuộc gặp gỡ cấp cao Xô – Mỹ, việc kí Hiệp ước hạn chế vũ khí tiến công chiến lược (**SALT-1**, 1972) và **Định ước Hen-xin-ki** (1975).\n  - Tháng **12/1989**, tại cuộc gặp ở đảo Man-ta, lãnh đạo Liên Xô và Mỹ tuyên bố **chấm dứt Chiến tranh lạnh**.\n  - Năm **1991**, sự tan rã của Liên Xô (12/1991) cùng với sự sụp đổ của chế độ xã hội chủ nghĩa ở Đông Âu (1989–1991) đã chính thức chấm dứt sự tồn tại của Trật tự hai cực I-an-ta.\n\n### 2.3. Tác động đối với thế giới và Việt Nam\n\n- **Đối với thế giới:** Trật tự I-an-ta vừa duy trì một nền hòa bình tương đối giữa các nước lớn (tránh được Chiến tranh thế giới thứ ba), vừa đẩy nhân loại vào tình trạng căng thẳng, chạy đua vũ trang kéo dài và nhiều cuộc xung đột khu vực.\n- **Đối với Việt Nam:** Quyết định của Hội nghị Pốt-xđam giao quân Trung Hoa Dân quốc (từ vĩ tuyến 16 trở ra Bắc) và quân Anh (từ vĩ tuyến 16 trở vào Nam) vào giải giáp quân Nhật đã tạo ra thách thức an ninh nghiêm trọng cho chính quyền cách mạng non trẻ sau Cách mạng tháng Tám năm 1945. Đồng thời, sự đối đầu hai cực cũng tác động trực tiếp đến hai cuộc kháng chiến chống Pháp và chống Mỹ của nhân dân Việt Nam."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Những quyết định quan trọng nào của Hội nghị I-an-ta đã định hình trật tự thế giới sau năm 1945? (Gợi ý: Thành lập Liên hợp quốc và phân chia phạm vi ảnh hưởng giữa Liên Xô, Mỹ, Anh.)\n2. Trật tự hai cực I-an-ta tồn tại qua hai giai đoạn chính nào?\n3. Quyết định của Hội nghị Pốt-xđam và I-an-ta có tác động trực tiếp gì tới Việt Nam năm 1945?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Hội nghị I-an-ta (2/1945) diễn ra trong bối cảnh nào và có sự tham gia của những cường quốc nào?\n\nGợi ý: Diễn ra khi Chiến tranh thế giới thứ hai bước vào giai đoạn kết thúc, với sự tham gia của nguyên thủ ba cường quốc Liên Xô (Xta-lin), Mỹ (Ru-dơ-ven) và Anh (Sơc-sin).\n\n**Câu 2.** Nêu ba quyết định quan trọng nhất của Hội nghị I-an-ta.\n\nGợi ý: Tiêu diệt tận gốc chủ nghĩa phát xít; thành lập tổ chức Liên hợp quốc; thỏa thuận đóng quân và phân chia phạm vi ảnh hưởng ở châu Âu và châu Á.\n\n**Câu 3.** Trình bày hai giai đoạn tồn tại của Trật tự hai cực I-an-ta (1945–1991).\n\nGợi ý: Giai đoạn 1945 – đầu thập niên 1970 (xác lập, đối đầu căng thẳng với NATO – Vác-sa-va, chạy đua vũ trang, chiến tranh cục bộ); giai đoạn đầu thập niên 1970 – 1991 (hòa hoãn Đông – Tây, chấm dứt Chiến tranh lạnh năm 1989 và sụp đổ hoàn toàn khi Liên Xô tan rã năm 1991).\n\n**Câu 4.** Quyết định của Hội nghị I-an-ta và Hội nghị Pốt-xđam đã tác động trực tiếp như thế nào tới Việt Nam năm 1945?\n\nGợi ý: Đông Nam Á thuộc phạm vi ảnh hưởng truyền thống của phương Tây tạo điều kiện cho Pháp quay lại xâm lược; quân Trung Hoa Dân quốc (từ vĩ tuyến 16 trở ra Bắc) và quân Anh (từ vĩ tuyến 16 trở vào Nam) vào giải giáp quân Nhật gây nhiều khó khăn cho nước Việt Nam Dân chủ Cộng hòa non trẻ."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Hội nghị I-an-ta (2/1945) đặt nền móng cho sự hình thành **Trật tự thế giới hai cực** do Liên Xô và Mỹ đứng đầu.\n- Trật tự hai cực I-an-ta tồn tại từ năm **1945 đến năm 1991**, trải qua hai giai đoạn: đối đầu căng thẳng (1945 – đầu thập niên 1970) và suy yếu, sụp đổ (đầu thập niên 1970 – 1991).\n- Trật tự này chi phối sâu sắc toàn bộ quan hệ quốc tế nửa sau thế kỉ XX và tác động trực tiếp đến tiến trình lịch sử Việt Nam."
     }
   ]
 }

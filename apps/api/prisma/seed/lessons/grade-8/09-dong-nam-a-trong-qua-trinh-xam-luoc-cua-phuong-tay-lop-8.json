@@ -3,7 +3,7 @@
   "slug": "09-dong-nam-a-trong-qua-trinh-xam-luoc-cua-phuong-tay-lop-8",
   "chapter": "Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX",
   "summary": "Tìm hiểu quá trình thực dân phương Tây xâm chiếm các nước Đông Nam Á và cuộc đấu tranh anh dũng của nhân dân khu vực.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 9,
@@ -16,69 +16,27 @@
   "periods": [],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Đông Nam Á trong quá trình xâm lược của phương Tây",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Đông Nam Á trong quá trình xâm lược của phương Tây\" (Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Đông Nam Á trong quá trình xâm lược của phương Tây",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Đông Nam Á trong quá trình xâm lược của phương Tây\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Đông Nam Á trong quá trình xâm lược của phương Tây",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Đông Nam Á trong quá trình xâm lược của phương Tây\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Đông Nam Á trong quá trình xâm lược của phương Tây",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Đông Nam Á trong quá trình xâm lược của phương Tây\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được quá trình các nước đế quốc phân chia thuộc địa ở Đông Nam Á.\n- Giải thích được vì sao chỉ riêng Xiêm (Thái Lan) giữ được độc lập tương đối.\n- Kể được tên một số phong trào đấu tranh tiêu biểu ở Đông Nam Á cuối thế kỉ XIX – đầu XX."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Giải thích được nguyên nhân các nước thực dân phương Tây xâm lược Đông Nam Á.\n- Nêu được kết quả phân chia thuộc địa của các nước đế quốc tại khu vực Đông Nam Á cuối thế kỉ XIX.\n- Kể được một số phong trào đấu tranh tiêu biểu của nhân dân Đông Nam Á chống thực dân xâm lược và lý giải vì sao Xiêm (Thái Lan) giữ được độc lập."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Quá trình xâm lược của thực dân phương Tây\n- Với vị trí chiến lược giàu tài nguyên, đến cuối thế kỉ XIX, hầu hết các nước Đông Nam Á đều trở thành thuộc địa của phương Tây:\n  - **Anh**: Miến Điện (Mi-an-ma), Mã Lai (Ma-lai-xi-a), Xin-ga-po.\n  - **Pháp**: Việt Nam, Lào, Cam-pu-chia (Liên bang Đông Dương).\n  - **Hà Lan**: In-đô-nê-xi-a.\n  - **Tây Ban Nha (sau đó là Mỹ)**: Phi-líp-pin.\n- Riêng **Xiêm (Thái Lan)** nhờ chính sách cải cách của vua Ra-ma V và ngoại giao mềm dẻo giữ được độc lập tương đối (làm \"nước đệm\" giữa Anh và Pháp).\n\n### 2. Phong trào đấu tranh tiêu biểu\n- Khởi nghĩa của hoàng thân Si-vô-tha, A-cha Xoa (Cam-pu-chia); Pha-ca-đuốc (Lào); phong trào Cần Vương, Yên Thế (Việt Nam); cách mạng Phi-líp-pin (1896–1898)…"
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Đông Nam Á trong quá trình xâm lược của phương Tây",
-      "caption": "Tư liệu minh họa: Đông Nam Á trong quá trình xâm lược của phương Tây (Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Đông Nam Á trong quá trình xâm lược của phương Tây — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Quá trình xâm lược của thực dân phương Tây\n\nĐông Nam Á nằm trên tuyến đường hàng hải huyết mạch nối liền Ấn Độ Dương và Thái Bình Dương, lại giàu tài nguyên nông nghiệp, khoáng sản (lúa gạo, cao su, gia vị, thiếc, dầu mỏ) và có thị trường đông dân. Trong khi đó, chế độ phong kiến ở nhiều nước khu vực bước vào giai đoạn suy yếu.\n\nTừ thế kỉ XVI đến cuối thế kỉ XIX, hầu hết các nước Đông Nam Á lần lượt bị biến thành thuộc địa của thực dân phương Tây:\n\n- **In-đô-nê-xi-a:** Bị thực dân **Hà Lan** xâm chiếm hoàn toàn.\n- **Phi-líp-pin:** Bị thực dân **Tây Ban Nha** thống trị hơn 300 năm; đến năm 1898 chuyển sang ách cai trị của **Mỹ**.\n- **Mi-an-ma (Miến Điện), Mã Lai và Xin-ga-po:** Trở thành thuộc địa của thực dân **Anh**.\n- **Việt Nam, Lào và Cam-pu-chia (Đông Dương):** Bị thực dân **Pháp** xâm lược và đặt ách cai trị.\n- **Xiêm (Thái Lan):** Là quốc gia duy nhất ở Đông Nam Á **giữ được độc lập về chính trị** nhờ chính sách cải cách canh tân đất nước của vua Ra-ma IV và Ra-ma V, kết hợp ngoại giao mềm dẻo lợi dụng vị trí \"vùng đệm\" giữa thuộc địa Anh và Pháp.\n\n### 2.2. Phong trào đấu tranh chống thực dân xâm lược\n\nNhân dân các nước Đông Nam Á không cam chịu làm nô lệ, liên tục đứng lên đấu tranh:\n\n- **Ở In-đô-nê-xi-a:** Khởi nghĩa của hoàng tử Đi-pô-nê-gô-rô (1825–1830) trên đảo Gia-va; phong trào công nhân và các tổ chức yêu nước đầu thế kỉ XX.\n- **Ở Phi-líp-pin:** Cách mạng năm 1896–1898 do **Hô-xê Ri-dan** và tổ chức Ka-ti-pu-nan lãnh đạo chống Tây Ban Nha, sau đó tiếp tục kháng chiến chống Mỹ.\n- **Ở Cam-pu-chia và Lào:** Các cuộc khởi nghĩa của A-cha Xoa, Pu Côm-bô ở Cam-pu-chia; cuộc khởi nghĩa do Pha-ca-đuốc và Ong Kẹo – Com-ma-đam lãnh đạo ở Lào.\n- **Ở Việt Nam:** Cuộc kháng chiến chống thực dân Pháp từ năm 1858, phong trào Cần vương cuối thế kỉ XIX và các phong trào yêu nước đầu thế kỉ XX.\n\n### 2.3. Nhận xét chung\n\nCác cuộc đấu tranh chống thực dân ở Đông Nam Á diễn ra anh dũng, liên tục nhưng đều thất bại do thiếu đường lối đúng đắn, thiếu tổ chức lãnh đạo thống nhất và chênh lệch về vũ khí. Tuy vậy, tinh thần yêu nước đã tạo tiền đề cho phong trào giải phóng dân tộc phát triển mạnh mẽ trong thế kỉ XX."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Đến cuối thế kỉ XIX, nước nào ở Đông Nam Á vẫn giữ được độc lập tương đối và vì sao? (Gợi ý: Xiêm / Thái Lan, nhờ cải cách của vua Ra-ma V và chính sách ngoại giao khôn khéo.)\n2. Ba nước Đông Dương bị thực dân nào xâm lược và thống trị? (Gợi ý: Thực dân Pháp.)\n3. Kể tên 2 phong trào đấu tranh tiêu biểu của nhân dân Đông Nam Á chống thực dân phương Tây."
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Vì sao các nước tư bản phương Tây đẩy mạnh xâm lược Đông Nam Á?\n\nGợi ý: Vì Đông Nam Á có vị trí chiến lược quan trọng trên đường hàng hải quốc tế, giàu tài nguyên (gia vị, cao su, khoáng sản), thị trường rộng lớn, trong khi các triều đại phong kiến đang suy yếu.\n\n**Câu 2.** Hãy nêu tên nước thực dân đã thống trị các quốc gia: In-đô-nê-xi-a, Mi-an-ma, Việt Nam và Phi-líp-pin cuối thế kỉ XIX.\n\nGợi ý: In-đô-nê-xi-a thuộc Hà Lan; Mi-an-ma thuộc Anh; Việt Nam thuộc Pháp; Phi-líp-pin từ Tây Ban Nha chuyển sang Mỹ (1898).\n\n**Câu 3.** Vì sao Xiêm (Thái Lan) là nước duy nhất ở Đông Nam Á giữ được độc lập?\n\nGợi ý: Nhờ thực hiện các cải cách tiến bộ về kinh tế, hành chính, quân sự dưới thời vua Ra-ma IV, Ra-ma V và chính sách ngoại giao khôn khéo giữ thế cân bằng giữa Anh và Pháp.\n\n**Câu 4.** Kể tên một số phong trào đấu tranh tiêu biểu của nhân dân Đông Nam Á chống thực dân phương Tây.\n\nGợi ý: Khởi nghĩa Đi-pô-nê-gô-rô (In-đô-nê-xi-a), cách mạng Phi-líp-pin (1896–1898), khởi nghĩa Pu Côm-bô (Cam-pu-chia), khởi nghĩa Ong Kẹo – Com-ma-đam (Lào), phong trào Cần vương (Việt Nam)."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Cuối thế kỉ XIX, hầu hết Đông Nam Á trở thành thuộc địa của **Anh, Pháp, Hà Lan, Tây Ban Nha và Mỹ**; chỉ có **Xiêm** giữ được độc lập nhờ cải cách và ngoại giao khôn khéo.\n- Nhân dân các nước Đông Nam Á liên tục nổi dậy chống thực dân xâm lược, thể hiện tinh thần yêu nước kiên cường dù còn hạn chế về đường lối và tổ chức."
     }
   ]
 }

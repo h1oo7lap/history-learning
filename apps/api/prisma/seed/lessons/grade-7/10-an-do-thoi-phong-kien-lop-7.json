@@ -3,7 +3,7 @@
   "slug": "10-an-do-thoi-phong-kien-lop-7",
   "chapter": "Chủ đề 3. Ấn Độ và Đông Nam Á thời trung đại",
   "summary": "Tìm hiểu các triều đại phong kiến tiêu biểu của Ấn Độ (Gúp-ta, Hồi giáo Đê-li, Mô-gôn) và nền văn hóa đậm đà bản sắc dân tộc.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 10,
@@ -19,69 +19,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Ấn Độ thời phong kiến",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Ấn Độ thời phong kiến\" (Chủ đề 3. Ấn Độ và Đông Nam Á thời trung đại).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Ấn Độ thời phong kiến",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Ấn Độ thời phong kiến\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Ấn Độ thời phong kiến",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Ấn Độ thời phong kiến\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Ấn Độ thời phong kiến",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Ấn Độ thời phong kiến\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Nêu được những nét chính về lịch sử Ấn Độ dưới các vương triều Gúp-ta, Đê-li và Mô-gôn.\n- Trình bày được các thành tựu văn hóa tiêu biểu của Ấn Độ thời phong kiến.\n- Nhận biết được ảnh hưởng của văn hóa Ấn Độ đối với Đông Nam Á."
+      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được những nét chính về lịch sử Ấn Độ thời phong kiến qua ba vương triều tiêu biểu: Gúp-ta, Hồi giáo Đê-li và Mô-gôn.\n- Nêu được chính sách cai trị nổi bật của các triều đại, đặc biệt là chính sách hòa hợp tôn giáo của vua A-cơ-ba.\n- Kể được các thành tựu văn hóa tiêu biểu của Ấn Độ thời phong kiến và nhận biết ảnh hưởng của văn hóa Ấn Độ đối với khu vực Đông Nam Á."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Các triều đại phong kiến tiêu biểu\n- **Vương triều Gúp-ta (319–467)**: Được coi là thời kì hoàng kim của văn hóa truyền thống Ấn Độ; thống nhất miền Bắc Ấn Độ, phát triển nông nghiệp và luyện kim.\n- **Vương quốc Hồi giáo Đê-li (1206–1526)**: Do người Hồi giáo gốc Thổ thiết lập, đưa Hồi giáo vào Ấn Độ.\n- **Vương triều Mô-gôn (1526–1857)**: Đỉnh cao dưới thời vua **A-cơ-ba** (thực hiện chính sách hòa hợp tôn giáo, khuyến khích kinh tế – văn hóa).\n\n### 2. Thành tựu văn hóa và ảnh hưởng\n- Văn học chữ Phạn phát triển (Kịch *Sơ-cun-tơ-la* của Ca-li-đa-sa).\n- Kiến trúc tiêu biểu: **Lăng Ta-giơ Ma-han**, Pháo đài Đỏ, các đền thờ Hin-đu giáo và Phật giáo.\n- Văn hóa Ấn Độ (tôn giáo, chữ viết, kiến trúc) truyền bá sâu rộng vào các nước Đông Nam Á."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Ấn Độ thời phong kiến",
-      "caption": "Tư liệu minh họa: Ấn Độ thời phong kiến (Chủ đề 3. Ấn Độ và Đông Nam Á thời trung đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Ấn Độ thời phong kiến — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Các vương triều phong kiến tiêu biểu của Ấn Độ\n\n- **Vương triều Gúp-ta (319–467)**:\n  - Thống nhất hầu hết miền Bắc Ấn Độ, mở ra thời kì phát triển thịnh vượng và ổn định.\n  - Nông nghiệp, thủ công nghiệp (luyện kim, dệt vải, chế tác đồ trang sức) và buôn bán phát triển mạnh (tiêu biểu là **Cột sắt Đê-li** không bị gỉ sau hơn 1.500 năm).\n  - Được xem là **thời kì hoàng kim** định hình bản sắc văn hóa truyền thống Ấn Độ.\n- **Vương quốc Hồi giáo Đê-li (1206–1526)**:\n  - Do người Hồi giáo gốc Thổ xâm nhập và lập nên, đóng đô ở Đê-li.\n  - Đưa **Hồi giáo** truyền bá vào Ấn Độ, nhưng ban đầu thực hiện chính sách ưu đãi người Hồi giáo, đánh thuế cao người theo Hin-đu giáo và Phật giáo, gây mâu thuẫn tôn giáo – dân tộc.\n- **Vương triều Mô-gôn (1526–1857)**:\n  - Do một bộ phận người Mông Cổ đã Hồi giáo hóa thành lập.\n  - Đạt đỉnh cao thịnh trị dưới thời hoàng đế **A-cơ-ba (1556–1605)**: ông thực hiện **chính sách hòa hợp tôn giáo và dân tộc**, bãi bỏ thuế thân đối với người không theo Hồi giáo, trọng dụng nhân tài bất kể tôn giáo, khuyến khích phát triển kinh tế và văn hóa.\n  - Sau thời A-cơ-ba, triều Mô-gôn dần suy yếu và đến thế kỉ XIX bị thực dân Anh xâm chiếm.\n\n### 2.2. Thành tựu văn hóa Ấn Độ thời phong kiến\n\n- **Tôn giáo**: Hai tôn giáo lớn là **Hin-đu giáo** (Ấn Độ giáo) và **Phật giáo** phát triển mạnh từ thời Gúp-ta; từ thế kỉ XIII có thêm **Hồi giáo** tạo nên bức tranh văn hóa đa dạng.\n- **Chữ viết và văn học**: Chữ **Phạn** (*Sanskrit*) là ngôn ngữ văn học bác học thời Gúp-ta; nổi tiếng nhất là vở kịch *Sơ-cun-tơ-la* của đại thi hào **Ca-li-đa-sa**.\n- **Kiến trúc và điêu khắc**:\n  - Thời Gúp-ta: Quần thể **chùa hang A-gian-ta** với nhiều tượng Phật và bích họa tinh xảo; các đền thờ Hin-đu giáo.\n  - Thời Đê-li và Mô-gôn: Kiến trúc kết hợp giữa truyền thống Ấn Độ và nghệ thuật Hồi giáo Ba Tư, tiêu biểu là **Lăng Ta-giơ Ma-han** (xây bằng đá cẩm thạch trắng), **Pháo đài Đỏ** ở Đê-li và A-gra, tháp Cu-túp Mi-na.\n\n### 2.3. Ảnh hưởng đối với Đông Nam Á\n\n- Thông qua con đường buôn bán đường biển và truyền giáo hòa bình, văn hóa Ấn Độ (chữ Phạn, **Hin-đu giáo, Phật giáo**, nghệ thuật kiến trúc đền tháp, văn học sử thi) đã lan tỏa sâu rộng vào **Đông Nam Á**, góp phần hình thành nên những nền văn hóa đặc sắc tại Chăm-pa, Phù Nam, Cam-pu-chia (Ăng-co), In-đô-nê-xi-a…"
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Triều đại nào được coi là thời kì hoàng kim của văn hóa truyền thống Ấn Độ? (Gợi ý: Vương triều Gúp-ta.)\n2. Vua A-cơ-ba của triều đại Mô-gôn nổi tiếng với chính sách gì? (Gợi ý: Chính sách hòa hợp tôn giáo, xóa bỏ phân biệt đối xử.)\n3. Công trình kiến trúc lăng mộ nổi tiếng nhất thời Mô-gôn là gì? (Gợi ý: Lăng Ta-giơ Ma-han.)"
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Vương triều nào được coi là thời kì hoàng kim định hình văn hóa truyền thống Ấn Độ? Kể tên một thành tựu kĩ thuật nổi tiếng thời kì này.\n   - Gợi ý: Vương triều Gúp-ta (319–467); thành tựu luyện kim tiêu biểu là Cột sắt Đê-li không bị gỉ.\n2. Vương quốc Hồi giáo Đê-li đã tạo ra sự thay đổi lớn nào về tôn giáo ở Ấn Độ?\n   - Gợi ý: Đưa Hồi giáo trở thành một tôn giáo lớn tại Ấn Độ bên cạnh Hin-đu giáo và Phật giáo.\n3. Vì sao thời kì trị vì của vua A-cơ-ba được xem là giai đoạn phát triển đỉnh cao của triều Mô-gôn?\n   - Gợi ý: Vì ông thực hiện chính sách hòa hợp tôn giáo, xóa bỏ phân biệt đối xử, trọng dụng nhân tài và thúc đẩy kinh tế – văn hóa phát triển.\n4. Kể tên một số công trình kiến trúc và tác phẩm văn học tiêu biểu của Ấn Độ thời phong kiến.\n   - Gợi ý: Chùa hang A-gian-ta, Lăng Ta-giơ Ma-han, Pháo đài Đỏ; tác phẩm kịch *Sơ-cun-tơ-la* của Ca-li-đa-sa.\n5. Văn hóa Ấn Độ thời phong kiến đã ảnh hưởng đến khu vực Đông Nam Á trên những phương diện nào?\n   - Gợi ý: Ảnh hưởng sâu rộng về tôn giáo (Hin-đu giáo, Phật giáo), chữ viết (chữ Phạn), văn học và nghệ thuật kiến trúc đền tháp."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Lịch sử Ấn Độ thời phong kiến trải qua ba vương triều lớn: **Gúp-ta**, **Hồi giáo Đê-li** và **Mô-gôn**.\n- **Thời Gúp-ta** là thời kì hoàng kim của văn hóa truyền thống Ấn Độ; **thời Mô-gôn** nổi bật với chính sách hòa hợp tôn giáo của vua **A-cơ-ba**.\n- Văn hóa Ấn Độ đạt nhiều thành tựu xuất sắc về tôn giáo, văn học chữ Phạn (*Sơ-cun-tơ-la*) và kiến trúc (**chùa hang A-gian-ta, Lăng Ta-giơ Ma-han**), có ảnh hưởng sâu sắc đến **Đông Nam Á**."
     }
   ]
 }

@@ -3,7 +3,7 @@
   "slug": "03-chien-tranh-gianh-doc-lap-cua-13-thuoc-dia-anh-o-bac-my-lop-11",
   "chapter": "Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản",
   "summary": "Phân tích nguyên nhân, tính chất kép và ý nghĩa lịch sử của Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ (1775–1783).",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 3,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ\" (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được nguyên nhân, diễn biến chính và kết quả cuộc Chiến tranh giành độc lập ở Bắc Mỹ.\n- Phân tích được giá trị tư tưởng của *Tuyên ngôn Độc lập* 1776 và Hiến pháp 1787.\n- Giải thích được tính chất giải phóng dân tộc và cách mạng tư sản của cuộc chiến."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Trình bày được nguyên nhân sâu xa và duyên cớ trực tiếp dẫn tới Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ (1775–1783).\n- Nêu được các sự kiện lớn: Tuyên ngôn Độc lập (1776), chiến thắng Xa-ra-tô-ga (1777), I-oóc-tao (1781), Hiệp ước Véc-xai (1783) và Hiến pháp Hoa Kỳ (1787).\n- Phân tích được tính chất kép và ý nghĩa lịch sử của cuộc chiến tranh.\n- Nhận diện được những hạn chế còn tồn tại sau khi Hợp chúng quốc Hoa Kỳ thành lập."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Nguyên nhân và diễn biến\n- Thực dân Anh áp đặt chính sách độc quyền thương mại, cấm 13 thuộc địa phát triển công nghiệp và áp thuế nặng nề.\n- Cuộc chiến bùng nổ (1775) dưới sự chỉ huy của **G. Oa-sinh-tơn**, thông qua **_Tuyên ngôn Độc lập_ (4/7/1776)** khai sinh Hợp chúng quốc Hoa Kỳ, giành thắng lợi quyết định tại I-oóc-tao (1781) và được Anh công nhận qua Hiệp ước Véc-xai (1783).\n\n### 2. Ý nghĩa và hạn chế\n- Giải phóng nhân dân Bắc Mỹ khỏi ách thuộc địa Anh, lập nên nhà nước cộng hòa liên bang đầu tiên theo nguyên tắc **tam quyền phân lập** (Hiến pháp 1787).\n- Cổ vũ phong trào giải phóng dân tộc ở Mỹ La-tinh và cách mạng ở châu Âu, dù vẫn còn hạn chế là duy trì chế độ nô lệ và chưa trao quyền bình đẳng cho phụ nữ, người da đỏ."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
-      "caption": "Tư liệu minh họa: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ (Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nguyên nhân bùng nổ\n\n- Đến giữa thế kỉ XVIII, kinh tế của 13 thuộc địa Anh ở Bắc Mỹ phát triển nhanh chóng: miền Bắc mạnh về công thương nghiệp, đóng tàu; miền Nam phát triển nông nghiệp đồn điền dựa trên lao động nô lệ da đen.\n- Chính phủ Anh tìm mọi cách kìm hãm kinh tế thuộc địa để phục vụ lợi ích của chính quốc: cấm thuộc địa mở xưởng sản xuất cạnh tranh với Anh, cấm buôn bán trực tiếp với nước ngoài và ban hành hàng loạt sắc thuế vô lí (như **Đạo luật Tem** năm 1765, **Đạo luật Chè** năm 1773).\n- Tháng **12/1773**, sự kiện nhân dân cảng Bô-xtơn ném các thùng chè của Anh xuống biển (*Sự kiện Chè Bô-xtơn*) đã châm ngòi cho cuộc đấu tranh vũ trang.\n\n### 2.2. Diễn biến chính (1775–1783)\n\n- **4/1775:** Chiến tranh bùng nổ tại Lếch-xinh-tơn và Con-coóc. Đại hội Lục địa lần thứ hai cử **Gioóc-giơ Oa-sinh-tơn** làm Tổng chỉ huy quân đội thuộc địa.\n- **4/7/1776:** Đại hội Lục địa thông qua **Bản Tuyên ngôn Độc lập** (do **Tô-mát Giép-phơ-xơn** soạn thảo), tuyên bố 13 thuộc địa thoát li khỏi nước Anh và thành lập **Hợp chúng quốc Hoa Kỳ**, khẳng định quyền bình đẳng, quyền sống, quyền tự do và quyền mưu cầu hạnh phúc của con người.\n- **10/1777:** Quân thuộc địa giành thắng lợi lớn tại **Xa-ra-tô-ga**, tạo bước ngoặt của cuộc chiến tranh và tranh thủ được sự ủng hộ của Pháp, Tây Ban Nha, Hà Lan.\n- **10/1781:** Quân Mỹ và đồng minh Pháp giành thắng lợi quyết định ở **I-oóc-tao**, buộc quân Anh đầu hàng.\n- **9/1783:** Anh kí **Hiệp ước Véc-xai** (tại Pa-ri), chính thức công nhận nền độc lập của 13 thuộc địa.\n- **1787:** Hoa Kỳ ban hành **Hiến pháp**, quy định thể chế **cộng hòa liên bang**, áp dụng nguyên tắc **tam quyền phân lập** (lập pháp – Quốc hội, hành pháp – Tổng thống, tư pháp – Tòa án tối cao).\n\n### 2.3. Tính chất, ý nghĩa và hạn chế\n\n- **Tính chất:** Cuộc chiến tranh mang **tính chất kép**: vừa là cuộc chiến tranh giải phóng dân tộc (lật đổ ách thống trị thực dân Anh), vừa là cuộc cách mạng tư sản (mở đường cho chủ nghĩa tư bản phát triển ở Bắc Mỹ).\n- **Ý nghĩa:** Giải phóng nhân dân Bắc Mỹ khỏi ách thực dân, lập nên quốc gia tư sản đầu tiên ngoài châu Âu, cổ vũ mạnh mẽ phong trào cách mạng ở Pháp và khu vực Mỹ La-tinh.\n- **Hạn chế:** Chế độ nô lệ vẫn được duy trì ở các bang miền Nam; phụ nữ, người lao động nghèo và người da đỏ bản địa chưa được hưởng quyền bầu cử."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Hiến pháp Mỹ năm 1787 tổ chức bộ máy nhà nước theo nguyên tắc nào? (Gợi ý: Tam quyền phân lập giữa Lập pháp, Hành pháp và Tư pháp.)\n2. Tuyên ngôn Độc lập 1776 của Mỹ đã được Chủ tịch Hồ Chí Minh trích dẫn tư tưởng nào trong Tuyên ngôn Độc lập 1945 của Việt Nam?\n3. Hạn chế lớn nhất của cuộc cách mạng tư sản này là gì?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Sự kiện nào vào tháng 12/1773 được xem là ngòi nổ trực tiếp dẫn tới Chiến tranh giành độc lập ở Bắc Mỹ?\n\nGợi ý: Sự kiện Chè Bô-xtơn, khi nhân dân Bô-xtơn tấn công tàu chở chè của Anh để phản đối Đạo luật Chè.\n\n**Câu 2.** Bản Tuyên ngôn Độc lập ngày 4/7/1776 của nước Mỹ có giá trị tư tưởng nổi bật nào?\n\nGợi ý: Khẳng định mọi người sinh ra đều bình đẳng và có những quyền bất khả xâm phạm: quyền sống, quyền tự do và quyền mưu cầu hạnh phúc.\n\n**Câu 3.** Chiến thắng nào năm 1777 tạo ra bước ngoặt cho quân đội thuộc địa Bắc Mỹ?\n\nGợi ý: Chiến thắng Xa-ra-tô-ga (10/1777).\n\n**Câu 4.** Vì sao nói Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ là một cuộc cách mạng tư sản mang tính chất kép?\n\nGợi ý: Vì cuộc chiến vừa thực hiện nhiệm vụ giải phóng dân tộc khỏi ách thống trị thực dân Anh, vừa thiết lập nhà nước tư sản và mở đường cho kinh tế tư bản chủ nghĩa phát triển."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Nguyên nhân sâu xa là mâu thuẫn giữa sự phát triển kinh tế của 13 thuộc địa với chính sách kìm hãm, đánh thuế nặng của thực dân Anh.\n- Các mốc lớn: Bùng nổ chiến tranh (4/1775), Tuyên ngôn Độc lập (4/7/1776), Xa-ra-tô-ga (1777), I-oóc-tao (1781), Hiệp ước Véc-xai (1783) và Hiến pháp (1787).\n- Đây là cuộc cách mạng tư sản diễn ra dưới hình thức chiến tranh giải phóng dân tộc, thành lập Hợp chúng quốc Hoa Kỳ theo thể chế cộng hòa liên bang."
     }
   ]
 }

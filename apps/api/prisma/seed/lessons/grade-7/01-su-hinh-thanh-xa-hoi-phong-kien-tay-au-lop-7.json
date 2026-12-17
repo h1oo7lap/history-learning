@@ -3,7 +3,7 @@
   "slug": "01-su-hinh-thanh-xa-hoi-phong-kien-tay-au-lop-7",
   "chapter": "Chủ đề 1. Tây Âu thời trung đại",
   "summary": "Tìm hiểu quá trình tan rã của đế quốc Rô-ma, sự xâm nhập của người Giéc-man và sự hình thành hai giai cấp cơ bản trong xã hội phong kiến Tây Âu.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 1,
@@ -18,69 +18,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Sự hình thành xã hội phong kiến Tây Âu",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Sự hình thành xã hội phong kiến Tây Âu\" (Chủ đề 1. Tây Âu thời trung đại).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Sự hình thành xã hội phong kiến Tây Âu",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Sự hình thành xã hội phong kiến Tây Âu\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Sự hình thành xã hội phong kiến Tây Âu",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Sự hình thành xã hội phong kiến Tây Âu\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Sự hình thành xã hội phong kiến Tây Âu",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Sự hình thành xã hội phong kiến Tây Âu\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được nguyên nhân và quá trình hình thành các vương quốc phong kiến ở Tây Âu (thế kỉ V – IX).\n- Nêu được hai giai cấp cơ bản của xã hội phong kiến Tây Âu và mối quan hệ giữa họ.\n- Hiểu được vai trò của Vương quốc Phơ-răng trong lịch sử Tây Âu."
+      "text": "## 1. Mục tiêu bài học\n\n- Trình bày được nguyên nhân và quá trình hình thành các vương quốc phong kiến ở Tây Âu từ thế kỉ V đến thế kỉ IX.\n- Nêu được quá trình hình thành hai giai cấp cơ bản trong xã hội phong kiến Tây Âu: lãnh chúa phong kiến và nông nô.\n- Hiểu được bản chất mối quan hệ bóc lột giữa lãnh chúa và nông nô.\n- Nhận biết được vai trò tiêu biểu của Vương quốc Phơ-răng trong lịch sử Tây Âu thời kì đầu trung đại."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Sự ra đời của các vương quốc phong kiến Tây Âu\n- Cuối thế kỉ V (năm **476**), đế quốc Tây Rô-ma sụp đổ trước các cuộc tấn công của **người Giéc-man**.\n- Người Giéc-man lập nên nhiều vương quốc mới như Đông Gốt, Tây Gốt, Phơ-răng… trong đó nổi bật nhất là **Vương quốc Phơ-răng** (đỉnh cao dưới thời Sác-lơ-ma-nhơ).\n\n### 2. Sự hình thành giai cấp lãnh chúa và nông nô\n- Thủ lĩnh quân sự và quý tộc người Giéc-man được ban cấp ruộng đất, tước vị -> trở thành **lãnh chúa phong kiến**.\n- Nô lệ được giải phóng và nông dân tự do mất ruộng đất phải nhận ruộng của lãnh chúa để cày cấy, nộp tô thuế và lệ thuộc thân thể -> trở thành **nông nô**.\n- Quan hệ bóc lột giữa **lãnh chúa** và **nông nô** là quan hệ sản xuất phong kiến đặc trưng ở Tây Âu."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Sự hình thành xã hội phong kiến Tây Âu",
-      "caption": "Tư liệu minh họa: Sự hình thành xã hội phong kiến Tây Âu (Chủ đề 1. Tây Âu thời trung đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Sự hình thành xã hội phong kiến Tây Âu — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Sự sụp đổ của Đế quốc Tây Rô-ma và sự ra đời các vương quốc mới\n\n- Từ thế kỉ III, Đế quốc Rô-ma bước vào thời kì khủng hoảng sâu sắc: kinh tế suy thoái, mâu thuẫn xã hội gay gắt, các cuộc khởi nghĩa của nô lệ và dân nghèo nổ ra liên tiếp.\n- Năm **395**, Đế quốc Rô-ma bị chia thành hai phần: Tây Rô-ma và Đông Rô-ma.\n- Lợi dụng sự suy yếu đó, nhiều bộ tộc **người Giéc-man** từ phương Bắc tràn vào xâm chiếm lãnh thổ Tây Rô-ma.\n- Năm **476**, thủ lĩnh người Giéc-man lật đổ hoàng đế cuối cùng của Tây Rô-ma, đánh dấu sự sụp đổ của Đế quốc Tây Rô-ma và mở đầu thời kì **trung đại** ở châu Âu.\n- Trên phần đất của Tây Rô-ma cũ, người Giéc-man lập nên nhiều vương quốc mới như: **Đông Gốt, Tây Gốt, Văng-đan, Ăng-glô Xắc-xông, Phơ-răng**…\n- Trong số các vương quốc đó, **Vương quốc Phơ-răng** là quốc gia lớn mạnh và có ảnh hưởng sâu rộng nhất, đặc biệt phát triển rực rỡ dưới thời hoàng đế **Sác-lơ-ma-nhơ** (Charlemagne, trị vì 768–814).\n\n### 2.2. Quá trình phong kiến hóa và sự hình thành hai giai cấp cơ bản\n\n- Sau khi chiếm được đất đai của Rô-ma, các thủ lĩnh quân sự và quý tộc người Giéc-man chia nhau ruộng đất, đồng thời được phong các tước vị như công tước, hầu tước, bá tước, tử tước, nam tước.\n- Từ đó, tầng lớp quý tộc quân sự người Giéc-man và tầng lớp tăng lữ cấp cao của Giáo hội Thiên Chúa giáo trở thành giai cấp **lãnh chúa phong kiến**, nắm giữ cả quyền sở hữu ruộng đất lẫn quyền cai trị.\n- Ngược lại, **nô lệ** được giải phóng và **nông dân tự do** bị mất ruộng đất phải xin nhận ruộng đất của lãnh chúa để cày cấy. Họ phải nộp tô thuế nặng nề và bị ràng buộc thân thể vào ruộng đất của lãnh chúa, trở thành giai cấp **nông nô**.\n- Ngoài ra, người Giéc-man còn tiếp thu **Thiên Chúa giáo** của người Rô-ma, biến tôn giáo này thành chỗ dựa tinh thần quan trọng của chế độ phong kiến Tây Âu.\n\n### 2.3. Mối quan hệ giữa lãnh chúa và nông nô\n\n- **Lãnh chúa**: Không trực tiếp lao động sản xuất, sống dựa vào tô thuế và lao dịch của nông nô; nắm quyền hành chính, tư pháp và quân sự trong vùng đất của mình.\n- **Nông nô**: Có một phần công cụ sản xuất và gia đình riêng nhưng không có ruộng đất; bị gắn chặt vào mảnh đất nhận canh tác, không được tự ý bỏ đi nơi khác.\n- Quan hệ bóc lột giữa **lãnh chúa phong kiến** và **nông nô** chính là quan hệ sản xuất đặc trưng của xã hội phong kiến Tây Âu, hoàn chỉnh vào khoảng thế kỉ IX."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Xã hội phong kiến Tây Âu hình thành trên cơ sở nào? (Gợi ý: Sự sụp đổ của Tây Rô-ma năm 476 và quá trình phong kiến hóa của người Giéc-man.)\n2. Hai giai cấp cơ bản trong xã hội phong kiến Tây Âu là ai? (Gợi ý: Lãnh chúa phong kiến và nông nô.)\n3. Nông nô khác gì so với nông dân tự do trước đó?"
+      "text": "## 3. Câu hỏi ôn tập\n\n1. Đế quốc Tây Rô-ma sụp đổ vào năm nào và do sự tấn công của tộc người nào?\n   - Gợi ý: Năm 476, trước các cuộc tấn công và xâm nhập của người Giéc-man.\n2. Kể tên một số vương quốc mới do người Giéc-man lập nên. Vương quốc nào giữ vai trò nổi bật nhất?\n   - Gợi ý: Đông Gốt, Tây Gốt, Văng-đan, Ăng-glô Xắc-xông, Phơ-răng; nổi bật nhất là Vương quốc Phơ-răng.\n3. Giai cấp lãnh chúa phong kiến ở Tây Âu hình thành từ những thành phần nào?\n   - Gợi ý: Thủ lĩnh quân sự, quý tộc người Giéc-man được ban cấp ruộng đất, tước vị và các tăng lữ cấp cao của Giáo hội.\n4. Nông nô hình thành từ đâu và có điểm gì khác so với nô lệ thời cổ đại?\n   - Gợi ý: Hình thành từ nô lệ được giải phóng và nông dân tự do mất ruộng đất; khác nô lệ ở chỗ nông nô có gia đình riêng, có một phần công cụ sản xuất nhưng vẫn lệ thuộc vào lãnh chúa và nộp tô thuế.\n5. Vì sao nói mối quan hệ giữa lãnh chúa và nông nô là quan hệ đặc trưng của xã hội phong kiến Tây Âu?\n   - Gợi ý: Vì lãnh chúa nắm ruộng đất và quyền lực để bóc lột tô thuế, lao dịch đối với nông nô – lực lượng sản xuất chính trong xã hội."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Năm **476**, Đế quốc Tây Rô-ma sụp đổ, mở ra thời kì hình thành xã hội phong kiến ở Tây Âu.\n- Người Giéc-man lập nên nhiều vương quốc mới, tiêu biểu nhất là **Vương quốc Phơ-răng**.\n- Xã hội phong kiến Tây Âu gồm hai giai cấp cơ bản: **lãnh chúa phong kiến** (thống trị, sở hữu ruộng đất) và **nông nô** (bị trị, sản xuất chính và nộp tô thuế).\n- Đến khoảng thế kỉ IX, chế độ phong kiến ở Tây Âu cơ bản được xác lập."
     }
   ]
 }

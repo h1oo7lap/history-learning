@@ -3,7 +3,7 @@
   "slug": "04-cach-mang-cong-nghiep-lop-8",
   "chapter": "Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại",
   "summary": "Tìm hiểu Cách mạng công nghiệp khởi phát từ nước Anh nửa sau thế kỉ XVIII với máy hơi nước Giêm Oát và tác động sâu sắc tới kinh tế, xã hội.",
-  "thumbnail": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
+  "thumbnail": "",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 4,
@@ -19,69 +19,27 @@
   ],
   "characters": [],
   "events": [],
-  "media": [
-    {
-      "type": "IMAGE",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "title": "Tranh, ảnh tư liệu: Cách mạng công nghiệp",
-      "description": "Hình ảnh minh họa trọng tâm cho bài \"Cách mạng công nghiệp\" (Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại).",
-      "displayOrder": 1
-    },
-    {
-      "type": "AUDIO",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Audio tóm tắt bài: Cách mạng công nghiệp",
-      "description": "Bản thu âm thuyết minh nội dung chính của bài \"Cách mạng công nghiệp\".",
-      "displayOrder": 2
-    },
-    {
-      "type": "VIDEO",
-      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
-      "title": "Video bài giảng: Cách mạng công nghiệp",
-      "description": "Video tư liệu trực quan hỗ trợ học tập bài \"Cách mạng công nghiệp\".",
-      "displayOrder": 3
-    },
-    {
-      "type": "DOCUMENT",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.pdf",
-      "title": "Phiếu học tập & tư liệu đọc thêm: Cách mạng công nghiệp",
-      "description": "Tài liệu tổng hợp câu hỏi và mốc sự kiện trọng tâm của bài \"Cách mạng công nghiệp\".",
-      "displayOrder": 4
-    }
-  ],
+  "media": [],
   "blocks": [
     {
       "id": "blk-1",
       "type": "text",
-      "text": "## 1. Mục tiêu bài học\n\n- Giải thích được vì sao Cách mạng công nghiệp diễn ra đầu tiên ở nước Anh.\n- Kể được các phát minh kĩ thuật tiêu biểu (máy kéo sợi Gien-ni, máy hơi nước Giêm Oát, đầu máy xe lửa Xti-phen-xơn).\n- Phân tích được hệ quả kinh tế và xã hội của Cách mạng công nghiệp."
+      "text": "## 1. Mục tiêu bài học\n\nSau bài học này, em có thể:\n\n- Giải thích được những điều kiện khiến Cách mạng công nghiệp diễn ra đầu tiên ở nước Anh.\n- Kể được các phát minh kĩ thuật tiêu biểu trong Cách mạng công nghiệp (máy kéo sợi Gien-ni, máy hơi nước Giêm Oát, đầu máy xe lửa Xti-phen-xơn).\n- Phân tích được tác động to lớn của Cách mạng công nghiệp đối với kinh tế và xã hội."
     },
     {
       "id": "blk-2",
       "type": "text",
-      "text": "## 2. Kiến thức trọng tâm\n\n### 1. Cách mạng công nghiệp ở Anh (từ thập niên 60 thế kỉ XVIII)\n- Nước Anh đi đầu nhờ có vốn tích lũy lớn, nguồn nhân công dồi dào và thị trường rộng.\n- **Các phát minh tiêu biểu**: Máy kéo sợi **Gien-ni** (Giêm Ha-gri-vơ, 1764), **máy hơi nước** (**Giêm Oát**, 1784 – phát minh quan trọng nhất mở đầu kỉ nguyên cơ khí hóa), đầu máy xe lửa (Xti-phen-xơn, 1814), tàu thủy chạy bằng hơi nước.\n\n### 2. Hệ quả kinh tế – xã hội\n- **Kinh tế**: Chuyển nền sản xuất từ thủ công sang đại công nghiệp cơ khí, biến Anh thành \"công xưởng của thế giới\", lan rộng sang Pháp, Đức, Mỹ.\n- **Xã hội**: Hình thành hai giai cấp cơ bản mới là **tư sản công nghiệp** và **vô sản (công nhân)**, làm nảy sinh mâu thuẫn và phong trào đấu tranh của công nhân."
-    },
-    {
-      "id": "blk-img-1",
-      "type": "image",
-      "url": "https://res.cloudinary.com/demo/image/upload/sample.jpg",
-      "alt": "Hình ảnh tư liệu minh họa bài học: Cách mạng công nghiệp",
-      "caption": "Tư liệu minh họa: Cách mạng công nghiệp (Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại) — [Thay bằng ảnh tư liệu lịch sử thực tế]"
-    },
-    {
-      "id": "blk-aud-1",
-      "type": "audio",
-      "url": "https://res.cloudinary.com/demo/video/upload/sample.mp3",
-      "title": "Âm thanh thuyết minh: Cách mạng công nghiệp — [Thay bằng file audio Cloudinary thực tế]"
-    },
-    {
-      "id": "blk-vid-1",
-      "type": "video",
-      "youtubeId": "M7lc1UVf-VE"
+      "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Vì sao Cách mạng công nghiệp bắt đầu ở nước Anh?\n\nTừ nửa sau thế kỉ XVIII, nước Anh hội tụ đầy đủ những điều kiện thuận lợi để tiến hành Cách mạng công nghiệp đầu tiên trên thế giới:\n\n- **Về chính trị:** Cách mạng tư sản Anh thắng lợi sớm đã tạo ra thể chế ổn định, khuyến khích kinh doanh.\n- **Về vốn:** Giai cấp tư sản Anh tích lũy được lượng vốn khổng lồ từ buôn bán, bóc lột thuộc địa và nông nghiệp.\n- **Về nhân công:** Phong trào rào đất cướp ruộng khiến hàng loạt nông dân mất đất phải đổ ra thành thị làm thuê trong các công trường, nhà máy.\n- **Về kĩ thuật và tài nguyên:** Nước Anh giàu tài nguyên than đá, quặng sắt và có nhiều phát minh kĩ thuật mới.\n\n### 2.2. Những phát minh tiêu biểu\n\nCách mạng công nghiệp bắt đầu từ ngành **công nghiệp nhẹ (dệt)** rồi lan sang giao thông vận tải và công nghiệp nặng:\n\n- **Năm 1764:** **Giêm Ha-gri-vơ** phát minh ra máy kéo sợi **Gien-ni**, giúp tăng năng suất kéo sợi lên gấp nhiều lần.\n- **Năm 1769:** R. Ác-crai-tơ chế tạo máy kéo sợi chạy bằng sức nước; sau đó máy dệt chạy bằng sức nước của E. Các-rai ra đời (1785).\n- **Năm 1784:** **Giêm Oát** hoàn thành việc chế tạo **máy hơi nước** – phát minh vĩ đại nhất của cuộc cách mạng. Nhờ máy hơi nước, nhà máy có thể xây dựng ở bất kì nơi nào mà không cần phụ thuộc vào dòng sông chảy xiết, đồng thời khởi đầu cho quá trình cơ khí hóa sản xuất.\n- **Năm 1814:** **G. Xti-phen-xơn** chế tạo thành công **đầu máy xe lửa** chạy bằng hơi nước; đến năm 1825, tuyến đường sắt đầu tiên ở Anh được khánh thành. Trước đó, năm 1807, R. Phun-tơn (người Mỹ) cũng chế tạo thành công tàu thủy chạy bằng động cơ hơi nước.\n\nTừ Anh, Cách mạng công nghiệp nhanh chóng lan sang Pháp, Đức, Mỹ trong nửa đầu thế kỉ XIX.\n\n### 2.3. Tác động của Cách mạng công nghiệp\n\n- **Về kinh tế:** Chuyển nền sản xuất từ lao động thủ công sang sản xuất bằng **máy móc**, năng suất lao động tăng vọt. Nhiều khu công nghiệp và thành phố lớn hình thành, biến nước Anh thành \"công xưởng của thế giới\".\n- **Về xã hội:** Hình thành hai giai cấp cơ bản đối lập nhau trong xã hội tư bản là **tư sản công nghiệp** (nắm giữ nhà máy, tư liệu sản xuất) và **vô sản** (công nhân làm thuê, điều kiện lao động khắc nghiệt, bị bóc lột nặng nề). Đời sống của công nhân khó khăn đã dẫn tới nhiều cuộc đấu tranh đòi quyền lợi."
     },
     {
       "id": "blk-3",
       "type": "text",
-      "text": "## 3. Câu hỏi ôn tập\n\n1. Phát minh nào có ý nghĩa quyết định nhất trong cuộc Cách mạng công nghiệp lần thứ nhất? (Gợi ý: Máy hơi nước của Giêm Oát năm 1784.)\n2. Cách mạng công nghiệp đã dẫn tới sự hình thành hai giai cấp cơ bản mới nào trong xã hội? (Gợi ý: Tư sản và vô sản.)\n3. Cuộc cách mạng công nghiệp tác động như thế nào đến giao thông vận tải?"
+      "text": "## 3. Câu hỏi ôn tập\n\n**Câu 1.** Nước Anh có những điều kiện thuận lợi nào để đi đầu trong Cách mạng công nghiệp?\n\nGợi ý: Thắng lợi sớm của cách mạng tư sản, nguồn vốn lớn từ thương mại và thuộc địa, lực lượng nhân công dồi dào, cùng nguồn tài nguyên than đá, sắt phong phú.\n\n**Câu 2.** Vì sao phát minh máy hơi nước của Giêm Oát (1784) có ý nghĩa quan trọng nhất?\n\nGợi ý: Vì máy hơi nước cung cấp nguồn động lực mạnh mẽ, ổn định, giúp nhà máy không còn phụ thuộc vào vị trí gần sông suối và thúc đẩy cơ khí hóa nhiều ngành sản xuất, giao thông.\n\n**Câu 3.** Kể tên một số phát minh tiêu biểu trong ngành dệt và giao thông vận tải thời kì Cách mạng công nghiệp.\n\nGợi ý: Máy kéo sợi Gien-ni (1764), máy kéo sợi chạy bằng sức nước (1769), đầu máy xe lửa của Xti-phen-xơn (1814), tàu thủy chạy bằng hơi nước của Phun-tơn (1807).\n\n**Câu 4.** Cách mạng công nghiệp đã làm thay đổi cơ cấu xã hội như thế nào?\n\nGợi ý: Hình thành hai giai cấp cơ bản đối lập là tư sản công nghiệp và giai cấp vô sản (công nhân làm thuê), đồng thời thúc đẩy quá trình đô thị hóa mạnh mẽ."
+    },
+    {
+      "id": "blk-4",
+      "type": "text",
+      "text": "## 4. Ghi nhớ\n\n- Cách mạng công nghiệp khởi phát từ **nước Anh** vào nửa sau thế kỉ XVIII, bắt đầu từ ngành dệt.\n- Các phát minh tiêu biểu: máy kéo sợi **Gien-ni (1764)**, **máy hơi nước Giêm Oát (1784)**, **đầu máy xe lửa Xti-phen-xơn (1814)**.\n- **Kinh tế:** Chuyển từ sản xuất thủ công sang đại công nghiệp cơ khí, năng suất tăng vượt bậc.\n- **Xã hội:** Hình thành hai giai cấp cơ bản là **tư sản công nghiệp** và **vô sản**."
     }
   ]
 }
