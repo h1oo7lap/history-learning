@@ -1,45 +1,132 @@
 {
   "title": "Kiểm tra: Ấn Độ dưới ách thống trị thực dân",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Ấn Độ dưới ách thống trị thực dân\" (Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Ấn Độ dưới ách thống trị thực dân\"?",
+      "content": "Đến giữa thế kỉ XIX, nước thực dân nào đã hoàn thành việc xâm chiếm toàn bộ Ấn Độ?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Ấn Độ dưới ách thống trị thực dân\".",
+      "explanation": "Đến giữa thế kỉ XIX, thực dân Anh hoàn thành việc xâm chiếm toàn bộ Ấn Độ, biến nơi đây thành thuộc địa quan trọng nhất (\"viên ngọc quý\").",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Thực dân Anh",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Thực dân Pháp",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Thực dân Hà Lan",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Thực dân Tây Ban Nha",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Ấn Độ dưới ách thống trị thực dân\" là Đúng hay Sai?",
+      "content": "Chính sách kinh tế của thực dân Anh ở Ấn Độ đã gây ra hậu quả nào cho người dân bản xứ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thủ công nghiệp truyền thống (đặc biệt nghề dệt vải) bị phá sản hàng loạt; nông dân bị cướp ruộng đất, chịu thuế cao dẫn tới nhiều nạn đói khủng khiếp.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Thủ công nghiệp phá sản, nông dân mất ruộng đất và xảy ra nhiều nạn đói khủng khiếp",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nghề dệt vải truyền thống của Ấn Độ phát triển vượt bậc",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nông dân được chia ruộng đất và miễn giảm thuế",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ấn Độ trở thành cường quốc công nghiệp độc lập",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Về chính trị – xã hội, thực dân Anh thực hiện chính sách thâm độc nào để cai trị Ấn Độ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thực dân Anh thực hiện chính sách \"chia để trị\", khoét sâu mâu thuẫn tôn giáo (Ấn Độ giáo và Hồi giáo) và đẳng cấp.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Chính sách \"chia để trị\"",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chính sách \"bế quan tỏa cảng\"",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chính sách \"sắt và máu\"",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chính sách đồng hóa văn hóa hoàn toàn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nguyên nhân trực tiếp dẫn đến bùng nổ Khởi nghĩa Xi-pay (1857–1859) là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thực dân Anh sử dụng loại đạn mới có vỏ bọc bôi mỡ bò và mỡ lợn, xúc phạm nghiêm trọng tín ngưỡng của lính Ấn Độ giáo và Hồi giáo.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Thực dân Anh dùng đạn mới bôi mỡ bò và mỡ lợn xúc phạm tín ngưỡng binh lính",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thực dân Anh chia cắt xứ Ben-gan",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đảng Quốc đại kêu gọi tổng bãi công",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nga hoàng ban hành sắc lệnh giải phóng nông nô",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tháng 5/1857, binh lính Xi-pay tại Mi-rút nổi dậy, tiến về giải phóng thủ đô Đê-li và thành lập chính quyền.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Ấn Độ dưới ách thống trị thực dân\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Khởi nghĩa Xi-pay bùng nổ tháng 5/1857 tại Mi-rút, lan rộng khắp miền Bắc và miền Trung Ấn Độ.",
+      "displayOrder": 5,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +137,141 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Năm 1885, giai cấp tư sản Ấn Độ đã thành lập tổ chức chính trị nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1885, giai cấp tư sản Ấn Độ thành lập Đảng Quốc đại (Đảng Quốc dân đại hội) để đấu tranh đòi quyền tự trị và phát triển kinh tế dân tộc.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Đảng Quốc đại",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Trung Quốc Đồng minh hội",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tổ chức Ka-ti-pu-nan",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phái Gia-cô-banh",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong Đảng Quốc đại, ai là người đứng đầu phái cấp tiến kiên quyết đấu tranh giành độc lập?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đảng Quốc đại phân hóa thành phái ôn hòa và phái cấp tiến do B. Ti-lắc đứng đầu.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "B. Ti-lắc",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hồng Tú Toàn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hô-xê Ri-dan",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tôn Trung Sơn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự kiện nào châm ngòi cho phong trào bãi công, biểu tình và tẩy chay hàng Anh bùng nổ mạnh mẽ ở Ấn Độ giai đoạn 1905–1908?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khi thực dân Anh chia cắt xứ Ben-gan nhằm chia rẽ nhân dân, phong trào bãi công, biểu tình và tẩy chay hàng Anh bùng nổ mạnh mẽ ở Bom-bay, Can-cút-ta.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Thực dân Anh chia cắt xứ Ben-gan",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Khởi nghĩa Xi-pay bị đàn áp",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Anh kí Hiệp ước Nam Kinh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Anh mở rộng chiến tranh sang Đông Dương",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Khởi nghĩa Xi-pay (1857–1859) đã giành thắng lợi hoàn toàn và lật đổ ách thống trị của thực dân Anh ở Ấn Độ.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Đến năm 1859, Khởi nghĩa Xi-pay bị thực dân Anh đàn áp đẫm máu, nhưng đã thể hiện tinh thần yêu nước bất khuất.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Ý nghĩa quan trọng của phong trào dân tộc ở Ấn Độ giai đoạn 1905–1908 là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phong trào bãi công, biểu tình và tẩy chay hàng Anh ở Bom-bay, Can-cút-ta đã đánh dấu bước phát triển mới của phong trào giải phóng dân tộc Ấn Độ.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đánh dấu bước phát triển mới của phong trào giải phóng dân tộc Ấn Độ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Giúp Ấn Độ giành được độc lập ngay năm 1908",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chấm dứt hoàn toàn sự phân hóa trong Đảng Quốc đại",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Biến Ấn Độ thành nước tư bản công nghiệp",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

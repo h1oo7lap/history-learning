@@ -1,45 +1,219 @@
 {
   "title": "Kiểm tra: Phong trào Văn hóa Phục hưng",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Phong trào Văn hóa Phục hưng\" (Chủ đề 1. Tây Âu thời trung đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Phong trào Văn hóa Phục hưng\"?",
+      "content": "Phong trào Văn hóa Phục hưng (thế kỉ XIV – XVII) khởi phát đầu tiên ở quốc gia nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Phong trào Văn hóa Phục hưng\".",
+      "explanation": "Phong trào Văn hóa Phục hưng bắt nguồn từ các thành thị giàu có của I-ta-li-a vào thế kỉ XIV rồi lan rộng khắp Tây Âu.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "I-ta-li-a",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Anh",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Pháp",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Tây Ban Nha",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Phong trào Văn hóa Phục hưng\" là Đúng hay Sai?",
+      "content": "Phong trào Văn hóa Phục hưng gắn liền với sự ra đời và lớn mạnh của giai cấp nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Giai cấp tư sản mới ra đời có tiềm lực kinh tế nhưng bị Giáo hội và chế độ phong kiến kìm hãm về tư tưởng nên đã phát động phong trào Văn hóa Phục hưng.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Giai cấp tư sản",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Giai cấp lãnh chúa phong kiến",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Giai cấp nông nô",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tầng lớp tăng lữ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tư tưởng cốt lõi của phong trào Văn hóa Phục hưng là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tư tưởng cốt lõi của phong trào là chủ nghĩa nhân văn: đề cao giá trị con người, quyền tự do cá nhân, lí trí và khoa học thực nghiệm.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Chủ nghĩa nhân văn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thuyết thần quyền tuyệt đối",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chủ nghĩa khắc kỉ cổ đại",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chủ nghĩa trọng nông",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ai là tác giả của hai kiệt tác hội họa \"Nàng Mô-na Li-sa\" và \"Bữa ăn tối cuối cùng\"?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lê-ô-na đơ Vanh-xi (I-ta-li-a) là họa sĩ, nhà bác học thiên tài với hai kiệt tác Nàng Mô-na Li-sa và Bữa ăn tối cuối cùng.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Lê-ô-na đơ Vanh-xi",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Mi-ken-lăng-giơ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ra-pha-en",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đan-tê",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhà soạn kịch vĩ đại người Anh W. Sếch-xpia nổi tiếng với tác phẩm nào sau đây?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "W. Sếch-xpia (Anh) là nhà soạn kịch vĩ đại với các tác phẩm nổi tiếng như Rô-mê-ô và Giu-li-ét, Hăm-lét, Ô-ten-lô.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Rô-mê-ô và Giu-li-ét",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thần khúc",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đôn Ki-hô-tê",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Trường học A-ten",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tiểu thuyết \"Đôn Ki-hô-tê\" châm biếm xã hội quý tộc phong kiến lỗi thời là tác phẩm của ai?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "M. Xéc-van-téc (Tây Ban Nha) là tác giả tiểu thuyết Đôn Ki-hô-tê châm biếm xã hội quý tộc phong kiến lỗi thời.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "M. Xéc-van-téc",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đan-tê",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "W. Sếch-xpia",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "G. Ga-li-lê",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhà khoa học nào đã đề xuất thuyết Nhật tâm (Mặt Trời là trung tâm, Trái Đất quay quanh Mặt Trời), bác bỏ thuyết Địa tâm của Giáo hội?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "N. Cô-péc-ních (Ba Lan) đề xuất thuyết Nhật tâm, sau đó được G. Bru-nô và G. Ga-li-lê bảo vệ và phát triển.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "N. Cô-péc-ních",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Mi-ken-lăng-giơ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ra-pha-en",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "M. Xéc-van-téc",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phong trào Văn hóa Phục hưng hướng tới khôi phục những giá trị tinh hoa của nền văn hóa Hy Lạp – Rô-ma cổ đại.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Phong trào Văn hóa Phục hưng\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Phong trào nhằm khôi phục tinh hoa văn hóa Hy Lạp – Rô-ma cổ đại và xây dựng nền văn hóa mới đề cao con người và khoa học.",
+      "displayOrder": 8,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +223,44 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "G. Ga-li-lê là người đã chế tạo kính thiên văn, đặt nền móng cho vật lí học và thiên văn học hiện đại.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. G. Ga-li-lê (I-ta-li-a) đã bảo vệ thuyết Nhật tâm, chế tạo kính thiên văn và đặt nền móng cho vật lí học, thiên văn học hiện đại.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Phong trào Văn hóa Phục hưng hoàn toàn ủng hộ sự thống trị về tư tưởng của Giáo hội Thiên Chúa giáo trung cổ.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Phong trào Văn hóa Phục hưng là cuộc đấu tranh công khai đầu tiên trên lĩnh vực văn hóa, tư tưởng của giai cấp tư sản chống lại chế độ phong kiến và sự kìm hãm của Giáo hội.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]

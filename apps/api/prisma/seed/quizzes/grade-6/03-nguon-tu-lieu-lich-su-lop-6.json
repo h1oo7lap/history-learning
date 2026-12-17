@@ -1,45 +1,74 @@
 {
   "title": "Kiểm tra: Nguồn tư liệu lịch sử",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Nguồn tư liệu lịch sử\" (Chủ đề 1. Lịch sử và con người).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Nguồn tư liệu lịch sử\"?",
+      "content": "Ba nguồn tư liệu lịch sử cơ bản là những loại nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Nguồn tư liệu lịch sử\".",
+      "explanation": "Có 3 nguồn sử liệu cơ bản: tư liệu truyền miệng, tư liệu hiện vật và tư liệu chữ viết.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Tư liệu truyền miệng, tư liệu hiện vật, tư liệu chữ viết",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Tư liệu truyền miệng, tư liệu hình ảnh, tư liệu dự báo",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Tư liệu hiện vật, tư liệu giả tưởng, tư liệu chữ viết",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Tư liệu khảo cổ, tư liệu văn học, tư liệu địa lí",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Nguồn tư liệu lịch sử\" là Đúng hay Sai?",
+      "content": "Truyền thuyết \"Con Rồng cháu Tiên\", \"Thánh Gióng\" thuộc loại nguồn tư liệu nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Những câu chuyện dân gian như thần thoại, truyền thuyết, cổ tích, ca dao được truyền từ đời này sang đời khác bằng lời kể thuộc tư liệu truyền miệng.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Tư liệu truyền miệng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tư liệu hiện vật",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tư liệu chữ viết",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tư liệu gốc",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trống đồng Đông Sơn, rìu đá, gốm cổ và Hoàng thành Thăng Long là ví dụ về tư liệu hiện vật.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Nguồn tư liệu lịch sử\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Tư liệu hiện vật là những di tích, công trình kiến trúc hoặc đồ vật do người xưa tạo ra còn lưu giữ đến ngày nay.",
+      "displayOrder": 3,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +79,189 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Khi nghiên cứu thời kì nguyên thủy (chưa có chữ viết), nguồn tư liệu nào giữ vai trò đặc biệt quan trọng?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khi chưa có chữ viết, tư liệu hiện vật (công cụ đá, đồ gốm, di tích cư trú...) là nguồn sử liệu có giá trị đặc biệt quan trọng.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Tư liệu hiện vật",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tư liệu chữ viết",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Báo chí hiện đại",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sắc phong triều Nguyễn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ví dụ nào sau đây thuộc nguồn tư liệu chữ viết?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bia Tiến sĩ ở Văn Miếu – Quốc Tử Giám, bộ Đại Việt sử kí toàn thư và Bình Ngô đại cáo là những bản ghi chép bằng chữ viết.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Bia Tiến sĩ ở Văn Miếu – Quốc Tử Giám",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Rìu đá ghè đẽo thời nguyên thủy",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Truyền thuyết Sơn Tinh – Thủy Tinh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tiền đồng cổ không khắc chữ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tư liệu truyền miệng thường có yếu tố hư cấu, thần kì nên cần được kiểm chứng bằng các nguồn tư liệu khác.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Tư liệu truyền miệng dễ bị thêm bớt, thần thoại hóa qua nhiều đời nên cần đối chiếu với hiện vật hoặc sử liệu khác.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Tư liệu gốc được định nghĩa như thế nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tư liệu gốc là những tư liệu liên quan trực tiếp đến sự kiện lịch sử, ra đời vào chính thời điểm diễn ra sự kiện đó hoặc do người trực tiếp chứng kiến, tham gia tạo ra.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Tư liệu ra đời trực tiếp vào thời điểm diễn ra sự kiện hoặc do người chứng kiến tạo ra",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tư liệu được viết lại sau sự kiện hàng trăm năm",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tất cả các câu chuyện cổ tích dân gian",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sách giáo khoa lịch sử xuất bản ngày nay",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tài liệu nào sau đây là ví dụ về tư liệu gốc?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bản thảo Tuyên ngôn Độc lập năm 1945 của Chủ tịch Hồ Chí Minh và chiếc xe tăng 390 ngày 30/4/1975 là những tư liệu gốc tiêu biểu.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Bản thảo Tuyên ngôn Độc lập năm 1945 của Chủ tịch Hồ Chí Minh",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Một bộ phim hoạt hình làm lại về lịch sử năm 2020",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bài văn kể lại truyền thuyết Thánh Gióng của học sinh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Truyện tranh lịch sử xuất bản hiện nay",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tư liệu gốc là nguồn sử liệu đáng tin cậy nhất để kiểm chứng thông tin và tái hiện sự kiện lịch sử.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Vì chưa qua sao chép, thêm bớt hay kể lại qua nhiều thế hệ nên tư liệu gốc có giá trị xác thực cao nhất.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Khi tìm hiểu một vấn đề lịch sử, người nghiên cứu nên làm gì để có cái nhìn toàn diện và khách quan?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cần biết đối chiếu, kết hợp nhiều nguồn sử liệu khác nhau để phục dựng lịch sử chính xác và khách quan.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đối chiếu và kết hợp nhiều nguồn sử liệu khác nhau",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ tin vào một câu chuyện truyền miệng duy nhất",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bỏ qua tư liệu hiện vật vì không có chữ viết",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chỉ sử dụng tài liệu mới viết gần đây",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

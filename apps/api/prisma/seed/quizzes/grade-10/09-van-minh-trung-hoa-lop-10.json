@@ -1,45 +1,257 @@
 {
   "title": "Kiểm tra: Văn minh Trung Hoa",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Văn minh Trung Hoa\" (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Văn minh Trung Hoa\"?",
+      "content": "Văn minh Trung Hoa hình thành trên lưu vực hai con sông lớn nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Văn minh Trung Hoa\".",
+      "explanation": "Văn minh Trung Hoa hình thành trên lưu vực hai con sông lớn là Hoàng Hà và Trường Giang với đồng bằng châu thổ rộng lớn.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Hoàng Hà và Trường Giang",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Sông Ấn và sông Hằng",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Sông Ti-grơ và sông Ơ-phơ-rát",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Sông Nin và sông Công-gô",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Văn minh Trung Hoa\" là Đúng hay Sai?",
+      "content": "Loại chữ viết cổ nhất của Trung Hoa được khắc trên mai rùa, xương thú thời Thương là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chữ viết Trung Hoa bắt đầu từ chữ Giáp cốt (khắc trên mai rùa, xương thú thời Thương), phát triển qua chữ Kim văn, Tiểu triện và hoàn chỉnh thành chữ Hán.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Chữ Giáp cốt",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chữ Phạn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chữ tượng hình Ai Cập",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chữ La-tinh",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trường phái tư tưởng nào ở Trung Hoa thời Xuân Thu – Chiến Quốc đề cao đạo đức, lễ nghĩa, trật tự xã hội và vai trò giáo hóa của người quân tử?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nho gia (do Khổng Tử sáng lập, Mạnh Tử phát triển) đề cao đạo đức, lễ nghĩa, trật tự xã hội và vai trò giáo hóa của người quân tử.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nho gia",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Pháp gia",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đạo gia",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Mặc gia",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Pháp gia (tiêu biểu là Hàn Phi Tử) chủ trương sống thuận theo tự nhiên, vô vi.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Văn minh Trung Hoa\".",
-      "displayOrder": 2,
+      "explanation": "Nhận định này Sai. Pháp gia (Hàn Phi Tử) nhấn mạnh trị nước bằng pháp luật nghiêm minh; còn Đạo gia (Lão Tử, Trang Tử) mới chủ trương sống thuận theo tự nhiên, vô vi.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Tác giả của bộ \"Sử kí\" đồ sộ thời Hán là ai?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sử học Trung Hoa phát triển sớm với bộ Sử kí đồ sộ của Tư Mã Thiên (thời Hán).",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Tư Mã Thiên",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lý Bạch",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đỗ Phủ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thái Luân",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Những tác phẩm nào sau đây thuộc nhóm tiểu thuyết chương hồi nổi tiếng thời Minh – Thanh của Trung Hoa?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tiểu thuyết chương hồi thời Minh – Thanh gồm các tác phẩm kinh điển: Tam quốc diễn nghĩa, Thủy hử, Tây du kí, Hồng lâu mộng.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Tam quốc diễn nghĩa, Thủy hử, Tây du kí, Hồng lâu mộng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ma-ha-bha-ra-ta và Ra-ma-y-a-na",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "I-li-át và Ô-đi-xê",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thần khúc và Đôn Ki-hô-tê",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "\"Tứ đại phát minh\" của văn minh Trung Hoa bao gồm những thành tựu nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tứ đại phát minh của Trung Hoa gồm: kĩ thuật làm giấy, nghề in, la bàn và thuốc súng.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Kĩ thuật làm giấy, nghề in, la bàn và thuốc súng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Động cơ hơi nước, máy dệt, điện tín và bóng đèn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chữ tượng hình, giấy pa-pi-rút, Dương lịch và Kim tự tháp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Số 0, chữ Phạn, thuyết nhật tâm và kính thiên văn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tất Thăng thời Tống là người có đóng góp gì đối với nghề in?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nghề in phát triển từ in khắc bản thời Đường đến in chữ rời do Tất Thăng sáng tạo thời Tống.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Sáng tạo ra kĩ thuật in chữ rời",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Cải tiến kĩ thuật làm giấy từ vỏ cây",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chế tạo máy đo động đất địa động nghi",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tính số pi chính xác đến 7 chữ số thập phân",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Vạn Lý Trường Thành, Tử Cấm Thành (Cố Cung Bắc Kinh) và Lăng mộ Tần Thủy Hoàng là những công trình kiến trúc – điêu khắc tiêu biểu của văn minh Trung Hoa.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Đúng. Đây là những công trình kiến trúc – điêu khắc nổi tiếng bậc nhất của văn minh Trung Hoa.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Tứ đại phát minh của Trung Hoa khi truyền sang thế giới Ả Rập và châu Âu đã góp phần thúc đẩy mạnh mẽ thời kì Phục hưng và các cuộc phát kiến địa lí.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Đúng. Giấy và nghề in giúp truyền bá tri thức, la bàn hỗ trợ hàng hải và phát kiến địa lí, thuốc súng làm thay đổi kĩ thuật quân sự.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

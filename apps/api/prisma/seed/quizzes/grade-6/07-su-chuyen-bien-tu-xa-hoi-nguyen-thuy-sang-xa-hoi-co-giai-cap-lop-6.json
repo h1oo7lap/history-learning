@@ -1,45 +1,74 @@
 {
   "title": "Kiểm tra: Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp",
-  "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp\" (Chủ đề 2. Nguồn gốc loài người).",
-  "timeLimit": 300,
+  "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp\" (Chủ đề 2. Thời kì nguyên thủy).",
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp\"?",
+      "content": "Nguyên nhân sâu xa dẫn đến sự tan rã của xã hội nguyên thủy là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp\".",
+      "explanation": "Sự xuất hiện của công cụ kim loại làm năng suất lao động tăng cao, tạo ra của cải dư thừa thường xuyên, dẫn tới chế độ tư hữu.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Sự xuất hiện của công cụ kim loại làm tăng năng suất và tạo ra của cải dư thừa",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Thiên tai hạn hán kéo dài làm con người không thể sống chung",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Con người phát minh ra chữ viết trước khi có công cụ lao động",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Sự suy giảm dân số nghiêm trọng trong các thị tộc",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp\" là Đúng hay Sai?",
+      "content": "Chế độ tư hữu ra đời khi nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Một số người đứng đầu thị tộc, bộ lạc (tộc trưởng, thủ lĩnh quân sự) lợi dụng chức quyền chiếm đoạt sản phẩm dư thừa và đất đai tốt làm tài sản riêng, hình thành chế độ tư hữu.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Khi một số người đứng đầu chiếm đoạt của cải dư thừa và đất đai làm tài sản riêng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ngay từ thời Người tối cổ mới biết dùng lửa",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Khi mọi người trong thị tộc đều làm chung và hưởng chung",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sau khi nhà nước phong kiến sụp đổ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Chế độ tư hữu ra đời đã phá vỡ nguyên tắc \"làm chung, hưởng chung\" của công xã thị tộc.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Sự chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Chế độ tư hữu làm gia đình phụ hệ tách ra khỏi thị tộc để sản xuất và sở hữu tài sản riêng, phá vỡ nguyên tắc làm chung, hưởng chung.",
+      "displayOrder": 3,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +79,189 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Trong xã hội có giai cấp đầu tiên, xã hội phân hóa thành những tầng lớp chủ yếu nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Xã hội phân hóa giàu – nghèo và hình thành các giai cấp: tầng lớp quý tộc giàu có nắm quyền lực, tầng lớp dân thường tự do và tầng lớp nô lệ.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Quý tộc giàu có, dân thường tự do và nô lệ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tộc trưởng và bầy người nguyên thủy",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thợ săn và người hái lượm",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Địa chủ và công nhân nhà máy",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhà nước đầu tiên ra đời nhằm mục đích gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà nước đầu tiên ra đời để quản lí xã hội ngày càng phức tạp, điều hành công việc chung và bảo vệ quyền lợi của tầng lớp thống trị.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Quản lí xã hội, điều hành công việc chung và bảo vệ quyền lợi tầng lớp thống trị",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Khôi phục lại nguyên tắc làm chung, hưởng chung của thị tộc",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Xóa bỏ hoàn toàn nghề nông trồng lúa",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đưa con người quay trở lại thời kì Đá cũ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tầng lớp nô lệ trong xã hội cổ đại thường là tù binh chiến tranh hoặc người nghèo mắc nợ.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Tù binh chiến tranh hoặc người nghèo mắc nợ không trả được thường bị biến thành nô lệ.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Ở phương Đông cổ đại và Việt Nam, cư dân sinh sống chủ yếu bằng nghề gì bên các lưu vực sông lớn?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cư dân phương Đông cổ đại và Việt Nam sinh sống chủ yếu bằng nghề trồng lúa nước bên các lưu vực sông lớn.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Nghề trồng lúa nước",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nghề du mục trên thảo nguyên",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nghề đi biển đánh bắt cá voi",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nghề khai thác mỏ kim cương",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Yếu tố nào thúc đẩy nhà nước ra đời sớm ở phương Đông và Việt Nam?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhu cầu đắp đê trị thủy, đào kênh làm thủy lợi phục vụ nông nghiệp và nhu cầu đoàn kết chống giặc ngoại xâm đòi hỏi sức mạnh tập thể, thúc đẩy nhà nước ra đời sớm.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Nhu cầu trị thủy, làm thủy lợi và chống giặc ngoại xâm",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhu cầu mở rộng buôn bán xuyên đại dương",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sự cạnh tranh giữa các xưởng thủ công lớn",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sự phát triển của hệ thống đường sắt",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ở phương Đông và Việt Nam, khi nhà nước ra đời thì các công xã nông thôn lập tức biến mất hoàn toàn.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Do nhu cầu hợp sức làm thủy lợi và chống ngoại xâm, các công xã nông thôn vẫn tiếp tục tồn tại lâu dài.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Trình tự đúng thể hiện quá trình chuyển biến từ xã hội nguyên thủy sang xã hội có giai cấp là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Công cụ kim loại -> tăng năng suất lao động -> của cải dư thừa -> chế độ tư hữu -> phân hóa giàu nghèo, giai cấp và nhà nước.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Công cụ kim loại -> Của cải dư thừa -> Chế độ tư hữu -> Giai cấp và nhà nước",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhà nước -> Chế độ tư hữu -> Công cụ kim loại -> Của cải dư thừa",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chế độ tư hữu -> Công cụ kim loại -> Giai cấp -> Của cải dư thừa",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Của cải dư thừa -> Công cụ đá cũ -> Bầy người nguyên thủy -> Nhà nước",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

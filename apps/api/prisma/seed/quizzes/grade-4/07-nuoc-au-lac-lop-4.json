@@ -1,56 +1,132 @@
 {
   "title": "Kiểm tra: Nước Âu Lạc",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Nước Âu Lạc\" (Chủ đề 2. Buổi đầu dựng nước).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Nước Âu Lạc\"?",
+      "content": "Nước Âu Lạc ra đời vào khoảng thời gian nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Nước Âu Lạc\".",
+      "explanation": "Sau cuộc kháng chiến chống quân Tần, Thục Phán lập nên nước Âu Lạc vào khoảng cuối thế kỉ III trước Công nguyên.",
       "displayOrder": 1,
       "answers": [
-        {
-          "content": "Phương án đúng (mẫu)",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Phương án nhiễu A (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 2
-        },
-        {
-          "content": "Phương án nhiễu B (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 3
-        },
-        {
-          "content": "Phương án nhiễu C (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 4
-        }
+        { "content": "Cuối thế kỉ III trước Công nguyên", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Đầu thế kỉ X sau Công nguyên", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Thế kỉ XV sau Công nguyên", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Thế kỉ XIX sau Công nguyên", "isCorrect": false, "displayOrder": 4 }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Nước Âu Lạc\" là Đúng hay Sai?",
-      "type": "TRUE_FALSE",
+      "content": "Ai là người lãnh đạo người Âu Việt và Lạc Việt chống quân Tần, sau đó lập nên nước Âu Lạc?",
+      "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Nước Âu Lạc\".",
+      "explanation": "Thục Phán lãnh đạo người Âu Việt và Lạc Việt kháng chiến chống quân Tần, sau đó lên ngôi vua, xưng là An Dương Vương.",
       "displayOrder": 2,
       "answers": [
-        {
-          "content": "Đúng",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Sai",
-          "isCorrect": false,
-          "displayOrder": 2
-        }
+        { "content": "Thục Phán (An Dương Vương)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Ngô Quyền", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Đinh Bộ Lĩnh", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Lý Công Uẩn", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Nước Âu Lạc được thành lập trên cơ sở sự đoàn kết giữa người Âu Việt và người Lạc Việt.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Người Âu Việt và Lạc Việt đã đoàn kết chống lại quân Tần xâm lược và hợp nhất thành nước Âu Lạc.",
+      "displayOrder": 3,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Kinh đô của nước Âu Lạc được đặt ở đâu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "An Dương Vương chọn Cổ Loa (thuộc huyện Đông Anh, Hà Nội ngày nay) làm kinh đô của nước Âu Lạc.",
+      "displayOrder": 4,
+      "answers": [
+        { "content": "Cổ Loa (Đông Anh, Hà Nội ngày nay)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Hoa Lư (Ninh Bình ngày nay)", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Phú Xuân (Huế ngày nay)", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Phong Châu (Phú Thọ ngày nay)", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Điểm nổi bật về kinh đô Cổ Loa là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cổ Loa là một công trình thành lũy có quy mô lớn, được xây dựng theo nhiều vòng thành để tổ chức và bảo vệ đất nước.",
+      "displayOrder": 5,
+      "answers": [
+        { "content": "Là công trình thành lũy quy mô lớn, xây dựng theo nhiều vòng thành", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chỉ là một ngôi làng nhỏ không có tường thành", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Là một hải cảng nằm ngoài đảo xa", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Được xây dựng hoàn toàn bằng kính và thép", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Nước Âu Lạc hoàn toàn xóa bỏ mọi thành tựu của cư dân Văn Lang trước đó.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Nước Âu Lạc kế thừa nhiều thành tựu của cư dân Văn Lang, đồng thời có bước phát triển mới về tổ chức nhà nước và quân đội.",
+      "displayOrder": 6,
+      "answers": [
+        { "content": "Đúng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": true, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Trong thời Âu Lạc, hoạt động kinh tế của cư dân có đặc điểm gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cư dân Âu Lạc tiếp tục phát triển nông nghiệp và các nghề thủ công.",
+      "displayOrder": 7,
+      "answers": [
+        { "content": "Tiếp tục phát triển nông nghiệp và các nghề thủ công", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Ngừng trồng lúa nước để chuyển sang công nghiệp nặng", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chỉ sống bằng nghề săn bắt thú rừng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Không còn làm nghề thủ công", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Theo cách ghi chép truyền thống, nước Âu Lạc rơi vào tay ai?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Triệu Đà nhiều lần tìm cách thôn tính Âu Lạc và cuối cùng nước Âu Lạc rơi vào tay Triệu Đà.",
+      "displayOrder": 8,
+      "answers": [
+        { "content": "Triệu Đà", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Hùng Vương", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Hai Bà Trưng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Lý Thường Kiệt", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Sự mất cảnh giác và mâu thuẫn trong nội bộ là nguyên nhân dẫn đến thất bại của An Dương Vương trước Triệu Đà.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Do mất cảnh giác và những mâu thuẫn trong nội bộ, An Dương Vương đã thất bại.",
+      "displayOrder": 9,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Câu chuyện nước Âu Lạc mất vào tay Triệu Đà để lại bài học gì cho chúng ta?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sự kiện này nhắc nhở chúng ta phải luôn đoàn kết, cảnh giác và có trách nhiệm bảo vệ đất nước.",
+      "displayOrder": 10,
+      "answers": [
+        { "content": "Luôn đoàn kết, cảnh giác và có trách nhiệm bảo vệ đất nước", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Không cần xây dựng lực lượng bảo vệ đất nước", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Có thể chủ quan khi đất nước đang yên bình", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Không cần hợp tác với cộng đồng xung quanh", "isCorrect": false, "displayOrder": 4 }
       ]
     }
   ]

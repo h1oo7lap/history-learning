@@ -1,56 +1,132 @@
 {
   "title": "Kiểm tra: Đời sống của người Việt thời Bắc thuộc",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Đời sống của người Việt thời Bắc thuộc\" (Chủ đề 3. Việt Nam trong thời kì Bắc thuộc).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Đời sống của người Việt thời Bắc thuộc\"?",
+      "content": "Trong thời Bắc thuộc, hoạt động nông nghiệp nào vẫn giữ vai trò quan trọng đối với người Việt?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Đời sống của người Việt thời Bắc thuộc\".",
+      "explanation": "Người Việt vẫn duy trì trồng lúa nước, làm vườn, chăn nuôi và đánh bắt cá.",
       "displayOrder": 1,
       "answers": [
-        {
-          "content": "Phương án đúng (mẫu)",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Phương án nhiễu A (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 2
-        },
-        {
-          "content": "Phương án nhiễu B (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 3
-        },
-        {
-          "content": "Phương án nhiễu C (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 4
-        }
+        { "content": "Trồng lúa nước, làm vườn, chăn nuôi và đánh bắt cá", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Trồng cây bằng máy móc tự động", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chỉ buôn bán trên mạng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Ngừng hoàn toàn việc trồng trọt", "isCorrect": false, "displayOrder": 4 }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Đời sống của người Việt thời Bắc thuộc\" là Đúng hay Sai?",
-      "type": "TRUE_FALSE",
+      "content": "Những nghề thủ công truyền thống nào tiếp tục được người Việt duy trì trong thời Bắc thuộc?",
+      "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Đời sống của người Việt thời Bắc thuộc\".",
+      "explanation": "Các nghề làm gốm, dệt vải, đan lát và chế tác công cụ tiếp tục được duy trì, phát triển.",
       "displayOrder": 2,
       "answers": [
-        {
-          "content": "Đúng",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Sai",
-          "isCorrect": false,
-          "displayOrder": 2
-        }
+        { "content": "Làm gốm, dệt vải, đan lát và chế tác công cụ", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sản xuất linh kiện điện tử", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Lắp ráp máy bay", "isCorrect": false, "displayOrder": 3 },
+        { "content": "In ấn sách bằng máy hiện đại", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong thời Bắc thuộc, người Việt vẫn tiếp tục sử dụng tiếng nói của cộng đồng mình trong đời sống hằng ngày.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Dù chính quyền đô hộ tìm cách truyền bá chữ viết và lối sống phương Bắc, người Việt vẫn giữ gìn tiếng nói của mình.",
+      "displayOrder": 3,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Những phong tục truyền thống nào được người Việt gìn giữ qua thời Bắc thuộc?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Việt tiếp tục gìn giữ phong tục ăn trầu, thờ cúng tổ tiên và nếp sống làng xóm.",
+      "displayOrder": 4,
+      "answers": [
+        { "content": "Ăn trầu, thờ cúng tổ tiên và nếp sống làng xóm", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Từ bỏ hết mọi phong tục cũ", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chỉ làm theo phong tục phương Bắc", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Không còn thờ cúng tổ tiên", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Người Việt đã tiếp thu văn hóa bên ngoài theo cách nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Việt tiếp thu có chọn lọc những yếu tố phù hợp từ bên ngoài, đồng thời vẫn duy trì bản sắc riêng.",
+      "displayOrder": 5,
+      "answers": [
+        { "content": "Tiếp thu có chọn lọc những điều phù hợp nhưng vẫn giữ bản sắc riêng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Từ chối mọi kỹ thuật mới từ bên ngoài", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Bắt chước hoàn toàn và bỏ quên văn hóa dân tộc", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Không giao lưu với bất kỳ nền văn hóa nào", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Đồ gốm được sử dụng rộng rãi trong sinh hoạt để đựng, nấu và bảo quản thực phẩm.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Nghề làm gốm có truyền thống lâu đời và đồ gốm phục vụ rất nhiều nhu cầu sinh hoạt hằng ngày.",
+      "displayOrder": 6,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Dấu tích vải được phát hiện trong các cuộc khai quật khảo cổ cho thấy điều gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Dấu tích vải cho thấy cư dân Việt cổ đã biết dệt vải để phục vụ trang phục và sinh hoạt.",
+      "displayOrder": 7,
+      "answers": [
+        { "content": "Cư dân Việt cổ đã biết dệt vải phục vụ trang phục và sinh hoạt", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Người Việt xưa chưa biết mặc trang phục bằng vải", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Toàn bộ vải đều phải nhập từ châu Âu", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Nghề dệt vải chỉ mới xuất hiện gần đây", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong quá trình giao lưu văn hóa, người Việt đã tiếp xúc với yếu tố nào từ phương Bắc?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Việt tiếp xúc với chữ Hán và một số kỹ thuật sản xuất từ phương Bắc, tiếp nhận những điều phù hợp.",
+      "displayOrder": 8,
+      "answers": [
+        { "content": "Chữ Hán và một số kỹ thuật sản xuất", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Máy hơi nước và đầu máy xe lửa", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Công nghệ in ấn kỹ thuật số", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Điện lưới quốc gia", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Việc gìn giữ tiếng nói và phong tục truyền thống không có vai trò gì đối với tinh thần đấu tranh giành quyền tự chủ.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Việc gìn giữ tiếng nói, phong tục và nếp sống truyền thống là nền tảng tinh thần quan trọng giúp nhân dân ta duy trì ý thức cộng đồng và tinh thần đấu tranh giành quyền tự chủ.",
+      "displayOrder": 9,
+      "answers": [
+        { "content": "Đúng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": true, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Việc bảo tồn bản sắc văn hóa dân tộc qua thời Bắc thuộc thể hiện điều gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Điều đó thể hiện sức sống bền bỉ của văn hóa Việt Nam và góp phần tạo nên sức mạnh cộng đồng.",
+      "displayOrder": 10,
+      "answers": [
+        { "content": "Sức sống bền bỉ của văn hóa Việt Nam và sức mạnh cộng đồng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sự phụ thuộc hoàn toàn vào văn hóa bên ngoài", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Sự mai một nhanh chóng của tiếng Việt", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Người dân không quan tâm đến cội nguồn", "isCorrect": false, "displayOrder": 4 }
       ]
     }
   ]

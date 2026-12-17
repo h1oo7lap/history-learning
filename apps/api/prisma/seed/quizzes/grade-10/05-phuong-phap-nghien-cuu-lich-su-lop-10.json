@@ -1,45 +1,103 @@
 {
   "title": "Kiểm tra: Phương pháp nghiên cứu lịch sử",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Phương pháp nghiên cứu lịch sử\" (Chủ đề 1. Lịch sử và Sử học).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Phương pháp nghiên cứu lịch sử\"?",
+      "content": "Ba nguyên tắc nền tảng trong nghiên cứu lịch sử là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Phương pháp nghiên cứu lịch sử\".",
+      "explanation": "Để đảm bảo tính khoa học, nghiên cứu lịch sử phải tuân thủ ba nguyên tắc nền tảng: khách quan – trung thực, lịch sử – cụ thể và tiến bộ – nhân văn.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Khách quan – trung thực, lịch sử – cụ thể và tiến bộ – nhân văn",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Chủ quan – sáng tạo, hiện đại hóa và thương mại hóa",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Tưởng tượng, suy diễn và hư cấu nghệ thuật",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Chỉ ghi chép theo quan điểm của một triều đại duy nhất",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Phương pháp nghiên cứu lịch sử\" là Đúng hay Sai?",
+      "content": "Nguyên tắc \"lịch sử – cụ thể\" yêu cầu người nghiên cứu phải làm gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nguyên tắc lịch sử – cụ thể yêu cầu đặt mọi sự kiện, nhân vật vào đúng hoàn cảnh không gian, thời gian và điều kiện kinh tế – xã hội lúc nó diễn ra; tránh lấy chuẩn mực hiện nay để phán xét máy móc người xưa.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đặt sự kiện, nhân vật vào đúng hoàn cảnh không gian, thời gian và điều kiện xã hội lúc nó diễn ra",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Dùng chuẩn mực đạo đức và pháp luật hiện đại để phán xét máy móc người xưa",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tách rời sự kiện khỏi bối cảnh kinh tế – xã hội để phân tích",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chỉ nghiên cứu các sự kiện xảy ra trong vòng 10 năm gần đây",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phương pháp lịch sử tập trung vào việc nào sau đây?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phương pháp lịch sử trình bày và tái hiện các sự kiện, hiện tượng theo đúng trình tự thời gian phát sinh, phát triển và kết thúc với đầy đủ chi tiết cụ thể.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Trình bày và tái hiện sự kiện theo đúng trình tự thời gian với đầy đủ chi tiết cụ thể",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Gạt bỏ mọi chi tiết thời gian để chỉ nêu công thức toán học",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chỉ phỏng vấn các nhân chứng còn sống mà không dùng văn bản",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "So sánh hai quốc gia ở cùng một thời điểm mà không xét quá trình phát triển",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phương pháp lô-gích gạt bỏ những chi tiết ngẫu nhiên, vụn vặt để đi sâu phân tích bản chất, mối liên hệ nhân quả và quy luật vận động tất yếu của lịch sử.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Phương pháp nghiên cứu lịch sử\".",
-      "displayOrder": 2,
+      "explanation": "Nhận định này Đúng. Đó chính là đặc trưng của phương pháp lô-gích trong nghiên cứu Sử học.",
+      "displayOrder": 4,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +108,160 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Khi theo dõi sự phát triển của nhà nước phong kiến Việt Nam từ thế kỉ X đến thế kỉ XIX qua các giai đoạn nối tiếp nhau, nhà sử học đang vận dụng phương pháp nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phương pháp lịch đại theo dõi sự biến đổi của một sự vật, hiện tượng qua các giai đoạn thời gian nối tiếp nhau.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Phương pháp lịch đại",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phương pháp đồng đại",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phương pháp thực địa",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phương pháp phỏng vấn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Việc so sánh chế độ phong kiến ở Tây Âu và Trung Hoa trong cùng thời kì trung đại là ứng dụng của phương pháp nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phương pháp đồng đại so sánh các sự kiện, hiện tượng diễn ra trong cùng một khoảng thời gian nhưng ở những không gian khác nhau.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Phương pháp đồng đại",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phương pháp lịch đại",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phương pháp khảo cổ học",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phương pháp đồng vị phóng xạ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nguyên tắc khách quan, trung thực cho phép nhà sử học tô hồng hoặc bôi đen sự kiện lịch sử nếu điều đó có lợi cho mục đích tuyên truyền.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Sai. Nguyên tắc khách quan, trung thực yêu cầu tôn trọng sự thật lịch sử dựa trên sử liệu đã kiểm chứng; không xuyên tạc, tô hồng, bôi đen hay áp đặt định kiến cá nhân.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Bước đầu tiên trong quy trình cơ bản tìm hiểu một vấn đề lịch sử là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Quy trình cơ bản gồm 4 bước, bắt đầu bằng việc xác định đề tài, câu hỏi nghiên cứu và phạm vi không gian, thời gian.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Xác định đề tài, câu hỏi nghiên cứu và phạm vi không gian, thời gian",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Trình bày kết quả nghiên cứu trước hội đồng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Viết kết luận cuối cùng cho đề tài",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "In ấn và phát hành sách nghiên cứu",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ngoài các phương pháp lịch sử, lô-gích, lịch đại, đồng đại, Sử học còn sử dụng phương pháp thực địa (khảo sát di tích, phỏng vấn nhân chứng).",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Đúng. Sử học còn sử dụng phương pháp so sánh, liên ngành và thực địa (khảo sát di tích, phỏng vấn nhân chứng).",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Nguyên tắc tiến bộ, nhân văn trong nghiên cứu lịch sử hướng tới điều gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nguyên tắc tiến bộ, nhân văn đánh giá quá khứ hướng tới các giá trị tiến bộ xã hội, tôn trọng con người, hòa bình và sự phát triển bền vững của cộng đồng.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Các giá trị tiến bộ xã hội, tôn trọng con người, hòa bình và sự phát triển bền vững",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Cổ súy chiến tranh xâm lược và xung đột sắc tộc",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chỉ quan tâm đến lợi ích kinh tế trước mắt mà bỏ qua con người",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phủ nhận mọi thành tựu văn hóa của các dân tộc khác",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

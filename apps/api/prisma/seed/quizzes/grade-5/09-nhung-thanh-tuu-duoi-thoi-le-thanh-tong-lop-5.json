@@ -1,45 +1,248 @@
 {
   "title": "Kiểm tra: Những thành tựu dưới thời Lê Thánh Tông",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Những thành tựu dưới thời Lê Thánh Tông\" (Chủ đề 2. Đại Việt thời Hậu Lê).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Những thành tựu dưới thời Lê Thánh Tông\"?",
+      "content": "Bộ Quốc triều hình luật được hoàn thiện dưới thời Lê Thánh Tông thường được gọi là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Những thành tựu dưới thời Lê Thánh Tông\".",
+      "explanation": "Bộ Quốc triều hình luật, thường gọi là Luật Hồng Đức, được hoàn thiện dưới thời Lê Thánh Tông (thường gắn với mốc năm 1483).",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Luật Hồng Đức",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Bộ Hình thư",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Quốc triều thông chế",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Bình Ngô đại cáo",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Những thành tựu dưới thời Lê Thánh Tông\" là Đúng hay Sai?",
+      "content": "Một điểm tiến bộ nổi bật trong Luật Hồng Đức là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Luật Hồng Đức có nhiều quy định về hình sự, hôn nhân, gia đình, tài sản và thể hiện sự quan tâm đến quyền lợi của phụ nữ.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Một số điều khoản thể hiện sự quan tâm đến quyền lợi của phụ nữ, gia đình và bảo vệ tài sản người dân",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ quy định về thuế khóa",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cấm tổ chức các kỳ thi",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Xóa bỏ hoàn toàn chữ Nôm",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1484, vua Lê Thánh Tông cho dựng bia Tiến sĩ tại đâu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1484, vua Lê Thánh Tông cho dựng bia ghi danh những người đỗ Tiến sĩ tại Văn Miếu – Quốc Tử Giám.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Văn Miếu – Quốc Tử Giám",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lam Sơn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thành Đông Quan",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Trang Vân Đồn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Việc dựng bia Tiến sĩ dưới thời Lê Thánh Tông thể hiện điều gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Việc dựng bia Tiến sĩ góp phần lưu giữ truyền thống hiếu học, tôn vinh nhân tài và thể hiện sự coi trọng giáo dục của triều đình.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Sự coi trọng giáo dục và người tài của triều đình",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sự suy yếu của nền giáo dục",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Việc hạn chế người dân đi học",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chủ trương chỉ tuyển chọn võ tướng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1495, vua Lê Thánh Tông thành lập hội thơ văn nào trong triều đình?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1495, vua Lê Thánh Tông thành lập Hội Tao Đàn, quy tụ những người có tài thơ văn trong triều đình.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Hội Tao Đàn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hội nghị Diên Hồng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hội nghị Bình Than",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hội thề Đông Quan",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1479, sử gia Ngô Sĩ Liên hoàn thành bộ sử nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1479, sử gia Ngô Sĩ Liên hoàn thành bộ Đại Việt sử ký toàn thư, một tác phẩm quan trọng ghi chép lịch sử dân tộc.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Đại Việt sử ký toàn thư",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đại Việt sử ký",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Quốc triều hình luật",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bản đồ Hồng Đức",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1490, công trình địa lí nào được hoàn thành dưới triều Lê Thánh Tông?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1490, bản đồ Hồng Đức được hoàn thành dưới triều Lê Thánh Tông, thể hiện các vùng đất và đơn vị hành chính của Đại Việt.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Bản đồ Hồng Đức",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chiếu dời đô",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đại Việt sử ký",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Quốc triều thường lễ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Vua Lê Thánh Tông sáng tác thơ văn bằng những loại chữ nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Vua Lê Thánh Tông là người yêu thích văn chương, sáng tác nhiều thơ văn bằng chữ Hán và chữ Nôm.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Chữ Hán và chữ Nôm",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ bằng chữ Quốc ngữ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chỉ bằng chữ Hán",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chỉ bằng chữ Phạn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Luật Hồng Đức là thành tựu quan trọng trong lịch sử pháp luật Việt Nam thời phong kiến.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Những thành tựu dưới thời Lê Thánh Tông\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Luật Hồng Đức (Quốc triều hình luật) là thành tựu quan trọng trong lịch sử pháp luật Việt Nam thời phong kiến.",
+      "displayOrder": 9,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +252,25 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Bộ Đại Việt sử ký toàn thư do Lê Văn Hưu hoàn thành vào năm 1479.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Bộ Đại Việt sử ký toàn thư do sử gia Ngô Sĩ Liên hoàn thành vào năm 1479; Lê Văn Hưu là tác giả bộ Đại Việt sử ký (1272).",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]

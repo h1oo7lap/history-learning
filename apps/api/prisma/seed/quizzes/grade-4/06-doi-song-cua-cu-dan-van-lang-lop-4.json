@@ -1,56 +1,132 @@
 {
   "title": "Kiểm tra: Đời sống của cư dân Văn Lang",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Đời sống của cư dân Văn Lang\" (Chủ đề 2. Buổi đầu dựng nước).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Đời sống của cư dân Văn Lang\"?",
+      "content": "Hoạt động sản xuất nông nghiệp chính của cư dân Văn Lang là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Đời sống của cư dân Văn Lang\".",
+      "explanation": "Cư dân Văn Lang chủ yếu trồng lúa nước, ngoài ra còn chăn nuôi và đánh bắt cá.",
       "displayOrder": 1,
       "answers": [
-        {
-          "content": "Phương án đúng (mẫu)",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Phương án nhiễu A (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 2
-        },
-        {
-          "content": "Phương án nhiễu B (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 3
-        },
-        {
-          "content": "Phương án nhiễu C (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 4
-        }
+        { "content": "Trồng lúa nước", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Trồng cây công nghiệp xuất khẩu", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Khai thác than đá quy mô lớn", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Buôn bán đường biển với châu Âu", "isCorrect": false, "displayOrder": 4 }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Đời sống của cư dân Văn Lang\" là Đúng hay Sai?",
-      "type": "TRUE_FALSE",
+      "content": "Lương thực chính trong bữa ăn hằng ngày của cư dân Văn Lang là gì?",
+      "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Đời sống của cư dân Văn Lang\".",
+      "explanation": "Lương thực chính của cư dân Văn Lang là gạo, kết hợp với rau, củ, cá và các sản phẩm từ chăn nuôi.",
       "displayOrder": 2,
       "answers": [
-        {
-          "content": "Đúng",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Sai",
-          "isCorrect": false,
-          "displayOrder": 2
-        }
+        { "content": "Gạo", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Lúa mì", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Khoai tây", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Bánh mì", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cư dân Văn Lang thường sống trong những ngôi nhà sàn để phù hợp với môi trường nhiều sông ngòi và hạn chế ảnh hưởng của nước lũ.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Nhà sàn phù hợp với điều kiện tự nhiên nhiều sông ngòi, đồng bằng và giúp tránh ẩm ướt, nước lũ.",
+      "displayOrder": 3,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Phương tiện đi lại và vận chuyển quen thuộc trên sông ngòi của cư dân Văn Lang là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Do sống ở vùng nhiều sông ngòi, thuyền là phương tiện đi lại và vận chuyển quen thuộc của cư dân Văn Lang.",
+      "displayOrder": 4,
+      "answers": [
+        { "content": "Thuyền", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Xe ngựa", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Tàu hỏa", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Xe đạp", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Qua hình ảnh trên hiện vật Đông Sơn, trang phục thường ngày của nam giới và nữ giới thời Văn Lang là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nam giới thời Văn Lang thường đóng khố, còn nữ giới thường mặc váy.",
+      "displayOrder": 5,
+      "answers": [
+        { "content": "Nam đóng khố, nữ mặc váy", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Nam mặc áo vest, nữ mặc áo dài", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Cả nam và nữ đều mặc áo choàng lông thú", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Nam mặc quần âu, nữ mặc quần jean", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Cư dân Văn Lang chưa biết làm các nghề thủ công như làm gốm, dệt vải và chế tác đồ đồng.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Cư dân Văn Lang đã biết làm gốm, dệt vải và chế tác đồ đồng rất phát triển.",
+      "displayOrder": 6,
+      "answers": [
+        { "content": "Đúng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": true, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Hiện vật tiêu biểu nào phản ánh rõ nét đời sống vật chất và tinh thần của cư dân thời Văn Lang?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trống đồng Đông Sơn là thành tựu văn hóa tiêu biểu, trên mặt trống có hoa văn thể hiện con người, chim muông, thuyền và sinh hoạt cộng đồng.",
+      "displayOrder": 7,
+      "answers": [
+        { "content": "Trống đồng Đông Sơn", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Tiền giấy cổ", "isCorrect": false, "displayOrder": 2 },
+        { "content": "La bàn hiện đại", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Bản đồ in bằng máy", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong đời sống tinh thần, cư dân Văn Lang có phong tục nào sau đây?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cư dân Văn Lang có tục thờ cúng tổ tiên, tổ chức lễ hội, múa hát và thực hiện các nghi lễ cầu mùa màng thuận lợi.",
+      "displayOrder": 8,
+      "answers": [
+        { "content": "Thờ cúng tổ tiên và làm lễ cầu mùa màng thuận lợi", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Tổ chức lễ hội đua xe cơ giới", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Xây dựng các kim tự tháp bằng đá", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chỉ sinh hoạt riêng lẻ, không có lễ hội cộng đồng", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Phong tục ăn trầu và gói bánh chưng, bánh giầy được nhắc đến trong truyền thống văn hóa dân gian Việt Nam từ thời Văn Lang.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Ăn trầu và gói bánh chưng, bánh giầy là những phong tục gắn với truyền thống văn hóa dân gian từ thời dựng nước.",
+      "displayOrder": 9,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Ngoài trồng lúa nước, cư dân Văn Lang còn làm những công việc nào để tạo ra thực phẩm?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bên cạnh trồng lúa nước, cư dân Văn Lang còn chăn nuôi trâu, bò, lợn, gà và đánh bắt cá.",
+      "displayOrder": 10,
+      "answers": [
+        { "content": "Chăn nuôi trâu, bò, lợn, gà và đánh bắt cá", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chế biến đồ hộp công nghiệp", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Nuôi cừu trên sa mạc", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Nhập khẩu toàn bộ lương thực từ nước ngoài", "isCorrect": false, "displayOrder": 4 }
       ]
     }
   ]

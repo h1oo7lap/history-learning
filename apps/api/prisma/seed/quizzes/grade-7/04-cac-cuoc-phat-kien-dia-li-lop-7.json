@@ -1,45 +1,257 @@
 {
   "title": "Kiểm tra: Các cuộc phát kiến địa lí",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Các cuộc phát kiến địa lí\" (Chủ đề 1. Tây Âu thời trung đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Các cuộc phát kiến địa lí\"?",
+      "content": "Hai quốc gia nào ở Tây Âu đi đầu trong các cuộc phát kiến địa lí cuối thế kỉ XV – đầu thế kỉ XVI?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Các cuộc phát kiến địa lí\".",
+      "explanation": "Bồ Đào Nha và Tây Ban Nha là hai quốc gia tiên phong tài trợ cho các cuộc thám hiểm đường biển.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Bồ Đào Nha và Tây Ban Nha",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Anh và Pháp",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Đức và I-ta-li-a",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Hà Lan và Thụy Sĩ",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Các cuộc phát kiến địa lí\" là Đúng hay Sai?",
+      "content": "Sự kiện nào năm 1453 khiến con đường giao thương truyền thống từ châu Âu sang phương Đông qua Địa Trung Hải bị tắc nghẽn?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1453, người Thổ Nhĩ Kì (Ốt-tô-man) chiếm Công-xtan-ti-nốp, kiểm soát và đánh thuế rất nặng con đường buôn bán truyền thống sang phương Đông.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Người Thổ Nhĩ Kì chiếm Công-xtan-ti-nốp",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đế quốc Tây Rô-ma sụp đổ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chiến tranh nông dân Đức bùng nổ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hội chợ Săm-pa-nhơ ngừng hoạt động",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Loại tàu buồm lớn nào có khả năng vượt đại dương đã được người châu Âu đóng vào thời kì phát kiến địa lí?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người châu Âu đã sử dụng la bàn, bản đồ hàng hải và đóng được loại tàu buồm lớn Ca-ra-ven có khả năng vượt đại dương.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Tàu Ca-ra-ven",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tàu hơi nước",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thuyền độc mộc",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tàu ngầm",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1487, nhà thám hiểm B. Đi-a-xơ đã đi vòng qua điểm cực Nam châu Phi, nơi này sau được đặt tên là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1487, B. Đi-a-xơ dẫn đầu đoàn thuyền đi dọc bờ tây châu Phi, vòng qua điểm cực Nam châu Phi (sau này gọi là Mũi Hảo Vọng).",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Mũi Hảo Vọng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Eo biển Ma-gien-lăng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cảng Ca-li-cút",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Quần đảo Phi-líp-pin",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ai là người đã vượt Đại Tây Dương về hướng Tây vào năm 1492 và đặt chân lên châu Mỹ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1492, C. Cô-lôm-bô (được Tây Ban Nha tài trợ) vượt Đại Tây Dương về hướng Tây và đặt chân lên vùng đất mới là châu Mỹ.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "C. Cô-lôm-bô",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "V. đa Ga-ma",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "B. Đi-a-xơ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ph. Ma-gien-lăng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong chuyến hải trình năm 1497–1498, V. đa Ga-ma đã cập bến nơi nào, mở ra con đường biển từ châu Âu sang châu Á?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1497–1498, V. đa Ga-ma đi vòng qua Mũi Hảo Vọng, vượt Ấn Độ Dương và cập bến Ca-li-cút (tây nam Ấn Độ).",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Ca-li-cút (tây nam Ấn Độ)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Quảng Châu (Trung Quốc)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ma-ni-la (Phi-líp-pin)",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Công-xtan-ti-nốp",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Đoàn thám hiểm của ai đã hoàn thành chuyến đi vòng quanh thế giới bằng đường biển đầu tiên (1519–1522)?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đoàn thám hiểm do Ph. Ma-gien-lăng chỉ huy (1519–1522) đã hoàn thành chuyến đi vòng quanh thế giới bằng đường biển đầu tiên.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Ph. Ma-gien-lăng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "C. Cô-lôm-bô",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "B. Đi-a-xơ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "V. đa Ga-ma",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Các cuộc phát kiến địa lí đã chứng minh thực tế Trái Đất có hình cầu và các đại dương thông nhau.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Các cuộc phát kiến địa lí\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Đặc biệt chuyến đi vòng quanh thế giới của đoàn thám hiểm Ph. Ma-gien-lăng đã khẳng định thực nghiệm rằng Trái Đất hình cầu.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Các cuộc phát kiến địa lí chỉ mang lại hệ quả tích cực, hoàn toàn không gây ra hậu quả tiêu cực nào cho nhân loại.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Bên cạnh mặt tích cực, phát kiến địa lí còn mở đầu quá trình thực dân xâm chiếm, cướp bóc tài nguyên và làm bùng phát nạn buôn bán nô lệ da đen.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Nhu cầu tìm kiếm vàng bạc, hương liệu, tơ lụa và thị trường ở phương Đông là một trong những nguyên nhân thúc đẩy phát kiến địa lí.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Từ giữa thế kỉ XV, sản xuất phát triển làm tăng mạnh nhu cầu về vàng bạc, hương liệu, tơ lụa và thị trường phương Đông.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

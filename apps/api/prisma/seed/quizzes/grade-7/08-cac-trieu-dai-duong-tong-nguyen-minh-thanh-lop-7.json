@@ -1,45 +1,257 @@
 {
   "title": "Kiểm tra: Các triều đại Đường, Tống, Nguyên, Minh, Thanh",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Các triều đại Đường, Tống, Nguyên, Minh, Thanh\" (Chủ đề 2. Trung Quốc thời phong kiến).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Các triều đại Đường, Tống, Nguyên, Minh, Thanh\"?",
+      "content": "Nhà Đường đã củng cố bộ máy nhà nước trung ương theo mô hình nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Các triều đại Đường, Tống, Nguyên, Minh, Thanh\".",
+      "explanation": "Nhà Đường củng cố chế độ quân chủ chuyên chế trung ương tập quyền với mô hình Tam tỉnh – Lục bộ ở trung ương.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Tam tỉnh – Lục bộ",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Quân cơ xứ",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Hành trung thư tỉnh",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Quân chủ lập hiến",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Các triều đại Đường, Tống, Nguyên, Minh, Thanh\" là Đúng hay Sai?",
+      "content": "Hai chính sách lớn về ruộng đất và tuyển chọn quan lại góp phần giúp nhà Đường thịnh trị là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà Đường thực hiện chế độ quân điền (chia ruộng đất công cho nông dân cày cấy và nộp thuế) và hoàn thiện chế độ khoa cử để tuyển chọn quan lại có tài đức.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Chế độ quân điền và chế độ khoa cử",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chế độ tỉnh điền và thế tập",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chính sách bế quan tỏa cảng và văn tự ngục",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chính sách phân chia 4 hạng dân cư",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Dưới thời nhà Tống, ai là người đã tiến hành cuộc cải cách nhằm khắc phục khó khăn về kinh tế – xã hội?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Dưới thời nhà Tống, triều đình từng có cuộc cải cách của Vương An Thạch nhằm phát triển kinh tế và củng cố đất nước nhưng không thành công hoàn toàn.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Vương An Thạch",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đường Thái Tông",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chu Nguyên Chương",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hốt Tất Liệt",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Để duy trì sự thống trị của thiểu số người Mông Cổ, nhà Nguyên đã chia cư dân cả nước thành mấy hạng?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà Nguyên chia cư dân cả nước thành 4 hạng với địa vị pháp lí bất bình đẳng: người Mông Cổ, người Sắc mục, người Hán và người Nam.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "4 hạng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "2 hạng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "3 hạng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "5 hạng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong 4 hạng cư dân dưới thời nhà Nguyên, hạng nào có địa vị thấp nhất và bị chèn ép nặng nề nhất?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trong 4 hạng cư dân thời Nguyên, người Nam (cư dân miền Nam Trung Quốc) xếp hạng cuối cùng và bị chèn ép nặng nề nhất.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Người Nam",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Người Mông Cổ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Người Sắc mục",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Người Hán",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Để tập trung quyền lực tuyệt đối vào tay Hoàng đế, Minh Thái Tổ (Chu Nguyên Chương) đã làm gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thời Minh, Hoàng đế Minh Thái Tổ bãi bỏ chức Thừa tướng, trực tiếp nắm quyền điều hành Lục bộ, đưa quyền lực Hoàng đế lên mức tuyệt đối.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Bãi bỏ chức Thừa tướng, trực tiếp nắm quyền điều hành Lục bộ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chia sẻ quyền lực tối cao cho các lãnh chúa địa phương",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thành lập nghị viện để hạn chế quyền lực nhà vua",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bãi bỏ hoàn toàn Lục bộ ở trung ương",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cơ quan nào được lập ra dưới thời nhà Thanh để giúp Hoàng đế quyết định mọi việc quân sự và chính trị trọng đại?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thời Thanh, triều đình lập ra Quân cơ xứ giúp Hoàng đế quyết định mọi việc quân sự và chính trị trọng đại.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Quân cơ xứ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tam tỉnh",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thương hội",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hội đồng nguyên lão",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Chính sách \"bế quan tỏa cảng\" thời Minh – Thanh đã khiến Trung Quốc tự cô lập, bỏ lỡ thành tựu khoa học – kĩ thuật của châu Âu và dần tụt hậu vào thế kỉ XIX.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Các triều đại Đường, Tống, Nguyên, Minh, Thanh\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Việc đóng cửa, hạn chế tối đa giao thương với nước ngoài (chỉ mở một cửa khẩu Quảng Châu) khiến Trung Quốc tụt hậu và dễ bị phương Tây xâm lược.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Dưới thời nhà Đường, Trung Quốc đóng cửa hoàn toàn, không giao lưu kinh tế và văn hóa với bên ngoài.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Thời nhà Đường, Trung Quốc mở rộng giao lưu kinh tế, văn hóa quốc tế qua Con đường Tơ lụa.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Nhà Tống đã tách quyền hành chính, tài chính và quân sự ở địa phương để tránh nạn cát cứ.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Nhà Tống tập trung quyền lực về trung ương và tách quyền hành chính, tài chính, quân sự ở địa phương để ngăn chặn tình trạng cát cứ.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

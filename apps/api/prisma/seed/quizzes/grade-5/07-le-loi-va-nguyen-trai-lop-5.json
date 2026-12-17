@@ -1,45 +1,248 @@
 {
   "title": "Kiểm tra: Lê Lợi và Nguyễn Trãi",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Lê Lợi và Nguyễn Trãi\" (Chủ đề 2. Đại Việt thời Hậu Lê).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Lê Lợi và Nguyễn Trãi\"?",
+      "content": "Sau thắng lợi của khởi nghĩa Lam Sơn, năm 1428 Lê Lợi lên ngôi hoàng đế và lập ra triều đại nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Lê Lợi và Nguyễn Trãi\".",
+      "explanation": "Sau thắng lợi năm 1427, năm 1428 Lê Lợi lên ngôi hoàng đế, lập ra triều Hậu Lê.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Triều Hậu Lê",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Triều Lý",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Triều Trần",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Triều Mạc",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Lê Lợi và Nguyễn Trãi\" là Đúng hay Sai?",
+      "content": "Tư tưởng dùng chính nghĩa và lòng nhân nghĩa để thu phục lòng người của Nguyễn Trãi thường được gọi là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nguyễn Trãi soạn nhiều văn thư ngoại giao, thuyết phục đối phương; tư tưởng dùng chính nghĩa và lòng nhân nghĩa để thu phục lòng người gọi là \"tâm công\".",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Tâm công",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tiên phát chế nhân",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ngụ binh ư nông",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Quân điền",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1428, Nguyễn Trãi đã soạn tác phẩm nào thay lời Lê Lợi để tuyên bố chiến thắng và khẳng định nền độc lập của Đại Việt?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1428, Nguyễn Trãi soạn Bình Ngô đại cáo thay lời Lê Lợi, tuyên bố chiến thắng và khẳng định nền độc lập, chủ quyền của Đại Việt.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Bình Ngô đại cáo",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hịch tướng sĩ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nam quốc sơn hà",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chiếu dời đô",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tư tưởng nổi bật được thể hiện trong Bình Ngô đại cáo là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bình Ngô đại cáo nêu cao tư tưởng nhân nghĩa, lấy chính nghĩa và lòng nhân ái để chiến thắng sự tàn bạo.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Lấy chính nghĩa và lòng nhân ái để chiến thắng sự tàn bạo",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ tập trung ca ngợi chiến công quân sự",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Kêu gọi mở rộng lãnh thổ sang phương Bắc",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Phê phán việc học tập Nho học",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Vai trò chính của Lê Lợi trong cuộc khởi nghĩa Lam Sơn là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lê Lợi là người dựng cờ khởi nghĩa tại Lam Sơn năm 1418, quy tụ người tài, đoàn kết nhân dân và lãnh đạo nghĩa quân vượt qua khó khăn.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Người dựng cờ khởi nghĩa, quy tụ người tài và lãnh đạo nghĩa quân",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Người chỉ huy trận Bạch Đằng năm 1288",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Người lập ra Hội Tao Đàn",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Người biên soạn Đại Việt sử ký toàn thư",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ngoài việc tham gia hoạch định đường lối kháng chiến, Nguyễn Trãi còn có đóng góp nổi bật nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nguyễn Trãi đóng góp kế sách, hoạch định đường lối kháng chiến và soạn nhiều văn thư ngoại giao góp phần thuyết phục đối phương.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Soạn nhiều văn thư, thư từ ngoại giao góp phần thuyết phục đối phương chấm dứt chiến tranh",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Xây dựng phòng tuyến sông Như Nguyệt",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Đặt chức Hà đê sứ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tổ chức Hội nghị Diên Hồng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Bình Ngô đại cáo được đánh giá là tác phẩm như thế nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Bình Ngô đại cáo là tác phẩm tiêu biểu của văn học yêu nước Việt Nam và có giá trị lịch sử sâu sắc.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Tác phẩm tiêu biểu của văn học yêu nước Việt Nam và có giá trị lịch sử sâu sắc",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Bộ luật thành văn đầu tiên của nước ta",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bộ sử ký đầu tiên của nhà Trần",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tác phẩm viết về việc dời đô về Thăng Long",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Lê Lợi dựng cờ khởi nghĩa tại Lam Sơn (Thanh Hóa) vào năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lê Lợi là người dựng cờ khởi nghĩa tại Lam Sơn, Thanh Hóa vào năm 1418.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Năm 1418",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Năm 1428",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Năm 1407",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Năm 1460",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nguyễn Trãi là người soạn Bình Ngô đại cáo thay lời Lê Lợi vào năm 1428.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Lê Lợi và Nguyễn Trãi\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Năm 1428, Nguyễn Trãi soạn Bình Ngô đại cáo thay lời Lê Lợi.",
+      "displayOrder": 9,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +252,25 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Tư tưởng \"tâm công\" của Nguyễn Trãi là chủ trương chỉ dùng vũ lực để tiêu diệt đối phương mà không cần ngoại giao.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Tư tưởng \"tâm công\" là dùng chính nghĩa và lòng nhân nghĩa để thu phục lòng người, kết hợp văn thư ngoại giao thuyết phục đối phương.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]

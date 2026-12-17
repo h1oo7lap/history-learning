@@ -1,45 +1,257 @@
 {
   "title": "Kiểm tra: Khái niệm văn minh",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Khái niệm văn minh\" (Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Khái niệm văn minh\"?",
+      "content": "Khái niệm \"văn hóa\" được hiểu là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Khái niệm văn minh\".",
+      "explanation": "Văn hóa là tổng thể những giá trị vật chất và tinh thần do con người sáng tạo ra trong quá trình lịch sử (ngôn ngữ, phong tục, tín ngưỡng, công cụ, nghệ thuật...).",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Tổng thể những giá trị vật chất và tinh thần do con người sáng tạo ra trong quá trình lịch sử",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Chỉ bao gồm các công trình kiến trúc bằng đá thời cổ đại",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Chỉ xuất hiện sau khi con người phát minh ra máy hơi nước",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Những quy định pháp luật của nhà nước hiện đại",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Khái niệm văn minh\" là Đúng hay Sai?",
+      "content": "Văn minh chỉ xuất hiện khi xã hội loài người đạt tới điều kiện nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Văn minh là bước phát triển cao của văn hóa, chỉ xuất hiện khi loài người bước vào xã hội có giai cấp và nhà nước.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Bước vào xã hội có giai cấp và nhà nước",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ngay khi loài người mới xuất hiện ở thời kì đồ đá cũ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Khi con người biết sử dụng lửa để sưởi ấm",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Khi hoàn toàn không còn sự phân chia giai cấp trong xã hội",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Văn hóa xuất hiện cùng với sự ra đời của loài người, còn văn minh hình thành từ thời cổ đại (khoảng thiên niên kỉ IV TCN).",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Khái niệm văn minh\".",
-      "displayOrder": 2,
+      "explanation": "Nhận định này Đúng. Văn hóa có từ thời nguyên thủy cùng sự ra đời của loài người, còn văn minh hình thành từ thời cổ đại (khoảng thiên niên kỉ IV TCN).",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Những tiêu chuẩn cơ bản nào đánh dấu một cộng đồng bước vào thời kì văn minh?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Một cộng đồng bước vào thời kì văn minh khi có các dấu hiệu cơ bản như nhà nước, chữ viết, đô thị, pháp luật và sự phát triển của khoa học, nghệ thuật, công cụ kim loại.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Nhà nước, chữ viết, đô thị, pháp luật và sự phát triển của khoa học, công cụ kim loại",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chỉ cần có ngôn ngữ nói và công cụ bằng đá ghè đẽo",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phải có hệ thống đường sắt và internet",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chỉ cần có tín ngưỡng thờ cúng tự nhiên",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Điểm khác nhau về phạm vi và tính chất giữa văn hóa và văn minh là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Văn hóa mang đậm bản sắc riêng của từng dân tộc, vùng miền; văn minh thường có tính chất phổ quát, liên khu vực và gắn liền với trình độ phát triển kĩ thuật, tổ chức xã hội.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Văn hóa mang đậm bản sắc riêng từng dân tộc; văn minh thường có tính phổ quát, liên khu vực",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Văn hóa có tính phổ quát toàn cầu; văn minh chỉ tồn tại trong một bộ lạc nhỏ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Văn hóa chỉ gồm giá trị vật chất; văn minh chỉ gồm giá trị tinh thần",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Văn hóa và văn minh hoàn toàn không có mối liên hệ nào với nhau",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Văn minh bắt nguồn từ nền tảng văn hóa và là trình độ phát triển cao của văn hóa.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Đúng. Văn minh và văn hóa có mối liên hệ chặt chẽ: văn minh bắt nguồn từ nền tảng văn hóa và là trình độ phát triển cao của văn hóa.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Ở phương Đông thời cổ đại, các nền văn minh lớn ra đời sớm trên lưu vực các dòng sông lớn nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các nền văn minh phương Đông cổ đại gồm: Ai Cập (sông Nin), Lưỡng Hà (sông Ti-grơ và Ơ-phơ-rát), Ấn Độ (sông Ấn, sông Hằng) và Trung Hoa (Hoàng Hà, Trường Giang).",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Sông Nin (Ai Cập), Ti-grơ và Ơ-phơ-rát (Lưỡng Hà), sông Ấn – Hằng (Ấn Độ), Hoàng Hà – Trường Giang (Trung Hoa)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sông Đa-nuýp, sông Rai-nơ và sông Xen ở châu Âu",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sông A-ma-dôn và sông Mi-xi-xi-pi ở châu Mĩ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sông Vôn-ga và sông Ê-nít-xây ở vùng Bắc Á",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Vì sao các nền văn minh phương Đông cổ đại lại hình thành sớm bên các dòng sông lớn?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Lưu vực các dòng sông lớn có đất đai phì nhiêu, phù sa màu mỡ, nguồn nước dồi dào thuận lợi cho nông nghiệp tưới tiêu phát triển sớm và thúc đẩy nhu cầu liên kết trị thủy.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Vì có đất đai phì nhiêu, nguồn nước dồi dào thuận lợi cho nông nghiệp tưới tiêu",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vì ở đó có nhiều mỏ dầu mỏ và than đá dễ khai thác",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Vì khí hậu ở đó luôn đóng băng quanh năm",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Vì cư dân ở đó chỉ sống bằng nghề săn bắn trong rừng rậm",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nền văn minh phương Tây thời cổ đại (Hy Lạp – La Mã) hình thành bên bờ biển nào và gắn với hoạt động kinh tế chủ yếu nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ở phương Tây, văn minh Hy Lạp – La Mã cổ đại hình thành bên bờ biển Địa Trung Hải, gắn với kinh tế thủ công nghiệp và thương mại hàng hải.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Bên bờ biển Địa Trung Hải, gắn với thủ công nghiệp và thương mại hàng hải",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Bên bờ Thái Bình Dương, gắn với nông nghiệp trồng lúa nước",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Giữa sa mạc Xa-ha-ra, gắn với chăn nuôi du mục",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Bên bờ Bắc Băng Dương, gắn với đánh bắt cá voi",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phong trào Văn hóa Phục hưng ở Tây Âu diễn ra vào khoảng thế kỉ XIV – XVII là một giai đoạn phát triển của văn minh phương Tây thời cổ – trung đại.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Nhận định này Đúng. Văn minh phương Tây thời cổ – trung đại gồm Hy Lạp – La Mã cổ đại và sau này là phong trào Văn hóa Phục hưng ở Tây Âu (thế kỉ XIV – XVII).",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

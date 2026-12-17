@@ -1,45 +1,267 @@
 {
   "title": "Kiểm tra: Chủ nghĩa đế quốc",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Chủ nghĩa đế quốc\" (Chủ đề 3. Thế giới cuối thế kỉ XIX – đầu thế kỉ XX).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Chủ nghĩa đế quốc\"?",
+      "content": "Dấu hiệu cơ bản cho thấy chủ nghĩa tư bản chuyển sang giai đoạn chủ nghĩa đế quốc cuối thế kỉ XIX – đầu thế kỉ XX là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Chủ nghĩa đế quốc\".",
+      "explanation": "Sự tập trung sản xuất và tư bản dẫn tới sự ra đời của các tổ chức độc quyền, tư bản tài chính, xuất khẩu tư bản và phân chia thuộc địa.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Sự ra đời của các tổ chức độc quyền, tư bản tài chính và phân chia thuộc địa",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Sự sụp đổ của mọi nhà máy công nghiệp",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Quay trở lại nền kinh tế tự cung tự cấp",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Xóa bỏ hoàn toàn các ngân hàng",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Chủ nghĩa đế quốc\" là Đúng hay Sai?",
+      "content": "Các tổ chức độc quyền khổng lồ ở Mỹ thường được gọi bằng tên nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các tổ chức độc quyền ra đời như Các-ten, Xanh-đi-ca ở Đức, Pháp; Tơ-rớt ở Mỹ.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Tơ-rớt",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Các-ten",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Xanh-đi-ca",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Công trường thủ công",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Đầu thế kỉ XX, đế quốc Anh được gọi là gì vì sở hữu hệ thống thuộc địa rộng lớn nhất thế giới?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đế quốc Anh sở hữu hệ thống thuộc địa chiếm khoảng 1/4 diện tích lục địa thế giới, được gọi là \"chủ nghĩa đế quốc thực dân\".",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "\"Chủ nghĩa đế quốc thực dân\"",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "\"Chủ nghĩa đế quốc cho vay lãi\"",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "\"Chủ nghĩa đế quốc quân phiệt, hiếu chiến\"",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "\"Công xưởng mới của châu Á\"",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Đế quốc Pháp đầu thế kỉ XX có đặc điểm nổi bật là tập trung xuất khẩu tư bản cho vay lấy lãi, nên được gọi là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đế quốc Pháp tập trung xuất khẩu tư bản cho vay lấy lãi, được gọi là \"chủ nghĩa đế quốc cho vay lãi\".",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "\"Chủ nghĩa đế quốc cho vay lãi\"",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "\"Chủ nghĩa đế quốc thực dân\"",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "\"Chủ nghĩa đế quốc quân phiệt, hiếu chiến\"",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "\"Chủ nghĩa đế quốc tự do\"",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Đế quốc Đức đầu thế kỉ XX có đặc điểm nổi bật nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Kinh tế Đức đứng đầu châu Âu (thứ hai thế giới), quân sự hiếu chiến nhưng ít thuộc địa, được gọi là \"chủ nghĩa đế quốc quân phiệt, hiếu chiến\".",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Kinh tế đứng đầu châu Âu, quân sự hiếu chiến nhưng ít thuộc địa",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Có hệ thống thuộc địa rộng lớn nhất thế giới",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chỉ tập trung cho vay lãi, không phát triển công nghiệp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Kinh tế lạc hậu nhất châu Âu",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Đầu thế kỉ XX, công nghiệp Mỹ vươn lên đứng đầu thế giới với các tập đoàn Tơ-rớt khổng lồ.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Chủ nghĩa đế quốc\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Nhờ tài nguyên dồi dào và thị trường rộng lớn, công nghiệp Mỹ vươn lên đứng đầu thế giới.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Vì sao mâu thuẫn giữa các nước đế quốc \"trẻ\" (Đức, Mỹ, Nhật Bản) và \"già\" (Anh, Pháp) ngày càng gay gắt?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sự phát triển không đều khiến các nước \"trẻ\" có kinh tế mạnh nhưng ít thuộc địa, nên đòi chia lại thuộc địa từ tay các nước \"già\".",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Các nước \"trẻ\" có kinh tế phát triển nhanh nhưng ít thuộc địa nên đòi chia lại thuộc địa",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Các nước \"già\" không có thuộc địa nào",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Các nước \"trẻ\" muốn từ bỏ thuộc địa để tập trung nông nghiệp",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hai nhóm nước không có bất kì sự cạnh tranh kinh tế nào",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trước Chiến tranh thế giới thứ nhất, Phe Liên minh ở châu Âu gồm những nước nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hai khối quân sự đối đầu ở châu Âu là Phe Liên minh (Đức – Áo-Hung – I-ta-li-a) và Phe Hiệp ước (Anh – Pháp – Nga).",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đức, Áo-Hung, I-ta-li-a",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Anh, Pháp, Nga",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Mỹ, Anh, Nhật Bản",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Pháp, Đức, Tây Ban Nha",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phe Hiệp ước ở châu Âu trước Chiến tranh thế giới thứ nhất gồm những nước nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phe Hiệp ước gồm Anh, Pháp và Nga.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Anh, Pháp, Nga",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đức, Áo-Hung, I-ta-li-a",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Anh, Đức, Mỹ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Pháp, I-ta-li-a, Nhật Bản",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự đối đầu giữa Phe Liên minh và Phe Hiệp ước là nguyên nhân sâu xa dẫn tới Chiến tranh thế giới thứ nhất.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Cuộc đua đòi chia lại thuộc địa và sự đối đầu giữa hai khối quân sự đẩy thế giới tới nguy cơ Chiến tranh thế giới thứ nhất.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

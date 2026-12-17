@@ -1,45 +1,247 @@
 {
   "title": "Kiểm tra: Phong trào giải phóng dân tộc ở châu Á và châu Phi",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Phong trào giải phóng dân tộc ở châu Á và châu Phi\" (Chủ đề 2. Thế giới sau năm 1945).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Phong trào giải phóng dân tộc ở châu Á và châu Phi\"?",
+      "content": "Ba quốc gia nào ở Đông Nam Á đã nổi dậy giành chính quyền và tuyên bố độc lập sớm nhất ngay trong năm 1945?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Phong trào giải phóng dân tộc ở châu Á và châu Phi\".",
+      "explanation": "Ngay trong năm 1945, nhân dân In-đô-nê-xi-a (17/8/1945), Việt Nam (2/9/1945) và Lào (10/1945) đã giành chính quyền và tuyên bố độc lập.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "In-đô-nê-xi-a, Việt Nam và Lào",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Thái Lan, Ma-lai-xi-a và Xin-ga-po",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Phi-líp-pin, Mi-an-ma và Cam-pu-chia",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Việt Nam, Thái Lan và Bru-nây",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Phong trào giải phóng dân tộc ở châu Á và châu Phi\" là Đúng hay Sai?",
+      "content": "Ai là người lãnh đạo tinh thần đấu tranh bất bạo động trong phong trào đòi độc lập ở Ấn Độ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Dưới sự lãnh đạo của Đảng Quốc đại và tinh thần đấu tranh bất bạo động của M. Gan-đi, Ấn Độ đã giành được độc lập vào ngày 15/8/1947.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "M. Gan-đi",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nen-xơn Man-đê-la",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phi-đen Cát-xtơ-rô",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tôn Trung Sơn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nước Cộng hòa Nhân dân Trung Hoa chính thức ra đời vào ngày tháng năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sau thắng lợi của cách mạng dân tộc dân chủ, ngày 1/10/1949, nước Cộng hòa Nhân dân Trung Hoa ra đời.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Ngày 1/10/1949",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ngày 15/8/1947",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ngày 1/1/1959",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ngày 2/9/1945",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Vì sao năm 1960 được lịch sử gọi là \"Năm châu Phi\"?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1960 là đỉnh cao của phong trào giải phóng dân tộc ở châu Phi với 17 quốc gia đồng loạt tuyên bố độc lập.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Có 17 quốc gia châu Phi đồng loạt tuyên bố độc lập",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chế độ phân biệt chủng tộc A-pác-thai ở Nam Phi bị xóa bỏ hoàn toàn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tất cả các nước châu Phi thống nhất thành một liên bang",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ai Cập lần đầu tiên giành được độc lập từ tay thực dân",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Lãnh tụ nào đã lãnh đạo nhân dân Nam Phi đấu tranh bền bỉ xóa bỏ chế độ phân biệt chủng tộc A-pác-thai (1993–1994)?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sau nhiều thập kỷ đấu tranh bền bỉ dưới sự lãnh đạo của Nen-xơn Man-đê-la, chế độ A-pác-thai ở Nam Phi bị xóa bỏ (1993–1994).",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Nen-xơn Man-đê-la",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "M. Gan-đi",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phi-đen Cát-xtơ-rô",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hồ Chí Minh",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự kiện nào vào ngày 1/1/1959 đã mở ra bước ngoặt cho phong trào cách mạng ở Mỹ La-tinh?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thắng lợi của Cách mạng Cu-ba (1/1/1959) do Phi-đen Cát-xtơ-rô lãnh đạo đã lật đổ chế độ độc tài Ba-ti-xta và đưa Cu-ba đi theo con đường xã hội chủ nghĩa.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Thắng lợi của Cách mạng Cu-ba do Phi-đen Cát-xtơ-rô lãnh đạo",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sự ra đời của nước Cộng hòa Nhân dân Trung Hoa",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thắng lợi của nhân dân Mô-dăm-bích và Ăng-gô-la",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ấn Độ tuyên bố độc lập",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ngày 15/8/1947, Ấn Độ giành được độc lập và được tách thành hai quốc gia là Ấn Độ và Pa-ki-xtan.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Phong trào giải phóng dân tộc ở châu Á và châu Phi\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Trước phong trào đấu tranh mạnh mẽ của nhân dân Ấn Độ, thực dân Anh phải nhượng bộ trao trả độc lập ngày 15/8/1947.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Đến năm 1975, thắng lợi của nhân dân Mô-dăm-bích và Ăng-gô-la đã làm sụp đổ hoàn toàn hệ thống thuộc địa kiểu cũ của thực dân phương Tây ở châu Phi.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Thắng lợi của Mô-dăm-bích và Ăng-gô-la năm 1975 đánh dấu sự sụp đổ hoàn toàn của chủ nghĩa thực dân cũ ở châu Phi.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Sau năm 1945, khu vực Mỹ La-tinh hoàn toàn yên bình và không có phong trào đấu tranh chống chế độ độc tài.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Mỹ La-tinh được ví như \"lục địa bùng cháy\" trong cuộc đấu tranh chống chế độ độc tài thân Mỹ, tiêu biểu là Cách mạng Cu-ba (1959).",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Phong trào giải phóng dân tộc sau năm 1945 đã đưa hơn 100 quốc gia độc lập mới ra đời và làm thay đổi sâu sắc bản đồ chính trị thế giới.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Hệ thống thuộc địa của chủ nghĩa thực dân tồn tại hàng trăm năm đã sụp đổ hoàn toàn.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

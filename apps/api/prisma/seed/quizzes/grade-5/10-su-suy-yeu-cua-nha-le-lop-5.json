@@ -1,45 +1,248 @@
 {
   "title": "Kiểm tra: Sự suy yếu của nhà Lê",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Sự suy yếu của nhà Lê\" (Chủ đề 3. Đại Việt từ thế kỉ XVI đến thế kỉ XVIII).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Sự suy yếu của nhà Lê\"?",
+      "content": "Từ đầu thế kỉ XVI, triều đình nhà Lê sơ trở nên rối ren dưới thời một số vị vua nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Sự suy yếu của nhà Lê\".",
+      "explanation": "Từ đầu thế kỉ XVI, dưới thời một số vị vua như Lê Uy Mục và Lê Tương Dực, việc triều chính trở nên rối ren.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Lê Uy Mục và Lê Tương Dực",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Lê Thái Tổ và Lê Thánh Tông",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Lý Thái Tổ và Lý Thánh Tông",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Trần Thái Tông và Trần Thánh Tông",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Sự suy yếu của nhà Lê\" là Đúng hay Sai?",
+      "content": "Năm 1527, ai đã lập ra nhà Mạc, thay thế nhà Lê sơ?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1527, Mạc Đăng Dung lập ra nhà Mạc, thay thế nhà Lê sơ.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Mạc Đăng Dung",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nguyễn Kim",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trịnh Kiểm",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Lê Trang Tông",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1533, Nguyễn Kim lập ai lên ngôi, mở đầu thời Lê Trung hưng?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1533, Nguyễn Kim lập Lê Trang Tông lên ngôi, mở đầu thời Lê Trung hưng.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Lê Trang Tông",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lê Uy Mục",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lê Tương Dực",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Lê Lợi",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cục diện Nam – Bắc triều là sự đối đầu giữa hai thế lực nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Từ năm 1533, nhà Mạc ở phía Bắc và triều Lê Trung hưng ở phía Nam cùng tồn tại, tạo nên cục diện Nam – Bắc triều.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Nhà Mạc ở phía Bắc và triều Lê Trung hưng ở phía Nam",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhà Lý ở phía Bắc và nhà Trần ở phía Nam",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhà Minh ở phía Bắc và nghĩa quân Lam Sơn ở phía Nam",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Quân Tống và quân Đại Việt",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cục diện Nam – Bắc triều kéo dài đến năm nào thì kết thúc khi quân Lê – Trịnh chiếm lại Thăng Long?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cuộc xung đột Nam – Bắc triều kéo dài đến năm 1592, khi quân Lê – Trịnh chiếm lại Thăng Long.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Năm 1592",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Năm 1527",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Năm 1627",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Năm 1672",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Xung đột Trịnh – Nguyễn bùng nổ vào năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1627, xung đột Trịnh – Nguyễn bùng nổ.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Năm 1627",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Năm 1533",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Năm 1592",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Năm 1672",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Đến năm 1672, hai bên Trịnh – Nguyễn ngừng chiến và lấy dòng sông nào làm ranh giới chia Đàng Ngoài và Đàng Trong?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đến năm 1672, hai bên Trịnh – Nguyễn ngừng chiến và lấy sông Gianh làm ranh giới giữa Đàng Ngoài và Đàng Trong.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Sông Gianh",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sông Bạch Đằng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sông Như Nguyệt",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sông Hồng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Những cuộc tranh giành quyền lực và chiến tranh giữa các tập đoàn phong kiến thế kỉ XVI–XVII đã gây ra hậu quả gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến tranh giữa các tập đoàn phong kiến khiến đất nước bị chia cắt, sản xuất bị ảnh hưởng, đời sống nhân dân gặp nhiều khó khăn.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đất nước bị chia cắt, sản xuất bị ảnh hưởng và đời sống nhân dân gặp nhiều khó khăn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đất nước thống nhất và phát triển mạnh mẽ hơn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhân dân được chia đều ruộng đất và không còn đói nghèo",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ngoại thương với nhà Minh mở rộng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phía Bắc sông Gianh là Đàng Ngoài do vua Lê và chúa Trịnh cai quản; phía Nam sông Gianh là Đàng Trong do chúa Nguyễn cai quản.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Sự suy yếu của nhà Lê\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Từ năm 1672, sông Gianh là ranh giới chia cắt Đàng Ngoài (vua Lê – chúa Trịnh) và Đàng Trong (chúa Nguyễn).",
+      "displayOrder": 9,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +252,25 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Sau khi nhà Mạc được lập năm 1527, toàn bộ quan lại nhà Lê đều phục tùng nhà Mạc.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Một số quan lại và tướng lĩnh cũ của nhà Lê không phục nhà Mạc, đã tìm cách khôi phục dòng vua Lê.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]

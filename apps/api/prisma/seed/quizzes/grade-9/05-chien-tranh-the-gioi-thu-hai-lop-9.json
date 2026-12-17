@@ -1,45 +1,247 @@
 {
   "title": "Kiểm tra: Chiến tranh thế giới thứ hai",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Chiến tranh thế giới thứ hai\" (Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Chiến tranh thế giới thứ hai\"?",
+      "content": "Sự kiện nào vào ngày 1/9/1939 đã mở màn cho Chiến tranh thế giới thứ hai?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Chiến tranh thế giới thứ hai\".",
+      "explanation": "Ngày 1/9/1939, phát xít Đức tấn công Ba Lan; đến ngày 3/9/1939, Anh và Pháp tuyên chiến với Đức, Chiến tranh thế giới thứ hai chính thức bùng nổ.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Phát xít Đức tấn công Ba Lan",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Nhật Bản tấn công Trân Châu Cảng",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Đức bất ngờ tấn công Liên Xô",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Quân Đồng minh đổ bộ lên Noóc-măng-đi",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Chiến tranh thế giới thứ hai\" là Đúng hay Sai?",
+      "content": "Hiệp ước nào năm 1938 thể hiện rõ chính sách dung túng, nhượng bộ của Anh, Pháp khi cắt vùng Xuy-đét của Tiệp Khắc cho Đức?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hiệp ước Muy-ních năm 1938 là đỉnh cao của chính sách dung túng, nhượng bộ phe phát xít của Anh và Pháp.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Hiệp ước Muy-ních",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hòa ước Véc-xai",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hiệp ước Oa-sinh-tơn",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tuyên bố Liên hợp quốc",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự kiện nào vào ngày 7/12/1941 đã khiến Chiến tranh thế giới thứ hai lan rộng ra toàn cầu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 7/12/1941, Nhật Bản tấn công hạm đội Mỹ ở Trân Châu Cảng, khiến Mỹ tham chiến và chiến tranh lan rộng toàn cầu.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nhật Bản tấn công hạm đội Mỹ ở Trân Châu Cảng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Phát xít I-ta-li-a tuyên bố đầu hàng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Pháp ký văn kiện đầu hàng Đức",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Mỹ ném bom nguyên tử xuống Nhật Bản",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Chiến thắng nào của Hồng quân Liên Xô (11/1942 – 2/1943) được xem là bước ngoặt chuyển biến căn bản cục diện Chiến tranh thế giới thứ hai?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến thắng Xta-lin-grát (11/1942 – 2/1943) của Hồng quân Liên Xô đánh dấu bước ngoặt chuyển từ thế phòng ngự sang phản công cho phe Đồng minh.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Chiến thắng Xta-lin-grát",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chiến thắng En A-la-men",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chiến thắng Mít-uây",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cuộc đổ bộ Noóc-măng-đi",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phát xít Đức ký văn kiện đầu hàng không điều kiện vào ngày tháng năm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Sau khi Hồng quân Liên Xô tiến vào Béc-lin, ngày 9/5/1945, phát xít Đức ký văn kiện đầu hàng không điều kiện.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Ngày 9/5/1945",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ngày 15/8/1945",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ngày 2/9/1945",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ngày 6/6/1944",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tháng 1/1942, 26 quốc gia (nòng cốt là Liên Xô, Mỹ, Anh) đã ký Tuyên bố Liên hợp quốc để chính thức thành lập tổ chức nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 1/1942, 26 quốc gia ký Tuyên bố Liên hợp quốc, chính thức hình thành Mặt trận Đồng minh chống phát xít.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Mặt trận Đồng minh chống phát xít",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hội Quốc liên",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Phe Trục Béc-lin – Rô-ma – Tô-ki-ô",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tổ chức Hiệp ước Bắc Đại Tây Dương",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ngày 22/6/1941, phát xít Đức đã bất ngờ mở cuộc tấn công xâm lược Liên Xô.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Chiến tranh thế giới thứ hai\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Trong giai đoạn 1 của cuộc chiến, ngày 22/6/1941, Đức bất ngờ tấn công Liên Xô.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Chiến tranh thế giới thứ hai gây ra hậu quả tàn khốc với khoảng 60 triệu người chết và hàng chục triệu người bị thương.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Đây là cuộc chiến tranh tàn khốc nhất lịch sử nhân loại với khoảng 60 triệu người thiệt mạng.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Quân phiệt Nhật Bản tuyên bố đầu hàng không điều kiện vào ngày 9/5/1945, cùng ngày với phát xít Đức.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Đức đầu hàng ngày 9/5/1945, còn Nhật Bản tuyên bố đầu hàng không điều kiện vào ngày 15/8/1945 (ký văn kiện chính thức ngày 2/9/1945).",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Chiến thắng của phe Đồng minh trong Chiến tranh thế giới thứ hai đã tạo điều kiện thuận lợi cho phong trào giải phóng dân tộc bùng nổ mạnh mẽ, trong đó có Cách mạng tháng Tám năm 1945 ở Việt Nam.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Chủ nghĩa phát xít bị tiêu diệt đã tạo thời cơ thuận lợi cho các dân tộc thuộc địa vùng lên giành độc lập.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

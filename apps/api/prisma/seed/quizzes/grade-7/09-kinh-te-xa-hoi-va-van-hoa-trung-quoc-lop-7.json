@@ -1,45 +1,219 @@
 {
   "title": "Kiểm tra: Kinh tế, xã hội và văn hóa Trung Quốc",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Kinh tế, xã hội và văn hóa Trung Quốc\" (Chủ đề 2. Trung Quốc thời phong kiến).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Kinh tế, xã hội và văn hóa Trung Quốc\"?",
+      "content": "Lò gốm sứ nổi tiếng nhất của Trung Quốc thời phong kiến nằm ở đâu?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Kinh tế, xã hội và văn hóa Trung Quốc\".",
+      "explanation": "Thủ công nghiệp Trung Quốc có nhiều ngành đạt trình độ tinh xảo, nổi tiếng nhất là nghề làm gốm sứ ở lò gốm Cảnh Đức Trấn.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Cảnh Đức Trấn",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Đôn Hoàng",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Long Môn",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Trường An",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Kinh tế, xã hội và văn hóa Trung Quốc\" là Đúng hay Sai?",
+      "content": "Tiền giấy (giao tử) ở Trung Quốc bắt đầu xuất hiện từ triều đại nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thương nghiệp Trung Quốc phát triển mạnh mẽ, tiền giấy (giao tử) xuất hiện từ thời nhà Tống.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Thời nhà Tống",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thời nhà Đường",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Thời nhà Minh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thời nhà Thanh",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Hệ tư tưởng chính thống phục vụ chế độ phong kiến Trung Quốc là học thuyết nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nho giáo tiếp tục giữ vai trò hệ tư tưởng chính thống phục vụ chế độ phong kiến Trung Quốc.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nho giáo",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thiên Chúa giáo",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hin-đu giáo",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hồi giáo",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ba nhà thơ tiêu biểu nhất của thời Thơ Đường là những ai?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thơ Đường đạt đến đỉnh cao nghệ thuật với các thi nhân lớn: Lý Bạch (\"Thi tiên\"), Đỗ Phủ (\"Thi thánh\") và Bạch Cư Dị.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Lý Bạch, Đỗ Phủ, Bạch Cư Dị",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "La Quán Trung, Thi Nại Am, Ngô Thừa Ân",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tư Mã Quang, Tào Tuyết Cần, Tất Thăng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Lý Bạch, La Quán Trung, Tào Tuyết Cần",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tác phẩm nào sau đây KHÔNG thuộc \"Tứ đại danh tác\" của tiểu thuyết chương hồi Minh – Thanh?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "\"Tứ đại danh tác\" gồm: Tam quốc diễn nghĩa, Thủy hử, Tây du kí, Hồng lâu mộng. Tư trị thông giám là bộ thông sử của Tư Mã Quang thời Tống.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Tư trị thông giám",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tam quốc diễn nghĩa",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tây du kí",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hồng lâu mộng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "\"Tứ đại phát minh\" kĩ thuật của Trung Quốc gồm những phát minh nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "\"Tứ đại phát minh\" của Trung Quốc gồm: kĩ thuật làm giấy, nghề in, la bàn và thuốc súng.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Kĩ thuật làm giấy, nghề in, la bàn, thuốc súng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Kĩ thuật làm gốm, dệt lụa, đúc đồng, đóng tàu",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Máy hơi nước, kính thiên văn, la bàn, giấy",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thuốc súng, nghề in, tiền giấy, tàu Ca-ra-ven",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phát minh nào của người Trung Quốc đã hỗ trợ đắc lực cho ngành hàng hải và các cuộc phát kiến địa lí?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "La bàn (kim chỉ nam) giúp các nhà hàng hải xác định phương hướng khi vượt đại dương, hỗ trợ đắc lực cho các cuộc phát kiến địa lí.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "La bàn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thuốc súng",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nghề in",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Kĩ thuật làm giấy",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tử Cấm Thành ở Bắc Kinh là công trình kiến trúc đồ sộ được xây dựng dưới thời nhà Minh.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Kinh tế, xã hội và văn hóa Trung Quốc\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Tử Cấm Thành ở Bắc Kinh được xây dựng thời Minh, cùng với Vạn Lý Trường Thành được tu bổ và nối dài kiên cố thời Minh.",
+      "displayOrder": 8,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +223,44 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Thời nhà Đường, nhà sư Huyền Trang đã sang Ấn Độ thỉnh kinh, góp phần thúc đẩy sự phát triển của Phật giáo ở Trung Quốc.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Thời Đường, Phật giáo và Đạo giáo phát triển mạnh mẽ, tiêu biểu có nhà sư Huyền Trang sang Ấn Độ thỉnh kinh.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Nghề in chữ rời bằng đất nung do Tất Thăng sáng tạo ra vào thời nhà Minh.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Nghề in chữ rời bằng đất nung do Tất Thăng sáng tạo ra vào thời nhà Tống (không phải thời nhà Minh).",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]

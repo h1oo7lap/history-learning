@@ -1,45 +1,247 @@
 {
   "title": "Kiểm tra: Sự tan rã của Liên Xô và hệ thống xã hội chủ nghĩa ở Đông Âu",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Sự tan rã của Liên Xô và hệ thống xã hội chủ nghĩa ở Đông Âu\" (Chủ đề 2. Thế giới sau năm 1945).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Sự tan rã của Liên Xô và hệ thống xã hội chủ nghĩa ở Đông Âu\"?",
+      "content": "Nguyên nhân sâu xa nào dẫn đến tình trạng trì trệ và khủng hoảng toàn diện ở Liên Xô và Đông Âu từ cuối thập niên 1970?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Sự tan rã của Liên Xô và hệ thống xã hội chủ nghĩa ở Đông Âu\".",
+      "explanation": "Mô hình kinh tế kế hoạch hóa tập trung, bao cấp kéo dài quá lâu, thiếu năng động và chậm tiếp thu thành tựu khoa học – kỹ thuật hiện đại là nguyên nhân chủ yếu.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Mô hình kinh tế kế hoạch hóa tập trung, bao cấp kéo dài, thiếu năng động",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Liên Xô không có tài nguyên thiên nhiên và thiếu lực lượng lao động",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Các nước Đông Âu áp dụng kinh tế thị trường quá sớm từ năm 1950",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Liên Xô tham gia vào Liên minh châu Âu (EU)",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Sự tan rã của Liên Xô và hệ thống xã hội chủ nghĩa ở Đông Âu\" là Đúng hay Sai?",
+      "content": "Năm 1985, ai là người đề ra công cuộc cải tổ ở Liên Xô?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1985, M. Goóc-ba-chốp đề ra công cuộc cải tổ ở Liên Xô nhưng thiếu đường lối đúng đắn, dẫn tới rối loạn xã hội và xung đột sắc tộc.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "M. Goóc-ba-chốp",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "I. Xta-lin",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "V. I. Lê-nin",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "G. Bu-sơ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự kiện nào vào tháng 11/1989 trở thành biểu tượng cho sự sụp đổ của chế độ xã hội chủ nghĩa ở Đông Âu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 11/1989, Bức tường Béc-lin sụp đổ, dẫn tới sự thống nhất nước Đức năm 1990.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Bức tường Béc-lin sụp đổ",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thành lập Cộng đồng các quốc gia độc lập (SNG)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tổng thống M. Goóc-ba-chốp từ chức",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Ký kết Hiệp ước I-an-ta",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ngày 21/12/1991, 11 nước cộng hòa thuộc Liên Xô đã ký hiệp định thành lập tổ chức nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 21/12/1991, 11 nước cộng hòa ký hiệp định thành lập Cộng đồng các quốc gia độc lập (SNG).",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Cộng đồng các quốc gia độc lập (SNG)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hội đồng Tương trợ kinh tế (SEV)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tổ chức Hiệp ước Vác-sa-va",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Liên minh châu Âu (EU)",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự kiện nào vào ngày 25/12/1991 đánh dấu sự tan rã hoàn toàn của Liên Xô sau 69 năm tồn tại?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 25/12/1991, Tổng thống M. Goóc-ba-chốp tuyên bố từ chức, lá cờ đỏ búa liềm trên nóc Điện Crem-li được hạ xuống, đánh dấu sự tan rã hoàn toàn của Liên Xô.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Tổng thống M. Goóc-ba-chốp tuyên bố từ chức, lá cờ đỏ búa liềm trên nóc Điện Crem-li được hạ xuống",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Bức tường Béc-lin chính thức bị phá bỏ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Liên Xô và Mỹ ký kết Học thuyết Tru-man",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nước Đức tuyên bố thống nhất hai miền",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự tan rã của Liên Xô vào năm 1991 đã dẫn đến hệ quả trực tiếp nào đối với trật tự thế giới?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trật tự thế giới hai cực I-an-ta chính thức chấm dứt (1991), mở ra thời kỳ chuyển sang trật tự thế giới đa cực.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Chấm dứt Trật tự thế giới hai cực I-an-ta, chuyển dần sang trật tự thế giới đa cực",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Thiết lập lại Trật tự thế giới Véc-xai – Oa-sinh-tơn",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bắt đầu cuộc Chiến tranh lạnh giữa hai khối Đông – Tây",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hội đồng Bảo an Liên hợp quốc bị giải thể hoàn toàn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong công cuộc cải tổ ở Liên Xô, việc thực hiện đa nguyên, đa đảng về chính trị trong khi kinh tế không được cải thiện đã làm suy yếu vai trò lãnh đạo của Đảng Cộng sản.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Sự tan rã của Liên Xô và hệ thống xã hội chủ nghĩa ở Đông Âu\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Những sai lầm nóng vội về chính trị trong cải tổ đã dẫn tới rối loạn xã hội và xung đột sắc tộc.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Năm 1991, Hội đồng Tương trợ kinh tế (SEV) và Tổ chức Hiệp ước Vác-sa-va vẫn tiếp tục hoạt động bình thường.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Năm 1991, cả Hội đồng Tương trợ kinh tế (SEV) và Tổ chức Hiệp ước Vác-sa-va đều giải thể.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Sau khi chế độ xã hội chủ nghĩa ở Đông Âu và Liên Xô sụp đổ, một số nước như Trung Quốc, Việt Nam, Cu-ba vẫn kiên trì con đường đổi mới, cải cách phù hợp với thực tiễn đất nước.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Dù phong trào cộng sản quốc tế rơi vào thoái trào tạm thời, một số nước vẫn kiên trì con đường đổi mới, cải cách phù hợp.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Sự sụp đổ của chủ nghĩa xã hội ở Đông Âu diễn ra vào năm 1989 và sự tan rã của Liên Xô diễn ra vào năm 1991.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Chế độ xã hội chủ nghĩa ở Đông Âu sụp đổ năm 1989 và Liên Xô tan rã hoàn toàn vào tháng 12/1991.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

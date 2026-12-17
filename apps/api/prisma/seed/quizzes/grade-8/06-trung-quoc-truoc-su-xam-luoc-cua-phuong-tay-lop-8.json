@@ -1,45 +1,161 @@
 {
   "title": "Kiểm tra: Trung Quốc trước sự xâm lược của phương Tây",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Trung Quốc trước sự xâm lược của phương Tây\" (Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Trung Quốc trước sự xâm lược của phương Tây\"?",
+      "content": "Sự kiện nào mở đầu cho quá trình xâm lược Trung Quốc của các nước tư bản phương Tây?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Trung Quốc trước sự xâm lược của phương Tây\".",
+      "explanation": "Chiến tranh thuốc phiện (1840–1842) do thực dân Anh phát động đã mở đầu quá trình xâm lược Trung Quốc.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Chiến tranh thuốc phiện (1840–1842)",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Phong trào Thái bình Thiên quốc (1851–1864)",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Cuộc vận động Duy tân (1898)",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Cách mạng Tân Hợi (1911)",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Trung Quốc trước sự xâm lược của phương Tây\" là Đúng hay Sai?",
+      "content": "Sau thất bại trong Chiến tranh thuốc phiện, nhà Thanh buộc phải kí với Anh bản hiệp ước nào năm 1842?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà Thanh buộc phải kí Hiệp ước Nam Kinh (1842), nhượng Hồng Kông cho Anh, bồi thường chiến phí và mở 5 cửa biển.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Hiệp ước Nam Kinh",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hiệp ước Véc-xai",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hiệp ước Pa-ri",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hiệp ước Ma-ni-la",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cuối thế kỉ XIX, dưới sự xâu xé của các nước đế quốc, Trung Quốc trở thành nước có tính chất xã hội như thế nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Triều đình Mãn Thanh vẫn tồn tại trên danh nghĩa nhưng bị các nước đế quốc xâu xé, biến Trung Quốc thành nước nửa thuộc địa, nửa phong kiến.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nước nửa thuộc địa, nửa phong kiến",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nước tư bản công nghiệp phát triển",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nước thuộc địa hoàn toàn của riêng Anh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nước cộng hòa độc lập, tự chủ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phong trào Thái bình Thiên quốc (1851–1864) ở Trung Quốc do ai lãnh đạo?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Phong trào Thái bình Thiên quốc (1851–1864) do Hồng Tú Toàn lãnh đạo.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Hồng Tú Toàn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lâm Tắc Từ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Khang Hữu Vi",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tôn Trung Sơn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cuộc vận động Duy tân (1898) ở Trung Quốc do Khang Hữu Vi và Lương Khải Siêu khởi xướng bị thế lực nào dập tắt?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cuộc vận động Duy tân chỉ tồn tại được hơn 100 ngày (Bách nhật Duy tân) thì bị thế lực bảo thủ của Từ Hi Thái hậu dập tắt.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Thế lực bảo thủ của Từ Hi Thái hậu",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Liên quân 8 nước đế quốc",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Trung Quốc Đồng minh hội",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nghĩa quân Thái bình Thiên quốc",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Phong trào Nghĩa Hòa đoàn (1899–1901) là phong trào nông dân chống đế quốc ở miền Bắc Trung Quốc và bị liên quân 8 nước đế quốc đàn áp.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Trung Quốc trước sự xâm lược của phương Tây\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Phong trào Nghĩa Hòa đoàn nổ ra ở miền Bắc Trung Quốc và bị liên quân 8 nước đế quốc đàn áp đẫm máu.",
+      "displayOrder": 6,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +165,112 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Năm 1905, Tôn Trung Sơn thành lập tổ chức Trung Quốc Đồng minh hội với học thuyết nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tôn Trung Sơn thành lập Trung Quốc Đồng minh hội với học thuyết Tam dân (Dân tộc độc lập, Dân quyền tự do, Dân sinh hạnh phúc).",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Học thuyết Tam dân",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chủ nghĩa Mác – Lê-nin",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Triết học Ánh sáng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chính sách \"bế quan tỏa cảng\"",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cách mạng Tân Hợi bùng nổ vào ngày 10/10/1911 tại địa điểm nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Ngày 10/10/1911, khởi nghĩa bùng nổ tại Vũ Xương và nhanh chóng lan rộng ra nhiều tỉnh miền Nam, miền Trung.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Vũ Xương",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Bắc Kinh",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Quảng Châu",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thượng Hải",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ý nghĩa lịch sử to lớn của Cách mạng Tân Hợi (1911) là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đầu năm 1912, vua Thanh thoái vị, chấm dứt hơn 2.000 năm chế độ quân chủ chuyên chế ở Trung Quốc.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Chấm dứt hơn 2.000 năm chế độ quân chủ chuyên chế ở Trung Quốc",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đuổi sạch hoàn toàn các nước đế quốc ra khỏi Trung Quốc",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Xóa bỏ tận gốc chế độ phong kiến và chia ruộng đất cho nông dân",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Giúp Trung Quốc trở thành cường quốc công nghiệp hàng đầu châu Á",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cách mạng Tân Hợi (1911) đã thành công triệt để, giữ vững chính quyền trong tay giai cấp tư sản cách mạng.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Do tư sản Trung Quốc thỏa hiệp, chính quyền rơi vào tay Viên Thế Khải; cách mạng không xóa bỏ tận gốc chế độ phong kiến và không đuổi được đế quốc.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]

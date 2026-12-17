@@ -1,45 +1,257 @@
 {
   "title": "Kiểm tra: Trung Quốc từ thế kỉ VII đến thế kỉ XIX",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Trung Quốc từ thế kỉ VII đến thế kỉ XIX\" (Chủ đề 2. Trung Quốc thời phong kiến).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Trung Quốc từ thế kỉ VII đến thế kỉ XIX\"?",
+      "content": "Thứ tự đúng của 5 triều đại lớn ở Trung Quốc từ thế kỉ VII đến thế kỉ XIX là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Trung Quốc từ thế kỉ VII đến thế kỉ XIX\".",
+      "explanation": "Từ thế kỉ VII đến thế kỉ XIX, Trung Quốc trải qua 5 triều đại lớn theo thứ tự: Nhà Đường (618–907) -> Nhà Tống (960–1279) -> Nhà Nguyên (1271–1368) -> Nhà Minh (1368–1644) -> Nhà Thanh (1644–1911).",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Đường – Tống – Nguyên – Minh – Thanh",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Tống – Đường – Minh – Nguyên – Thanh",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Đường – Nguyên – Tống – Minh – Thanh",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Đường – Tống – Minh – Nguyên – Thanh",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Trung Quốc từ thế kỉ VII đến thế kỉ XIX\" là Đúng hay Sai?",
+      "content": "Triều đại nào được xem là thời kì phát triển rực rỡ bậc nhất của chế độ phong kiến Trung Quốc, đặc biệt dưới thời Đường Thái Tông?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà Đường (618–907) là thời kì phát triển rực rỡ bậc nhất của chế độ phong kiến Trung Quốc, nổi bật với \"Trinh Quán chi trị\" thời Đường Thái Tông.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Nhà Đường",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhà Nguyên",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhà Minh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhà Thanh",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Hai triều đại nào trong giai đoạn thế kỉ VII – XIX do các tộc người phương Bắc (không phải người Hán) thành lập?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà Nguyên do người Mông Cổ (Hốt Tất Liệt) lập nên và nhà Thanh do người Mãn Châu (Nữ Chân) lập nên.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Nhà Nguyên và nhà Thanh",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhà Đường và nhà Tống",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhà Tống và nhà Minh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhà Đường và nhà Minh",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ai là người đã thành lập nhà Minh (1368–1644) sau khi lật đổ ách thống trị của nhà Nguyên?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chu Nguyên Chương (người Hán) đã thành lập nhà Minh năm 1368 sau khi lật đổ nhà Nguyên.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Chu Nguyên Chương",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lý Uyên",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Triệu Khuông Dận",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hốt Tất Liệt",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Mầm mống kinh tế tư bản chủ nghĩa ở Trung Quốc bắt đầu xuất hiện vào thời kì nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đến cuối thời nhà Minh, ở Trung Quốc đã xuất hiện mầm mống kinh tế tư bản chủ nghĩa.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Cuối thời nhà Minh",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Đầu thời nhà Đường",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Giữa thời nhà Tống",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đầu thời nhà Nguyên",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Triều đại phong kiến cuối cùng của Trung Quốc là triều đại nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhà Thanh (1644–1911) do người Mãn Châu thành lập là triều đại phong kiến cuối cùng của Trung Quốc.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Nhà Thanh",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Nhà Minh",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nhà Nguyên",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhà Tống",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cuộc chiến tranh nào năm 1840 đánh dấu sự mở đầu quá trình các nước thực dân phương Tây xâm lược Trung Quốc?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Từ đầu thế kỉ XIX, nhà Thanh rơi vào khủng hoảng, lạc hậu và bị các nước thực dân phương Tây xâm lược, khởi đầu từ Chiến tranh thuốc phiện năm 1840.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Chiến tranh thuốc phiện",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Khởi nghĩa Khăn Đỏ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chiến tranh nông dân",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chiến tranh Trăm năm",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhà Nguyên do người Mông Cổ thành lập và thực hiện chính sách phân biệt đối xử dân tộc gay gắt.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Trung Quốc từ thế kỉ VII đến thế kỉ XIX\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Nhà Nguyên thực hiện chính sách phân biệt đối xử dân tộc gay gắt nên tồn tại không lâu, bị các cuộc khởi nghĩa nông dân đánh đổ.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Nhà Tống có nền quân sự rất hùng mạnh, dễ dàng đánh bại các tộc người Liêu, Kim và Mông Cổ.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Nhà Tống có kinh tế, thương nghiệp và khoa học – kĩ thuật phát triển mạnh, nhưng quân sự yếu kém trước sức ép của các tộc người Liêu, Kim, Mông Cổ.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Thời kì thịnh trị \"Khang – Càn\" (thế kỉ XVII – XVIII) diễn ra dưới triều đại nhà Thanh.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Nhà Thanh đạt thời kì thịnh trị \"Khang – Càn\" vào thế kỉ XVII – XVIII trước khi suy yếu vào thế kỉ XIX.",
+      "displayOrder": 10,
       "answers": [
         {
           "content": "Đúng",

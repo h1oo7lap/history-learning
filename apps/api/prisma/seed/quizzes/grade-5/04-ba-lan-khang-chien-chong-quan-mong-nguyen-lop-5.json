@@ -1,45 +1,248 @@
 {
   "title": "Kiểm tra: Ba lần kháng chiến chống quân Mông – Nguyên",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Ba lần kháng chiến chống quân Mông – Nguyên\" (Chủ đề 1. Đại Việt thời Lý – Trần).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Ba lần kháng chiến chống quân Mông – Nguyên\"?",
+      "content": "Ba lần kháng chiến chống quân Mông – Nguyên của nhà Trần diễn ra vào những năm nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Ba lần kháng chiến chống quân Mông – Nguyên\".",
+      "explanation": "Nhà Trần đã ba lần đánh bại quân Mông – Nguyên vào các năm 1258, 1285 và 1287–1288.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "1258, 1285 và 1287–1288",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "1075, 1076 và 1077",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "1418, 1424 và 1427",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "1527, 1533 và 1592",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Ba lần kháng chiến chống quân Mông – Nguyên\" là Đúng hay Sai?",
+      "content": "Trong cuộc kháng chiến lần thứ nhất (1258), quân dân nhà Trần đã phản công và giành thắng lợi tại đâu?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1258, quân dân nhà Trần phản công và giành thắng lợi tại Đông Bộ Đầu, buộc quân Mông Cổ phải rút khỏi Đại Việt.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Đông Bộ Đầu",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hàm Tử",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chương Dương",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Tây Kết",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Đầu năm 1285, triều Trần tổ chức hội nghị nào để hỏi ý kiến các bô lão về việc đánh hay hòa?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đầu năm 1285, triều Trần tổ chức Hội nghị Diên Hồng, mời các bô lão để hỏi ý kiến về việc đánh hay hòa.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Hội nghị Diên Hồng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hội nghị Bình Than",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Hội thề Đông Quan",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Hội Tao Đàn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Những chiến thắng tiêu biểu nào diễn ra trong cuộc kháng chiến chống quân Nguyên lần thứ hai (1285)?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trong cuộc kháng chiến lần thứ hai (1285), quân dân Đại Việt giành nhiều chiến thắng tiêu biểu tại Hàm Tử, Chương Dương và Tây Kết.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Hàm Tử, Chương Dương và Tây Kết",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Ung Châu, Khâm Châu và Liêm Châu",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Tốt Động – Chúc Động và Chi Lăng",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Đông Bộ Đầu và Như Nguyệt",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong cuộc kháng chiến lần thứ ba (1287–1288), chiến thắng tại đâu đã góp phần làm thất bại kế hoạch tiếp tế của quân Nguyên?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chiến thắng tại khu vực Vân Đồn góp phần làm thất bại kế hoạch tiếp tế của quân Nguyên trong cuộc kháng chiến lần thứ ba.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Vân Đồn",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Hoa Lư",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Nghệ An",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Lam Sơn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1288, quân dân Đại Việt giành chiến thắng quyết định trên dòng sông nào, kết thúc ba lần kháng chiến chống Mông – Nguyên?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1288, quân dân Đại Việt giành chiến thắng quyết định trên sông Bạch Đằng, kết thúc ba lần kháng chiến chống quân Mông – Nguyên.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Sông Bạch Đằng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sông Như Nguyệt",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sông Gianh",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Sông Hồng",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ai là vị danh tướng giữ vai trò chỉ huy đặc biệt quan trọng trong hai cuộc kháng chiến chống quân Nguyên sau?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trần Hưng Đạo là vị danh tướng có vai trò đặc biệt quan trọng trong hai cuộc kháng chiến chống quân Nguyên lần thứ hai và thứ ba.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Trần Hưng Đạo",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lý Thường Kiệt",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Lê Lợi",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nguyễn Trãi",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tướng giặc nào bị bắt trong chiến thắng trên sông Bạch Đằng năm 1288?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Trong chiến thắng trên sông Bạch Đằng năm 1288, Ô Mã Nhi bị bắt, cuộc xâm lược của quân Nguyên thất bại.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Ô Mã Nhi",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Lê Uy Mục",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Mạc Đăng Dung",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Lê Lai",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong cuộc kháng chiến lần thứ nhất (1258), triều đình nhà Trần đã chủ động rút khỏi Thăng Long để bảo toàn lực lượng.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Ba lần kháng chiến chống quân Mông – Nguyên\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Trước sức ép của quân Mông Cổ năm 1258, triều đình nhà Trần chủ động rút khỏi Thăng Long để bảo toàn lực lượng rồi phản công.",
+      "displayOrder": 9,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +252,25 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Cả ba lần kháng chiến chống quân Mông – Nguyên đều diễn ra dưới sự chỉ huy của Lý Thường Kiệt.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Lý Thường Kiệt chỉ huy cuộc kháng chiến chống Tống thời Lý (1075–1077), còn thời Trần do các vua Trần và danh tướng như Trần Hưng Đạo lãnh đạo.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]

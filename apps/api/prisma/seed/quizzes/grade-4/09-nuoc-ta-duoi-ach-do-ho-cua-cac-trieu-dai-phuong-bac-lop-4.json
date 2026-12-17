@@ -1,56 +1,132 @@
 {
   "title": "Kiểm tra: Nước ta dưới ách đô hộ của các triều đại phương Bắc",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Nước ta dưới ách đô hộ của các triều đại phương Bắc\" (Chủ đề 3. Việt Nam trong thời kì Bắc thuộc).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Nước ta dưới ách đô hộ của các triều đại phương Bắc\"?",
+      "content": "Thời kì Bắc thuộc bắt đầu sau sự kiện nào?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Nước ta dưới ách đô hộ của các triều đại phương Bắc\".",
+      "explanation": "Sau khi nước Âu Lạc bị Triệu Đà thôn tính vào năm 179 trước Công nguyên, nước ta bước vào thời kì Bắc thuộc.",
       "displayOrder": 1,
       "answers": [
-        {
-          "content": "Phương án đúng (mẫu)",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Phương án nhiễu A (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 2
-        },
-        {
-          "content": "Phương án nhiễu B (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 3
-        },
-        {
-          "content": "Phương án nhiễu C (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 4
-        }
+        { "content": "Nước Âu Lạc bị Triệu Đà thôn tính (năm 179 TCN)", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Chiến thắng Bạch Đằng năm 938", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Vua Hùng lập nên nước Văn Lang", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Lý Công Uẩn dời đô về Thăng Long", "isCorrect": false, "displayOrder": 4 }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Nước ta dưới ách đô hộ của các triều đại phương Bắc\" là Đúng hay Sai?",
-      "type": "TRUE_FALSE",
+      "content": "Chiến thắng nào vào năm 938 đã mở đường cho nền độc lập lâu dài của dân tộc ta?",
+      "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Nước ta dưới ách đô hộ của các triều đại phương Bắc\".",
+      "explanation": "Năm 938, chiến thắng Bạch Đằng do Ngô Quyền lãnh đạo đã tạo bước ngoặt quan trọng, chấm dứt thời kì Bắc thuộc.",
       "displayOrder": 2,
       "answers": [
-        {
-          "content": "Đúng",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Sai",
-          "isCorrect": false,
-          "displayOrder": 2
-        }
+        { "content": "Chiến thắng Bạch Đằng do Ngô Quyền lãnh đạo", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Cuộc kháng chiến chống quân Tần của Thục Phán", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Trận Chi Lăng", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Trận Ngọc Hồi – Đống Đa", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Thời kì Bắc thuộc kéo dài hơn một nghìn năm dưới sự cai trị của các triều đại phong kiến phương Bắc.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Từ năm 179 TCN đến năm 938 là hơn một nghìn năm nước ta chịu sự cai trị của các triều đại phương Bắc.",
+      "displayOrder": 3,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Về tổ chức bộ máy cai trị, các triều đại phương Bắc đã làm gì đối với vùng đất của người Việt?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Các triều đại phương Bắc chia vùng đất của người Việt thành các đơn vị hành chính như quận, huyện, châu và đặt quan lại cai quản.",
+      "displayOrder": 4,
+      "answers": [
+        { "content": "Chia thành quận, huyện, châu và đặt quan lại cai quản", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Để người Việt hoàn toàn tự do lập nước riêng", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chỉ đặt một vị vua người Việt cai trị toàn bộ", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Không chia đơn vị hành chính nào", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chính sách bóc lột kinh tế của chính quyền đô hộ phương Bắc thể hiện qua việc nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Nhân dân ta phải chịu nhiều loại thuế, nghĩa vụ nặng nề và phải cống nạp các sản vật địa phương.",
+      "displayOrder": 5,
+      "answers": [
+        { "content": "Bắt đóng nhiều loại thuế, làm nghĩa vụ nặng nề và cống nạp sản vật", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Miễn toàn bộ thuế cho nhân dân", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Phát lương thực miễn phí hằng ngày cho mọi người", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chỉ thu một phần rất nhỏ bằng tiền giấy", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Chính quyền đô hộ phương Bắc tìm cách đồng hóa văn hóa người Việt bằng cách truyền bá chữ viết, phong tục và lối sống từ phương Bắc.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Chính quyền đô hộ tìm cách truyền bá chữ viết, phong tục và lối sống phương Bắc nhằm đồng hóa người Việt.",
+      "displayOrder": 6,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Trước chính sách đồng hóa của chính quyền đô hộ, người Việt đã làm gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Người Việt vẫn kiên trì gìn giữ tiếng nói, phong tục và những truyền thống riêng của dân tộc.",
+      "displayOrder": 7,
+      "answers": [
+        { "content": "Kiên trì gìn giữ tiếng nói, phong tục và truyền thống dân tộc", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Từ bỏ hoàn toàn tiếng nói của mình", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Quên hết các phong tục truyền thống", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Không còn sinh sống thành làng xóm", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Những chính sách cai trị, bóc lột nặng nề của các triều đại phương Bắc đã ảnh hưởng thế nào đến đời sống nhân dân ta?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Thuế khóa và nghĩa vụ nặng nề khiến cuộc sống của người dân gặp nhiều khó khăn.",
+      "displayOrder": 8,
+      "answers": [
+        { "content": "Khiến cuộc sống của người dân gặp nhiều khó khăn", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Giúp mọi người dân đều trở nên giàu có", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Không ảnh hưởng gì đến đời sống nhân dân", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Làm cho nhân dân không cần lao động nữa", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Trong thời kì Bắc thuộc, nhân dân ta hoàn toàn khuất phục và không hề có ý chí đấu tranh giành độc lập.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Tinh thần đoàn kết và ý chí đấu tranh của nhân dân ta đã góp phần bảo vệ bản sắc và mở đường cho nền độc lập.",
+      "displayOrder": 9,
+      "answers": [
+        { "content": "Đúng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": true, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Điều gì đã góp phần giúp dân tộc ta bảo vệ bản sắc và mở đường cho nền độc lập?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tinh thần đoàn kết và ý chí đấu tranh bền bỉ đã giúp nhân dân ta bảo vệ bản sắc và giành lại độc lập.",
+      "displayOrder": 10,
+      "answers": [
+        { "content": "Tinh thần đoàn kết và ý chí đấu tranh của nhân dân", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sự giúp đỡ tự nguyện của quan lại đô hộ", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Việc từ bỏ hết truyền thống của tổ tiên", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Sự chia rẽ giữa các vùng miền", "isCorrect": false, "displayOrder": 4 }
       ]
     }
   ]

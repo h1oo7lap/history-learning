@@ -1,56 +1,132 @@
 {
   "title": "Kiểm tra: Tìm hiểu về quá khứ",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Tìm hiểu về quá khứ\" (Chủ đề 1. Làm quen với lịch sử).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Tìm hiểu về quá khứ\"?",
+      "content": "Những thông tin, hình ảnh, đồ vật và dấu tích còn được lưu giữ từ quá khứ được gọi chung là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Tìm hiểu về quá khứ\".",
+      "explanation": "Những thông tin, hình ảnh, đồ vật và dấu tích còn được lưu giữ đến ngày nay được gọi chung là tư liệu lịch sử.",
       "displayOrder": 1,
       "answers": [
-        {
-          "content": "Phương án đúng (mẫu)",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Phương án nhiễu A (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 2
-        },
-        {
-          "content": "Phương án nhiễu B (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 3
-        },
-        {
-          "content": "Phương án nhiễu C (mẫu)",
-          "isCorrect": false,
-          "displayOrder": 4
-        }
+        { "content": "Tư liệu lịch sử", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Tài liệu dự báo", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Bản đồ khí hậu", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Truyện cổ tích hiện đại", "isCorrect": false, "displayOrder": 4 }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Tìm hiểu về quá khứ\" là Đúng hay Sai?",
-      "type": "TRUE_FALSE",
+      "content": "Vì sao chúng ta cần dựa vào tư liệu lịch sử để tìm hiểu về quá khứ?",
+      "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Tìm hiểu về quá khứ\".",
+      "explanation": "Vì những sự việc trong quá khứ đã diễn ra và chúng ta không thể quay lại để trực tiếp quan sát.",
       "displayOrder": 2,
       "answers": [
-        {
-          "content": "Đúng",
-          "isCorrect": true,
-          "displayOrder": 1
-        },
-        {
-          "content": "Sai",
-          "isCorrect": false,
-          "displayOrder": 2
-        }
+        { "content": "Vì chúng ta không thể quay lại quá khứ để trực tiếp quan sát", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Vì tư liệu lịch sử luôn có sẵn trong mọi gia đình", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Vì sách giáo khoa không viết về quá khứ", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Vì quá khứ giống hệt hiện tại", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Những câu chuyện do ông bà kể lại về cuộc sống ngày xưa thuộc loại tư liệu truyền miệng.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Tư liệu truyền miệng là những câu chuyện được kể lại qua lời nói của ông bà, cha mẹ hoặc người từng chứng kiến.",
+      "displayOrder": 3,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Những thông tin được ghi lại trong sách, thư từ, nhật ký và văn bản thuộc loại tư liệu nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tư liệu chữ viết là những thông tin được ghi lại bằng chữ viết trong sách, thư từ, nhật ký, văn bản và các tài liệu khác.",
+      "displayOrder": 4,
+      "answers": [
+        { "content": "Tư liệu chữ viết", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Tư liệu truyền miệng", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Tư liệu hiện vật", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Tư liệu hình ảnh", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Tranh vẽ, ảnh chụp và phim tư liệu giúp chúng ta làm gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tư liệu hình ảnh giúp chúng ta quan sát được hình dáng con người, cảnh vật, nhà cửa và các hoạt động trước đây.",
+      "displayOrder": 5,
+      "answers": [
+        { "content": "Quan sát hình dáng con người, cảnh vật, nhà cửa và hoạt động trước đây", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Nghe lại giọng nói của người xưa", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Chạm trực tiếp vào công cụ lao động cổ", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Thay thế hoàn toàn việc đọc sách", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Công cụ lao động, đồ dùng sinh hoạt và trang phục cổ còn được lưu giữ từ quá khứ gọi là hiện vật.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Hiện vật là những đồ vật còn được lưu giữ từ quá khứ như công cụ lao động, đồ dùng sinh hoạt, trang phục cổ.",
+      "displayOrder": 6,
+      "answers": [
+        { "content": "Đúng", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": false, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Di tích lịch sử là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Di tích là những công trình, địa điểm có giá trị lịch sử, văn hóa được lưu giữ đến ngày nay.",
+      "displayOrder": 7,
+      "answers": [
+        { "content": "Những công trình, địa điểm có giá trị lịch sử, văn hóa được lưu giữ", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Những câu chuyện truyền miệng trong dân gian", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Những bức ảnh chụp mới trong năm nay", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Những cuốn nhật ký cá nhân", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Khi tìm hiểu một tư liệu lịch sử, bước đầu tiên em có thể làm là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Khi tìm hiểu một tư liệu, bước đầu tiên là quan sát hoặc lắng nghe hình ảnh, đồ vật, câu chuyện hoặc nội dung tài liệu.",
+      "displayOrder": 8,
+      "answers": [
+        { "content": "Quan sát hoặc lắng nghe nội dung tư liệu", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Kết luận ngay mà không cần kiểm tra", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Bỏ qua nguồn gốc của tư liệu", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Chỉ xem một chi tiết nhỏ rồi dừng lại", "isCorrect": false, "displayOrder": 4 }
+      ]
+    },
+    {
+      "content": "Khi tìm hiểu một sự kiện, chúng ta chỉ cần dựa vào một nguồn tư liệu duy nhất là đủ.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Mỗi nguồn tư liệu cung cấp thông tin khác nhau nên cần đối chiếu nhiều nguồn để hiểu đầy đủ và chính xác hơn.",
+      "displayOrder": 9,
+      "answers": [
+        { "content": "Đúng", "isCorrect": false, "displayOrder": 1 },
+        { "content": "Sai", "isCorrect": true, "displayOrder": 2 }
+      ]
+    },
+    {
+      "content": "Thái độ đúng đắn của chúng ta đối với các di tích và hiện vật lịch sử là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chúng ta cần tôn trọng sự thật lịch sử và có ý thức bảo vệ, giữ gìn các di tích và hiện vật lịch sử.",
+      "displayOrder": 10,
+      "answers": [
+        { "content": "Tôn trọng sự thật lịch sử và giữ gìn các di tích, hiện vật", "isCorrect": true, "displayOrder": 1 },
+        { "content": "Tự ý viết, vẽ lên các công trình di tích", "isCorrect": false, "displayOrder": 2 },
+        { "content": "Không quan tâm đến việc bảo vệ hiện vật", "isCorrect": false, "displayOrder": 3 },
+        { "content": "Thay đổi hiện vật theo ý thích cá nhân", "isCorrect": false, "displayOrder": 4 }
       ]
     }
   ]

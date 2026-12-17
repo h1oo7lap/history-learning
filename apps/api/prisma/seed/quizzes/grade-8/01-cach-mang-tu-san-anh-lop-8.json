@@ -1,45 +1,161 @@
 {
   "title": "Kiểm tra: Cách mạng tư sản Anh",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Cách mạng tư sản Anh\" (Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Cách mạng tư sản Anh\"?",
+      "content": "Đầu thế kỉ XVII, tầng lớp nào ở Anh hình thành từ những địa chủ phong kiến chuyển sang kinh doanh theo lối tư bản chủ nghĩa?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Cách mạng tư sản Anh\".",
+      "explanation": "Nhiều địa chủ phong kiến rào đất cướp ruộng biến thành đồng cỏ nuôi cừu hoặc thuê nhân công trồng trọt, hình thành tầng lớp quý tộc mới.",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Quý tộc mới",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Địa chủ bảo thủ",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Nông dân tự do",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Thợ thủ công",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Cách mạng tư sản Anh\" là Đúng hay Sai?",
+      "content": "Nguyên nhân sâu xa dẫn tới Cách mạng tư sản Anh thế kỉ XVII là mâu thuẫn giữa lực lượng nào với chế độ phong kiến chuyên chế?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tư sản, quý tộc mới và nhân dân lao động mâu thuẫn gay gắt với chế độ phong kiến chuyên chế do vua Sác-lơ I đứng đầu.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Tư sản, quý tộc mới và nhân dân lao động",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tăng lữ và quý tộc cũ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Chủ đồn điền và nô lệ",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nông dân và thương nhân Hà Lan",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1640, vua Sác-lơ I triệu tập Quốc hội nhằm mục đích gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Năm 1640, vua Sác-lơ I triệu tập Quốc hội để tăng thuế nhằm đàn áp cuộc nổi dậy ở Xcốt-len.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Tăng thuế để đàn áp cuộc nổi dậy ở Xcốt-len",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Kí hiệp ước hòa bình với Pháp",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Ban hành Đạo luật Quyền lực",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Thành lập nền Cộng hòa",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Ai là người chỉ huy quân đội Quốc hội giành thắng lợi quyết định tại Mác-xtơn Mua (1644) và Nê-dơ-bi (1645)?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Quân đội Quốc hội do Ô-li-vơ Crôm-oen chỉ huy, được nông dân và thợ thủ công ủng hộ, đã giành thắng lợi quyết định.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Ô-li-vơ Crôm-oen",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Vin-hem Ô-ran-giơ",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sác-lơ I",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Giêm Oát",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sự kiện nào diễn ra vào tháng 1/1649 trong Cách mạng tư sản Anh?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 1/1649, vua Sác-lơ I bị đưa ra xét xử và bị xử tử, nước Anh xóa bỏ chế độ quân chủ chuyên chế, thành lập nền Cộng hòa.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Vua Sác-lơ I bị xử tử và nước Anh thành lập nền Cộng hòa",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Cuộc chính biến \"Cách mạng Vinh quang\" nổ ra",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Quốc hội thông qua Đạo luật Quyền lực",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nội chiến giữa nhà vua và Quốc hội bắt đầu",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Năm 1653, trước sự nổi dậy đòi quyền lợi của nông dân và binh lính, Crôm-oen giải tán Quốc hội và thiết lập chế độ độc tài quân sự.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Cách mạng tư sản Anh\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Năm 1653, Crôm-oen giải tán Quốc hội, thiết lập chế độ độc tài quân sự.",
+      "displayOrder": 6,
       "answers": [
         {
           "content": "Đúng",
@@ -50,6 +166,112 @@
           "content": "Sai",
           "isCorrect": false,
           "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Cuộc chính biến không đổ máu vào tháng 12/1688 ở Anh được gọi là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 12/1688, Quốc hội tiến hành cuộc chính biến không đổ máu gọi là \"Cách mạng Vinh quang\", đưa Vin-hem Ô-ran-giơ lên ngôi.",
+      "displayOrder": 7,
+      "answers": [
+        {
+          "content": "Cách mạng Vinh quang",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Cách mạng Tháng Tám",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Bách nhật Duy tân",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chè Bô-xtơn",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Sau khi thông qua Đạo luật Quyền lực (1689), nước Anh thiết lập thể chế chính trị nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đạo luật Quyền lực (1689) thiết lập chế độ quân chủ lập hiến: vua trị vì nhưng không nắm thực quyền, quyền lập pháp thuộc về Quốc hội.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Quân chủ lập hiến",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Quân chủ chuyên chế",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Cộng hòa tổng thống",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Độc tài quân sự",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Cách mạng tư sản Anh đã giải quyết triệt để vấn đề ruộng đất cho đông đảo nông dân.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Cách mạng tư sản Anh là cuộc cách mạng tư sản không triệt để vì vẫn duy trì ngôi vua và chưa giải quyết được vấn đề ruộng đất cho nông dân.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Ý nghĩa lịch sử quan trọng nhất của Cách mạng tư sản Anh thế kỉ XVII là gì?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Cách mạng tư sản Anh đã lật đổ chế độ phong kiến chuyên chế, mở đường cho chủ nghĩa tư bản ở Anh phát triển mạnh mẽ.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Lật đổ chế độ phong kiến chuyên chế, mở đường cho chủ nghĩa tư bản phát triển",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Xóa bỏ hoàn toàn chế độ nô lệ trên toàn thế giới",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Giúp nước Anh trở thành nước cộng hòa duy nhất ở châu Âu",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chấm dứt hoàn toàn mọi cuộc chiến tranh ở châu Âu",
+          "isCorrect": false,
+          "displayOrder": 4
         }
       ]
     }

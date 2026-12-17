@@ -1,45 +1,190 @@
 {
   "title": "Kiểm tra: Khủng hoảng kinh tế thế giới năm 1929–1933",
   "description": "Bộ câu hỏi kiểm tra kiến thức bài \"Khủng hoảng kinh tế thế giới năm 1929–1933\" (Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới).",
-  "timeLimit": 300,
+  "timeLimit": 600,
   "passScore": 60,
   "status": "PUBLISHED",
   "questions": [
     {
-      "content": "[Khung câu 1] Nội dung câu hỏi trắc nghiệm cho bài \"Khủng hoảng kinh tế thế giới năm 1929–1933\"?",
+      "content": "Nguyên nhân sâu xa dẫn đến cuộc Đại khủng hoảng kinh tế thế giới năm 1929–1933 là gì?",
       "type": "SINGLE_CHOICE",
       "points": 1,
-      "explanation": "Giải thích đáp án đúng cho câu 1 bài \"Khủng hoảng kinh tế thế giới năm 1929–1933\".",
+      "explanation": "Trong những năm 1924–1929, sản xuất tăng trưởng ồ ạt, vô tổ chức trong khi thu nhập và sức mua của người lao động tăng chậm, dẫn đến khủng hoảng \"sản xuất thừa\".",
       "displayOrder": 1,
       "answers": [
         {
-          "content": "Phương án đúng (mẫu)",
+          "content": "Mâu thuẫn giữa sản xuất ồ ạt, vô tổ chức với sức mua hạn chế của người tiêu dùng",
           "isCorrect": true,
           "displayOrder": 1
         },
         {
-          "content": "Phương án nhiễu A (mẫu)",
+          "content": "Sự thiếu hụt nghiêm trọng hàng hóa tiêu dùng và lương thực trên toàn cầu",
           "isCorrect": false,
           "displayOrder": 2
         },
         {
-          "content": "Phương án nhiễu B (mẫu)",
+          "content": "Chiến tranh thế giới thứ hai bùng nổ làm đứt gãy thương mại",
           "isCorrect": false,
           "displayOrder": 3
         },
         {
-          "content": "Phương án nhiễu C (mẫu)",
+          "content": "Các nước tư bản đồng loạt xóa bỏ hệ thống ngân hàng",
           "isCorrect": false,
           "displayOrder": 4
         }
       ]
     },
     {
-      "content": "[Khung câu 2] Nhận định mẫu về bài \"Khủng hoảng kinh tế thế giới năm 1929–1933\" là Đúng hay Sai?",
+      "content": "Cuộc Đại khủng hoảng kinh tế thế giới năm 1929–1933 bùng nổ đầu tiên từ sự kiện nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tháng 10/1929, thị trường chứng khoán Niu Oóc (Mỹ) sụp đổ (sự kiện \"Thứ Ba đen tối\" ngày 29/10/1929), mở đầu cho cuộc khủng hoảng.",
+      "displayOrder": 2,
+      "answers": [
+        {
+          "content": "Sự sụp đổ của thị trường chứng khoán Niu Oóc (Mỹ) vào tháng 10/1929",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Cuộc đình công của công nhân ngành thép tại Luân Đôn (Anh)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Sự phá sản của Ngân hàng Trung ương Đức vào năm 1928",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Nhật Bản đánh chiếm vùng Đông Bắc Trung Quốc",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong cuộc khủng hoảng 1929–1933, sản lượng công nghiệp của Mỹ đã thay đổi như thế nào?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Hậu quả về kinh tế rất nặng nề: hàng nghìn ngân hàng và xí nghiệp phá sản, ở Mỹ sản lượng công nghiệp giảm gần một nửa.",
+      "displayOrder": 3,
+      "answers": [
+        {
+          "content": "Giảm gần một nửa",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Tăng nhẹ nhờ xuất khẩu vũ khí",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Giữ nguyên ổn định nhờ thị trường nội địa",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Giảm khoảng 5% trong năm đầu tiên rồi phục hồi ngay",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Tổng thống Mỹ Ph. Ru-dơ-ven đã thực hiện chính sách nào từ năm 1933 để đưa nước Mỹ thoát khỏi khủng hoảng?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Tổng thống Mỹ Ph. Ru-dơ-ven thực hiện Chính sách mới (New Deal, từ năm 1933), tăng cường vai trò điều tiết của Nhà nước đối với nền kinh tế.",
+      "displayOrder": 4,
+      "answers": [
+        {
+          "content": "Chính sách mới (New Deal)",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Chính sách kinh tế mới (NEP)",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Kế hoạch 5 năm lần thứ nhất",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Chính sách phát xít hóa bộ máy nhà nước",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nhóm các nước tư bản nào đã lựa chọn con đường phát xít hóa chế độ chính trị để thoát khỏi khủng hoảng 1929–1933?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Đức, I-ta-li-a và Nhật Bản là những nước ít thuộc địa, chịu ảnh hưởng nặng nề nên đã thiết lập chế độ độc tài phát xít và chuẩn bị chiến tranh chia lại thế giới.",
+      "displayOrder": 5,
+      "answers": [
+        {
+          "content": "Đức, I-ta-li-a và Nhật Bản",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Mỹ, Anh và Pháp",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Liên Xô, Pháp và Tây Ban Nha",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Anh, Hà Lan và Bỉ",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Nội dung nào sau đây thuộc về Chính sách mới (New Deal) của Tổng thống Mỹ Ph. Ru-dơ-ven?",
+      "type": "SINGLE_CHOICE",
+      "points": 1,
+      "explanation": "Chính sách mới tăng cường vai trò điều tiết của Nhà nước, cứu trợ ngân hàng, tổ chức công trình công cộng để tạo việc làm và ban hành luật lao động.",
+      "displayOrder": 6,
+      "answers": [
+        {
+          "content": "Tổ chức các công trình công cộng để tạo việc làm cho người thất nghiệp",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Xóa bỏ hoàn toàn sở hữu tư nhân và quốc hữu hóa toàn bộ ruộng đất",
+          "isCorrect": false,
+          "displayOrder": 2
+        },
+        {
+          "content": "Quân phiệt hóa bộ máy nhà nước và phát động chiến tranh xâm lược",
+          "isCorrect": false,
+          "displayOrder": 3
+        },
+        {
+          "content": "Cấm toàn bộ hoạt động của các ngân hàng thương mại",
+          "isCorrect": false,
+          "displayOrder": 4
+        }
+      ]
+    },
+    {
+      "content": "Trong cuộc khủng hoảng 1929–1933, tại Mỹ có lúc số người thất nghiệp lên tới khoảng 12–13 triệu người.",
       "type": "TRUE_FALSE",
       "points": 1,
-      "explanation": "Giải thích đáp án Đúng/Sai cho câu 2 bài \"Khủng hoảng kinh tế thế giới năm 1929–1933\".",
-      "displayOrder": 2,
+      "explanation": "Đúng. Cuộc khủng hoảng đã đẩy hàng chục triệu công nhân vào cảnh thất nghiệp, riêng tại Mỹ có lúc lên tới khoảng 12–13 triệu người.",
+      "displayOrder": 7,
       "answers": [
         {
           "content": "Đúng",
@@ -49,6 +194,63 @@
         {
           "content": "Sai",
           "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Cuộc khủng hoảng kinh tế 1929–1933 chỉ diễn ra trong lĩnh vực chứng khoán ở Mỹ, không ảnh hưởng đến nông nghiệp hay thương mại quốc tế.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Từ Mỹ, khủng hoảng nhanh chóng lan rộng sang tài chính, công nghiệp, nông nghiệp và bao trùm toàn bộ thế giới tư bản.",
+      "displayOrder": 8,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Cuộc khủng hoảng kinh tế 1929–1933 đã làm sâu sắc thêm mâu thuẫn giữa các nước đế quốc trong việc tranh giành thị trường và thuộc địa.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Đúng. Khủng hoảng làm gia tăng bất ổn chính trị và mâu thuẫn giữa các nước đế quốc, đe dọa nghiêm trọng nền hòa bình thế giới.",
+      "displayOrder": 9,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": true,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": false,
+          "displayOrder": 2
+        }
+      ]
+    },
+    {
+      "content": "Anh và Pháp là hai nước đi theo con đường phát xít hóa chế độ chính trị giống như Đức và Nhật Bản.",
+      "type": "TRUE_FALSE",
+      "points": 1,
+      "explanation": "Sai. Anh, Pháp và Mỹ lựa chọn con đường cải cách kinh tế – xã hội, duy trì chế độ dân chủ tư sản.",
+      "displayOrder": 10,
+      "answers": [
+        {
+          "content": "Đúng",
+          "isCorrect": false,
+          "displayOrder": 1
+        },
+        {
+          "content": "Sai",
+          "isCorrect": true,
           "displayOrder": 2
         }
       ]
