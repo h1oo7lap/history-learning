@@ -87,40 +87,11 @@ export class LessonsService {
   ) {
     const { skip, take, page, pageSize } = getPaginationArgs(query);
 
-    let gradeFilter: Prisma.GradeWhereInput | undefined;
     let isFeaturedFilter: boolean | undefined = query.isFeatured;
 
-    if (user?.role === 'ADMIN') {
-      // Admin sees everything according to query params
-    } else if (user?.gradeId) {
-      // Student with gradeId: can only view lessons with rank <= user's grade rank
-      const userGrade = await this.prisma.grade.findUnique({
-        where: { id: user.gradeId },
-        include: { educationLevel: true },
-      });
-      if (userGrade) {
-        const userLevelOrder = userGrade.educationLevel?.displayOrder ?? 1;
-        const userGradeOrder = userGrade.displayOrder;
-        gradeFilter = {
-          OR: [
-            {
-              educationLevel: {
-                displayOrder: { lt: userLevelOrder },
-              },
-            },
-            {
-              AND: [
-                {
-                  educationLevel: {
-                    displayOrder: userLevelOrder,
-                  },
-                },
-                { displayOrder: { lte: userGradeOrder } },
-              ],
-            },
-          ],
-        };
-      }
+    if (user?.role === 'ADMIN' || user?.gradeId) {
+      // Admin and students with gradeId can list published lessons across grades
+      // (higher-grade lessons are shown in locked mode on the frontend)
     } else {
       // Guests / new users without gradeId: only see isFeatured = true
       isFeaturedFilter = true;
@@ -133,7 +104,6 @@ export class LessonsService {
         ? { title: { contains: query.search, mode: 'insensitive' as const } }
         : {}),
       ...(query.gradeId ? { gradeId: query.gradeId } : {}),
-      ...(gradeFilter ? { grade: gradeFilter } : {}),
       ...(query.topicId
         ? { topics: { some: { topicId: query.topicId } } }
         : {}),

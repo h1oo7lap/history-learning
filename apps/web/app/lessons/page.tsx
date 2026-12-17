@@ -48,6 +48,7 @@ interface CurrentUserSummary {
   id: string;
   fullName: string;
   email: string;
+  role?: string;
   gradeId: string | null;
   grade?: { id: string; name: string; code: string } | null;
 }
@@ -184,7 +185,11 @@ export default async function LessonsPage({
   const activeGradeId = activeGradeObj?.id ?? '';
   const activeGradeLabel = activeGradeObj ? formatGrade(activeGradeObj) : '';
 
+  const isAdmin = currentUser?.role === 'ADMIN';
   const isViewingUserGrade = Boolean(userGradeId && activeGradeId === userGradeId);
+  const isHigherGrade = Boolean(
+    !isAdmin && userGradeObj && activeGradeObj && activeGradeObj.displayOrder > userGradeObj.displayOrder,
+  );
 
   const search = sp.search ?? '';
   const difficulty = sp.difficulty ?? '';
@@ -361,7 +366,12 @@ export default async function LessonsPage({
               className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
             >
               {data.items.map((lesson) => (
-                <LessonCard key={lesson.id} lesson={lesson} />
+                <LessonCard
+                  key={lesson.id}
+                  lesson={lesson}
+                  isHigherGrade={isHigherGrade}
+                  userGradeLabel={userGradeLabel}
+                />
               ))}
             </div>
           )}
