@@ -1,0 +1,26 @@
+{
+  "slug": "video-khu-di-tich-lam-kinh-thanh-hoa",
+  "kind": "HERITAGE",
+  "title": "Di tích Lam Kinh và dấu tích nhà Lê",
+  "description": "Chọn một địa điểm xuất hiện trong video. Dùng bài học để giải thích địa điểm đó gắn với câu chuyện lịch sử nào, rồi ghi một câu hỏi muốn tìm hiểu thêm.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_5",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "und",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://ditichlamkinh.vn/vi/thu-vien-video-7af5abcd42565b4f959344d5add8eee4.html",
+  "sourceName": "Khu di tích Lam Kinh (nguồn giới thiệu)",
+  "publisher": "Khu di tích Lam Kinh (nguồn giới thiệu)",
+  "playbackKey": "X1XCtosB96g",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Đối chiếu điều kiện sử dụng và thử phát bản nhúng của nguồn chính thức trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "primary-g05-sgk-12"
+  ],
+  "transcript": null
+}

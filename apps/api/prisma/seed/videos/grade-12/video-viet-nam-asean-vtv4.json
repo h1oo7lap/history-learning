@@ -1,0 +1,26 @@
+{
+  "slug": "video-viet-nam-asean-vtv4",
+  "kind": "DOCUMENTARY",
+  "title": "Việt Nam và ASEAN qua tư liệu VTV4",
+  "description": "Video bổ trợ cho bài về quá trình hình thành ASEAN và Việt Nam gia nhập. Tách các thông tin về lịch sử gia nhập khỏi nhận định về hợp tác khu vực trong giai đoạn sau đó.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_12",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=X0HiJUqqclM",
+  "sourceName": "VTV4",
+  "publisher": "VTV4",
+  "playbackKey": "X0HiJUqqclM",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "a212c-g12-asean-1967-1995"
+  ],
+  "transcript": null
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "video-hao-khi-thang-tu-vtv24",
+  "kind": "ARCHIVE",
+  "title": "Hào khí tháng Tư",
+  "description": "Tư liệu truyền hình gợi mở cách tìm hiểu ngày 30 tháng 4 năm 1975 qua hình ảnh và lời kể. Học sinh có thể đối chiếu một chi tiết quan sát được với mốc sự kiện trong bài học.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_5",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=6w39MvtEgpA",
+  "sourceName": "VTV24",
+  "publisher": "VTV24",
+  "playbackKey": "6w39MvtEgpA",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "primary-g05-sgk-16"
+  ],
+  "transcript": null
+}

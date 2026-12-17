@@ -1,0 +1,26 @@
+{
+  "slug": "video-hien-phap-hoa-ky-national-archives",
+  "kind": "ARCHIVE",
+  "title": "Xem bản Hiến pháp Hoa Kỳ tại National Archives",
+  "description": "Giới thiệu tài liệu gốc trong trưng bày của National Archives. Khi học về sự ra đời của Hoa Kỳ, phân biệt vai trò của Tuyên ngôn Độc lập với Hiến pháp.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_11",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "en",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=fsvS3t20QYM",
+  "sourceName": "US National Archives",
+  "publisher": "US National Archives",
+  "playbackKey": "fsvS3t20QYM",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Kiểm tra bản nhúng chính thức và điều kiện của nhà phát hành trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "a212c-g11-doc-lap-bac-my"
+  ],
+  "transcript": null
+}

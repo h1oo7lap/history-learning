@@ -1,0 +1,201 @@
+{
+  "slug": "a212c-p07c-g06-tap-lam-nha-su-hoc",
+  "grade": "GRADE_6",
+  "status": "ACTIVE",
+  "title": "Tập làm nhà sử học",
+  "description": "Đặt câu hỏi, nhận diện tư liệu và xếp sự kiện theo thời gian.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g06-lich-su-va-cuoc-song",
+      "title": "Lịch sử và cuộc sống",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Lịch sử và cuộc sống",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g06-lich-su-va-cuoc-song"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Lịch sử và cuộc sống",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Lịch sử và cuộc sống"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Điều tra lịch sử trường em",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "guess",
+                  "label": "Đoán từ màu sơn hiện tại"
+                },
+                {
+                  "id": "compare",
+                  "label": "Tìm ảnh cũ có niên đại rồi đối chiếu với sân trường hiện nay"
+                },
+                {
+                  "id": "copy",
+                  "label": "Dùng ảnh của một trường khác"
+                }
+              ],
+              "question": "Muốn biết sân trường thay đổi thế nào, em nên bắt đầu ra sao?"
+            },
+            "validation": {
+              "explanation": "Ảnh có niên đại và quan sát hiện tại cho phép so sánh hai thời điểm.",
+              "correctOptionId": "compare"
+            },
+            "instructions": "Chọn cách tìm hiểu có căn cứ.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g06-tu-lieu-lich-su",
+      "title": "Từ tư liệu đến câu chuyện lịch sử",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g06-lich-su-va-cuoc-song"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Từ tư liệu đến câu chuyện lịch sử",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g06-tu-lieu-lich-su"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Từ tư liệu đến câu chuyện lịch sử",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Từ tư liệu đến câu chuyện lịch sử"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "IDENTIFICATION",
+          "title": "Nhận diện tư liệu hiện vật",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "identification",
+            "payload": {
+              "options": [
+                {
+                  "id": "oral",
+                  "label": "Truyền miệng"
+                },
+                {
+                  "id": "object",
+                  "label": "Hiện vật"
+                },
+                {
+                  "id": "text",
+                  "label": "Chữ viết"
+                }
+              ],
+              "question": "Một học sinh quan sát hình dáng và hoa văn trên chiếc trống đồng gốc. Em đang khai thác tư liệu gì?"
+            },
+            "validation": {
+              "explanation": "Chiếc trống đồng gốc là hiện vật. Hình dáng và hoa văn có thể quan sát trực tiếp.",
+              "correctOptionId": "object"
+            },
+            "instructions": "Đọc tình huống và chọn đúng loại tư liệu.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g06-thoi-gian-trong-lich-su",
+      "title": "Thời gian trong lịch sử",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g06-tu-lieu-lich-su"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Thời gian trong lịch sử",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g06-thoi-gian-trong-lich-su"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Thời gian trong lịch sử",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Thời gian trong lịch sử"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "TIMELINE",
+          "title": "Xếp mốc qua Công nguyên",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "ordering",
+            "payload": {
+              "items": [
+                {
+                  "id": "ce40",
+                  "label": "Năm 40"
+                },
+                {
+                  "id": "bce100",
+                  "label": "Năm 100 TCN"
+                },
+                {
+                  "id": "bce200",
+                  "label": "Năm 200 TCN"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Cả hai mốc TCN đều trước năm 40. Năm 200 TCN sớm hơn năm 100 TCN.",
+              "correctOrder": [
+                "bce200",
+                "bce100",
+                "ce40"
+              ]
+            },
+            "instructions": "Xếp các mốc từ sớm nhất đến muộn nhất.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

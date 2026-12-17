@@ -1,0 +1,26 @@
+{
+  "slug": "video-bang-chung-tien-hoa-nguoi-smithsonian",
+  "kind": "LECTURE",
+  "title": "Bằng chứng về nguồn gốc loài người",
+  "description": "Bảo tàng Smithsonian giới thiệu hóa thạch và hiện vật được dùng trong nghiên cứu nguồn gốc loài người. Dùng clip tiếng Anh như tư liệu quan sát và thử nêu câu hỏi mà mỗi loại bằng chứng có thể giúp trả lời.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_6",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": true,
+  "language": "en",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://humanorigins.si.edu/multimedia/videos",
+  "sourceName": "Smithsonian National Museum of Natural History",
+  "publisher": "Smithsonian National Museum of Natural History",
+  "playbackKey": "RQ7VUZHwbEk",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "a212c-g06-tu-lieu-lich-su"
+  ],
+  "transcript": null
+}

@@ -1,0 +1,276 @@
+{
+  "slug": "a212c-p07d-g10-phong-thuc-hanh-su-hoc",
+  "grade": "GRADE_10",
+  "status": "ACTIVE",
+  "title": "Phòng thực hành sử học",
+  "description": "Thực hành kiểm chứng nhận định, ghi hồ sơ di sản và đọc số liệu lịch sử.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g10-hien-thuc-va-nhan-thuc-lich-su",
+      "title": "Hiện thực lịch sử và nhận thức lịch sử",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Hiện thực lịch sử và nhận thức lịch sử",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g10-hien-thuc-va-nhan-thuc-lich-su"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Hiện thực lịch sử và nhận thức lịch sử",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Hiện thực lịch sử và nhận thức lịch sử"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Lập phiếu kiểm chứng một nhận định",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "sequence_action",
+            "payload": {
+              "states": [
+                {
+                  "id": "start",
+                  "label": "Có nhận định",
+                  "description": "Em có một nhận định về quá khứ cần kiểm tra."
+                },
+                {
+                  "id": "source",
+                  "label": "Đã tìm nguồn",
+                  "description": "Em có tư liệu để xem xét."
+                },
+                {
+                  "id": "compare",
+                  "label": "Đã đối chiếu",
+                  "description": "Em đã tìm chi tiết ủng hộ hoặc bác bỏ nhận định."
+                },
+                {
+                  "id": "done",
+                  "label": "Đã viết kết luận",
+                  "description": "Kết luận ghi căn cứ và giới hạn của nguồn."
+                },
+                {
+                  "id": "retry",
+                  "label": "Cần làm lại",
+                  "description": "Phiếu chưa đủ căn cứ."
+                }
+              ],
+              "actions": [
+                {
+                  "id": "finish",
+                  "label": "Viết kết luận kèm căn cứ"
+                },
+                {
+                  "id": "seek",
+                  "label": "Tìm tư liệu liên quan"
+                },
+                {
+                  "id": "compare",
+                  "label": "Đối chiếu chi tiết trong tư liệu"
+                },
+                {
+                  "id": "guess",
+                  "label": "Khẳng định theo cảm tính"
+                }
+              ],
+              "maxActions": 4,
+              "transitions": [
+                {
+                  "actionId": "seek",
+                  "toStateId": "source",
+                  "fromStateId": "start"
+                },
+                {
+                  "actionId": "guess",
+                  "toStateId": "retry",
+                  "fromStateId": "start"
+                },
+                {
+                  "actionId": "compare",
+                  "toStateId": "compare",
+                  "fromStateId": "source"
+                },
+                {
+                  "actionId": "finish",
+                  "toStateId": "done",
+                  "fromStateId": "compare"
+                }
+              ],
+              "initialStateId": "start"
+            },
+            "validation": {
+              "explanation": "Tìm nguồn, đối chiếu rồi mới kết luận.",
+              "goalStateIds": [
+                "done"
+              ]
+            },
+            "instructions": "Thực hiện đúng thứ tự để tạo phiếu có căn cứ.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g10-su-hoc-va-bao-ton-di-san",
+      "title": "Sử học với bảo tồn và giới thiệu di sản",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g10-hien-thuc-va-nhan-thuc-lich-su"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Sử học với bảo tồn và giới thiệu di sản",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g10-su-hoc-va-bao-ton-di-san"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Sử học với bảo tồn và giới thiệu di sản",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Sử học với bảo tồn và giới thiệu di sản"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Bổ sung nguồn cho hồ sơ di sản",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "guess",
+                  "label": "Đoán ảnh sáng màu là ảnh mới"
+                },
+                {
+                  "id": "docs",
+                  "label": "Tra thông tin ngày chụp và bối cảnh của cả hai ảnh"
+                },
+                {
+                  "id": "drop",
+                  "label": "Bỏ một ảnh và kết luận từ ảnh còn lại"
+                }
+              ],
+              "question": "Hai ảnh của một công trình trông khác nhau nhưng chưa biết ngày chụp. Bước nào hợp lí?"
+            },
+            "validation": {
+              "explanation": "Ngày chụp và bối cảnh giúp đối chiếu hai ảnh có căn cứ.",
+              "correctOptionId": "docs"
+            },
+            "instructions": "Chọn việc cần làm trước khi khẳng định.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g10-su-hoc-va-nghien-cuu-lien-nganh",
+      "title": "Sử học liên ngành: từ định tuổi hiện vật đến đọc số liệu và văn học",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g10-su-hoc-va-bao-ton-di-san"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Sử học liên ngành: từ định tuổi hiện vật đến đọc số liệu và văn học",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g10-su-hoc-va-nghien-cuu-lien-nganh"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Sử học liên ngành: từ định tuổi hiện vật đến đọc số liệu và văn học",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Sử học liên ngành: từ định tuổi hiện vật đến đọc số liệu và văn học"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Đọc bảng số liệu có căn cứ",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "classification",
+            "payload": {
+              "items": [
+                {
+                  "id": "equal",
+                  "label": "Hai địa phương có cùng tỉ lệ ruộng công theo bảng"
+                },
+                {
+                  "id": "more",
+                  "label": "Diện tích ruộng công ở nơi A lớn hơn"
+                },
+                {
+                  "id": "total",
+                  "label": "Tổng diện tích ruộng đất của từng nơi"
+                }
+              ],
+              "groups": [
+                {
+                  "id": "known",
+                  "label": "Đọc được trực tiếp từ bảng tỉ lệ"
+                },
+                {
+                  "id": "need",
+                  "label": "Cần dữ liệu bổ sung"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Bảng tỉ lệ không tự cho biết diện tích tuyệt đối.",
+              "correctAssignments": [
+                {
+                  "itemId": "equal",
+                  "groupId": "known"
+                },
+                {
+                  "itemId": "more",
+                  "groupId": "need"
+                },
+                {
+                  "itemId": "total",
+                  "groupId": "need"
+                }
+              ]
+            },
+            "instructions": "Phân biệt điều biết ngay với điều cần thêm dữ liệu.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

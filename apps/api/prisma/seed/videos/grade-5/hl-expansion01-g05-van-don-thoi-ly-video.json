@@ -1,0 +1,55 @@
+{
+  "slug": "hl-expansion01-g05-van-don-thoi-ly-video",
+  "kind": "REVIEW",
+  "title": "Tóm tắt: Vân Đồn và những dấu vết buôn bán thời Lý",
+  "description": "Video đồ họa chữ ôn tập: Đọc ghi chép và hiện vật để hình dung một thương cảng ở vùng đảo Đông Bắc. Có 3 thẻ nội dung, câu hỏi tự kiểm và nguồn đối chiếu.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_5",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "MP4",
+  "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g05-van-don-thoi-ly.mp4",
+  "sourceName": "History Learning",
+  "publisher": "History Learning",
+  "playbackKey": "http://localhost:3002/hl-test-media/hl-expansion01-g05-van-don-thoi-ly.mp4",
+  "thumbnailUrl": null,
+  "durationSeconds": 54,
+  "rightsNote": "Video tóm tắt do History Learning biên soạn, dạng chữ động, dùng tư liệu diễn giải và không chứa bản quét hoặc đoạn phim bên thứ ba.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "hl-expansion01-g05-van-don-thoi-ly"
+  ],
+  "transcript": {
+    "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g05-van-don-thoi-ly.mp4",
+    "verifiedAt": "2026-12-04T16:39:36.025",
+    "segments": [
+      {
+        "at": 0,
+        "text": "Đọc ghi chép và hiện vật để hình dung một thương cảng ở vùng đảo Đông Bắc."
+      },
+      {
+        "at": 8,
+        "text": "1149 – Lập trang. Triều Lý cho lập trang Vân Đồn ở vùng đảo."
+      },
+      {
+        "at": 18,
+        "text": "1184 – Khách buôn tới. Sách ghi thương nhân Xiêm La và Tam Phật Tề đến."
+      },
+      {
+        "at": 28,
+        "text": "Khảo sát bến cổ. Tìm thấy gốm men ngọc và tiền cổ."
+      },
+      {
+        "at": 38,
+        "text": "Ai xin cư trú và mua bán trong mốc 1149? Thuyền buôn tới Hải Đông."
+      },
+      {
+        "at": 47,
+        "text": "Lịch sử Việt Nam, tập 2, Trần Thị Vinh (chủ biên), tr. 258."
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "slug": "a212c-p07d-g08-doc-su-lieu-ve-bien-doi",
+  "grade": "GRADE_8",
+  "status": "ACTIVE",
+  "title": "Đọc sử liệu về những biến đổi thời cận đại",
+  "description": "Đặt mốc theo thời gian và chọn nguồn chứng cứ cho các nhận định về Việt Nam và Đông Nam Á.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g08-xung-dot-nam-bac-trieu-trinh-nguyen",
+      "title": "Xung đột Nam – Bắc triều và Trịnh – Nguyễn",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Xung đột Nam – Bắc triều và Trịnh – Nguyễn",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g08-xung-dot-nam-bac-trieu-trinh-nguyen"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Xung đột Nam – Bắc triều và Trịnh – Nguyễn",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Xung đột Nam – Bắc triều và Trịnh – Nguyễn"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MATCHING",
+          "title": "Nhân vật và mốc thay đổi",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "mac",
+                  "label": "Mạc Đăng Dung"
+                },
+                {
+                  "id": "kim",
+                  "label": "Nguyễn Kim"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "le",
+                  "label": "Dựng lại triều Lê năm 1533"
+                },
+                {
+                  "id": "mac-dynasty",
+                  "label": "Lập triều Mạc năm 1527"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Hai mốc giúp xác định thứ tự các biến động chính trị.",
+              "correctPairs": [
+                {
+                  "leftId": "mac",
+                  "rightId": "mac-dynasty"
+                },
+                {
+                  "leftId": "kim",
+                  "rightId": "le"
+                }
+              ]
+            },
+            "instructions": "Nối mỗi nhân vật với sự kiện tương ứng.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g08-khai-pha-vung-dat-phia-nam",
+      "title": "Khai phá vùng đất phía Nam và tổ chức hoạt động trên biển thế kỉ XVI–XVIII",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g08-xung-dot-nam-bac-trieu-trinh-nguyen"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Khai phá vùng đất phía Nam và tổ chức hoạt động trên biển thế kỉ XVI–XVIII",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g08-khai-pha-vung-dat-phia-nam"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Khai phá vùng đất phía Nam và tổ chức hoạt động trên biển thế kỉ XVI–XVIII",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Khai phá vùng đất phía Nam và tổ chức hoạt động trên biển thế kỉ XVI–XVIII"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Chọn nguồn cho nhận định về đội Bắc Hải",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "color",
+                  "label": "Màu của ảnh minh họa"
+                },
+                {
+                  "id": "permit",
+                  "label": "Ghi chép về giấy sai đi"
+                },
+                {
+                  "id": "title",
+                  "label": "Tên chương của sách"
+                }
+              ],
+              "question": "Muốn chứng minh chuyến đi của đội Bắc Hải được tổ chức, chi tiết nào có ích nhất?"
+            },
+            "validation": {
+              "explanation": "Giấy sai đi là chi tiết về cách tổ chức và giao nhiệm vụ.",
+              "correctOptionId": "permit"
+            },
+            "instructions": "Tìm tư liệu có chi tiết trực tiếp.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g08-dong-nam-a-duoi-ach-thuc-dan",
+      "title": "Đông Nam Á: xâm nhập thuộc địa và phản kháng",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g08-khai-pha-vung-dat-phia-nam"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Đông Nam Á: xâm nhập thuộc địa và phản kháng",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g08-dong-nam-a-duoi-ach-thuc-dan"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Đông Nam Á: xâm nhập thuộc địa và phản kháng",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Đông Nam Á: xâm nhập thuộc địa và phản kháng"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Đọc bằng chứng về thuộc địa",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "classification",
+            "payload": {
+              "items": [
+                {
+                  "id": "levy",
+                  "label": "Chính quyền cai trị đặt khoản thu"
+                },
+                {
+                  "id": "rally",
+                  "label": "Người dân tập hợp đấu tranh"
+                },
+                {
+                  "id": "trade",
+                  "label": "Chính quyền tổ chức khai thác và vận chuyển hàng"
+                }
+              ],
+              "groups": [
+                {
+                  "id": "admin",
+                  "label": "Hoạt động của chính quyền thuộc địa"
+                },
+                {
+                  "id": "local",
+                  "label": "Phản ứng của cư dân"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Xác định ai thực hiện giúp phân biệt chính sách với phản kháng.",
+              "correctAssignments": [
+                {
+                  "itemId": "levy",
+                  "groupId": "admin"
+                },
+                {
+                  "itemId": "rally",
+                  "groupId": "local"
+                },
+                {
+                  "itemId": "trade",
+                  "groupId": "admin"
+                }
+              ]
+            },
+            "instructions": "Phân loại các chi tiết theo chủ thể thực hiện.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

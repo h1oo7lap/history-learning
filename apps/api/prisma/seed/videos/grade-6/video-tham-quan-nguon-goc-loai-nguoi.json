@@ -1,0 +1,26 @@
+{
+  "slug": "video-tham-quan-nguon-goc-loai-nguoi",
+  "kind": "HERITAGE",
+  "title": "Tham quan phòng trưng bày về nguồn gốc loài người",
+  "description": "Chuyến tham quan có thuyết minh qua các hiện vật và mô hình của Smithsonian. Đối chiếu hiện vật với mô hình phục dựng và giải thích vì sao chúng có giá trị khác nhau khi học lịch sử.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_6",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "en",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.si.edu/object/narrated-virtual-tour-hall-human-origins-introduction%3Ayt_N-duzrjOIDA",
+  "sourceName": "Smithsonian National Museum of Natural History",
+  "publisher": "Smithsonian National Museum of Natural History",
+  "playbackKey": "N-duzrjOIDA",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "a212c-g06-tu-lieu-lich-su"
+  ],
+  "transcript": null
+}

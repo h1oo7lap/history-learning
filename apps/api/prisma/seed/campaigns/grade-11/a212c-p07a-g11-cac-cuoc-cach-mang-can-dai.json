@@ -1,0 +1,99 @@
+{
+  "slug": "a212c-p07a-g11-cac-cuoc-cach-mang-can-dai",
+  "grade": "GRADE_11",
+  "status": "ACTIVE",
+  "title": "Ba cuộc cách mạng thời cận đại",
+  "description": "So sánh Cách mạng tư sản Anh, cuộc đấu tranh giành độc lập ở Bắc Mỹ và Cách mạng Pháp qua bối cảnh, diễn biến và kết quả.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g11-cach-mang-tu-san-anh",
+      "title": "Cách mạng tư sản Anh thế kỉ XVII",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Cách mạng tư sản Anh thế kỉ XVII",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g11-cach-mang-tu-san-anh"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Cách mạng tư sản Anh thế kỉ XVII",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Cách mạng tư sản Anh thế kỉ XVII"
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g11-doc-lap-bac-my",
+      "title": "Mười ba thuộc địa Anh ở Bắc Mỹ giành độc lập",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g11-cach-mang-tu-san-anh"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Mười ba thuộc địa Anh ở Bắc Mỹ giành độc lập",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g11-doc-lap-bac-my"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Mười ba thuộc địa Anh ở Bắc Mỹ giành độc lập",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Mười ba thuộc địa Anh ở Bắc Mỹ giành độc lập"
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g11-cach-mang-tu-san-phap",
+      "title": "Cách mạng Pháp: từ Hội nghị ba đẳng cấp đến nền cộng hòa",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g11-doc-lap-bac-my"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Cách mạng Pháp: từ Hội nghị ba đẳng cấp đến nền cộng hòa",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g11-cach-mang-tu-san-phap"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Cách mạng Pháp: từ Hội nghị ba đẳng cấp đến nền cộng hòa",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Cách mạng Pháp: từ Hội nghị ba đẳng cấp đến nền cộng hòa"
+        }
+      ]
+    }
+  ]
+}

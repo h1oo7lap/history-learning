@@ -1,0 +1,55 @@
+{
+  "slug": "hl-expansion01-g08-hoi-an-so-thue-cang-video",
+  "kind": "REVIEW",
+  "title": "Tóm tắt: Hội An và những con số của một thương cảng",
+  "description": "Video đồ họa chữ ôn tập: Đọc vị trí, cộng đồng thương nhân và số liệu tàu đến Hội An thế kỷ XVIII. Có 3 thẻ nội dung, câu hỏi tự kiểm và nguồn đối chiếu.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_8",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "MP4",
+  "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g08-hoi-an-so-thue-cang.mp4",
+  "sourceName": "History Learning",
+  "publisher": "History Learning",
+  "playbackKey": "http://localhost:3002/hl-test-media/hl-expansion01-g08-hoi-an-so-thue-cang.mp4",
+  "thumbnailUrl": null,
+  "durationSeconds": 54,
+  "rightsNote": "Video tóm tắt do History Learning biên soạn, dạng chữ động, dùng tư liệu diễn giải và không chứa bản quét hoặc đoạn phim bên thứ ba.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "hl-expansion01-g08-hoi-an-so-thue-cang"
+  ],
+  "transcript": {
+    "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g08-hoi-an-so-thue-cang.mp4",
+    "verifiedAt": "2026-12-04T16:39:36.025",
+    "segments": [
+      {
+        "at": 0,
+        "text": "Đọc vị trí, cộng đồng thương nhân và số liệu tàu đến Hội An thế kỷ XVIII."
+      },
+      {
+        "at": 8,
+        "text": "1771 – 16 tàu. Tiền thuế ghi nhận 30.800 quan."
+      },
+      {
+        "at": 18,
+        "text": "1772 – 12 tàu. Tiền thuế ghi nhận 14.300 quan."
+      },
+      {
+        "at": 28,
+        "text": "1773 – 8 tàu. Tiền thuế ghi nhận 13.200 quan."
+      },
+      {
+        "at": 38,
+        "text": "Hội An gắn với con sông nào? Thu Bồn."
+      },
+      {
+        "at": 47,
+        "text": "Lịch sử Việt Nam, tập 4, Trần Thị Vinh (chủ biên), 2017, tr. 225."
+      }
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "slug": "a212c-p07b-g07-tay-au-tu-trung-dai-den-phuc-hung",
+  "grade": "GRADE_7",
+  "status": "ACTIVE",
+  "title": "Tây Âu từ trung đại đến Phục hưng",
+  "description": "Tìm hiểu lãnh địa và thành thị, lần theo các chuyến đi biển và phân tích hai phong trào làm thay đổi Tây Âu.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g07-lanh-dia-va-thanh-thi-tay-au",
+      "title": "Lãnh địa và thành thị ở Tây Âu thời trung đại",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Lãnh địa và thành thị ở Tây Âu thời trung đại",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g07-lanh-dia-va-thanh-thi-tay-au"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Lãnh địa và thành thị ở Tây Âu thời trung đại",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Lãnh địa và thành thị ở Tây Âu thời trung đại"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MATCHING",
+          "title": "Ghép nơi chốn với hoạt động",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "ruong",
+                  "label": "Ruộng khẩu phần"
+                },
+                {
+                  "id": "thanh-thi",
+                  "label": "Thành thị"
+                },
+                {
+                  "id": "lau-dai",
+                  "label": "Lâu đài của lãnh chúa"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "o",
+                  "label": "Nơi ở của lãnh chúa"
+                },
+                {
+                  "id": "canh",
+                  "label": "Nông nô canh tác"
+                },
+                {
+                  "id": "trao-doi",
+                  "label": "Thủ công và trao đổi hàng hóa"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Ruộng khẩu phần được giao cho nông nô canh tác; lâu đài là nơi ở của lãnh chúa; thành thị có thợ thủ công và thương nhân.",
+              "correctPairs": [
+                {
+                  "leftId": "ruong",
+                  "rightId": "canh"
+                },
+                {
+                  "leftId": "thanh-thi",
+                  "rightId": "trao-doi"
+                },
+                {
+                  "leftId": "lau-dai",
+                  "rightId": "o"
+                }
+              ]
+            },
+            "instructions": "Ghép mỗi nơi với đặc điểm phù hợp trong bài Tây Âu trung đại.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g07-phat-kien-dia-li",
+      "title": "Các cuộc phát kiến địa lí và biến đổi ở Tây Âu",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g07-lanh-dia-va-thanh-thi-tay-au"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Các cuộc phát kiến địa lí và biến đổi ở Tây Âu",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g07-phat-kien-dia-li"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Các cuộc phát kiến địa lí và biến đổi ở Tây Âu",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Các cuộc phát kiến địa lí và biến đổi ở Tây Âu"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "TIMELINE",
+          "title": "Sắp xếp ba chuyến đi biển",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "ordering",
+            "payload": {
+              "items": [
+                {
+                  "id": "vong-quanh",
+                  "label": "Đoàn Ma-gien-lăng khởi hành đi vòng quanh thế giới"
+                },
+                {
+                  "id": "colombo",
+                  "label": "Đoàn Cô-lôm-bô tới châu Mỹ"
+                },
+                {
+                  "id": "gama",
+                  "label": "Va-xcô đơ Ga-ma tới Ấn Độ"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Các mốc lần lượt là 1492, 1498 và 1519.",
+              "correctOrder": [
+                "colombo",
+                "gama",
+                "vong-quanh"
+              ]
+            },
+            "instructions": "Xếp từ mốc sớm đến muộn. Hãy phân biệt mốc khởi hành với mốc đến nơi.",
+            "schemaVersion": 1
+          }
+        },
+        {
+          "stableKey": "event-2",
+          "type": "MINIGAME",
+          "title": "Chọn chú thích cho lược đồ phát kiến địa lí",
+          "isRequired": true,
+          "displayOrder": 4,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "gone",
+                  "label": "Đoàn đi vòng qua phía nam châu Phi để tới Ấn Độ."
+                },
+                {
+                  "id": "west",
+                  "label": "Đoàn vượt Đại Tây Dương về phía tây và tới châu Mỹ, nơi đã có cộng đồng bản địa."
+                },
+                {
+                  "id": "pacific",
+                  "label": "Đoàn hoàn tất chuyến vòng quanh thế giới trong năm đó."
+                }
+              ],
+              "question": "Chú thích nào phù hợp với hành trình Cô-lôm-bô năm 1492?"
+            },
+            "validation": {
+              "explanation": "Đoàn Cô-lôm-bô đi về phía tây qua Đại Tây Dương và tới châu Mỹ năm 1492.",
+              "correctOptionId": "west"
+            },
+            "instructions": "Chọn chú thích có cả địa danh và bối cảnh lịch sử chính xác.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g07-phuc-hung-va-cai-cach-ton-giao",
+      "title": "Phong trào Phục hưng và Cải cách tôn giáo",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g07-phat-kien-dia-li"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Phong trào Phục hưng và Cải cách tôn giáo",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g07-phuc-hung-va-cai-cach-ton-giao"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Phong trào Phục hưng và Cải cách tôn giáo",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Phong trào Phục hưng và Cải cách tôn giáo"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Phân loại dấu ấn Phục hưng và Cải cách tôn giáo",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "classification",
+            "payload": {
+              "items": [
+                {
+                  "id": "luther",
+                  "label": "Lu-thơ công bố các luận điểm phê phán năm 1517"
+                },
+                {
+                  "id": "vinci",
+                  "label": "Nàng La Giô-công-đơ của Lê-ô-na đơ Vanh-xi"
+                },
+                {
+                  "id": "copernicus",
+                  "label": "Mô hình của Cô-péc-ních"
+                },
+                {
+                  "id": "calvin",
+                  "label": "Hoạt động cải cách của Giăng Can-vanh"
+                }
+              ],
+              "groups": [
+                {
+                  "id": "phuc-hung",
+                  "label": "Phục hưng"
+                },
+                {
+                  "id": "cai-cach",
+                  "label": "Cải cách tôn giáo"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Vanh-xi và Cô-péc-ních xuất hiện trong phần Phục hưng; Lu-thơ và Can-vanh gắn với Cải cách tôn giáo.",
+              "correctAssignments": [
+                {
+                  "itemId": "luther",
+                  "groupId": "cai-cach"
+                },
+                {
+                  "itemId": "vinci",
+                  "groupId": "phuc-hung"
+                },
+                {
+                  "itemId": "copernicus",
+                  "groupId": "phuc-hung"
+                },
+                {
+                  "itemId": "calvin",
+                  "groupId": "cai-cach"
+                }
+              ]
+            },
+            "instructions": "Xếp mỗi thẻ vào phong trào phù hợp.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

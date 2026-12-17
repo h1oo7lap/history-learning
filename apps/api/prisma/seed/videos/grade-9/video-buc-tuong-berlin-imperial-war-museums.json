@@ -1,0 +1,26 @@
+{
+  "slug": "video-buc-tuong-berlin-imperial-war-museums",
+  "kind": "DOCUMENTARY",
+  "title": "Bức tường Berlin trong bối cảnh Chiến tranh lạnh",
+  "description": "Lập dòng thời gian gồm những thay đổi được nhắc trong video. Đặt việc Bức tường Berlin sụp đổ vào mạch các sự kiện châu Âu cuối thập niên 1980.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_9",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "en",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=9aMkHC1Pbc4",
+  "sourceName": "Imperial War Museums",
+  "publisher": "Imperial War Museums",
+  "playbackKey": "9aMkHC1Pbc4",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Đối chiếu điều kiện sử dụng và thử phát bản nhúng của nguồn chính thức trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "a212c-g09-chien-tranh-lanh-1947-1989"
+  ],
+  "transcript": null
+}

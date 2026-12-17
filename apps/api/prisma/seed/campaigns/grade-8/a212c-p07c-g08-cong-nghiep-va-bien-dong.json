@@ -1,0 +1,249 @@
+{
+  "slug": "a212c-p07c-g08-cong-nghiep-va-bien-dong",
+  "grade": "GRADE_8",
+  "status": "ACTIVE",
+  "title": "Công nghiệp và biến động thời cận đại",
+  "description": "Tìm hiểu sản xuất công nghiệp, Đông Nam Á thời thuộc địa và các biến động ở Việt Nam.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g08-cach-mang-cong-nghiep",
+      "title": "Cách mạng công nghiệp và đời sống nhà máy",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Cách mạng công nghiệp và đời sống nhà máy",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g08-cach-mang-cong-nghiep"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Cách mạng công nghiệp và đời sống nhà máy",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Cách mạng công nghiệp và đời sống nhà máy"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MATCHING",
+          "title": "Ghép máy móc với đặc điểm",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "steam",
+                  "label": "Máy hơi nước"
+                },
+                {
+                  "id": "textile",
+                  "label": "Máy dệt"
+                },
+                {
+                  "id": "factory",
+                  "label": "Nhà máy"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "work",
+                  "label": "Nơi tập trung máy móc và công nhân"
+                },
+                {
+                  "id": "power",
+                  "label": "Dùng hơi nước để tạo động lực"
+                },
+                {
+                  "id": "cloth",
+                  "label": "Cơ giới hóa việc dệt vải"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Ba cặp giúp phân biệt nguồn động lực, công cụ sản xuất và cách tổ chức lao động.",
+              "correctPairs": [
+                {
+                  "leftId": "steam",
+                  "rightId": "power"
+                },
+                {
+                  "leftId": "textile",
+                  "rightId": "cloth"
+                },
+                {
+                  "leftId": "factory",
+                  "rightId": "work"
+                }
+              ]
+            },
+            "instructions": "Ghép từng khái niệm với mô tả phù hợp.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g08-dong-nam-a-duoi-ach-thuc-dan",
+      "title": "Đông Nam Á: xâm nhập thuộc địa và phản kháng",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g08-cach-mang-cong-nghiep"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Đông Nam Á: xâm nhập thuộc địa và phản kháng",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g08-dong-nam-a-duoi-ach-thuc-dan"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Đông Nam Á: xâm nhập thuộc địa và phản kháng",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Đông Nam Á: xâm nhập thuộc địa và phản kháng"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Phân loại biểu hiện thuộc địa và phản kháng",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "classification",
+            "payload": {
+              "items": [
+                {
+                  "id": "tax",
+                  "label": "Chính quyền thuộc địa thu thuế"
+                },
+                {
+                  "id": "resist",
+                  "label": "Cư dân đứng lên chống ách cai trị"
+                },
+                {
+                  "id": "ports",
+                  "label": "Mở cảng để phục vụ khai thác thuộc địa"
+                }
+              ],
+              "groups": [
+                {
+                  "id": "rule",
+                  "label": "Chính sách thuộc địa"
+                },
+                {
+                  "id": "response",
+                  "label": "Phản kháng của cư dân"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Thu thuế và khai thác cảng là chính sách. Việc cư dân đứng lên là phản kháng.",
+              "correctAssignments": [
+                {
+                  "itemId": "tax",
+                  "groupId": "rule"
+                },
+                {
+                  "itemId": "resist",
+                  "groupId": "response"
+                },
+                {
+                  "itemId": "ports",
+                  "groupId": "rule"
+                }
+              ]
+            },
+            "instructions": "Xếp mỗi thẻ vào nhóm phù hợp.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g08-xung-dot-nam-bac-trieu-trinh-nguyen",
+      "title": "Xung đột Nam – Bắc triều và Trịnh – Nguyễn",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g08-dong-nam-a-duoi-ach-thuc-dan"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Xung đột Nam – Bắc triều và Trịnh – Nguyễn",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g08-xung-dot-nam-bac-trieu-trinh-nguyen"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Xung đột Nam – Bắc triều và Trịnh – Nguyễn",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Xung đột Nam – Bắc triều và Trịnh – Nguyễn"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "TIMELINE",
+          "title": "Xếp ba mốc biến động",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "ordering",
+            "payload": {
+              "items": [
+                {
+                  "id": "trinh-nguyen",
+                  "label": "Xung đột Trịnh – Nguyễn bùng nổ"
+                },
+                {
+                  "id": "mac",
+                  "label": "Mạc Đăng Dung lập triều Mạc"
+                },
+                {
+                  "id": "nam-trieu",
+                  "label": "Nguyễn Kim dựng lại triều Lê"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Các mốc lần lượt là 1527, 1533 và 1627.",
+              "correctOrder": [
+                "mac",
+                "nam-trieu",
+                "trinh-nguyen"
+              ]
+            },
+            "instructions": "Xếp sự kiện theo thứ tự xảy ra.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

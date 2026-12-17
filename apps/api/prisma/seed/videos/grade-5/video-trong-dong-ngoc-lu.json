@@ -1,0 +1,26 @@
+{
+  "slug": "video-trong-dong-ngoc-lu",
+  "kind": "HERITAGE",
+  "title": "Tìm hiểu trống đồng Ngọc Lũ",
+  "description": "Quan sát hình dáng và hoa văn hiện vật. Phân biệt những gì có thể nhìn thấy trực tiếp với điều người xem suy luận về đời sống cư dân xưa.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_5",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=d4AyAruCY08",
+  "sourceName": "Cổ Ngoạn Cần Thơ",
+  "publisher": "Cổ Ngoạn Cần Thơ",
+  "playbackKey": "d4AyAruCY08",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "primary-g05-sgk-05"
+  ],
+  "transcript": null
+}

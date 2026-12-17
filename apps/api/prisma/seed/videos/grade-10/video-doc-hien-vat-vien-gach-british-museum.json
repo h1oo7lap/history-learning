@@ -1,0 +1,26 @@
+{
+  "slug": "video-doc-hien-vat-vien-gach-british-museum",
+  "kind": "DOCUMENTARY",
+  "title": "Một viên gạch cổ có thể kể gì về quá khứ?",
+  "description": "Xem cách nhân viên bảo tàng đặt câu hỏi về một hiện vật. Phân biệt câu trả lời có thể rút ra từ hiện vật với câu hỏi cần thêm bằng chứng.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_10",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "en",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=ffWBf0HmuqA",
+  "sourceName": "The British Museum",
+  "publisher": "The British Museum",
+  "playbackKey": "ffWBf0HmuqA",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Đối chiếu điều kiện sử dụng và thử phát bản nhúng của nguồn chính thức trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "a212c-g10-su-hoc-va-bao-ton-di-san"
+  ],
+  "transcript": null
+}

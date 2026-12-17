@@ -1,0 +1,55 @@
+{
+  "slug": "hl-expansion01-g08-quang-trung-khuyen-nong-su-hoc-video",
+  "kind": "REVIEW",
+  "title": "Tóm tắt: Quang Trung với khuyến nông và việc học",
+  "description": "Video đồ họa chữ ôn tập: So sánh một chính sách sản xuất với công việc cải cách học tập thời Tây Sơn. Có 3 thẻ nội dung, câu hỏi tự kiểm và nguồn đối chiếu.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_8",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "MP4",
+  "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g08-quang-trung-khuyen-nong-su-hoc.mp4",
+  "sourceName": "History Learning",
+  "publisher": "History Learning",
+  "playbackKey": "http://localhost:3002/hl-test-media/hl-expansion01-g08-quang-trung-khuyen-nong-su-hoc.mp4",
+  "thumbnailUrl": null,
+  "durationSeconds": 54,
+  "rightsNote": "Video tóm tắt do History Learning biên soạn, dạng chữ động, dùng tư liệu diễn giải và không chứa bản quét hoặc đoạn phim bên thứ ba.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "hl-expansion01-g08-quang-trung-khuyen-nong-su-hoc"
+  ],
+  "transcript": {
+    "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g08-quang-trung-khuyen-nong-su-hoc.mp4",
+    "verifiedAt": "2026-12-04T16:39:36.025",
+    "segments": [
+      {
+        "at": 0,
+        "text": "So sánh một chính sách sản xuất với công việc cải cách học tập thời Tây Sơn."
+      },
+      {
+        "at": 8,
+        "text": "1789 – Chiếu khuyến nông. Kêu gọi trở về canh tác ruộng đất."
+      },
+      {
+        "at": 18,
+        "text": "1791 – Viện Sùng chính. Nguyễn Thiếp được giao phụ trách."
+      },
+      {
+        "at": 28,
+        "text": "1792 – Sách dịch. Một số sách đã dịch được gửi vào Phú Xuân."
+      },
+      {
+        "at": 38,
+        "text": "Vấn đề nào chính sách khuyến nông tìm cách xử lý? Ruộng bỏ hoang và dân lưu tán."
+      },
+      {
+        "at": 47,
+        "text": "Lịch sử Việt Nam, tập 4, Trần Thị Vinh (chủ biên), 2017, tr. 417."
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "video-co-do-hoa-lu-vtv4",
+  "kind": "HERITAGE",
+  "title": "Cố đô Hoa Lư và dấu tích kinh đô xưa",
+  "description": "Quan sát núi đá và công trình trong khu di tích. Kết hợp bài học về Đinh Bộ Lĩnh để giải thích vì sao địa thế là một yếu tố khi chọn nơi đặt kinh đô.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_7",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=bmbg8WqcjCs",
+  "sourceName": "VTV4",
+  "publisher": "VTV4",
+  "playbackKey": "bmbg8WqcjCs",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Đối chiếu điều kiện sử dụng và thử phát bản nhúng của nguồn chính thức trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "dinh-bo-linh-dep-loan-12-su-quan"
+  ],
+  "transcript": null
+}

@@ -1,0 +1,237 @@
+{
+  "slug": "a212c-p07d-g09-the-gioi-va-viet-nam-hoi-nhap",
+  "grade": "GRADE_9",
+  "status": "ACTIVE",
+  "title": "Việt Nam và thế giới từ đối đầu đến hội nhập",
+  "description": "Đọc bối cảnh Chiến tranh lạnh, dấu mốc năm 1975 và những kênh hội nhập của Việt Nam.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g09-chien-tranh-lanh-1947-1989",
+      "title": "Chiến tranh lạnh: từ đối đầu sau năm 1945 đến cuộc gặp Man-ta",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Chiến tranh lạnh: từ đối đầu sau năm 1945 đến cuộc gặp Man-ta",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g09-chien-tranh-lanh-1947-1989"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Chiến tranh lạnh: từ đối đầu sau năm 1945 đến cuộc gặp Man-ta",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Chiến tranh lạnh: từ đối đầu sau năm 1945 đến cuộc gặp Man-ta"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Kinh tế hay quân sự?",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "classification",
+            "payload": {
+              "items": [
+                {
+                  "id": "marshall",
+                  "label": "Kế hoạch Mác-san"
+                },
+                {
+                  "id": "nato",
+                  "label": "NATO"
+                },
+                {
+                  "id": "sev",
+                  "label": "Hội đồng Tương trợ kinh tế"
+                }
+              ],
+              "groups": [
+                {
+                  "id": "economic",
+                  "label": "Kinh tế"
+                },
+                {
+                  "id": "military",
+                  "label": "Quân sự"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Các ví dụ cho thấy đối đầu thể hiện trên nhiều lĩnh vực.",
+              "correctAssignments": [
+                {
+                  "itemId": "marshall",
+                  "groupId": "economic"
+                },
+                {
+                  "itemId": "nato",
+                  "groupId": "military"
+                },
+                {
+                  "itemId": "sev",
+                  "groupId": "economic"
+                }
+              ]
+            },
+            "instructions": "Phân loại các thẻ theo lĩnh vực được giải thích trong bài.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g09-tong-tien-cong-xuan-1975",
+      "title": "Ba chiến dịch lớn trong mùa Xuân 1975",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g09-chien-tranh-lanh-1947-1989"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Ba chiến dịch lớn trong mùa Xuân 1975",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g09-tong-tien-cong-xuan-1975"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Ba chiến dịch lớn trong mùa Xuân 1975",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Ba chiến dịch lớn trong mùa Xuân 1975"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "TIMELINE",
+          "title": "Ba chiến dịch trong mùa Xuân 1975",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "ordering",
+            "payload": {
+              "items": [
+                {
+                  "id": "hcm",
+                  "label": "Chiến dịch Hồ Chí Minh"
+                },
+                {
+                  "id": "tay-nguyen",
+                  "label": "Chiến dịch Tây Nguyên"
+                },
+                {
+                  "id": "hue",
+                  "label": "Chiến dịch Huế – Đà Nẵng"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Tây Nguyên mở đầu, tiếp theo là Huế – Đà Nẵng và cuối cùng là Chiến dịch Hồ Chí Minh.",
+              "correctOrder": [
+                "tay-nguyen",
+                "hue",
+                "hcm"
+              ]
+            },
+            "instructions": "Xếp theo thứ tự diễn ra.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g09-viet-nam-doi-moi-va-hoi-nhap",
+      "title": "Việt Nam Đổi mới và hội nhập từ năm 1991",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g09-tong-tien-cong-xuan-1975"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Việt Nam Đổi mới và hội nhập từ năm 1991",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g09-viet-nam-doi-moi-va-hoi-nhap"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Việt Nam Đổi mới và hội nhập từ năm 1991",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Việt Nam Đổi mới và hội nhập từ năm 1991"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MATCHING",
+          "title": "Hai kênh hội nhập",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "early",
+                  "label": "1995"
+                },
+                {
+                  "id": "late",
+                  "label": "2007"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "wto",
+                  "label": "WTO"
+                },
+                {
+                  "id": "asean",
+                  "label": "ASEAN"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "ASEAN gắn với hợp tác khu vực. WTO gắn với thương mại ở phạm vi toàn cầu.",
+              "correctPairs": [
+                {
+                  "leftId": "early",
+                  "rightId": "asean"
+                },
+                {
+                  "leftId": "late",
+                  "rightId": "wto"
+                }
+              ]
+            },
+            "instructions": "Nối mốc với tổ chức Việt Nam gia nhập.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

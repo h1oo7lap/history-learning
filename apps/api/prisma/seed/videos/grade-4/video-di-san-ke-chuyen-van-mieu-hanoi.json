@@ -1,0 +1,26 @@
+{
+  "slug": "video-di-san-ke-chuyen-van-mieu-hanoi",
+  "kind": "HERITAGE",
+  "title": "Văn Miếu – Quốc Tử Giám qua chương trình Di sản kể chuyện",
+  "description": "Chọn một công trình hoặc hiện vật được giới thiệu. Tập giải thích bằng hai câu vì sao nên bảo tồn di tích cho thế hệ sau.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_4",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=4YiV7v9z_go",
+  "sourceName": "Đài Hà Nội",
+  "publisher": "Đài Hà Nội",
+  "playbackKey": "4YiV7v9z_go",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Đối chiếu điều kiện sử dụng và thử phát bản nhúng của nguồn chính thức trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "primary-g04-sgk-13"
+  ],
+  "transcript": null
+}

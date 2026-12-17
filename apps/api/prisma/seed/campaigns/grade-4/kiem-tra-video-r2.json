@@ -1,0 +1,31 @@
+{
+  "slug": "kiem-tra-video-r2",
+  "grade": "GRADE_4",
+  "status": "ACTIVE",
+  "title": "Kiểm tra Video R2",
+  "description": null,
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "node-1",
+      "title": "Chặng 1",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "video-1",
+          "type": "VIDEO",
+          "title": "Xem video lịch sử",
+          "isRequired": true,
+          "displayOrder": 1,
+          "videoSlug": "video-pho-co-hoi-an-unesco"
+        }
+      ]
+    }
+  ]
+}

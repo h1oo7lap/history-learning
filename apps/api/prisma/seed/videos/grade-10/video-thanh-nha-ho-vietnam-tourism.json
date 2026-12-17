@@ -1,0 +1,26 @@
+{
+  "slug": "video-thanh-nha-ho-vietnam-tourism",
+  "kind": "HERITAGE",
+  "title": "Thành Nhà Hồ và câu hỏi bảo tồn di sản",
+  "description": "Quan sát các cấu kiện đá và môi trường xung quanh. Đề xuất một thông tin cần bổ sung vào bảng giới thiệu để khách tham quan hiểu vì sao di sản cần được gìn giữ.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_10",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=l1Ms7geRJYM",
+  "sourceName": "Vietnam Tourism",
+  "publisher": "Vietnam Tourism",
+  "playbackKey": "l1Ms7geRJYM",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Đối chiếu điều kiện sử dụng và thử phát bản nhúng của nguồn chính thức trước khi xuất bản.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "a212c-g10-su-hoc-va-bao-ton-di-san"
+  ],
+  "transcript": null
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "video-tuyen-ngon-doc-lap-hoa-ky-archives",
+  "kind": "LECTURE",
+  "title": "Tuyên ngôn Độc lập Hoa Kỳ tại National Archives",
+  "description": "Tìm hiểu cách một văn kiện lập quốc được bảo tồn và giới thiệu cho học sinh. Đọc lại phần bài học về độc lập Bắc Mỹ, rồi xác định vai trò của bản tuyên ngôn như tư liệu gốc cần được đặt trong bối cảnh lịch sử.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_11",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "en",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=oqE32aSzv3c",
+  "sourceName": "U.S. National Archives",
+  "publisher": "U.S. National Archives",
+  "playbackKey": "oqE32aSzv3c",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "a212c-g11-doc-lap-bac-my"
+  ],
+  "transcript": null
+}

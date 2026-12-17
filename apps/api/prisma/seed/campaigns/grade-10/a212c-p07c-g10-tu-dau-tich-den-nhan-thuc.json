@@ -1,0 +1,226 @@
+{
+  "slug": "a212c-p07c-g10-tu-dau-tich-den-nhan-thuc",
+  "grade": "GRADE_10",
+  "status": "ACTIVE",
+  "title": "Từ dấu tích đến nhận thức lịch sử",
+  "description": "Khám phá cách đặt câu hỏi, bảo tồn di sản và kiểm chứng kết luận lịch sử.",
+  "thumbnail": null,
+  "version": 1,
+  "nodes": [
+    {
+      "stableKey": "a212c-g10-hien-thuc-va-nhan-thuc-lich-su",
+      "title": "Hiện thực lịch sử và nhận thức lịch sử",
+      "description": null,
+      "nodeType": "LEARNING",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 1,
+      "prerequisiteKeys": [],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Hiện thực lịch sử và nhận thức lịch sử",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g10-hien-thuc-va-nhan-thuc-lich-su"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Hiện thực lịch sử và nhận thức lịch sử",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Hiện thực lịch sử và nhận thức lịch sử"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "EXPLORATION",
+          "title": "Ba điểm đọc một hiện vật",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "exploration",
+            "payload": {
+              "points": [
+                {
+                  "id": "observe",
+                  "label": "Quan sát",
+                  "description": "Ghi lại chất liệu, hình dáng và dấu vết nhìn thấy."
+                },
+                {
+                  "id": "record",
+                  "label": "Đối chiếu",
+                  "description": "Tra hồ sơ phát hiện để biết hiện vật đến từ đâu."
+                },
+                {
+                  "id": "conclude",
+                  "label": "Kết luận",
+                  "description": "Ghi điều có thể khẳng định và điều cần thêm chứng cứ."
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Quan sát và đối chiếu giúp phân biệt hiện thực với nhận thức của người nghiên cứu.",
+              "completionRule": "ALL_POINTS"
+            },
+            "instructions": "Mở đủ ba điểm trong phiếu quan sát.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g10-su-hoc-va-bao-ton-di-san",
+      "title": "Sử học với bảo tồn và giới thiệu di sản",
+      "description": null,
+      "nodeType": "CHALLENGE",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 2,
+      "prerequisiteKeys": [
+        "a212c-g10-hien-thuc-va-nhan-thuc-lich-su"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Sử học với bảo tồn và giới thiệu di sản",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g10-su-hoc-va-bao-ton-di-san"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Sử học với bảo tồn và giới thiệu di sản",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Sử học với bảo tồn và giới thiệu di sản"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MATCHING",
+          "title": "Ghép công việc bảo tồn với mục đích",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "matching",
+            "payload": {
+              "leftItems": [
+                {
+                  "id": "photo",
+                  "label": "Chụp ảnh hiện trạng"
+                },
+                {
+                  "id": "label",
+                  "label": "Viết nhãn trưng bày"
+                },
+                {
+                  "id": "compare",
+                  "label": "Đối chiếu ảnh cũ"
+                }
+              ],
+              "rightItems": [
+                {
+                  "id": "changes",
+                  "label": "Nhận diện chi tiết từng thay đổi"
+                },
+                {
+                  "id": "now",
+                  "label": "Lưu bằng chứng về tình trạng hiện tại"
+                },
+                {
+                  "id": "visitor",
+                  "label": "Giúp khách hiểu hiện vật"
+                }
+              ]
+            },
+            "validation": {
+              "explanation": "Ghi hiện trạng, giải thích cho khách và đối chiếu biến đổi là ba công việc khác nhau.",
+              "correctPairs": [
+                {
+                  "leftId": "photo",
+                  "rightId": "now"
+                },
+                {
+                  "leftId": "label",
+                  "rightId": "visitor"
+                },
+                {
+                  "leftId": "compare",
+                  "rightId": "changes"
+                }
+              ]
+            },
+            "instructions": "Nối từng công việc với kết quả trực tiếp.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    },
+    {
+      "stableKey": "a212c-g10-su-hoc-va-nghien-cuu-lien-nganh",
+      "title": "Sử học liên ngành: từ định tuổi hiện vật đến đọc số liệu và văn học",
+      "description": null,
+      "nodeType": "BOSS",
+      "positionX": null,
+      "positionY": null,
+      "displayOrder": 3,
+      "prerequisiteKeys": [
+        "a212c-g10-su-hoc-va-bao-ton-di-san"
+      ],
+      "activities": [
+        {
+          "stableKey": "lesson",
+          "type": "LESSON",
+          "title": "Sử học liên ngành: từ định tuổi hiện vật đến đọc số liệu và văn học",
+          "isRequired": true,
+          "displayOrder": 1,
+          "lessonSlug": "a212c-g10-su-hoc-va-nghien-cuu-lien-nganh"
+        },
+        {
+          "stableKey": "quiz",
+          "type": "QUIZ",
+          "title": "Ôn tập: Sử học liên ngành: từ định tuổi hiện vật đến đọc số liệu và văn học",
+          "isRequired": true,
+          "displayOrder": 2,
+          "quizTitle": "Ôn tập: Sử học liên ngành: từ định tuổi hiện vật đến đọc số liệu và văn học"
+        },
+        {
+          "stableKey": "event-1",
+          "type": "MINIGAME",
+          "title": "Kiểm chứng kết luận về ruộng đất",
+          "isRequired": true,
+          "displayOrder": 3,
+          "config": {
+            "kind": "decision",
+            "payload": {
+              "options": [
+                {
+                  "id": "same",
+                  "label": "Kết luận ngay diện tích bằng nhau"
+                },
+                {
+                  "id": "names",
+                  "label": "So sánh độ dài tên địa phương"
+                },
+                {
+                  "id": "area",
+                  "label": "Tìm tổng diện tích ruộng đất của từng địa phương"
+                }
+              ],
+              "question": "Hai địa phương có cùng tỉ lệ ruộng công. Muốn biết nơi nào có diện tích ruộng công lớn hơn, em cần gì?"
+            },
+            "validation": {
+              "explanation": "Tỉ lệ bằng nhau có thể tương ứng với diện tích khác nhau nếu tổng diện tích khác nhau.",
+              "correctOptionId": "area"
+            },
+            "instructions": "Chọn kết luận đúng với dữ liệu hiện có.",
+            "schemaVersion": 1
+          }
+        }
+      ]
+    }
+  ]
+}

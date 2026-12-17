@@ -1,0 +1,55 @@
+{
+  "slug": "hl-expansion01-g12-tong-tuyen-cu-1946-video",
+  "kind": "REVIEW",
+  "title": "Tóm tắt: Tổng tuyển cử 1946: từ thể lệ đến Quốc hội khóa I",
+  "description": "Video đồ họa chữ ôn tập: Đọc sắc lệnh, kết quả bầu cử và mốc kỳ họp đầu để phân biệt ba bước. Có 3 thẻ nội dung, câu hỏi tự kiểm và nguồn đối chiếu.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_12",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "MP4",
+  "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g12-tong-tuyen-cu-1946.mp4",
+  "sourceName": "History Learning",
+  "publisher": "History Learning",
+  "playbackKey": "http://localhost:3002/hl-test-media/hl-expansion01-g12-tong-tuyen-cu-1946.mp4",
+  "thumbnailUrl": null,
+  "durationSeconds": 54,
+  "rightsNote": "Video tóm tắt do History Learning biên soạn, dạng chữ động, dùng tư liệu diễn giải và không chứa bản quét hoặc đoạn phim bên thứ ba.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "hl-expansion01-g12-tong-tuyen-cu-1946"
+  ],
+  "transcript": {
+    "sourceUrl": "http://localhost:3002/hl-test-media/hl-expansion01-g12-tong-tuyen-cu-1946.mp4",
+    "verifiedAt": "2026-12-04T16:39:36.025",
+    "segments": [
+      {
+        "at": 0,
+        "text": "Đọc sắc lệnh, kết quả bầu cử và mốc kỳ họp đầu để phân biệt ba bước."
+      },
+      {
+        "at": 8,
+        "text": "1945 – Chuẩn bị. Ban hành sắc lệnh tổ chức và thể lệ bầu cử."
+      },
+      {
+        "at": 18,
+        "text": "6/1/1946 – Tổng tuyển cử. Cử tri bầu đại biểu Quốc hội khóa I."
+      },
+      {
+        "at": 28,
+        "text": "2/3/1946 – Kỳ họp đầu. Quốc hội khóa I tiến hành kỳ họp thứ nhất."
+      },
+      {
+        "at": 38,
+        "text": "Sắc lệnh 14-SL gắn với việc gì? Quy định việc tổ chức Tổng tuyển cử."
+      },
+      {
+        "at": 47,
+        "text": "Lịch sử Việt Nam, tập 10, Đinh Thị Thu Cúc (chủ biên), 2017, tr. 76."
+      }
+    ]
+  }
+}

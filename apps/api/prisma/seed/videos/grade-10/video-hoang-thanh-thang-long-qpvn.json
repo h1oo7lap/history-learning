@@ -1,0 +1,26 @@
+{
+  "slug": "video-hoang-thanh-thang-long-qpvn",
+  "kind": "HERITAGE",
+  "title": "Khám phá di sản Hoàng thành Thăng Long",
+  "description": "Tư liệu bổ trợ cho bài Sử học và bảo tồn di sản. Liên hệ một dấu tích xuất hiện trong video với các câu hỏi về phát hiện, bảo tồn và giới thiệu di sản đến công chúng.",
+  "status": "PUBLISHED",
+  "grade": "GRADE_10",
+  "topicSlug": null,
+  "periodSlug": null,
+  "featured": false,
+  "language": "vi",
+  "provider": "YOUTUBE",
+  "sourceUrl": "https://www.youtube.com/watch?v=CriwC41oyWc",
+  "sourceName": "Kênh Truyền hình Quốc phòng Việt Nam",
+  "publisher": "Kênh Truyền hình Quốc phòng Việt Nam",
+  "playbackKey": "CriwC41oyWc",
+  "thumbnailUrl": null,
+  "durationSeconds": null,
+  "rightsNote": "Phát từ bản gốc của nhà phát hành nếu kiểm tra được quyền nhúng và điều kiện sử dụng.",
+  "embedReviewed": false,
+  "publishedAt": null,
+  "lessonSlugs": [
+    "a212c-g10-su-hoc-va-bao-ton-di-san"
+  ],
+  "transcript": null
+}
