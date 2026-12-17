@@ -51,6 +51,7 @@ type OptionsData = {
   grades: { id: string; name: string; code: string }[];
   lessons: {
     id: string;
+    slug?: string;
     title: string;
     version: number;
     lesson?: { gradeId: string; gradeName?: string };
@@ -187,33 +188,59 @@ export default function CampaignAdmin() {
 
   const activeGradeId = activeCampaign?.gradeId ?? '';
 
+  const sortedGrades = useMemo(() => {
+    const items = options.data?.grades ?? [];
+    return [...items].sort((a, b) =>
+      a.name.localeCompare(b.name, 'vi', { numeric: true, sensitivity: 'base' }),
+    );
+  }, [options.data?.grades]);
+
+function extractLessonNumber(title: string): number | null {
+  const m = title.match(/(?:^|\b)(?:bài|lesson)\s*(\d+)\b/i) ?? title.match(/^(\d+)\b/);
+  return m ? parseInt(m[1], 10) : null;
+}
+
   const filteredLessons = useMemo(() => {
     const items = options.data?.lessons ?? [];
     const targetGrade = lessonGradeFilter;
     const filtered = targetGrade
       ? items.filter((l) => l.lesson?.gradeId === targetGrade)
       : items;
-    if (!activeGradeId) return filtered;
     return [...filtered].sort((a, b) => {
-      const aMatch = a.lesson?.gradeId === activeGradeId ? 0 : 1;
-      const bMatch = b.lesson?.gradeId === activeGradeId ? 0 : 1;
-      return aMatch - bMatch;
+      if (activeGradeId) {
+        const aMatch = a.lesson?.gradeId === activeGradeId ? 0 : 1;
+        const bMatch = b.lesson?.gradeId === activeGradeId ? 0 : 1;
+        if (aMatch !== bMatch) return aMatch - bMatch;
+      }
+      const numA = extractLessonNumber(a.slug ?? '') ?? extractLessonNumber(a.title);
+      const numB = extractLessonNumber(b.slug ?? '') ?? extractLessonNumber(b.title);
+      if (numA !== null && numB !== null && numA !== numB) {
+        return numA - numB;
+      }
+      if (numA !== null && numB === null) return -1;
+      if (numA === null && numB !== null) return 1;
+      const titleCmp = a.title.localeCompare(b.title, 'vi', {
+        numeric: true,
+        sensitivity: 'base',
+      });
+      if (titleCmp !== 0) return titleCmp;
+      return b.version - a.version;
     });
   }, [options.data?.lessons, activeGradeId, lessonGradeFilter]);
 
   const filteredQuizzes = useMemo(() => {
     const items = options.data?.quizzes ?? [];
-    if (!activeGradeId) return items;
+    if (!lessonGradeFilter) return items;
     return items.filter((q) =>
-      q.quiz?.lessons?.some((l) => l.lesson?.gradeId === activeGradeId),
+      q.quiz?.lessons?.some((l) => l.lesson?.gradeId === lessonGradeFilter),
     );
-  }, [options.data?.quizzes, activeGradeId]);
+  }, [options.data?.quizzes, lessonGradeFilter]);
 
   const filteredVideos = useMemo(() => {
     const items = options.data?.videos ?? [];
-    if (!activeGradeId) return items;
-    return items.filter((v) => v.gradeId === activeGradeId);
-  }, [options.data?.videos, activeGradeId]);
+    if (!lessonGradeFilter) return items;
+    return items.filter((v) => v.gradeId === lessonGradeFilter);
+  }, [options.data?.videos, lessonGradeFilter]);
 
   async function mutate(
     fn: () => Promise<unknown>,
@@ -456,7 +483,7 @@ export default function CampaignAdmin() {
                 onChange={(e) => setGradeId(e.target.value)}
               >
                 <option value="">Chọn khối lớp...</option>
-                {options.data?.grades
+                {sortedGrades
                   .filter((g) => inScope(isOfficialGrade(g.code), scope))
                   .map((g) => (
                     <option key={g.id} value={g.id}>
@@ -838,28 +865,30 @@ export default function CampaignAdmin() {
                               </select>
                             </label>
 
-                            {actType === 'LESSON' && (
-                              <div className="grid gap-2 sm:grid-cols-[140px_1fr]">
-                                <label className="block space-y-1">
-                                  <span className="text-xs font-medium">Lọc theo lớp</span>
-                                  <select
-                                    className={inputCls}
-                                    value={lessonGradeFilter}
-                                    onChange={(e) => {
-                                      setLessonGradeFilter(e.target.value);
-                                      setActRevisionId('');
-                                    }}
-                                  >
-                                    <option value="">Tất cả lớp</option>
-                                    {options.data?.grades
-                                      .filter((g) => inScope(isOfficialGrade(g.code), scope))
-                                      .map((g) => (
-                                        <option key={g.id} value={g.id}>
-                                          {g.name}
-                                        </option>
-                                      ))}
-                                  </select>
-                                </label>
+                            <div className="grid gap-2 sm:grid-cols-[140px_1fr]">
+                              <label className="block space-y-1">
+                                <span className="text-xs font-medium">Lọc theo lớp</span>
+                                <select
+                                  className={inputCls}
+                                  value={lessonGradeFilter}
+                                  onChange={(e) => {
+                                    setLessonGradeFilter(e.target.value);
+                                    setActRevisionId('');
+                                    setActVideoId('');
+                                  }}
+                                >
+                                  <option value="">Tất cả lớp</option>
+                                  {sortedGrades
+                                    .filter((g) => inScope(isOfficialGrade(g.code), scope))
+                                    .map((g) => (
+                                      <option key={g.id} value={g.id}>
+                                        {g.name}
+                                      </option>
+                                    ))}
+                                </select>
+                              </label>
+
+                              {actType === 'LESSON' && (
                                 <label className="block space-y-1">
                                   <span className="text-xs font-medium">Chọn bài học đã xuất bản *</span>
                                   <select
@@ -888,64 +917,64 @@ export default function CampaignAdmin() {
                                     ))}
                                   </select>
                                 </label>
-                              </div>
-                            )}
+                              )}
 
-                            {actType === 'QUIZ' && (
-                              <label className="block space-y-1">
-                                <span className="text-xs font-medium">Chọn bài kiểm tra đã xuất bản *</span>
-                                <select
-                                  className={inputCls}
-                                  required
-                                  value={actRevisionId}
-                                  onChange={(e) => {
-                                    const val = e.target.value;
-                                    setActRevisionId(val);
-                                    const found = filteredQuizzes.find((q) => q.id === val);
-                                    if (found && !actTitle) setActTitle(found.title);
-                                  }}
-                                >
-                                  <option value="">
-                                    {filteredQuizzes.length === 0
-                                      ? 'Chưa có quiz đã xuất bản cho lớp này'
-                                      : 'Chọn quiz...'}
-                                  </option>
-                                  {filteredQuizzes.map((q) => (
-                                    <option key={q.id} value={q.id}>
-                                      {q.title} (v{q.version})
+                              {actType === 'QUIZ' && (
+                                <label className="block space-y-1">
+                                  <span className="text-xs font-medium">Chọn bài kiểm tra đã xuất bản *</span>
+                                  <select
+                                    className={inputCls}
+                                    required
+                                    value={actRevisionId}
+                                    onChange={(e) => {
+                                      const val = e.target.value;
+                                      setActRevisionId(val);
+                                      const found = filteredQuizzes.find((q) => q.id === val);
+                                      if (found && !actTitle) setActTitle(found.title);
+                                    }}
+                                  >
+                                    <option value="">
+                                      {filteredQuizzes.length === 0
+                                        ? 'Chưa có quiz đã xuất bản cho lớp này'
+                                        : 'Chọn quiz...'}
                                     </option>
-                                  ))}
-                                </select>
-                              </label>
-                            )}
+                                    {filteredQuizzes.map((q) => (
+                                      <option key={q.id} value={q.id}>
+                                        {q.title} (v{q.version})
+                                      </option>
+                                    ))}
+                                  </select>
+                                </label>
+                              )}
 
-                            {actType === 'VIDEO' && (
-                              <label className="block space-y-1">
-                                <span className="text-xs font-medium">Chọn video đã xuất bản *</span>
-                                <select
-                                  className={inputCls}
-                                  required
-                                  value={actVideoId}
-                                  onChange={(e) => {
-                                    const val = e.target.value;
-                                    setActVideoId(val);
-                                    const found = filteredVideos.find((v) => v.id === val);
-                                    if (found && !actTitle) setActTitle(found.title);
-                                  }}
-                                >
-                                  <option value="">
-                                    {filteredVideos.length === 0
-                                      ? 'Chưa có video đã xuất bản cho lớp này'
-                                      : 'Chọn video...'}
-                                  </option>
-                                  {filteredVideos.map((v) => (
-                                    <option key={v.id} value={v.id}>
-                                      {v.title}
+                              {actType === 'VIDEO' && (
+                                <label className="block space-y-1">
+                                  <span className="text-xs font-medium">Chọn video đã xuất bản *</span>
+                                  <select
+                                    className={inputCls}
+                                    required
+                                    value={actVideoId}
+                                    onChange={(e) => {
+                                      const val = e.target.value;
+                                      setActVideoId(val);
+                                      const found = filteredVideos.find((v) => v.id === val);
+                                      if (found && !actTitle) setActTitle(found.title);
+                                    }}
+                                  >
+                                    <option value="">
+                                      {filteredVideos.length === 0
+                                        ? 'Chưa có video đã xuất bản cho lớp này'
+                                        : 'Chọn video...'}
                                     </option>
-                                  ))}
-                                </select>
-                              </label>
-                            )}
+                                    {filteredVideos.map((v) => (
+                                      <option key={v.id} value={v.id}>
+                                        {v.title}
+                                      </option>
+                                    ))}
+                                  </select>
+                                </label>
+                              )}
+                            </div>
                           </div>
 
                           <div className="grid gap-3 md:grid-cols-[1fr_100px_auto] items-end">

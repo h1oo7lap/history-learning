@@ -187,8 +187,10 @@ export default async function LessonsPage({
 
   const isAdmin = currentUser?.role === 'ADMIN';
   const isViewingUserGrade = Boolean(userGradeId && activeGradeId === userGradeId);
+  const userGradeIndex = userGradeId ? allGrades.findIndex((g) => g.id === userGradeId) : -1;
+  const activeGradeIndex = activeGradeId ? allGrades.findIndex((g) => g.id === activeGradeId) : -1;
   const isHigherGrade = Boolean(
-    !isAdmin && userGradeObj && activeGradeObj && activeGradeObj.displayOrder > userGradeObj.displayOrder,
+    !isAdmin && userGradeIndex !== -1 && activeGradeIndex !== -1 && activeGradeIndex > userGradeIndex,
   );
 
   const search = sp.search ?? '';
