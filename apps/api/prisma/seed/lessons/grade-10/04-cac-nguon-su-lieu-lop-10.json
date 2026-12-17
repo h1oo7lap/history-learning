@@ -3,7 +3,7 @@
   "slug": "04-cac-nguon-su-lieu-lop-10",
   "chapter": "Chủ đề 1. Lịch sử và Sử học",
   "summary": "Phân loại chi tiết các nguồn sử liệu (chữ viết, hiện vật, truyền miệng, hình ảnh/âm thanh) và quy trình thu thập, xử lí sử liệu.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosetta_Stone.JPG",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 4,
@@ -27,6 +27,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Khái niệm và phân loại các nguồn sử liệu\n\n**Sử liệu** là toàn bộ những dấu tích của quá khứ được lưu giữ lại dưới nhiều hình thức khác nhau, là cơ sở để nhà sử học tái hiện hiện thực lịch sử. Các nguồn sử liệu chủ yếu gồm:\n\n- **Sử liệu chữ viết (thành văn):** Biên niên sử, sắc phong, bia đá, văn kiện nhà nước, nhật kí, hồi kí, thư từ, báo chí... (Ví dụ: *Bình Ngô đại cáo*, văn bia Văn Miếu – Quốc Tử Giám).\n- **Sử liệu hiện vật:** Các di tích kiến trúc, công cụ lao động, đồ gốm, tiền tệ, vũ khí, trang phục... (Ví dụ: trống đồng Ngọc Lũ, cọc gỗ bãi cọc Bạch Đằng).\n- **Sử liệu truyền miệng:** Thần thoại, truyền thuyết, truyện cổ tích, ca dao, tục ngữ, giai thoại dân gian được truyền từ đời này sang đời khác.\n- **Sử liệu nghe – nhìn (hình ảnh, âm thanh):** Ảnh chụp, phim tài liệu, băng ghi âm, bản đồ cổ và dữ liệu số hóa hiện đại.\n\n### 2.2. Sử liệu sơ cấp và sử liệu thứ cấp\n\nCăn cứ vào mối quan hệ trực tiếp hay gián tiếp với sự kiện, sử liệu được chia làm hai loại:\n\n- **Sử liệu sơ cấp (sử liệu gốc):** Là tư liệu được tạo ra ngay trong thời điểm sự kiện diễn ra bởi người trực tiếp tham gia hoặc chứng kiến (ví dụ: bản gốc *Tuyên ngôn Độc lập* năm 1945, hiện vật khảo cổ, ảnh chụp tại hiện trường). Đây là nguồn có giá trị xác thực cao nhất.\n- **Sử liệu thứ cấp:** Là tư liệu được biên soạn, tổng hợp hoặc phân tích lại về sau dựa trên các nguồn sử liệu sơ cấp (ví dụ: sách giáo khoa Lịch sử, công trình nghiên cứu, bài báo tổng hợp).\n\n### 2.3. Quy trình thu thập và xử lí sử liệu\n\nKhông phải mọi sử liệu đều hoàn toàn chính xác, vì vậy nhà sử học cần thực hiện quy trình khoa học:\n\n- **Bước 1 – Sưu tầm và phân loại:** Tìm kiếm tối đa các nguồn tư liệu liên quan và phân nhóm theo loại hình, niên đại.\n- **Bước 2 – Giám định và phê phán sử liệu:** Kiểm tra tính xác thực (thật hay giả, có bị sửa chữa hay không) và đánh giá độ tin cậy của thông tin, tránh thiên kiến của người ghi chép.\n- **Bước 3 – Đối chiếu và tổng hợp:** So sánh thông tin từ nhiều nguồn độc lập (chữ viết, hiện vật, nhân chứng...) để rút ra kết luận khách quan nhất."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosetta_Stone.JPG",
+      "alt": "Phiến đá Rosetta – sử liệu hiện vật và chữ viết cổ đại",
+      "caption": "Phiến đá Rosetta (năm 196 TCN) – ví dụ tiêu biểu về sử liệu hiện vật kết hợp chữ viết cổ đại. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

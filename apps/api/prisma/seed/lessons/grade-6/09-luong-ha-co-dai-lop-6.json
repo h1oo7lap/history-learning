@@ -3,7 +3,7 @@
   "slug": "09-luong-ha-co-dai-lop-6",
   "chapter": "Chủ đề 3. Xã hội cổ đại phương Đông",
   "summary": "Khám phá vùng đất Lưỡng Hà giữa hai dòng sông Ơ-phơ-rát và Ti-gơ-rơ, Bộ luật Ha-mu-ra-bi và các thành tựu văn hóa cổ đại.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Ziggurat_of_ur.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 9,
@@ -29,6 +29,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Điều kiện tự nhiên của vùng Lưỡng Hà\n\n**Lưỡng Hà** (tiếng Hy Lạp là *Mesopotamia*, nghĩa là \"vùng đất giữa hai con sông\") nằm ở khu vực **Tây Á** (chủ yếu thuộc lãnh thổ I-rắc ngày nay), được bồi đắp bởi hai con sông lớn là **Ti-gơ-rơ** và **Ơ-phơ-rát**.\n\n- Hằng năm, nước lũ từ hai con sông mang lại lượng phù sa màu mỡ, thuận lợi cho nông nghiệp trồng lúa mì, chà là và chăn nuôi.\n- Khác với Ai Cập có sa mạc và biển bao bọc, Lưỡng Hà là vùng đồng bằng **địa hình mở**, bằng phẳng, không có biên giới tự nhiên hiểm trở. Điều này giúp Lưỡng Hà sớm trở thành trung tâm **buôn bán, giao lưu** sầm uất, nhưng cũng dễ bị các tộc người bên ngoài xâm nhập, dẫn đến sự thay thế liên tiếp của nhiều quốc gia cổ đại.\n\n### 2.2. Quá trình thành lập nhà nước và Bộ luật Ha-mu-ra-bi\n\n- Khoảng **thiên niên kỉ IV TCN**, người **Xu-me** (Sumer) đã xây dựng những nhà nước **thành bang** đầu tiên ở hạ lưu Lưỡng Hà (như Ua, U-rúc, La-gát).\n- Sau nhiều cuộc tranh giành, đầu **thế kỉ XVIII TCN**, vương quốc **Ba-bi-lon** vươn lên thống nhất phần lớn vùng Lưỡng Hà dưới sự trị vì của vị vua kiệt xuất **Ha-mu-ra-bi**.\n- Vua Ha-mu-ra-bi cho khắc trên bia đá **Bộ luật Ha-mu-ra-bi** – một trong những bộ luật thành văn hoàn chỉnh và cổ xưa nhất thế giới, gồm 282 điều quy định về hình phạt, quyền sở hữu tài sản, thương mại, hôn nhân gia đình nhằm giữ gìn trật tự xã hội.\n\n### 2.3. Những thành tựu văn hóa tiêu biểu\n\n- **Chữ viết:** Người Xu-me sáng tạo ra **chữ hình nêm** (chữ tiết hình) dùng que vót nhọn viết lên các tấm đất sét ướt rồi đem nung khô. Kho tàng văn học nổi tiếng nhất là sử thi *Gin-ga-mét*.\n- **Toán học:** Phát minh ra **hệ đếm cơ số 60**, là cơ sở cho cách chia 1 giờ = 60 phút, 1 phút = 60 giây và vòng tròn = 360 độ mà thế giới vẫn sử dụng đến ngày nay.\n- **Kiến trúc và điêu khắc:** Do vùng Lưỡng Hà khan hiếm đá tự nhiên, người dân chủ yếu xây dựng bằng **gạch đất sét nung**. Công trình nổi tiếng nhất là **Vườn treo Ba-bi-lon** (được coi là một trong bảy kì quan thế giới cổ đại) và cổng thành I-sơ-ta."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ziggurat_of_ur.jpg",
+      "alt": "Đền tháp Ziggurat thành Ur ở Lưỡng Hà cổ đại",
+      "caption": "Di tích đền tháp Ziggurat thành Ur, biểu tượng kiến trúc của nền văn minh Lưỡng Hà cổ đại. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

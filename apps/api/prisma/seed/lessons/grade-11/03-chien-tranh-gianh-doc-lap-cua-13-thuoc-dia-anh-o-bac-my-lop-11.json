@@ -3,7 +3,7 @@
   "slug": "03-chien-tranh-gianh-doc-lap-cua-13-thuoc-dia-anh-o-bac-my-lop-11",
   "chapter": "Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản",
   "summary": "Phân tích nguyên nhân, tính chất kép và ý nghĩa lịch sử của Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ (1775–1783).",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 3,
@@ -29,6 +29,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nguyên nhân bùng nổ\n\n- Đến giữa thế kỉ XVIII, kinh tế của 13 thuộc địa Anh ở Bắc Mỹ phát triển nhanh chóng: miền Bắc mạnh về công thương nghiệp, đóng tàu; miền Nam phát triển nông nghiệp đồn điền dựa trên lao động nô lệ da đen.\n- Chính phủ Anh tìm mọi cách kìm hãm kinh tế thuộc địa để phục vụ lợi ích của chính quốc: cấm thuộc địa mở xưởng sản xuất cạnh tranh với Anh, cấm buôn bán trực tiếp với nước ngoài và ban hành hàng loạt sắc thuế vô lí (như **Đạo luật Tem** năm 1765, **Đạo luật Chè** năm 1773).\n- Tháng **12/1773**, sự kiện nhân dân cảng Bô-xtơn ném các thùng chè của Anh xuống biển (*Sự kiện Chè Bô-xtơn*) đã châm ngòi cho cuộc đấu tranh vũ trang.\n\n### 2.2. Diễn biến chính (1775–1783)\n\n- **4/1775:** Chiến tranh bùng nổ tại Lếch-xinh-tơn và Con-coóc. Đại hội Lục địa lần thứ hai cử **Gioóc-giơ Oa-sinh-tơn** làm Tổng chỉ huy quân đội thuộc địa.\n- **4/7/1776:** Đại hội Lục địa thông qua **Bản Tuyên ngôn Độc lập** (do **Tô-mát Giép-phơ-xơn** soạn thảo), tuyên bố 13 thuộc địa thoát li khỏi nước Anh và thành lập **Hợp chúng quốc Hoa Kỳ**, khẳng định quyền bình đẳng, quyền sống, quyền tự do và quyền mưu cầu hạnh phúc của con người.\n- **10/1777:** Quân thuộc địa giành thắng lợi lớn tại **Xa-ra-tô-ga**, tạo bước ngoặt của cuộc chiến tranh và tranh thủ được sự ủng hộ của Pháp, Tây Ban Nha, Hà Lan.\n- **10/1781:** Quân Mỹ và đồng minh Pháp giành thắng lợi quyết định ở **I-oóc-tao**, buộc quân Anh đầu hàng.\n- **9/1783:** Anh kí **Hiệp ước Véc-xai** (tại Pa-ri), chính thức công nhận nền độc lập của 13 thuộc địa.\n- **1787:** Hoa Kỳ ban hành **Hiến pháp**, quy định thể chế **cộng hòa liên bang**, áp dụng nguyên tắc **tam quyền phân lập** (lập pháp – Quốc hội, hành pháp – Tổng thống, tư pháp – Tòa án tối cao).\n\n### 2.3. Tính chất, ý nghĩa và hạn chế\n\n- **Tính chất:** Cuộc chiến tranh mang **tính chất kép**: vừa là cuộc chiến tranh giải phóng dân tộc (lật đổ ách thống trị thực dân Anh), vừa là cuộc cách mạng tư sản (mở đường cho chủ nghĩa tư bản phát triển ở Bắc Mỹ).\n- **Ý nghĩa:** Giải phóng nhân dân Bắc Mỹ khỏi ách thực dân, lập nên quốc gia tư sản đầu tiên ngoài châu Âu, cổ vũ mạnh mẽ phong trào cách mạng ở Pháp và khu vực Mỹ La-tinh.\n- **Hạn chế:** Chế độ nô lệ vẫn được duy trì ở các bang miền Nam; phụ nữ, người lao động nghèo và người da đỏ bản địa chưa được hưởng quyền bầu cử."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
+      "alt": "Bức tranh Tuyên ngôn Độc lập (1819) của họa sĩ John Trumbull",
+      "caption": "Ủy ban soạn thảo trình bày bản Tuyên ngôn Độc lập trước Đại hội Lục địa năm 1776 (tranh của John Trumbull). Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

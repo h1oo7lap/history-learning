@@ -3,7 +3,7 @@
   "slug": "07-boi-canh-thanh-lap-asean-lop-12",
   "chapter": "Chủ đề 2. ASEAN – Những chặng đường lịch sử",
   "summary": "Phân tích bối cảnh lịch sử khu vực và quốc tế dẫn đến sự thành lập Hiệp hội các quốc gia Đông Nam Á (ASEAN) ngày 8/8/1967.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/ASEAN_Flag_(1994).svg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 7,
@@ -29,6 +29,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Bối cảnh quốc tế và khu vực thập niên 1960\n\n- **Bối cảnh quốc tế:**\n  - Cục diện **Chiến tranh lạnh** tiếp tục diễn biến phức tạp, sự đối đầu giữa hai cực Xô – Mỹ tác động mạnh mẽ đến tình hình Đông Nam Á.\n  - Xu thế **liên kết khu vực** trên thế giới đang phát triển, tiêu biểu là sự ra đời của Cộng đồng kinh tế châu Âu (**EEC**, 1957), tạo động lực để các nước Đông Nam Á tìm kiếm con đường hợp tác.\n\n- **Bối cảnh khu vực Đông Nam Á:**\n  - Sau khi giành được độc lập, nhiều nước Đông Nam Á gặp khó khăn về kinh tế, cần hợp tác để phát triển và giảm sự lệ thuộc vào các cường quốc bên ngoài.\n  - Trong khu vực tồn tại nhiều bất đồng, tranh chấp biên giới, lãnh thổ giữa các nước (như giữa Ma-lai-xi-a với In-đô-nê-xi-a và Phi-lip-pin), đòi hỏi một diễn đàn đối thoại để ổn định.\n  - Cuộc **chiến tranh xâm lược Việt Nam của Mỹ** ngày càng mở rộng, làm gia tăng lo ngại về an ninh đối với các nước láng giềng.\n\n### 2.2. Sự thành lập Hiệp hội các quốc gia Đông Nam Á (8/8/1967)\n\nTrước yêu cầu hợp tác để phát triển kinh tế – xã hội và duy trì ổn định khu vực, ngày **8/8/1967**, tại **Băng Cốc (Thái Lan)**, Bộ trưởng Ngoại giao 5 nước gồm **In-đô-nê-xi-a, Ma-lai-xi-a, Phi-lip-pin, Xin-ga-po và Thái Lan** đã kí **Tuyên bố Băng Cốc**, chính thức thành lập **Hiệp hội các quốc gia Đông Nam Á (ASEAN)**.\n\n### 2.3. Mục đích thành lập ASEAN\n\nTheo **Tuyên bố Băng Cốc (1967)**, ASEAN được thành lập nhằm các mục đích chính:\n\n- Thúc đẩy sự tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hóa trong khu vực thông qua hợp tác bình đẳng.\n- Thúc đẩy hòa bình và ổn định khu vực trên cơ sở tôn trọng công lí, luật pháp và các nguyên tắc của Hiến chương Liên hợp quốc.\n- Tăng cường hợp tác giữa các nước thành viên và với các tổ chức quốc tế, khu vực khác.\n\n### 2.4. Ý nghĩa lịch sử\n\n- Đánh dấu bước khởi đầu của tiến trình **liên kết khu vực** tại Đông Nam Á.\n- Tạo khuôn khổ đối thoại, giúp các nước thành viên từng bước giải quyết bất đồng, củng cố hòa bình và tập trung phát triển kinh tế."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ASEAN_Flag_(1994).svg",
+      "alt": "Lá cờ của Hiệp hội các quốc gia Đông Nam Á (ASEAN)",
+      "caption": "Biểu tượng và lá cờ của Hiệp hội các quốc gia Đông Nam Á (ASEAN). Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

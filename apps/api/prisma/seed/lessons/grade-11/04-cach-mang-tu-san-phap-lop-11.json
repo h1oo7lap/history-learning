@@ -3,7 +3,7 @@
   "slug": "04-cach-mang-tu-san-phap-lop-11",
   "chapter": "Chủ đề 1. Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản",
   "summary": "Phân tích tiến trình đi lên đỉnh cao của Cách mạng tư sản Pháp (1789–1794), vai trò của quần chúng nhân dân và ý nghĩa thời đại.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Prise_de_la_Bastille.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 4,
@@ -29,6 +29,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nước Pháp trước cách mạng\n\n- Cuối thế kỉ XVIII, Pháp vẫn là nước nông nghiệp lạc hậu dưới chế độ **quân chủ chuyên chế** của vua **Lu-i XVI**. Ngân khố kiệt quệ vì chiến tranh và chi tiêu xa hoa.\n- Xã hội chia làm **Ba đẳng cấp**: Đẳng cấp thứ nhất (Tăng lữ) và Đẳng cấp thứ hai (Quý tộc) hưởng mọi đặc quyền, không phải nộp thuế; Đẳng cấp thứ ba (tư sản, nông dân, bình dân thành thị) không có quyền lực chính trị nhưng phải gánh mọi loại thuế.\n\n### 2.2. Tiến trình cách mạng đi lên đỉnh cao (1789–1794)\n\n- **Bùng nổ và phái Lập hiến (1789–1792):** Ngày **5/5/1789**, Hội nghị Ba đẳng cấp họp nhưng bế tắc. Ngày **14/7/1789**, quần chúng nhân dân Pa-ri tấn công và chiếm pháo đài **Ba-xti**, mở đầu cách mạng. Tháng **8/1789**, Quốc hội Lập hiến thông qua **Tuyên ngôn Nhân quyền và Dân quyền** (*\"Mọi người sinh ra tự do và bình đẳng về quyền lợi\"*). Năm 1791, Hiến pháp đầu tiên được ban hành, thiết lập chế độ quân chủ lập hiến.\n- **Phái Gi-rông-đanh và nền Cộng hòa thứ nhất (8/1792–6/1793):** Trước nguy cơ phản cách mạng và sự can thiệp của liên quân phong kiến Áo – Phổ, ngày **10/8/1792** nhân dân Pa-ri khởi nghĩa bắt giam vua Lu-i XVI. Tháng **9/1792**, nước Pháp thành lập **nền Cộng hòa thứ nhất**; tháng 1/1793, Lu-i XVI bị xử tử.\n- **Chuyên chính dân chủ Gia-cô-banh — Đỉnh cao của cách mạng (6/1793–7/1794):** Phái Gia-cô-banh (đứng đầu là **Mác-xi-mi-li-êng Rô-be-xpi-e**) nắm quyền trong tình thế Tổ quốc lâm nguy. Chính quyền Gia-cô-banh ban hành các sắc lệnh giải quyết triệt để vấn đề ruộng đất cho nông dân, quy định giá tối đa lương thực, thực hiện tổng động viên và đánh bại liên quân ngoại xâm.\n- **Thoái trào (7/1794):** Ngày **27/7/1794** (9 tháng Te-mi-đo), cuộc đảo chính phản cách mạng nổ ra, Rô-be-xpi-e bị xử tử, cách mạng bước vào thoái trào.\n\n### 2.3. Ý nghĩa lịch sử\n\n- Là cuộc cách mạng tư sản **triệt để nhất** thời cận đại: lật đổ chế độ phong kiến chuyên chế, xóa bỏ tàn dư phong kiến ở nông thôn, giải quyết vấn đề ruộng đất cho nông dân và mở đường cho chủ nghĩa tư bản phát triển.\n- Khẳng định vai trò to lớn của **quần chúng nhân dân** trong việc đẩy cách mạng tiến lên không ngừng.\n- Tư tưởng tự do, bình đẳng, bác ái lan tỏa khắp châu Âu và thế giới, mở ra thời đại thắng lợi của chủ nghĩa tư bản."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prise_de_la_Bastille.jpg",
+      "alt": "Tranh vẽ sự kiện chiếm pháo đài Ba-xti ngày 14/7/1789 của Jean-Pierre Houël",
+      "caption": "Quần chúng nhân dân Pa-ri tấn công và chiếm pháo đài Ba-xti ngày 14/7/1789, mở đầu Cách mạng tư sản Pháp. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

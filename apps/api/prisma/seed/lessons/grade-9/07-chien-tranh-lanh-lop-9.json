@@ -3,7 +3,7 @@
   "slug": "07-chien-tranh-lanh-lop-9",
   "chapter": "Chủ đề 2. Thế giới sau năm 1945",
   "summary": "Tìm hiểu nguyên nhân, các biểu hiện đối đầu căng thẳng của Chiến tranh lạnh (1947–1989) giữa hai khối Đông – Tây và hậu quả đối với thế giới.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlinermauer.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 7,
@@ -29,6 +29,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nguyên nhân và sự khởi đầu\n\nSau Chiến tranh thế giới thứ hai, liên minh chống phát xít giữa Mỹ và Liên Xô nhanh chóng rạn nứt do sự đối lập gay gắt về mục tiêu chiến lược và hệ tư tưởng:\n\n- **Mỹ** vươn lên thành nước tư bản giàu mạnh nhất, nắm độc quyền vũ khí hạt nhân (đến năm 1949) và nuôi tham vọng làm bá chủ thế giới, ngăn chặn ảnh hưởng của chủ nghĩa xã hội.\n- **Liên Xô** chủ trương bảo vệ thành quả chủ nghĩa xã hội, giúp đỡ các nước Đông Âu xây dựng chế độ mới và ủng hộ phong trào giải phóng dân tộc.\n- **Sự kiện khởi đầu:** Tháng **3/1947**, Tổng thống Mỹ **H. Tru-man** đọc diễn văn trước Quốc hội Mỹ (Học thuyết Tru-man), khẳng định sự tồn tại của Liên Xô là mối nguy hiểm đối với thế giới tự do và đề nghị viện trợ khẩn cấp cho Hy Lạp, Thổ Nhĩ Kỳ. Sự kiện này đánh dấu sự khởi đầu của **Chiến tranh lạnh** — cuộc đối đầu căng thẳng toàn diện giữa hai phe tư bản chủ nghĩa (do Mỹ đứng đầu) và xã hội chủ nghĩa (do Liên Xô đứng đầu), không xảy ra xung đột quân sự trực tiếp giữa hai siêu cường nhưng luôn ở trong tình trạng chạy đua vũ trang và đối đầu gay gắt.\n\n### 2.2. Những biểu hiện của Chiến tranh lạnh\n\n- **Về kinh tế:** Mỹ thực hiện **Kế hoạch Mác-san** (6/1947) viện trợ kinh tế để phục hồi Tây Âu và lôi kéo các nước này về phe mình. Đáp lại, Liên Xô và các nước Đông Âu thành lập **Hội đồng Tương trợ kinh tế (SEV)** vào năm 1949.\n- **Về quân sự:** Tháng **4/1949**, Mỹ và các nước phương Tây thành lập khối quân sự **Tổ chức Hiệp ước Bắc Đại Tây Dương (NATO)**. Tháng **5/1955**, Liên Xô và các nước Đông Âu thành lập **Tổ chức Hiệp ước Vác-sa-va**. Hai khối quân sự đối đầu trực diện ở châu Âu.\n- **Chạy đua vũ trang và các cuộc chiến tranh cục bộ:** Hai bên ráo riết sản xuất vũ khí hạt nhân, tên lửa đạn đạo và chạy đua chinh phục vũ trụ. Dù không trực tiếp giao chiến với nhau, Mỹ và Liên Xô can dự vào nhiều cuộc chiến tranh cục bộ ở châu Á, châu Phi, Mỹ La-tinh (như Chiến tranh Triều Tiên 1950–1953, Chiến tranh xâm lược Việt Nam của Mỹ 1954–1975).\n\n### 2.3. Hậu quả và sự chấm dứt Chiến tranh lạnh\n\n- **Hậu quả:** Đẩy thế giới vào tình trạng căng thẳng kéo dài suốt hơn 4 thập kỷ, tiêu tốn nguồn lực tài chính khổng lồ cho chạy đua vũ trang trong khi nhiều khu vực vẫn đói nghèo, bệnh tật; làm nhiều quốc gia bị chia cắt (Đức, Triều Tiên, Việt Nam).\n- **Chấm dứt:** Do cuộc chạy đua vũ trang làm suy yếu cả hai phía (nhất là Liên Xô rơi vào khủng hoảng, còn Mỹ bị suy giảm vị thế kinh tế trước sự vươn lên của Tây Âu và Nhật Bản), tháng **12/1989**, tại đảo Man-ta (Địa Trung Hải), Tổng thống Mỹ **G. Bu-sơ** và Tổng Bí thư Đảng Cộng sản Liên Xô **M. Goóc-ba-chốp** chính thức tuyên bố chấm dứt Chiến tranh lạnh."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlinermauer.jpg",
+      "alt": "Bức tường Béc-lin — biểu tượng của sự chia cắt Đông – Tây trong Chiến tranh lạnh",
+      "caption": "Bức tường Béc-lin, biểu tượng rõ nét của sự đối đầu Đông – Tây thời kỳ Chiến tranh lạnh. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

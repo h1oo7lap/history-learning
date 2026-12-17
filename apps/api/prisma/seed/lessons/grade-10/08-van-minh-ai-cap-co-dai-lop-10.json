@@ -3,7 +3,7 @@
   "slug": "08-van-minh-ai-cap-co-dai-lop-10",
   "chapter": "Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại",
   "summary": "Phân tích cơ sở hình thành và những thành tựu tiêu biểu, ý nghĩa của văn minh Ai Cập cổ đại đối với di sản văn minh nhân loại.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 8,
@@ -32,6 +32,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Cơ sở hình thành văn minh Ai Cập cổ đại\n\n- **Điều kiện tự nhiên:** Nằm ở vùng Đông Bắc châu Phi, dọc lưu vực **sông Nin**. Hằng năm nước sông Nin dâng lên bồi đắp lớp phù sa màu mỡ, tạo điều kiện cho nông nghiệp phát triển sớm (như sử gia Hê-rô-đốt từng viết: *\"Ai Cập là tặng phẩm của sông Nin\"*). Địa hình có sa mạc và biển bao bọc giúp Ai Cập tương đối khép kín và ổn định.\n- **Kinh tế – Xã hội:** Kinh tế nông nghiệp giữ vai trò chủ đạo, kết hợp với thủ công nghiệp (làm giấy pa-pi-rút, dệt vải, luyện đồng) và thương nghiệp. Nhu cầu trị thủy, đắp đê, đào kênh dẫn nước thúc đẩy sự ra đời của nhà nước thống nhất (khoảng năm 3200 TCN) đứng đầu là **Pha-ra-ông** – người nắm quyền tối cao về chính trị và tôn giáo.\n\n### 2.2. Những thành tựu tiêu biểu\n\n- **Chữ viết:** Người Ai Cập sáng tạo ra **chữ tượng hình** (khoảng hơn 3000 năm TCN), ban đầu khắc trên đá, sau viết trên vỏ cây **pa-pi-rút** (nguồn gốc của từ *paper*). Chữ viết giúp ghi chép văn bản hành chính, tôn giáo và truyền lại tri thức.\n- **Thiên văn học và lịch pháp:** Dựa vào chu kì dâng nước của sông Nin và sự vận động của Mặt Trời, họ sáng tạo ra **Dương lịch** với 1 năm có 365 ngày, chia thành 12 tháng, mỗi tháng 30 ngày và 5 ngày lễ cuối năm.\n- **Toán học:** Sử dụng hệ đếm thập phân, biết thực hiện các phép tính cộng trừ, tính diện tích hình tam giác, hình chữ nhật, hình tròn (xấp xỉ số pi là 3,16) và thể tích hình chóp cụt để phục vụ đo đạc ruộng đất và xây dựng.\n- **Y học:** Do tục **ướp xác** để bảo tồn thi thể, người Ai Cập có hiểu biết sâu sắc về giải phẫu cơ thể người, các cơ quan nội tạng và kĩ thuật bào chế thuốc chữa bệnh.\n- **Kiến trúc và điêu khắc:** Tiêu biểu nhất là hệ thống **Kim tự tháp** (nổi bật là quần thể Kim tự tháp Ghi-za của Pha-ra-ông Khê-ốp), tượng **Nhân sư (Sphinx)**, đền Các-nắc và các bức phù điêu tinh xảo.\n\n### 2.3. Ý nghĩa của văn minh Ai Cập cổ đại\n\nVăn minh Ai Cập cổ đại là một trong những cái nôi đầu tiên của văn minh nhân loại. Những thành tựu về lịch pháp, toán học, y học và kĩ thuật xây dựng của người Ai Cập đã đặt nền móng quan trọng cho sự phát triển của khoa học và nghệ thuật thế giới cổ đại (đặc biệt ảnh hưởng mạnh tới Hy Lạp – La Mã)."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg",
+      "alt": "Quần thể Kim tự tháp Ghi-za ở Ai Cập",
+      "caption": "Quần thể Kim tự tháp Ghi-za – công trình kiến trúc tiêu biểu của văn minh Ai Cập cổ đại. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

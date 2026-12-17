@@ -3,7 +3,7 @@
   "slug": "04-cac-cuoc-phat-kien-dia-li-lop-7",
   "chapter": "Chủ đề 1. Tây Âu thời trung đại",
   "summary": "Tìm hiểu nguyên nhân, các cuộc hải trình vĩ đại của C. Cô-lôm-bô, V. đa Ga-ma, Ph. Ma-gien-lăng và hệ quả lịch sử của phát kiến địa lí.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa-Maria.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 4,
@@ -29,6 +29,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nguyên nhân và điều kiện của các cuộc phát kiến địa lí\n\n- **Nguyên nhân kinh tế**: Từ giữa thế kỉ XV, sản xuất phát triển làm tăng nhu cầu về **vàng bạc, hương liệu, tơ lụa và thị trường** ở phương Đông (Ấn Độ, Trung Quốc).\n- **Con đường buôn bán bị tắc nghẽn**: Sau khi người Thổ Nhĩ Kì (Ốt-tô-man) chiếm Công-xtan-ti-nốp (1453), con đường giao thương truyền thống từ châu Âu sang phương Đông qua Địa Trung Hải bị kiểm soát và đánh thuế rất nặng.\n- **Điều kiện khoa học – kĩ thuật**: Người châu Âu đã hiểu biết hơn về đại dương, tin rằng Trái Đất hình cầu; sử dụng **la bàn, bản đồ hàng hải** và đóng được loại tàu buồm lớn **Ca-ra-ven** có khả năng vượt đại dương.\n- **Bồ Đào Nha** và **Tây Ban Nha** là hai quốc gia tiên phong tài trợ cho các cuộc thám hiểm đường biển.\n\n### 2.2. Các cuộc phát kiến địa lí tiêu biểu\n\n- **Năm 1487**: Nhà thám hiểm Bồ Đào Nha **B. Đi-a-xơ** dẫn đầu đoàn thuyền đi dọc bờ tây châu Phi, vòng qua điểm cực Nam châu Phi (sau này được đặt tên là **Mũi Hảo Vọng**).\n- **Năm 1492**: **C. Cô-lôm-bô** (được Tây Ban Nha tài trợ) vượt Đại Tây Dương về hướng Tây, đặt chân lên vùng đất mới mà sau này được xác định là **châu Mỹ**.\n- **Năm 1497 – 1498**: **V. đa Ga-ma** (người Bồ Đào Nha) đi vòng qua Mũi Hảo Vọng, vượt Ấn Độ Dương và cập bến **Ca-li-cút** (tây nam Ấn Độ), mở ra con đường biển từ châu Âu sang châu Á.\n- **Năm 1519 – 1522**: Đoàn thám hiểm do **Ph. Ma-gien-lăng** chỉ huy (dưới cờ Tây Ban Nha) xuất phát đi về hướng Tây, vượt Đại Tây Dương, qua eo biển phía nam châu Mỹ tiến vào Thái Bình Dương (ông hi sinh tại Phi-líp-pin, đoàn thuyền tiếp tục hành trình về Tây Ban Nha), hoàn thành **chuyến đi vòng quanh thế giới bằng đường biển đầu tiên**.\n\n### 2.3. Hệ quả lịch sử\n\n- **Mặt tích cực**:\n  - Tìm ra những vùng đất mới, châu lục mới, mở rộng phạm vi giao lưu giữa các châu lục.\n  - Chứng minh thực tế **Trái Đất hình cầu**, làm phong phú tri thức địa lí và khoa học.\n  - Thúc đẩy thương mại quốc tế phát triển, tạo điều kiện cho quá trình tích lũy tư bản ban đầu và sự ra đời của **chủ nghĩa tư bản** ở châu Âu.\n- **Mặt tiêu cực**:\n  - Mở đầu quá trình thực dân châu Âu xâm chiếm, cướp bóc tài nguyên ở châu Mỹ, châu Phi và châu Á.\n  - Làm bùng phát nạn **buôn bán nô lệ da đen** từ châu Phi sang châu Mỹ, gây ra nhiều đau thương cho nhân loại và sự tàn phá nền văn hóa bản địa."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa-Maria.jpg",
+      "alt": "Bản phục dựng tàu buồm Santa María của C. Cô-lôm-bô",
+      "caption": "Bản phục dựng tàu buồm Santa María – soái hạm trong chuyến hải trình năm 1492 của C. Cô-lôm-bô. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

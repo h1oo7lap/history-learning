@@ -3,7 +3,7 @@
   "slug": "08-ai-cap-co-dai-lop-6",
   "chapter": "Chủ đề 3. Xã hội cổ đại phương Đông",
   "summary": "Tìm hiểu điều kiện tự nhiên gắn với sông Nin, quá trình thống nhất nhà nước và những thành tựu văn hóa rực rỡ của Ai Cập cổ đại.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 8,
@@ -29,6 +29,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Điều kiện tự nhiên – \"Ai Cập là tặng phẩm của sông Nin\"\n\nAi Cập cổ đại nằm ở vùng **Đông Bắc châu Phi**, dọc theo hạ lưu **sông Nin** – con sông dài nhất thế giới.\n\n- Hằng năm, từ tháng 6 đến tháng 10, nước sông Nin dâng cao mang theo lượng **phù sa màu mỡ** bồi đắp cho hai bên bờ, tạo thành dải đồng bằng phì nhiêu giữa vùng sa mạc khô cằn.\n- Sông Nin không chỉ cung cấp nước tưới và phù sa cho **nông nghiệp trồng lúa mì, lúa mạch**, mà còn là tuyến **giao thông đường thủy** huyết mạch nối liền miền Thượng và miền Hạ Ai Cập, thúc đẩy giao lưu kinh tế và thống nhất đất nước.\n\n### 2.2. Quá trình thành lập nhà nước Ai Cập cổ đại\n\n- Từ thiên niên kỉ IV TCN, các công xã (gọi là các *Nôm*) đã hình thành dọc theo sông Nin, sau hợp nhất thành hai vương quốc: Thượng Ai Cập (phía Nam) và Hạ Ai Cập (phía Bắc).\n- Khoảng năm **3000 TCN**, vua **Na-mơ** (còn gọi là Mê-nét) đã thống nhất Thượng và Hạ Ai Cập, lập ra nhà nước Ai Cập thống nhất.\n- Đứng đầu nhà nước là **Pha-ra-ông** (nghĩa là \"Ngôi nhà lớn\"), nắm mọi quyền hành tối cao về chính trị, quân sự và tôn giáo (được coi là hiện thân của thần linh). Giúp việc cho Pha-ra-ông là bộ máy quan lại các cấp.\n\n### 2.3. Những thành tựu văn hóa tiêu biểu\n\nNgười Ai Cập cổ đại đã để lại cho nhân loại nhiều di sản rực rỡ:\n\n- **Chữ viết:** Sáng tạo ra **chữ tượng hình** (vẽ hình sự vật để biểu đạt ý nghĩa) từ khoảng 3000 TCN, khắc trên đá hoặc viết trên thân cây **pa-pi-rút** (Papyrus – nguồn gốc từ *paper* trong tiếng Anh).\n- **Thiên văn và lịch pháp:** Dựa vào chu kì mọc của sao Thiên Lang và mực nước sông Nin, họ lập ra **Dương lịch cổ** (1 năm có 365 ngày, chia làm 12 tháng).\n- **Toán học:** Giỏi số học và hình học (phục vụ đo đạc lại ruộng đất sau mùa lũ và xây dựng công trình). Họ đã biết tính diện tích hình tam giác, hình chữ nhật và tìm ra số $\\pi \\approx 3{,}16$.\n- **Y học:** Nhờ tục **ướp xác**, người Ai Cập hiểu rõ cấu tạo cơ thể người và đạt trình độ cao trong phẫu thuật, chữa bệnh.\n- **Kiến trúc và điêu khắc:** Xây dựng nhiều công trình kì vĩ như các **Kim tự tháp** (lăng mộ của Pha-ra-ông, tiêu biểu là Kim tự tháp Kê-ốp cao gần 147 m ở Ghi-da), tượng **Nhân sư** và các đền thờ thần."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg",
+      "alt": "Quần thể Kim tự tháp Giza ở Ai Cập cổ đại",
+      "caption": "Quần thể Kim tự tháp Giza, công trình kiến trúc kỳ vĩ của Ai Cập cổ đại. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

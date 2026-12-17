@@ -3,7 +3,7 @@
   "slug": "08-cac-trieu-dai-duong-tong-nguyen-minh-thanh-lop-7",
   "chapter": "Chủ đề 2. Trung Quốc thời phong kiến",
   "summary": "Tìm hiểu đặc điểm tổ chức bộ máy nhà nước, chính sách đối nội – đối ngoại tiêu biểu của các triều đại Đường, Tống, Nguyên, Minh, Thanh.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Panorama_1.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 8,
@@ -29,6 +29,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Thời Đường và thời Tống: Hoàn thiện bộ máy hành chính\n\n- **Nhà Đường**:\n  - Củng cố chế độ **quân chủ chuyên chế trung ương tập quyền** với mô hình **Tam tỉnh – Lục bộ** ở trung ương; cử người thân tín đi cai quản các địa phương.\n  - Thực hiện chế độ **quân điền** (chia ruộng đất công cho nông dân cày cấy và nộp thuế), đồng thời giảm nhẹ tô thuế, lao dịch.\n  - Hoàn thiện chế độ **khoa cử** để tuyển chọn quan lại có tài đức, hạn chế đặc quyền của quý tộc.\n  - Đối ngoại: Mở rộng giao lưu kinh tế, văn hóa qua **Con đường Tơ lụa**, nhưng đồng thời tiến hành chiến tranh bành trướng ra xung quanh.\n- **Nhà Tống**:\n  - Tập trung quyền lực về trung ương, tách quyền hành chính, tài chính và quân sự ở địa phương để tránh nạn cát cứ.\n  - Thực hiện các chính sách khuyến khích nông nghiệp (miễn giảm thuế, khai hoang, đắp đê) và mở rộng buôn bán; từng có cuộc cải cách của **Vương An Thạch** nhưng không thành công hoàn toàn.\n\n### 2.2. Thời Nguyên: Chính sách phân biệt dân tộc\n\n- Nhà Nguyên thiết lập bộ máy cai trị chặt chẽ từ trung ương (Trung thư tỉnh) đến địa phương (Hành trung thư tỉnh).\n- Để duy trì sự thống trị của thiểu số người Mông Cổ, nhà Nguyên chia cư dân cả nước thành **4 hạng** với địa vị pháp lí bất bình đẳng:\n  1. **Người Mông Cổ** (địa vị cao nhất, nắm mọi quyền hành).\n  2. **Người Sắc mục** (các dân tộc Tây Vực, Trung Á).\n  3. **Người Hán** (cư dân miền Bắc Trung Quốc).\n  4. **Người Nam** (cư dân miền Nam Trung Quốc – bị chèn ép nặng nề nhất).\n- Chính sách này làm mâu thuẫn dân tộc và giai cấp trở nên vô cùng sâu sắc, dẫn tới nhiều cuộc khởi nghĩa lật đổ triều Nguyên.\n\n### 2.3. Thời Minh – Thanh: Đỉnh cao chuyên chế và \"bế quan tỏa cảng\"\n\n- **Tập quyền tối cao**:\n  - Thời Minh, Hoàng đế Minh Thái Tổ (Chu Nguyên Chương) **bãi bỏ chức Thừa tướng**, trực tiếp nắm quyền điều hành Lục bộ, quyền lực Hoàng đế đạt mức tuyệt đối.\n  - Thời Thanh, lập ra **Quân cơ xứ** giúp Hoàng đế quyết định mọi việc quân sự và chính trị trọng đại; áp dụng chính sách đồng hóa và kiểm soát tư tưởng gắt gao (\"văn tự ngục\").\n- **Chính sách đối ngoại \"bế quan tỏa cảng\"**:\n  - Từ giữa thời Minh và đặc biệt dưới thời Thanh, triều đình hạn chế hoặc cấm đoán việc buôn bán, giao lưu với nước ngoài (chỉ mở một cửa khẩu Quảng Châu dưới sự kiểm soát chặt chẽ).\n  - Hệ quả: Khiến Trung Quốc tự cô lập khỏi thế giới bên ngoài, bỏ lỡ các thành tựu khoa học – kĩ thuật của châu Âu và dần **tụt hậu** vào thế kỉ XIX."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Panorama_1.jpg",
+      "alt": "Toàn cảnh Tử Cấm Thành ở Bắc Kinh",
+      "caption": "Toàn cảnh Tử Cấm Thành ở Bắc Kinh – hoàng cung của các triều đại Minh, Thanh. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

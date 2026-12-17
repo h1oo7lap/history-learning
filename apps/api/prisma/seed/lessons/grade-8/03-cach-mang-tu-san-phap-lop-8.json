@@ -3,7 +3,7 @@
   "slug": "03-cach-mang-tu-san-phap-lop-8",
   "chapter": "Chủ đề 1. Châu Âu và Bắc Mỹ thời cận đại",
   "summary": "Tìm hiểu bối cảnh 3 đẳng cấp trong xã hội Pháp, diễn biến Cách mạng tư sản Pháp 1789 từ phá ngục Ba-xti đến nền chuyên chính Gia-cô-banh và ý nghĩa lịch sử.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Prise_de_la_Bastille.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 3,
@@ -29,6 +29,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nước Pháp trước cách mạng\n\nCuối thế kỉ XVIII, nước Pháp vẫn là một quốc gia nông nghiệp lạc hậu dưới chế độ quân chủ chuyên chế do vua **Lu-i XVI** đứng đầu. Công thương nghiệp tư bản chủ nghĩa tuy đã phát triển nhưng bị thuế khóa nặng nề, đơn vị đo lường không thống nhất và các đặc quyền phong kiến kìm hãm.\n\nXã hội Pháp chia thành **ba đẳng cấp** có quyền lợi đối lập sâu sắc:\n\n- **Đẳng cấp thứ nhất (Tăng lữ)** và **Đẳng cấp thứ hai (Quý tộc):** Chiếm số ít dân số nhưng nắm giữ mọi chức vụ cao trong bộ máy nhà nước và quân đội, có nhiều đặc quyền và **không phải nộp thuế**.\n- **Đẳng cấp thứ ba:** Gồm **tư sản, nông dân và bình dân thành thị**, chiếm khoảng 98% dân số. Họ làm ra toàn bộ của cải cho xã hội, phải đóng mọi thứ thuế nặng nề nhưng **không có quyền lợi chính trị**.\n\nCùng lúc đó, trào lưu **Triết học Ánh sáng** (với các nhà tư tưởng tiêu biểu như Mông-te-xki-ơ, Vôn-te, G. G. Rút-xô) phê phán gay gắt chế độ phong kiến chuyên chế và Giáo hội, dọn đường về mặt tư tưởng cho cách mạng.\n\n### 2.2. Diễn biến chính của Cách mạng tư sản Pháp (1789–1794)\n\n- **Ngày 14/7/1789:** Khi vua Lu-i XVI tập trung quân đội định giải tán Quốc hội Lập hiến, quần chúng nhân dân Pa-ri đã nổi dậy vũ trang, tấn công và chiếm **ngục Ba-xti** – biểu tượng của chế độ phong kiến chuyên chế. Sự kiện này mở đầu cho Cách mạng tư sản Pháp (nay là ngày Quốc khánh Pháp).\n- **Tháng 8/1789:** Quốc hội Lập hiến thông qua **_Tuyên ngôn Nhân quyền và Dân quyền_** với khẩu hiệu nổi tiếng: *\"Tự do – Bình đẳng – Bác ái\"*.\n- **Tháng 9/1792:** Trước sự câu kết của nhà vua với liên quân phong kiến châu Âu, nhân dân Pa-ri tiếp tục nổi dậy. Vua Lu-i XVI bị bắt giam (và bị xử tử đầu năm 1793), nước Pháp thành lập nền **Cộng hòa thứ nhất**.\n- **Năm 1793–1794:** Trước thù trong giặc ngoài uy hiếp, phái **Gia-cô-banh** do **M. Rô-be-spie** đứng đầu lên nắm quyền, thiết lập nền **chuyên chính dân chủ cách mạng**. Chính quyền Gia-cô-banh đã chia ruộng đất công cho nông dân, ban hành giá tối đa với lương thực để bảo vệ người nghèo và tổng động viên toàn dân đánh tan liên quân phong kiến nước ngoài.\n- **Tháng 7/1794:** Cuộc đảo chính của tư sản phản cách mạng lật đổ phái Gia-cô-banh, Rô-be-spie bị xử tử. Cách mạng đi xuống và kết thúc vào năm 1799 khi Na-pô-lê-ông Bô-na-pác thiết lập chế độ độc tài.\n\n### 2.3. Ý nghĩa và tính chất\n\nCách mạng tư sản Pháp (1789–1794) được xem là **cuộc cách mạng tư sản triệt để nhất** vì đã lật đổ tận gốc chế độ phong kiến chuyên chế ở Pháp, giải quyết được vấn đề ruộng đất cho nông dân, xóa bỏ nghĩa vụ phong kiến và mở đường cho chủ nghĩa tư bản phát triển mạnh mẽ. Đồng thời, cách mạng còn làm lung lay chế độ phong kiến khắp châu Âu và cổ vũ phong trào đấu tranh dân chủ trên thế giới."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prise_de_la_Bastille.jpg",
+      "alt": "Tranh màu nước Sự kiện tấn công pháo đài Bastille (1789) của Jean-Pierre Houël",
+      "caption": "Quần chúng nhân dân Paris tấn công pháo đài Bastille ngày 14/7/1789, mở đầu Cách mạng tư sản Pháp. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

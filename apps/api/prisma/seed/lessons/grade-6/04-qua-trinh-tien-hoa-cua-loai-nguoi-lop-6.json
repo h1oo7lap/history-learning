@@ -3,7 +3,7 @@
   "slug": "04-qua-trinh-tien-hoa-cua-loai-nguoi-lop-6",
   "chapter": "Chủ đề 2. Nguồn gốc loài người",
   "summary": "Tìm hiểu nguồn gốc loài người, các giai đoạn tiến hóa từ Vượn người đến Người tối cổ và Người tinh khôn cùng dấu tích ở Đông Nam Á – Việt Nam.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Skull_evolution.png",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 4,
@@ -29,6 +29,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Các giai đoạn tiến hóa của loài người\n\nKhoa học đã chứng minh loài người ngày nay là kết quả của một quá trình tiến hóa lâu dài hàng triệu năm từ một nhánh của loài **Vượn người** cổ:\n\n- **Vượn người (khoảng 6 – 5 triệu năm trước):** Sinh sống chủ yếu ở vùng rừng rậm châu Phi, di chuyển bằng bốn chi (đôi khi có thể đứng bằng hai chân sau), biết dùng cành cây, hòn đá có sẵn để kiếm ăn.\n- **Người tối cổ (xuất hiện cách đây khoảng 4 triệu năm):** Là bước nhảy vọt đầu tiên từ động vật thành người. Người tối cổ đã hoàn toàn **đi thẳng bằng hai chân**, hai tay được giải phóng để cầm nắm và **chế tạo công cụ lao động** bằng đá thô sơ (ghè đẽo một mặt), đồng thời biết sử dụng và giữ **lửa** để sưởi ấm, nướng chín thức ăn và xua đuổi thú dữ. Tuy nhiên, trán họ vẫn còn thấp, bợt ra sau và hộp sọ nhỏ.\n- **Người tinh khôn (Homo sapiens, xuất hiện cách đây khoảng 15 vạn năm):** Có cấu tạo cơ thể hoàn chỉnh như người ngày nay (xương cốt nhỏ hơn, trán cao, hộp sọ lớn, bàn tay khéo léo). Họ biết chế tạo công cụ đá tinh xảo hơn, sáng tạo ra cung tên, làm đồ trang sức và biết tư duy, giao tiếp bằng ngôn ngữ phát triển.\n\nTrong suốt quá trình đó, **lao động** đóng vai trò quyết định giúp đôi tay ngày càng khéo léo, bộ não phát triển và hình thành ngôn ngữ.\n\n### 2.2. Dấu tích của Người tối cổ ở Đông Nam Á và Việt Nam\n\nĐông Nam Á là một trong những khu vực phát hiện được nhiều dấu tích sớm của quá trình tiến hóa loài người:\n\n- **Ở Đông Nam Á:** Các nhà khảo cổ đã tìm thấy hóa thạch xương sọ, răng của Người tối cổ trên đảo **Gia-va** (In-đô-nê-xi-a), vùng **Pôn-đa-ung** (Mi-an-ma), cùng nhiều công cụ đá ghè đẽo có niên đại hàng trăm nghìn năm.\n- **Ở Việt Nam:** Nhiều di tích quan trọng chứng minh Việt Nam là một trong những chiếc nôi của loài người:\n  - Hang **Thẩm Khuyên, Thẩm Hai** (Lạng Sơn): Phát hiện răng hóa thạch của Người tối cổ có niên đại khoảng 40 – 50 vạn năm trước.\n  - **Núi Đọ** (Thanh Hóa), **Xuân Lộc** (Đồng Nai), **An Khê** (Gia Lai): Phát hiện hàng nghìn công cụ đá ghè đẽo thô sơ của Người tối cổ (riêng di tích An Khê có niên đại lên tới khoảng 80 vạn năm trước).\n\nSang giai đoạn **Người tinh khôn**, dấu tích còn được tìm thấy rộng khắp ở mái đá **Ngườm** (Thái Nguyên), **Sơn Vi** (Phú Thọ) và nhiều hang động miền núi phía Bắc, Bắc Trung Bộ."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Skull_evolution.png",
+      "alt": "Sơ đồ tiến hóa hộp sọ loài người qua các thời kỳ",
+      "caption": "Sơ đồ minh họa sự tiến hóa hộp sọ từ các loài linh trưởng cổ đến Người tinh khôn. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

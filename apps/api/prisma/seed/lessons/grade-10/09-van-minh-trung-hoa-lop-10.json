@@ -3,7 +3,7 @@
   "slug": "09-van-minh-trung-hoa-lop-10",
   "chapter": "Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại",
   "summary": "Khám phá nền văn minh Trung Hoa cổ – trung đại với chữ viết, tư tưởng triết học (Nho – Đạo – Pháp – Mặc), văn học, sử học và Tứ đại phát minh.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Wall_of_China_at_Jinshanling.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 9,
@@ -30,6 +30,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Cơ sở hình thành\n\n- **Tự nhiên và kinh tế:** Hình thành trên lưu vực hai con sông lớn là **Hoàng Hà** và **Trường Giang** với đồng bằng châu thổ rộng lớn, thuận lợi cho nông nghiệp trồng kê và lúa nước, kết hợp thủ công nghiệp (tơ lụa, gốm sứ) và thương mại (Con đường Tơ lụa).\n- **Chính trị – xã hội:** Trải qua nhiều triều đại nối tiếp liên tục từ thời cổ đại (Hạ, Thương, Chu, Tần, Hán) đến trung đại (Đường, Tống, Nguyên, Minh, Thanh) dưới chế độ quân chủ chuyên chế trung ương tập quyền.\n\n### 2.2. Những thành tựu tiêu biểu\n\n- **Chữ viết:** Bắt đầu từ **chữ Giáp cốt** (khắc trên mai rùa, xương thú thời Thương), phát triển qua chữ Kim văn, Tiểu triện (thống nhất dưới thời Tần Thủy Hoàng) và hoàn chỉnh thành **chữ Hán**.\n- **Tư tưởng và tôn giáo:** Thời Xuân Thu – Chiến Quốc bùng nổ phong trào \"Bách gia chư tử\" với các trường phái lớn:\n  - **Nho gia** (Khổng Tử, Mạnh Tử): Đề cao đạo đức, lễ nghĩa, trật tự xã hội và vai trò giáo hóa của người quân tử.\n  - **Đạo gia** (Lão Tử, Trang Tử): Chủ trương sống thuận theo tự nhiên, vô vi.\n  - **Pháp gia** (Hàn Phi Tử): Nhấn mạnh trị nước bằng pháp luật nghiêm minh.\n  - **Mặc gia** (Mặc Tử): Đề cao tư tưởng \"kiêm ái\" (yêu thương mọi người).\n  - Ngoài ra, **Phật giáo** từ Ấn Độ du nhập vào Trung Hoa (từ thời Hán) và phát triển mạnh thời Đường, dung hợp với Nho – Đạo.\n- **Văn học và Sử học:**\n  - Văn học rực rỡ với *Kinh Thi*, **Thơ Đường** (Lý Bạch, Đỗ Phủ, Bạch Cư Dị) và tiểu thuyết chương hồi thời Minh – Thanh (*Tam quốc diễn nghĩa*, *Thủy hử*, *Tây du kí*, *Hồng lâu mộng*).\n  - Sử học phát triển sớm với bộ *Sử kí* đồ sộ của **Tư Mã Thiên** (thời Hán) và hệ thống \"Nhị thập tứ sử\".\n- **Khoa học – kĩ thuật:** Nổi bật nhất là **Tứ đại phát minh**: **kĩ thuật làm giấy** (Thái Luân cải tiến thời Đông Hán), **nghề in** (in khắc bản thời Đường, in chữ rời của Tất Thăng thời Tống), **la bàn** và **thuốc súng**. Ngoài ra còn có **địa động nghi** (máy đo động đất) của Trương Hành, tính số pi chính xác đến 7 chữ số thập phân của Tổ Xung Chi.\n- **Kiến trúc – điêu khắc:** Vạn Lý Trường Thành, Tử Cấm Thành (Cố Cung Bắc Kinh), Lăng mộ Tần Thủy Hoàng với đội quân đất nung.\n\n### 2.3. Ý nghĩa và ảnh hưởng\n\nVăn minh Trung Hoa có sức sống bền bỉ và ảnh hưởng sâu rộng tới các nước láng giềng Đông Á (Việt Nam, Triều Tiên, Nhật Bản). Đặc biệt, **Tứ đại phát minh** khi truyền sang thế giới Ả Rập và châu Âu đã góp phần thúc đẩy mạnh mẽ thời kì Phục hưng và các cuộc phát kiến địa lí."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Wall_of_China_at_Jinshanling.jpg",
+      "alt": "Vạn Lý Trường Thành tại đoạn Kim Sơn Lĩnh, Trung Quốc",
+      "caption": "Vạn Lý Trường Thành tại đoạn Kim Sơn Lĩnh – công trình kiến trúc vĩ đại của văn minh Trung Hoa. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

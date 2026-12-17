@@ -3,7 +3,7 @@
   "slug": "10-an-do-co-dai-lop-6",
   "chapter": "Chủ đề 3. Xã hội cổ đại phương Đông",
   "summary": "Tìm hiểu nền văn minh lưu vực sông Ấn – sông Hằng, chế độ đẳng cấp Vác-na và những di sản văn hóa, tôn giáo lớn của Ấn Độ cổ đại.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Bath_of_Mohenjo-daro.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 10,
@@ -29,6 +29,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Điều kiện tự nhiên của Ấn Độ cổ đại\n\nẤn Độ là một bán đảo rộng lớn ở khu vực **Nam Á**, phía Bắc được che chắn bởi dãy núi Hi-ma-lay-a hùng vĩ, ba mặt còn lại giáp Ấn Độ Dương.\n\n- Ở miền Bắc Ấn Độ có hai con sông lớn bồi đắp nên hai đồng bằng phì nhiêu là **sông Ấn** (Indus, ở phía Tây Bắc) và **sông Hằng** (Ganges, ở phía Đông Bắc).\n- Khoảng năm **2500 TCN**, những thành thị cổ đại đầu tiên đã xuất hiện dọc lưu vực sông Ấn, tiêu biểu là hai đô thị được quy hoạch hiện đại lúc bấy giờ là **Mô-hen-giô Đa-rô** và **Ha-ráp-pa**.\n- Đến khoảng năm **1500 TCN**, người A-ri-a từ vùng Trung Á di cư vào Bắc Ấn, mở rộng địa bàn cư trú sang lưu vực sông Hằng và lập nên các quốc gia cổ đại (nổi bật là vương triều Mô-ri-a vào thế kỉ IV – II TCN).\n\n### 2.2. Chế độ đẳng cấp Vác-na\n\nSau khi chinh phục và chung sống với cư dân bản địa, người A-ri-a đã thiết lập **chế độ đẳng cấp Vác-na** (Varna) phân chia xã hội thành 4 đẳng cấp khắt khe dựa trên nguồn gốc xuất thân:\n\n1. **Bra-man (Brahman):** Tăng lữ, giáo sĩ – giữ vị trí cao nhất, lo việc tế lễ và truyền giảng tôn giáo.\n2. **Ksa-tri-a (Kshatriya):** Quý tộc, chiến binh – nắm quyền cai trị và bảo vệ đất nước.\n3. **Vai-si-a (Vaishya):** Nông dân, thợ thủ công, thương nhân – lực lượng sản xuất và đóng thuế.\n4. **Su-đra (Shudra):** Những người có địa vị thấp kém nhất, phải phục vụ cho ba đẳng cấp trên.\n\nQuy định của chế độ Vác-na rất khắc nghiệt: con cái sinh ra thuộc đẳng cấp nào suốt đời ở đẳng cấp đó, người khác đẳng cấp không được kết hôn với nhau.\n\n### 2.3. Những thành tựu văn hóa tiêu biểu\n\nẤn Độ cổ đại là một trong những cái nôi văn minh lớn có ảnh hưởng sâu rộng đến toàn châu Á (đặc biệt là Đông Nam Á):\n\n- **Tôn giáo:** Ấn Độ là nơi ra đời của hai tôn giáo lớn trên thế giới là **Hin-đu giáo (Ấn Độ giáo)** và **Phật giáo** (do Tất-đạt-đa Cồ-đàm sáng lập vào thế kỉ VI TCN với tư tưởng bình đẳng, từ bi, bác ái).\n- **Chữ viết và văn học:** Sáng tạo ra **chữ Phạn (Sanskrit)** làm cơ sở cho nhiều chữ viết ở Đông Nam Á sau này; để lại hai bộ sử thi đồ sộ là *Ma-ha-bha-ra-ta* và *Ra-ma-y-a-na*.\n- **Toán học:** Sáng tạo ra **hệ thống 10 chữ số (từ 0 đến 9)**, đặc biệt là việc phát minh ra **số 0**, giúp việc tính toán trở nên thuận tiện (sau này người Ả Rập tiếp thu và truyền sang châu Âu, thường gọi nhầm là chữ số Ả Rập).\n- **Kiến trúc và điêu khắc:** Xây dựng nhiều công trình kì vĩ mang đậm dấu ấn tôn giáo như **Đại bảo tháp San-chi** và hệ thống **chùa hang A-gian-ta**."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Bath_of_Mohenjo-daro.jpg",
+      "alt": "Hồ tắm lớn tại di chỉ Mohenjo-daro của văn minh sông Ấn",
+      "caption": "Di tích Hồ tắm lớn (Great Bath) tại đô thị cổ Mohenjo-daro thuộc nền văn minh sông Ấn. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

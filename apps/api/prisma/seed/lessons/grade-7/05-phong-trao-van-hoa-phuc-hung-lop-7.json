@@ -3,7 +3,7 @@
   "slug": "05-phong-trao-van-hoa-phuc-hung-lop-7",
   "chapter": "Chủ đề 1. Tây Âu thời trung đại",
   "summary": "Tìm hiểu phong trào Văn hóa Phục hưng (thế kỉ XIV – XVII) đề cao giá trị con người, khoa học tự nhiên và chống lại sự kìm hãm của Giáo hội phong kiến.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 5,
@@ -30,6 +30,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Bối cảnh ra đời và tư tưởng cốt lõi\n\n- Đến thế kỉ XIV, ở các thành thị giàu có của **I-ta-li-a** (như Phlo-ren-xơ, Vơ-ni-dơ, Mi-lan), quan hệ sản xuất tư bản chủ nghĩa bắt đầu nảy sinh. Giai cấp **tư sản** mới ra đời có tiềm lực kinh tế nhưng lại bị Giáo hội Thiên Chúa và chế độ phong kiến kìm hãm về tư tưởng.\n- Vì vậy, giai cấp tư sản phát động phong trào **Văn hóa Phục hưng** (thế kỉ XIV – XVII) nhằm khôi phục những giá trị tinh hoa của nền văn hóa **Hy Lạp – Rô-ma cổ đại**, đồng thời xây dựng một nền văn hóa mới của mình.\n- Tư tưởng cốt lõi của phong trào là **chủ nghĩa nhân văn**:\n  - Đề cao **giá trị, trí tuệ và quyền tự do cá nhân** của con người.\n  - Lên án sự hà khắc, giả dối của Giáo hội Thiên Chúa và giai cấp phong kiến lỗi thời.\n  - Đề cao **lí trí và khoa học thực nghiệm**, khuyến khích khám phá tự nhiên.\n\n### 2.2. Những thành tựu và danh nhân tiêu biểu\n\n- **Văn học**:\n  - **Đan-tê** (I-ta-li-a) với tác phẩm *Thần khúc*.\n  - **W. Sếch-xpia** (Anh) – nhà soạn kịch vĩ đại với *Rô-mê-ô và Giu-li-ét*, *Hăm-lét*, *Ô-ten-lô*.\n  - **M. Xéc-van-téc** (Tây Ban Nha) với tiểu thuyết *Đôn Ki-hô-tê* châm biếm xã hội quý tộc phong kiến lỗi thời.\n- **Hội họa và điêu khắc**:\n  - **Lê-ô-na đơ Vanh-xi** (I-ta-li-a) – họa sĩ, nhà bác học thiên tài với hai kiệt tác *Nàng Mô-na Li-sa* và *Bữa ăn tối cuối cùng*.\n  - **Mi-ken-lăng-giơ** (I-ta-li-a) nổi tiếng với *Tượng Đa-vít*, *Tượng Mô-i-dơ* và các bức bích họa trên trần nhà thờ Xích-xtin.\n  - **Ra-pha-en** với các bức tranh về Đức Mẹ và *Trường học A-ten*.\n- **Khoa học tự nhiên**:\n  - **N. Cô-péc-ních** (Ba Lan) đề xuất thuyết **Nhật tâm** (Mặt Trời là trung tâm, Trái Đất quay quanh Mặt Trời), bác bỏ thuyết Địa tâm của Giáo hội.\n  - **G. Bru-nô** và **G. Ga-li-lê** (I-ta-li-a) bảo vệ và phát triển thuyết Nhật tâm; Ga-li-lê chế tạo kính thiên văn, đặt nền móng cho vật lí học và thiên văn học hiện đại.\n\n### 2.3. Ý nghĩa lịch sử\n\n- Phong trào Văn hóa Phục hưng là cuộc đấu tranh công khai đầu tiên trên lĩnh vực văn hóa, tư tưởng của giai cấp tư sản chống lại chế độ phong kiến.\n- Góp phần giải phóng tư tưởng con người khỏi sự ràng buộc của thần học trung cổ, mở đường cho sự phát triển vượt bậc của khoa học, nghệ thuật và văn hóa châu Âu thời cận đại."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+      "alt": "Tranh Nàng Mô-na Li-sa của Lê-ô-na đơ Vanh-xi",
+      "caption": "Kiệt tác hội họa Nàng Mô-na Li-sa của danh họa Lê-ô-na đơ Vanh-xi thời Phục hưng. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

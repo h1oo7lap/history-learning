@@ -3,7 +3,7 @@
   "slug": "10-an-do-thoi-phong-kien-lop-7",
   "chapter": "Chủ đề 3. Ấn Độ và Đông Nam Á thời trung đại",
   "summary": "Tìm hiểu các triều đại phong kiến tiêu biểu của Ấn Độ (Gúp-ta, Hồi giáo Đê-li, Mô-gôn) và nền văn hóa đậm đà bản sắc dân tộc.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal,_Agra,_India_edit3.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 10,
@@ -30,6 +30,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Các vương triều phong kiến tiêu biểu của Ấn Độ\n\n- **Vương triều Gúp-ta (319–467)**:\n  - Thống nhất hầu hết miền Bắc Ấn Độ, mở ra thời kì phát triển thịnh vượng và ổn định.\n  - Nông nghiệp, thủ công nghiệp (luyện kim, dệt vải, chế tác đồ trang sức) và buôn bán phát triển mạnh (tiêu biểu là **Cột sắt Đê-li** không bị gỉ sau hơn 1.500 năm).\n  - Được xem là **thời kì hoàng kim** định hình bản sắc văn hóa truyền thống Ấn Độ.\n- **Vương quốc Hồi giáo Đê-li (1206–1526)**:\n  - Do người Hồi giáo gốc Thổ xâm nhập và lập nên, đóng đô ở Đê-li.\n  - Đưa **Hồi giáo** truyền bá vào Ấn Độ, nhưng ban đầu thực hiện chính sách ưu đãi người Hồi giáo, đánh thuế cao người theo Hin-đu giáo và Phật giáo, gây mâu thuẫn tôn giáo – dân tộc.\n- **Vương triều Mô-gôn (1526–1857)**:\n  - Do một bộ phận người Mông Cổ đã Hồi giáo hóa thành lập.\n  - Đạt đỉnh cao thịnh trị dưới thời hoàng đế **A-cơ-ba (1556–1605)**: ông thực hiện **chính sách hòa hợp tôn giáo và dân tộc**, bãi bỏ thuế thân đối với người không theo Hồi giáo, trọng dụng nhân tài bất kể tôn giáo, khuyến khích phát triển kinh tế và văn hóa.\n  - Sau thời A-cơ-ba, triều Mô-gôn dần suy yếu và đến thế kỉ XIX bị thực dân Anh xâm chiếm.\n\n### 2.2. Thành tựu văn hóa Ấn Độ thời phong kiến\n\n- **Tôn giáo**: Hai tôn giáo lớn là **Hin-đu giáo** (Ấn Độ giáo) và **Phật giáo** phát triển mạnh từ thời Gúp-ta; từ thế kỉ XIII có thêm **Hồi giáo** tạo nên bức tranh văn hóa đa dạng.\n- **Chữ viết và văn học**: Chữ **Phạn** (*Sanskrit*) là ngôn ngữ văn học bác học thời Gúp-ta; nổi tiếng nhất là vở kịch *Sơ-cun-tơ-la* của đại thi hào **Ca-li-đa-sa**.\n- **Kiến trúc và điêu khắc**:\n  - Thời Gúp-ta: Quần thể **chùa hang A-gian-ta** với nhiều tượng Phật và bích họa tinh xảo; các đền thờ Hin-đu giáo.\n  - Thời Đê-li và Mô-gôn: Kiến trúc kết hợp giữa truyền thống Ấn Độ và nghệ thuật Hồi giáo Ba Tư, tiêu biểu là **Lăng Ta-giơ Ma-han** (xây bằng đá cẩm thạch trắng), **Pháo đài Đỏ** ở Đê-li và A-gra, tháp Cu-túp Mi-na.\n\n### 2.3. Ảnh hưởng đối với Đông Nam Á\n\n- Thông qua con đường buôn bán đường biển và truyền giáo hòa bình, văn hóa Ấn Độ (chữ Phạn, **Hin-đu giáo, Phật giáo**, nghệ thuật kiến trúc đền tháp, văn học sử thi) đã lan tỏa sâu rộng vào **Đông Nam Á**, góp phần hình thành nên những nền văn hóa đặc sắc tại Chăm-pa, Phù Nam, Cam-pu-chia (Ăng-co), In-đô-nê-xi-a…"
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal,_Agra,_India_edit3.jpg",
+      "alt": "Lăng Ta-giơ Ma-han ở A-gra, Ấn Độ",
+      "caption": "Lăng Ta-giơ Ma-han ở A-gra – kiệt tác kiến trúc thời vương triều Mô-gôn. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

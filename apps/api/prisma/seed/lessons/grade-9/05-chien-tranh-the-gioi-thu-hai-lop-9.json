@@ -3,7 +3,7 @@
   "slug": "05-chien-tranh-the-gioi-thu-hai-lop-9",
   "chapter": "Chủ đề 1. Thế giới giữa hai cuộc chiến tranh thế giới",
   "summary": "Tìm hiểu nguyên nhân, diễn biến các giai đoạn chính của Chiến tranh thế giới thứ hai (1939–1945), vai trò quyết định của phe Đồng minh và hậu quả nặng nề.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Raising_a_flag_over_the_Reichstag.jpg",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 5,
@@ -29,6 +29,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nguyên nhân bùng nổ\n\n- **Nguyên nhân sâu xa:** Mâu thuẫn gay gắt giữa các nước đế quốc về thị trường và thuộc địa sau Trật tự Véc-xai – Oa-sinh-tơn, trở nên trầm trọng hơn sau khủng hoảng kinh tế 1929–1933.\n- **Nguyên nhân trực tiếp:** Tham vọng xâm lược của phe phát xít (Đức, I-ta-li-a, Nhật Bản) cùng chính sách dung túng, nhượng bộ của Anh, Pháp (tiêu biểu là Hiệp ước Muy-ních năm 1938 cắt vùng Xuy-đét của Tiệp Khắc cho Đức).\n- **Sự kiện mở màn:** Ngày **1/9/1939**, phát xít Đức tấn công Ba Lan. Ngày 3/9/1939, Anh và Pháp tuyên chiến với Đức, Chiến tranh thế giới thứ hai chính thức bùng nổ.\n\n### 2.2. Các giai đoạn chính của cuộc chiến tranh\n\n- **Giai đoạn 1 (9/1939 – 11/1942) – Phe phát xít chiếm ưu thế:**\n  - Ở châu Âu, Đức lần lượt đánh chiếm Ba Lan, Đan Mạch, Na Uy, Bỉ, Hà Lan và buộc Pháp đầu hàng (6/1940). Ngày **22/6/1941**, Đức bất ngờ tấn công Liên Xô.\n  - Ở châu Á – Thái Bình Dương, ngày **7/12/1941**, Nhật Bản tấn công hạm đội Mỹ ở Trân Châu Cảng, khiến chiến tranh lan rộng toàn cầu.\n  - Tháng **1/1942**, 26 quốc gia (nòng cốt là Liên Xô, Mỹ, Anh) ký Tuyên bố Liên hợp quốc, chính thức hình thành **Mặt trận Đồng minh chống phát xít**.\n- **Giai đoạn 2 (11/1942 – 8/1945) – Phe Đồng minh phản công và chiến thắng:**\n  - **Bước ngoặt:** Chiến thắng **Xta-lin-grát** (11/1942 – 2/1943) của Hồng quân Liên Xô đánh dấu sự chuyển biến căn bản của cục diện chiến tranh; tiếp đó là chiến thắng của quân Đồng minh tại Bắc Phi (En A-la-men) và Thái Bình Dương (Mít-uây).\n  - Quân Đồng minh mở mặt trận thứ hai ở Tây Âu (cuộc đổ bộ Noóc-măng-đi, 6/1944). I-ta-li-a đầu hàng (9/1943); ngày **9/5/1945**, phát xít Đức ký văn kiện đầu hàng không điều kiện.\n  - Ở châu Á – Thái Bình Dương, sau khi Mỹ ném hai quả bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki (6 và 9/8/1945) và Liên Xô mở chiến dịch đánh tan đạo quân Quan Đông của Nhật ở Đông Bắc Trung Quốc, ngày **15/8/1945**, Nhật Bản tuyên bố đầu hàng không điều kiện (ký văn kiện chính thức ngày 2/9/1945). Chiến tranh thế giới thứ hai kết thúc.\n\n### 2.3. Hậu quả và ý nghĩa lịch sử\n\n- **Hậu quả:** Đây là cuộc chiến tranh tàn khốc nhất lịch sử nhân loại với khoảng 60 triệu người chết, hàng chục triệu người bị thương, vô số thành phố, làng mạc bị tàn phá nặng nề.\n- **Ý nghĩa:** Chủ nghĩa phát xít bị tiêu diệt hoàn toàn; Liên Xô, Mỹ, Anh và các lực lượng yêu chuộng hòa bình giữ vai trò quyết định. Chiến thắng của phe Đồng minh tạo điều kiện thuận lợi cho phong trào giải phóng dân tộc bùng nổ mạnh mẽ trên toàn thế giới (trong đó có Cách mạng tháng Tám năm 1945 ở Việt Nam)."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raising_a_flag_over_the_Reichstag.jpg",
+      "alt": "Binh sĩ Hồng quân Liên Xô giương cờ trên nóc tòa nhà Quốc hội Đức (Reichstag) năm 1945",
+      "caption": "Binh sĩ Hồng quân Liên Xô giương cờ chiến thắng trên nóc tòa nhà Reichstag ở Béc-lin, tháng 5/1945. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

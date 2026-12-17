@@ -3,7 +3,7 @@
   "slug": "10-van-minh-an-do-lop-10",
   "chapter": "Chủ đề 2. Một số nền văn minh thế giới thời cổ – trung đại",
   "summary": "Tìm hiểu cơ sở hình thành và những đóng góp vĩ đại của văn minh Ấn Độ cổ – trung đại về tôn giáo, chữ viết, văn học, toán học và kiến trúc.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanchi_Stupa_full_view.jpg",
   "difficulty": "HARD",
   "estimatedTime": 15,
   "displayOrder": 10,
@@ -30,6 +30,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Cơ sở hình thành\n\n- **Điều kiện tự nhiên:** Ấn Độ là một tiểu lục địa rộng lớn ở Nam Á, có hai con sông lớn là **sông Ấn** (nơi phát tích văn minh Ha-ráp-pa và Mô-hen-giô Đa-rô từ khoảng thế kỉ XXV TCN) và **sông Hằng** với đồng bằng màu mỡ, khí hậu nhiệt đới gió mùa thuận lợi cho nông nghiệp và thương mại biển.\n- **Dân cư và xã hội:** Là nơi giao thoa của nhiều tộc người (tiêu biểu là người **Đra-vi-đa** bản địa và người **A-ri-a** di cư vào), hình thành chế độ đẳng cấp **Vác-na (Varna)** và trải qua nhiều vương triều lớn như Mô-ri-a, Gúp-ta, Hồi giáo Đê-li và Mô-gôn.\n\n### 2.2. Những thành tựu tiêu biểu\n\n- **Tôn giáo:** Ấn Độ là quê hương của nhiều tôn giáo lớn:\n  - **Đạo Bà La Môn / Hin-đu giáo (Ấn Độ giáo):** Thờ đa thần với ba vị thần tối cao (Brama, Visnu, Siva) và giáo lí luân hồi, nghiệp báo.\n  - **Phật giáo:** Ra đời vào khoảng thế kỉ VI TCN do **Thái tử Tất-đạt-đa Cồ-đàm (Thích Ca Mâu Ni)** sáng lập, đề cao lòng từ bi, bình đẳng, bác ái, không phân biệt đẳng cấp.\n  - Ngoài ra còn có **Giai-na giáo**, **Đạo Xích** và sự dung hợp với **Hồi giáo** từ thời kì trung đại.\n- **Chữ viết và Văn học:** Sáng tạo ra chữ **Bra-mi**, chữ **Phạn (Sanskrit)**. Văn học nổi tiếng với kinh *Vê-đa* và hai bộ sử thi bất hủ *Ma-ha-bha-ra-ta* và *Ra-ma-y-a-na*, cùng các tác phẩm kịch thơ của **Ca-li-đa-sa** (như *Sơ-kun-tơ-la*).\n- **Khoa học tự nhiên:**\n  - **Toán học:** Phát minh vĩ đại nhất là **hệ thống 10 chữ số (từ 0 đến 9)**, đặc biệt là việc đặt ra **số 0** và cách viết theo vị trí thập phân (sau này người Ả Rập tiếp thu và truyền sang châu Âu nên thường gọi là chữ số Ả Rập). Họ cũng biết tính căn bậc hai, căn bậc ba và tìm ra giá trị gần đúng của số pi.\n  - **Thiên văn học và Y học:** Biết Trái Đất hình cầu và tự quay quanh trục; phát triển nền y học cổ truyền **Ayurveda** với kiến thức về thảo dược và phẫu thuật sớm.\n- **Kiến trúc và điêu khắc:** Chịu ảnh hưởng sâu sắc của tôn giáo, tiêu biểu là **Bảo tháp San-chi**, **chùa hang A-gian-ta**, cụm đền Hin-đu **Kha-giu-ra-hô**, cột đá A-sô-ca và lăng **Ta-giơ Ma-han** (thời Mô-gôn).\n\n### 2.3. Ảnh hưởng của văn minh Ấn Độ\n\nVăn minh Ấn Độ được truyền bá rộng rãi bằng con đường hòa bình (thông qua thương nhân và tăng lữ) tới Trung Á, Đông Á và đặc biệt là **Đông Nam Á**. Nhiều quốc gia cổ ở Đông Nam Á (Phù Nam, Chăm-pa, Chân Lạp, Pa-gan, Sri Vi-giay-a...) đã tiếp thu chữ Phạn, Phật giáo, Hin-đu giáo, nghệ thuật kiến trúc đền tháp và kết hợp sáng tạo với văn hóa bản địa."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanchi_Stupa_full_view.jpg",
+      "alt": "Bảo tháp San-chi ở Ấn Độ",
+      "caption": "Bảo tháp San-chi – công trình kiến trúc Phật giáo tiêu biểu của văn minh Ấn Độ cổ đại. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",

@@ -3,7 +3,7 @@
   "slug": "07-nhat-ban-va-cuoc-duy-tan-minh-tri-lop-8",
   "chapter": "Chủ đề 2. Châu Á từ thế kỉ XVIII đến thế kỉ XIX",
   "summary": "Tìm hiểu bối cảnh, nội dung toàn diện của cuộc Duy tân Minh Trị năm 1868 và ý nghĩa đưa Nhật Bản thoát khỏi nguy cơ thuộc địa, trở thành cường quốc tư bản.",
-  "thumbnail": "",
+  "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Mutsuhito-Emperor-Meiji-1873.png",
   "difficulty": "MEDIUM",
   "estimatedTime": 12,
   "displayOrder": 7,
@@ -29,6 +29,13 @@
       "id": "blk-2",
       "type": "text",
       "text": "## 2. Kiến thức trọng tâm\n\n### 2.1. Nhật Bản trước cuộc Duy tân Minh Trị\n\nGiữa thế kỉ XIX, Nhật Bản vẫn nằm dưới sự cai trị của chế độ phong kiến **Mạc phủ Tô-ku-ga-oa**, thực hiện chính sách \"đóng cửa\" bảo thủ, kinh tế nông nghiệp lạc hậu và mâu thuẫn xã hội gay gắt.\n\nTrong bối cảnh đó, các nước tư bản phương Tây, đi đầu là **Mỹ** (hạm đội của tướng Pe-ri năm 1853), dùng vũ lực ép Nhật Bản phải mở cửa thông thương và kí các hiệp ước bất bình đẳng. Nhật Bản đứng trước nguy cơ bị biến thành thuộc địa giống như Trung Quốc và nhiều nước châu Á khác.\n\nTháng **1/1868**, chế độ Mạc phủ sụp đổ, quyền lực được trao lại cho **Thiên hoàng Minh Trị (Mu-xu-hi-tô)**. Nhà vua quyết định tiến hành một cuộc cải cách toàn diện theo con đường tư bản chủ nghĩa phương Tây.\n\n### 2.2. Nội dung cuộc Duy tân Minh Trị (1868)\n\nCuộc cải cách diễn ra đồng bộ trên nhiều lĩnh vực:\n\n- **Về chính trị:** Xóa bỏ chế độ phong kiến cát cứ của các lãnh chúa (Đa-mi-ô), thiết lập chính quyền trung ương thống nhất; ban hành Hiến pháp năm 1889, xác lập chế độ **quân chủ lập hiến**.\n- **Về kinh tế:** Thống nhất tiền tệ, thống nhất thị trường toàn quốc, xóa bỏ độc quyền ruộng đất phong kiến và cho phép mua bán ruộng đất; đẩy mạnh phát triển công nghiệp, xây dựng đường sắt, bưu điện và khuyến khích tư bản tư nhân.\n- **Về quân sự:** Tổ chức và huấn luyện quân đội theo kiểu phương Tây, thực hiện chế độ nghĩa vụ quân sự thay cho tầng lớp võ sĩ Sa-mu-rai; chú trọng đóng tàu chiến và sản xuất vũ khí hiện đại.\n- **Về văn hóa – giáo dục:** Thi hành chính sách giáo dục bắt buộc, chú trọng giảng dạy khoa học – kĩ thuật, đồng thời cử hàng loạt lưu học sinh ưu tú sang châu Âu và Mỹ học tập.\n\n### 2.3. Ý nghĩa lịch sử\n\n- Cuộc Duy tân Minh Trị năm 1868 mang tính chất của một **cuộc cách mạng tư sản không triệt để** (vì vẫn duy trì Thiên hoàng và quyền lợi của một bộ phận địa chủ).\n- Giúp Nhật Bản **thoát khỏi nguy cơ trở thành thuộc địa** của phương Tây, phát triển nhanh chóng về kinh tế và quân sự, trở thành **nước tư bản công nghiệp duy nhất ở châu Á** cuối thế kỉ XIX.\n- Tuy nhiên, sau khi giàu mạnh, giới cầm quyền Nhật Bản lại chuyển sang con đường đế quốc chủ nghĩa, tiến hành chiến tranh xâm lược Trung Quốc (1894–1895) và Nga (1904–1905)."
+    },
+    {
+      "id": "blk-img-1",
+      "type": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mutsuhito-Emperor-Meiji-1873.png",
+      "alt": "Chân dung Thiên hoàng Minh Trị (Mutsuhito) chụp năm 1873",
+      "caption": "Thiên hoàng Minh Trị năm 1873, người đứng đầu công cuộc Duy tân Minh Trị đưa Nhật Bản phát triển theo con đường tư bản chủ nghĩa. Nguồn: Wikimedia Commons."
     },
     {
       "id": "blk-3",
