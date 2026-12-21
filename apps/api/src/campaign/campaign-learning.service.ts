@@ -6,7 +6,7 @@ import { resolveCampaignRevision } from './campaign-revision-access';
 
 @Injectable()
 export class CampaignLearningService {
-  constructor(private readonly prisma: PrismaService, private readonly progress: ProgressService, private readonly quizzes: QuizzesService) {}
+  constructor(private readonly prisma: PrismaService, private readonly progress: ProgressService, private readonly quizzes: QuizzesService) { }
 
   getLesson(userId: string, nodeId: string) {
     return this.prisma.$transaction(async (tx) => {
@@ -39,7 +39,7 @@ export class CampaignLearningService {
         quiz: quiz ? { ...quiz, id: quiz.quizId, status: 'PUBLISHED' } : null,
         nextLesson: null,
       };
-    });
+    }, { timeout: 20000, maxWait: 5000 });
   }
 
   completeLesson(userId: string, nodeId: string) {
