@@ -2,9 +2,9 @@
 
 ## 1. Yêu cầu môi trường
 
-- **Node.js**: `>= 22.0.0`
-- **pnpm**: `>= 10.0.0` (có thể bật qua `corepack enable`)
-- **Docker** & **Docker Compose** (để chạy PostgreSQL + pgvector và Mailpit)
+- **Node.js**: `>= 22.0.0` (tải bản LTS tại https://nodejs.org hoặc `winget install OpenJS.NodeJS.LTS`)
+- **pnpm**: `>= 10.0.0` (cài bằng `corepack enable && corepack prepare pnpm@latest --activate` hoặc `npm install -g pnpm`)
+- **Docker** & **Docker Desktop**: để chạy PostgreSQL + pgvector và Mailpit
 
 ## 2. Cài đặt dependencies & build package dùng chung
 
