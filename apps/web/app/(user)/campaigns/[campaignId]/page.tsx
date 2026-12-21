@@ -201,7 +201,7 @@ export default function CampaignDetailPage() {
 
   const handleLessonClick = async (lessonSlug: string, href: string, title: string) => {
     try {
-      await api.get(`/api/lessons/${encodeURIComponent(lessonSlug)}`);
+      await api.get(`/lessons/${encodeURIComponent(lessonSlug)}`);
       router.push(href);
     } catch (err) {
       const message =
