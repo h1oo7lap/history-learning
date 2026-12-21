@@ -6,6 +6,12 @@ import { AdminDataScope } from '@/components/admin/AdminDataScope';
 import { useAdminScope } from '@/components/admin/AdminScopeProvider';
 import { inScope, isFixtureSlug, isOfficialGrade } from '@/lib/admin-data-scope';
 import { api } from '@/lib/api-client';
+import {
+  ActivityConfigEditor,
+  getDefaultActivityConfig,
+  isConfigActivityType,
+  validateActivityConfig,
+} from './activity-config-editor';
 
 type Release = { id: string; title: string; status: string; version: number };
 type Campaign = {
@@ -132,6 +138,7 @@ export default function CampaignAdmin() {
   const [actRequired, setActRequired] = useState(true);
   const [actRevisionId, setActRevisionId] = useState('');
   const [actVideoId, setActVideoId] = useState('');
+  const [actConfig, setActConfig] = useState<Record<string, unknown>>({});
   const [lessonGradeFilter, setLessonGradeFilter] = useState('');
 
   // Edit activity state
@@ -139,6 +146,7 @@ export default function CampaignAdmin() {
   const [editActTitle, setEditActTitle] = useState('');
   const [editActOrder, setEditActOrder] = useState(1);
   const [editActRequired, setEditActRequired] = useState(true);
+  const [editActConfig, setEditActConfig] = useState<Record<string, unknown> | null>(null);
 
   // Prerequisite state
   const [prereqNodeId, setPrereqNodeId] = useState('');
@@ -337,6 +345,14 @@ function extractLessonNumber(title: string): number | null {
     if (actType === 'VIDEO' && actVideoId) {
       payload.videoId = actVideoId;
     }
+    if (isConfigActivityType(actType)) {
+      const configErr = validateActivityConfig(actType, actConfig);
+      if (configErr) {
+        alert(configErr);
+        return;
+      }
+      payload.config = actConfig;
+    }
     const ok = await mutate(
       () => api.post(`admin/campaigns/releases/${selectedReleaseId}/activities`, payload),
       'Đã thêm hoạt động',
@@ -346,21 +362,34 @@ function extractLessonNumber(title: string): number | null {
       setActTitle('');
       setActRevisionId('');
       setActVideoId('');
+      setActConfig({});
     }
   }
 
-  async function handleSaveActivity(activityId: string) {
+  async function handleSaveActivity(activityId: string, activityType?: string | null) {
     if (!selectedReleaseId || !editActTitle.trim()) return;
+    const body: Record<string, unknown> = {
+      title: editActTitle.trim(),
+      displayOrder: Number(editActOrder),
+      isRequired: editActRequired,
+    };
+    if (activityType && isConfigActivityType(activityType) && editActConfig) {
+      const configErr = validateActivityConfig(activityType, editActConfig);
+      if (configErr) {
+        alert(configErr);
+        return;
+      }
+      body.config = editActConfig;
+    }
     const ok = await mutate(
       () =>
-        api.patch(`admin/campaigns/releases/${selectedReleaseId}/activities/${activityId}`, {
-          title: editActTitle.trim(),
-          displayOrder: Number(editActOrder),
-          isRequired: editActRequired,
-        }),
+        api.patch(`admin/campaigns/releases/${selectedReleaseId}/activities/${activityId}`, body),
       'Đã cập nhật hoạt động',
     );
-    if (ok) setEditingActId(null);
+    if (ok) {
+      setEditingActId(null);
+      setEditActConfig(null);
+    }
   }
 
   async function handleAddPrerequisite(e: FormEvent) {
@@ -851,9 +880,15 @@ function extractLessonNumber(title: string): number | null {
                                 className={inputCls}
                                 value={actType}
                                 onChange={(e) => {
-                                  setActType(e.target.value);
+                                  const nextType = e.target.value;
+                                  setActType(nextType);
                                   setActRevisionId('');
                                   setActVideoId('');
+                                  if (isConfigActivityType(nextType)) {
+                                    setActConfig(getDefaultActivityConfig(nextType));
+                                  } else {
+                                    setActConfig({});
+                                  }
                                   setLessonGradeFilter(activeGradeId);
                                 }}
                               >
@@ -977,6 +1012,14 @@ function extractLessonNumber(title: string): number | null {
                             </div>
                           </div>
 
+                          {isConfigActivityType(actType) && (
+                            <ActivityConfigEditor
+                              activityType={actType}
+                              value={actConfig}
+                              onChange={setActConfig}
+                            />
+                          )}
+
                           <div className="grid gap-3 md:grid-cols-[1fr_100px_auto] items-end">
                             <label className="block space-y-1">
                               <span className="text-xs font-medium">Tên hiển thị *</span>
@@ -1029,42 +1072,54 @@ function extractLessonNumber(title: string): number | null {
                           {n.activities.map((a) => (
                             <div key={a.id} className="py-2">
                               {editingActId === a.id ? (
-                                <div className="flex flex-wrap items-end gap-2">
-                                  <input
-                                    className={`${inputCls} flex-1 min-w-[180px]`}
-                                    value={editActTitle}
-                                    onChange={(e) => setEditActTitle(e.target.value)}
-                                  />
-                                  <input
-                                    type="number"
-                                    min={0}
-                                    className={`${inputCls} w-20`}
-                                    value={editActOrder}
-                                    onChange={(e) => setEditActOrder(Number(e.target.value))}
-                                  />
-                                  <label className="flex items-center gap-1.5 text-sm pb-1.5">
+                                <div className="space-y-3">
+                                  <div className="flex flex-wrap items-end gap-2">
                                     <input
-                                      type="checkbox"
-                                      checked={editActRequired}
-                                      onChange={(e) => setEditActRequired(e.target.checked)}
+                                      className={`${inputCls} flex-1 min-w-[180px]`}
+                                      value={editActTitle}
+                                      onChange={(e) => setEditActTitle(e.target.value)}
                                     />
-                                    Bắt buộc
-                                  </label>
-                                  <button
-                                    type="button"
-                                    disabled={busy}
-                                    className="btn btn-primary btn-sm"
-                                    onClick={() => void handleSaveActivity(a.id)}
-                                  >
-                                    Lưu
-                                  </button>
-                                  <button
-                                    type="button"
-                                    className={btnCls}
-                                    onClick={() => setEditingActId(null)}
-                                  >
-                                    Hủy
-                                  </button>
+                                    <input
+                                      type="number"
+                                      min={0}
+                                      className={`${inputCls} w-20`}
+                                      value={editActOrder}
+                                      onChange={(e) => setEditActOrder(Number(e.target.value))}
+                                    />
+                                    <label className="flex items-center gap-1.5 text-sm pb-1.5">
+                                      <input
+                                        type="checkbox"
+                                        checked={editActRequired}
+                                        onChange={(e) => setEditActRequired(e.target.checked)}
+                                      />
+                                      Bắt buộc
+                                    </label>
+                                    <button
+                                      type="button"
+                                      disabled={busy}
+                                      className="btn btn-primary btn-sm"
+                                      onClick={() => void handleSaveActivity(a.id, a.type)}
+                                    >
+                                      Lưu
+                                    </button>
+                                    <button
+                                      type="button"
+                                      className={btnCls}
+                                      onClick={() => {
+                                        setEditingActId(null);
+                                        setEditActConfig(null);
+                                      }}
+                                    >
+                                      Hủy
+                                    </button>
+                                  </div>
+                                  {a.type && isConfigActivityType(a.type) && editActConfig && (
+                                    <ActivityConfigEditor
+                                      activityType={a.type}
+                                      value={editActConfig}
+                                      onChange={setEditActConfig}
+                                    />
+                                  )}
                                 </div>
                               ) : (
                                 <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
@@ -1095,6 +1150,16 @@ function extractLessonNumber(title: string): number | null {
                                           setEditActTitle(a.title);
                                           setEditActOrder(a.displayOrder);
                                           setEditActRequired(a.isRequired);
+                                          if (a.type && isConfigActivityType(a.type)) {
+                                            const raw = (a as { config?: unknown }).config;
+                                            setEditActConfig(
+                                              raw && typeof raw === 'object' && !Array.isArray(raw)
+                                                ? (raw as Record<string, unknown>)
+                                                : getDefaultActivityConfig(a.type),
+                                            );
+                                          } else {
+                                            setEditActConfig(null);
+                                          }
                                         }}
                                       >
                                         Sửa
