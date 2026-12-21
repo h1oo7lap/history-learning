@@ -6,12 +6,13 @@
 - **pnpm**: `>= 10.0.0` (có thể bật qua `corepack enable`)
 - **Docker** & **Docker Compose** (để chạy PostgreSQL + pgvector và Mailpit)
 
-## 2. Cài đặt dependencies
+## 2. Cài đặt dependencies & build package dùng chung
 
 Tại thư mục gốc của dự án:
 
 ```bash
 pnpm install
+pnpm --filter @history-learning/shared build
 ```
 
 ## 3. Cấu hình biến môi trường
@@ -41,9 +42,10 @@ Lệnh này sẽ khởi chạy:
 - **PostgreSQL (pgvector)**: `localhost:5432` (user: `history`, password: `history`, db: `history_learning`)
 - **Mailpit** (xem email dev): SMTP `localhost:1025`, Web UI `http://localhost:8025`
 
-## 5. Khởi tạo dữ liệu (Migration & Seed)
+## 5. Khởi tạo dữ liệu (Generate Prisma, Migration & Seed)
 
 ```bash
+pnpm --filter api prisma generate
 pnpm db:migrate
 pnpm db:seed
 ```
