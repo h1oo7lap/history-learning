@@ -457,13 +457,26 @@ export class AdminCampaignService {
   updateActivity(
     releaseId: string,
     activityId: string,
-    dto: { title: string; displayOrder: number; isRequired: boolean },
+    dto: { title: string; displayOrder: number; isRequired: boolean; config?: unknown },
   ) {
     return this.runInDraft(releaseId, async (tx) => {
       await tx.nodeActivity.findFirstOrThrow({
         where: { id: activityId, node: { releaseId } },
       });
-      return tx.nodeActivity.update({ where: { id: activityId }, data: dto });
+      const data: {
+        title: string;
+        displayOrder: number;
+        isRequired: boolean;
+        config?: Prisma.InputJsonValue;
+      } = {
+        title: dto.title,
+        displayOrder: dto.displayOrder,
+        isRequired: dto.isRequired,
+      };
+      if (dto.config !== undefined) {
+        data.config = dto.config as Prisma.InputJsonValue;
+      }
+      return tx.nodeActivity.update({ where: { id: activityId }, data });
     });
   }
 

@@ -27,7 +27,18 @@ export class CampaignLearningService {
       const { lesson, ...snapshot } = revision;
       const nodeProgress = await tx.nodeProgress.findFirst({ where: { userId, nodeId }, include: { enrollment: { select: { status: true } }, activities: { include: { activity: { select: { type: true } } } } } });
       const quiz = nodeProgress?.status === 'IN_PROGRESS' && nodeProgress.enrollment.status === 'IN_PROGRESS' && !nodeProgress.activities.some(p => p.status === 'COMPLETED' && p.activity.type === 'QUIZ') ? quizActivity?.quizRevision : null;
-      return { ...lesson, ...snapshot, id: lesson.id, currentRevisionId: revision.id, revisionId: revision.id, revisionCompleted: !!completion, quiz: quiz ? { ...quiz, id: quiz.quizId, status: 'PUBLISHED' } : null, nextLesson: null };
+      return {
+        ...lesson,
+        ...snapshot,
+        contentJson: snapshot.contentJson ?? lesson.contentJson,
+        thumbnail: snapshot.thumbnail ?? lesson.thumbnail,
+        id: lesson.id,
+        currentRevisionId: revision.id,
+        revisionId: revision.id,
+        revisionCompleted: !!completion,
+        quiz: quiz ? { ...quiz, id: quiz.quizId, status: 'PUBLISHED' } : null,
+        nextLesson: null,
+      };
     });
   }
 

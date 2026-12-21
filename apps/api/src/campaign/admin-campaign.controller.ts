@@ -64,7 +64,12 @@ const CreateActivityBodySchema = z
   .strict();
 
 const UpdateActivityBodySchema = z
-  .object({ title: text, displayOrder: order, isRequired: z.boolean() })
+  .object({
+    title: text,
+    displayOrder: order,
+    isRequired: z.boolean(),
+    config: z.unknown().optional(),
+  })
   .strict();
 
 const PrerequisiteBodySchema = z

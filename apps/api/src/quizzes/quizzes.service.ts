@@ -688,7 +688,7 @@ export class QuizzesService {
 
     // Revision pointer is authoritative when present. Legacy quizzes remain on legacy path.
     const selectedRevisionId = revisionId ?? quiz.currentRevisionId;
-    const currentRevision = selectedRevisionId
+    let currentRevision = selectedRevisionId
       ? await db.quizRevision.findFirst({
           where: { id: selectedRevisionId, quizId, status: 'PUBLISHED' },
           include: { questions: { include: { answers: { orderBy: { displayOrder: 'asc' } } }, orderBy: { displayOrder: 'asc' } } },
@@ -698,7 +698,11 @@ export class QuizzesService {
       throw new AppError(ErrorCodes.QUIZ_NOT_PUBLISHED, 400, 'Current quiz revision chưa được publish');
     }
     if (currentRevision && currentRevision.questions.length === 0) {
-      throw new AppError(ErrorCodes.QUIZ_NO_QUESTIONS, 422, 'Revision chưa có câu hỏi');
+      if (quiz.questions.length === 0) {
+        throw new AppError(ErrorCodes.QUIZ_NO_QUESTIONS, 422, 'Revision chưa có câu hỏi');
+      }
+      // Fallback to live quiz questions when revision snapshot has no questions
+      currentRevision = null;
     }
 
     if (userRole !== 'ADMIN') {
