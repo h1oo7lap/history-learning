@@ -17,17 +17,20 @@ pnpm --filter @history-learning/shared build
 
 ## 3. Cấu hình biến môi trường
 
-Tạo file `.env` từ file mẫu `.env.example`:
+Tạo file `.env` cho Backend (`apps/api/.env`) từ file mẫu `.env.example` ở thư mục gốc:
 
 ```bash
 # macOS / Linux
 cp .env.example .env
+cp .env.example apps/api/.env
 
 # Windows (PowerShell)
 Copy-Item .env.example .env
+Copy-Item .env.example apps\api\.env
 ```
 
 > **Lưu ý:**
+> - Nếu Frontend cần biến môi trường riêng (ví dụ `NEXT_PUBLIC_*`), tạo thêm `apps/web/.env.local`.
 > - Có thể giữ nguyên các giá trị mặc định trong `.env.example` để chạy local.
 > - Mặc định mail chạy qua **Mailpit** (chỉ bắt email ở local để xem/test, không gửi ra mail thật và không cần key). Nếu muốn gửi mail thật, hãy thay `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `MAIL_FROM` bằng thông tin/API key của dịch vụ SMTP thật (Gmail App Password, Resend, SendGrid...).
 > - Nếu muốn dùng tính năng AI hoặc upload ảnh Cloudinary, điền thêm `AI_API_KEY` / `CLOUDINARY_*`.
