@@ -1,6 +1,6 @@
 'use client';
 
-import React, { use, useState, useEffect, useRef } from 'react';
+import React, { use, useState, useEffect, useRef, useCallback } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { toast } from 'sonner';
 import { useQuizzes, useStartQuiz } from '@/features/quizzes/hooks';
@@ -73,16 +73,8 @@ export default function StudentQuizRunnerPage({
     autoStartedRef.current = false;
   }, [quizId, nodeId]);
 
-  useEffect(() => {
-    if (!nodeId || recovering || recoveryFailed || activeAttemptData || errorCode || autoStartedRef.current) {
-      return;
-    }
-    autoStartedRef.current = true;
-    void handleStart();
-  }, [nodeId, recovering, recoveryFailed, activeAttemptData, errorCode]);
-
   // Bấm bắt đầu làm bài mới gọi startQuiz (Adjustment 5)
-  const handleStart = async () => {
+  const handleStart = useCallback(async () => {
     setErrorCode(null);
     if (nodeId) {
       try {
@@ -111,7 +103,15 @@ export default function StudentQuizRunnerPage({
         }
       },
     });
-  };
+  }, [nodeId, quizId, recoveryKey, startQuizMutation]);
+
+  useEffect(() => {
+    if (!nodeId || recovering || recoveryFailed || activeAttemptData || errorCode || autoStartedRef.current) {
+      return;
+    }
+    autoStartedRef.current = true;
+    void handleStart();
+  }, [nodeId, recovering, recoveryFailed, activeAttemptData, errorCode, handleStart]);
 
   if (recovering) return <div role="status" className="p-6">Đang kiểm tra phiên làm bài…</div>;
   if (recoveryFailed) return <div className="p-6 space-y-3"><p>Không thể kiểm tra phiên làm bài.</p><button type="button" onClick={() => setRetryRecovery(n => n + 1)}>Thử lại</button></div>;
