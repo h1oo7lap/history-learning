@@ -1,6 +1,6 @@
 'use client';
 
-import React, { use, useState, useEffect } from 'react';
+import React, { use, useState, useEffect, useRef } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { toast } from 'sonner';
 import { useQuizzes, useStartQuiz } from '@/features/quizzes/hooks';
@@ -21,6 +21,15 @@ export default function StudentQuizRunnerPage({
   const router = useRouter();
   const searchParams = useSearchParams();
   const nodeId = searchParams.get('campaignNodeId');
+  const campaignId = searchParams.get('campaignId');
+  const campaignQuery =
+    campaignId && nodeId
+      ? `?${new URLSearchParams({ campaignId, campaignNodeId: nodeId }).toString()}`
+      : '';
+  const campaignBack =
+    campaignId && nodeId && /^[a-zA-Z0-9_-]+$/.test(campaignId) && /^[a-zA-Z0-9_-]+$/.test(nodeId)
+      ? `/campaigns/${encodeURIComponent(campaignId)}?stage=${encodeURIComponent(nodeId)}#stage-${encodeURIComponent(nodeId)}`
+      : null;
   const gradeId = nodeId ? undefined : searchParams.get('gradeId') || undefined;
 
   // Dữ liệu intro lấy từ cache useQuizzes (Adjustment 5)
@@ -35,6 +44,7 @@ export default function StudentQuizRunnerPage({
   const [recovering, setRecovering] = useState(true);
   const [recoveryFailed, setRecoveryFailed] = useState(false);
   const [retryRecovery, setRetryRecovery] = useState(0);
+  const autoStartedRef = useRef(false);
   const forgetAttempt = () => { try { sessionStorage.removeItem(recoveryKey); } catch {} };
   useEffect(() => {
     let cancelled = false;
@@ -58,6 +68,18 @@ export default function StudentQuizRunnerPage({
     void recover();
     return () => { cancelled = true; };
   }, [recoveryKey, quizId, nodeId, retryRecovery]);
+
+  useEffect(() => {
+    autoStartedRef.current = false;
+  }, [quizId, nodeId]);
+
+  useEffect(() => {
+    if (!nodeId || recovering || recoveryFailed || activeAttemptData || errorCode || autoStartedRef.current) {
+      return;
+    }
+    autoStartedRef.current = true;
+    void handleStart();
+  }, [nodeId, recovering, recoveryFailed, activeAttemptData, errorCode]);
 
   // Bấm bắt đầu làm bài mới gọi startQuiz (Adjustment 5)
   const handleStart = async () => {
@@ -137,8 +159,8 @@ export default function StudentQuizRunnerPage({
       <QuizTaking
         quizId={quizId}
         attemptData={activeAttemptData}
-        onSubmitted={(attemptId) => { forgetAttempt(); router.push(`/quiz/attempts/${attemptId}`); }}
-        onExpired={() => { forgetAttempt(); router.push('/quiz'); }}
+        onSubmitted={(attemptId) => { forgetAttempt(); router.push(`/quiz/attempts/${attemptId}${campaignQuery}`); }}
+        onExpired={() => { forgetAttempt(); router.push(campaignBack ?? '/quiz'); }}
       />
     );
   }

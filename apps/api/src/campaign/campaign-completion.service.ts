@@ -18,7 +18,7 @@ export class CampaignCompletionService {
       const node = await tx.campaignNode.findUnique({
         where: { id: nodeId },
         include: {
-          activities: { orderBy: { displayOrder: 'asc' }, include: { quizRevision: { select: { passScore: true } } } },
+          activities: { orderBy: { displayOrder: 'asc' }, include: { quizRevision: { select: { quizId: true, passScore: true, _count: { select: { questions: true } } } } } },
           prerequisites: { select: { prerequisiteNodeId: true } },
         },
       });
@@ -95,14 +95,17 @@ export class CampaignCompletionService {
           }
         }
         if (activity.type === 'QUIZ' && activity.quizRevisionId && activity.quizRevision) {
+          const isFallbackRevision = activity.quizRevision._count?.questions === 0;
           const attempts = await tx.quizAttempt.findMany({
-            where: { userId, quizRevisionId: activity.quizRevisionId, submittedAt: { not: null }, passed: true },
+            where: isFallbackRevision && activity.quizRevision.quizId
+              ? { userId, quizId: activity.quizRevision.quizId, quizRevisionId: null, submittedAt: { not: null }, passed: true }
+              : { userId, quizRevisionId: activity.quizRevisionId, submittedAt: { not: null }, passed: true },
             orderBy: { submittedAt: 'desc' },
             select: { id: true, quizRevisionId: true, submittedAt: true, passed: true, score: true, totalScore: true },
           });
           const evidence = attempts.find((attempt) =>
             canReuseQuizAttempt({
-              attemptedRevisionId: attempt.quizRevisionId ?? '',
+              attemptedRevisionId: attempt.quizRevisionId ?? (isFallbackRevision ? activity.quizRevisionId! : ''),
               requiredRevisionId: activity.quizRevisionId!,
               submitted: !!attempt.submittedAt,
               passed: attempt.passed === true,

@@ -3,6 +3,7 @@
 import "@/components/ui/heritage-learning.css";
 import React, { use } from 'react';
 import Link from 'next/link';
+import { useSearchParams } from 'next/navigation';
 import { ArrowLeft, RotateCcw, Award, CheckCircle2, XCircle, BookOpen } from 'lucide-react';
 import { useAttemptReview, getQuizReward } from '@/features/quizzes/hooks';
 import { RewardSummary } from '@/components/gamification/RewardSummary';
@@ -20,6 +21,16 @@ export default function QuizAttemptReviewPage({
   params: Promise<{ attemptId: string }>;
 }) {
   const { attemptId } = use(params);
+  const searchParams = useSearchParams();
+  const campaignId = searchParams.get('campaignId');
+  const campaignNodeId = searchParams.get('campaignNodeId');
+  const campaignBack =
+    campaignId &&
+    campaignNodeId &&
+    /^[a-zA-Z0-9_-]+$/.test(campaignId) &&
+    /^[a-zA-Z0-9_-]+$/.test(campaignNodeId)
+      ? `/campaigns/${encodeURIComponent(campaignId)}?stage=${encodeURIComponent(campaignNodeId)}#stage-${encodeURIComponent(campaignNodeId)}`
+      : null;
   const reward = getQuizReward(attemptId);
   const { data: reviewData, isLoading, isError, refetch } = useAttemptReview(attemptId);
 
@@ -71,11 +82,11 @@ export default function QuizAttemptReviewPage({
     <div className="max-w-4xl mx-auto py-8 md:py-10 px-4 space-y-8">
       {/* Nút quay lại */}
       <Link
-        href="/quiz"
+        href={campaignBack ?? '/quiz'}
         className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink transition-colors"
       >
         <ArrowLeft size={16} aria-hidden="true" />
-        <span>Về danh sách bài quiz</span>
+        <span>{campaignBack ? 'Quay lại chặng' : 'Về danh sách bài quiz'}</span>
       </Link>
 
       {/* Thẻ tổng kết điểm số & kết quả */}
