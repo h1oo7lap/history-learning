@@ -11,6 +11,7 @@ dotenv.config();
 import fs from 'node:fs';
 import path from 'node:path';
 import { ConfigService } from '@nestjs/config';
+import { PrismaService } from '../../common/prisma/prisma.service';
 import { GeminiEmbeddingProvider } from '../gemini-embedding.provider';
 import { EmbeddingDiskCache } from '../embedding-cache';
 import { chunkLesson, type LessonChunkInput, type LessonChunkResult } from '../chunker';
@@ -182,66 +183,141 @@ async function main() {
   };
   const lessonFiles = collectLessonFiles(lessonsDir);
 
-  const publishedLessons: Array<{ slug: string; title: string; chunks: LessonChunkResult[] }> = [];
   const publishedSlugs = new Set<string>();
-
-  console.log(`[Seed Catalog] Quét thư mục: ${lessonsDir}`);
-  for (const filePath of lessonFiles) {
-    const content = fs.readFileSync(filePath, 'utf-8');
-    const lessonData: SeedLessonJson = JSON.parse(content);
-
-    if (lessonData.status !== 'PUBLISHED') {
-      console.log(`  - Bỏ qua: [${lessonData.status}] ${lessonData.slug}`);
-      continue;
-    }
-
-    const chunkInput: LessonChunkInput = {
-      id: lessonData.slug,
-      title: lessonData.title,
-      slug: lessonData.slug,
-      contentJson: {
-        blocks: lessonData.blocks || [],
-      },
-      characters: lessonData.characters?.map((c) => ({
-        name: c.name || c.slug,
-        slug: c.slug,
-        role: c.role,
-      })),
-      events: lessonData.events?.map((e) => ({
-        name: typeof e === 'string' ? e : e.name || e.slug,
-        slug: typeof e === 'string' ? e : e.slug,
-      })),
-    };
-
-    const chunks = chunkLesson(chunkInput);
-    publishedLessons.push({
-      slug: lessonData.slug,
-      title: lessonData.title,
-      chunks,
-    });
-    publishedSlugs.add(lessonData.slug);
-    console.log(`  + Nạp PUBLISHED: ${lessonData.slug} (${chunks.length} chunks) - "${lessonData.title}"`);
-  }
-
-  console.log(`\nTổng số bài học PUBLISHED nạp được: ${publishedLessons.length}`);
-
-  // 3. Nhúng tất cả chunks vào bộ nhớ
-  console.log('\nĐang nhúng các chunks bài học qua cache...');
   const loadedChunks: LoadedChunk[] = [];
-  for (const lesson of publishedLessons) {
-    for (const chunk of lesson.chunks) {
-      const embedding = await getOrEmbed(chunk.embedText, true);
-      loadedChunks.push({
-        lessonSlug: lesson.slug,
-        lessonTitle: lesson.title,
-        chunkIndex: chunk.chunkIndex,
-        heading: chunk.heading,
-        embedText: chunk.embedText,
-        embedding,
-      });
+
+  // 2. Ưu tiên đọc embedding trực tiếp từ bảng lesson_chunks trong DB (nếu đã ai:reindex)
+  let loadedFromDb = false;
+  const prisma = new PrismaService(config);
+  try {
+    await prisma.onModuleInit();
+    const dbRows = await prisma.$queryRaw<
+      Array<{
+        lessonSlug: string;
+        lessonTitle: string;
+        chunkIndex: number;
+        heading: string | null;
+        embedText: string;
+        embeddingText: string;
+      }>
+    >`
+      SELECT
+        l.slug AS "lessonSlug",
+        l.title AS "lessonTitle",
+        lc."chunkIndex",
+        lc.heading,
+        lc.content AS "embedText",
+        lc.embedding::text AS "embeddingText"
+      FROM lesson_chunks lc
+      JOIN lessons l ON l.id = lc."lessonId"
+      WHERE l."currentRevisionId" IS NULL AND lc.embedding IS NOT NULL
+      UNION ALL
+      SELECT
+        l.slug AS "lessonSlug",
+        r.title AS "lessonTitle",
+        rc."chunkIndex",
+        rc.heading,
+        rc.content AS "embedText",
+        rc.embedding::text AS "embeddingText"
+      FROM lesson_revision_chunks rc
+      JOIN lesson_revisions r ON r.id = rc."lessonRevisionId"
+      JOIN lessons l ON l.id = r."lessonId" AND l."currentRevisionId" = r.id
+      WHERE r.status = 'PUBLISHED' AND rc.embedding IS NOT NULL
+      ORDER BY "lessonSlug" ASC, "chunkIndex" ASC
+    `;
+
+    if (dbRows.length > 0) {
+      for (const row of dbRows) {
+        publishedSlugs.add(row.lessonSlug);
+        loadedChunks.push({
+          lessonSlug: row.lessonSlug,
+          lessonTitle: row.lessonTitle,
+          chunkIndex: row.chunkIndex,
+          heading: row.heading ?? undefined,
+          embedText: row.embedText,
+          embedding: JSON.parse(row.embeddingText) as number[],
+        });
+      }
+      loadedFromDb = true;
+      console.log(
+        `[DB] Đã nạp trực tiếp ${loadedChunks.length} chunks (${publishedSlugs.size} bài PUBLISHED) từ bảng lesson_chunks.\n`,
+      );
+    } else {
+      console.log('[DB] Bảng lesson_chunks chưa có dữ liệu PUBLISHED, chuyển sang nạp từ seed + cache...');
     }
+  } catch (err: any) {
+    const detail = JSON.stringify({
+      code: err?.code,
+      meta: err?.meta,
+      msg: String(err?.message || err || 'unknown').replace(/\s+/g, ' ').trim(),
+    });
+    console.log(
+      `[DB] Không thể đọc bảng lesson_chunks (${detail}), chuyển sang nạp từ seed + cache...`,
+    );
+  } finally {
+    await prisma.$disconnect().catch(() => { });
   }
-  console.log(`Tổng số chunks trong kho bộ nhớ: ${loadedChunks.length}\n`);
+
+  if (!loadedFromDb) {
+    const publishedLessons: Array<{ slug: string; title: string; chunks: LessonChunkResult[] }> = [];
+
+    console.log(`[Seed Catalog] Quét thư mục: ${lessonsDir}`);
+    for (const filePath of lessonFiles) {
+      const content = fs.readFileSync(filePath, 'utf-8');
+      const lessonData: SeedLessonJson = JSON.parse(content);
+
+      if (lessonData.status !== 'PUBLISHED') {
+        console.log(`  - Bỏ qua: [${lessonData.status}] ${lessonData.slug}`);
+        continue;
+      }
+
+      const chunkInput: LessonChunkInput = {
+        id: lessonData.slug,
+        title: lessonData.title,
+        slug: lessonData.slug,
+        contentJson: {
+          blocks: lessonData.blocks || [],
+        },
+        characters: lessonData.characters?.map((c) => ({
+          name: c.name || c.slug,
+          slug: c.slug,
+          role: c.role,
+        })),
+        events: lessonData.events?.map((e) => ({
+          name: typeof e === 'string' ? e : e.name || e.slug,
+          slug: typeof e === 'string' ? e : e.slug,
+        })),
+      };
+
+      const chunks = chunkLesson(chunkInput);
+      publishedLessons.push({
+        slug: lessonData.slug,
+        title: lessonData.title,
+        chunks,
+      });
+      publishedSlugs.add(lessonData.slug);
+      console.log(`  + Nạp PUBLISHED: ${lessonData.slug} (${chunks.length} chunks) - "${lessonData.title}"`);
+    }
+
+    console.log(`\nTổng số bài học PUBLISHED nạp được: ${publishedLessons.length}`);
+
+    // 3. Nhúng tất cả chunks vào bộ nhớ
+    console.log('\nĐang nhúng các chunks bài học qua cache...');
+    for (const lesson of publishedLessons) {
+      for (const chunk of lesson.chunks) {
+        const embedding = await getOrEmbed(chunk.embedText, true);
+        loadedChunks.push({
+          lessonSlug: lesson.slug,
+          lessonTitle: lesson.title,
+          chunkIndex: chunk.chunkIndex,
+          heading: chunk.heading,
+          embedText: chunk.embedText,
+          embedding,
+        });
+      }
+    }
+    console.log(`Tổng số chunks trong kho bộ nhớ: ${loadedChunks.length}\n`);
+  }
 
   // Hàm đánh giá một danh sách câu hỏi
   async function evaluateQuestions(
